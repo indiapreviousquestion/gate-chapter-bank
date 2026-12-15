@@ -1,0 +1,20 @@
+# Large or re-downloadable working data (rebuild with work/fetch-pdfs.py and work/crop.py)
+work/pdfs/
+work/crops/
+work/qp-zips/
+work/qp-extract/
+work/*.log
+*.pdf
+# Downloaded installers, saved web pages and backups
+work/classify/ocr/
+work/archive.html
+work/classify/syllabus.html
+work/history/index
+work/history/folder
+work/history/iitg.html
+*.bak
+# Local tool settings
+.claude/
+__pycache__/
+# Another tool's hosting settings
+outputs/gate-bank/.openai/
