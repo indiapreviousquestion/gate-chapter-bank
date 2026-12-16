@@ -1,0 +1,815 @@
+2007
+CH: Chemical Engineering
+Duration : Three Hours Maximum Marks :150
+Read the following instructions carefully.
+. This question paper contains 85 objective type questions. Q.1 to Q.20 carry one mark
+each and Q.21 to Q.85 carry two marks each.
+Attempt all the questions.
+. Questions must be answered on Objective Response Sheet (ORS) by darkening the
+appropriate bubble (marked A, B, C, D) using HB pencil against the question number on
+the left hand side of the ORS. Each question has only one correct answer. In case you
+wish to change an answer, erase the old answer completely.
+Wrong answers will carry NEGATIVE marks. In Q.1 to Q.20, 0.25 mark will be
+deducted for each wrong answer. In Q.21 to Q.76, Q.78, Q.80, Q.82 and in Q.84, 0.5
+mark will be deducted for each wrong answer. However, there is no negative marking in
+Q.77 , Q.79, Q.81, Q.83 and in Q.85. More than one answer bubbled against a question
+will be taken as an incorrect response. Unattempted questions will not carry any marks.
+Write your registration number, your name and name of the examination centre at the
+specified locations on the right half of the ORS.
+Using HB pencil, darken the appropriate bubble under each digit of your registration
+number and the letters corresponding to your paper code.
+Calculator is allowed in the examination hall.
+Charts, graph sheets or tables are NOT allowed in the examination hall.
+Rough work can be done on the question paper itself. Additionally blank pages are given
+at the end of the question paper for rough work.
+This question paper contains 36 printed pages including pages for rough work. Please
+check all pages and report, if there is any discrepancy.
+S/121 Food/06-CH-1A CH- 1/36Q. 1-Q. 20 carry one mark each.
+Q.1
+Given i= J-1 , the ratio
+(i+3)
+(i+1)
+is given by
+(A) i (B) -2 (C) -i+2 (D) i+1
+Q.2
+The value of “a” for which the following set of equations
+y+2z=0
+2x+y+z =0
+a+2y =0
+have non-trivial solution, is
+(A)0 (B)8 (C) -2 (D)3
+Q.3
+The initial condition for which the following equation
+(x? + 2x) =Ax+Iy; yx) =»
+has infinitely many solutions, is
+(A) r=0)=5 (B) (x=0)=1 © Wx=2)=1 — (D) (x=-2)=0
+Q.4
+Given that the Laplace transform of the function below over a single period 0 <1 <2
+is +¢ =e~), the Laplace transform of the periodic function over 0<t <0 is
+s
+1
+fo
+1 1 1 +f
+0 P. 4
+Leggs lag 1 (l-e" best
+(a) —( ef (8) <( ey © 5 = (D) —tanh =
+CH- 2/36
+S/121 Food/06-CH-1BQ.5
+If Ta and Tg are the boiling points of pure A and pure B respectively and Tag is that
+of a non-homogeneous immiscible mixture of A and B, then
+(A) Tap < Ta and Tg (B) Tas > Ts and Tg
+(C) Ta > Tas > Tp (D) Ts > Tas >Ta
+Q.6
+The state of an ideal gas is changed from (T), P:) to (T2, P2) in a constant volume
+process. To calculate the change in enthalpy, Ah, ALL of the following
+properties/variables are required.
+(A) Cy, Pi, P2
+(B)C,,T, T2
+(C)C,, 71, T2, Pi, Po
+(D) Cy, Pi, P2,T), T2
+Q.7
+The change in entropy of the system, AS,ys, undergoing a cyclic irreversible process is
+(A) greater than 0
+(B) equal to zero
+(C) less than zero
+(D) equal to the AS surroundings
+Q.8
+Parameters ‘a’ and ‘b’ in the van der Waals and other cubic equations of state
+represent :
+(A) a -- molecular weight b-- molecular polarity
+(B) a -- molecular size b-- molecular attraction
+(C) a -- molecular size b-- molecular speed
+(D) a -- molecular attraction b-- molecular size
+Q.9
+If m,, m,, m®, m® are molar, partial molar, residual and excess properties
+respectively for a pure species "i", the mixture property M of a binary non-ideal
+mixture of components | and 2, is given by
+(A) xm +Xx,m, (B) xm\" +x,m}
+(C) xm, + x,m, (D) x,m/ +x,m;
+CH- 3/36Q.10
+Consider a soap film bubble of diameter D. If the external pressure is P, and the
+surface tension of the soap film is o , the expression for the pressure inside the
+bubble is
+(A) PB
+20
+(B) P+
+B pred
+4o0
+( ot
+Ch Pp.
+8a
+(D) P+
+D oetd
+Q.1
+In Tyler series, the ratio of the aperture size of a screen to that of the next smaller
+screen is
+(A) 1/V2 (B) ¥2 (C) 1.5 (D)2
+Q.12
+Size reduction of coarse hard solids using a crusher is accomplished by
+(A) attrition (B) compression (C) cutting (D) impact
+Q.13
+In constant pressure filtration, the rate of filtration follows the relation
+(y: filtrate volume, ¢: time, k and ¢: constants ).
+dv dv |
+Ay & _ B) @ _
+ae Pee aa
+dv ay
+C) = zy D) —=h?
+( Be ( “*
+Q.14
+Sticky materials are transported by
+(A) apron conveyor (B) screw conveyor
+(C) belt conveyor (D) hydraulic conveyor
+Q.15
+The Grashof Number is
+(A) thermal diffusivity/mass diffusivity
+(B) inertial force/surface tension force
+(C) sensible heat/latent heat
+(D) buoyancy force/viscous force
+CH- 4/36Q.16
+An operator was told to control the temperature of a reactor at 60 °C. The operator set
+the set-point of the temperature controller at 60. The scale actually indicated 0 to
+100% of a temperature range of 0 to 200 °C. This caused a runaway reaction by over-
+pressurizing the vessel, which resulted in injury to the operator. The actual set-point
+temperature was
+(A) 200°C (B) 60°C (C) 120°C (D) 100°C
+Select the most appropriate pump from Group 2 to handle each fluid flow given in
+Q.17
+Group 1.
+Group! Group 2
+P. Highly viscous fluid flow (1) piston pump
+Q. Fluid containing large amount of (2) gear pump
+abrasive solids (3) plunger pump
+(4) centrifugal pump
+(A) P-(2), Q-(1)
+(B) P-(2), Q-(4)
+(C) P-3), Q-(4)
+(D) P-(4), Q-(3)
+Q.18
+A cylindrical storage tank can have a self supported conical roof,
+(A) if its diameter is less than 20m
+(B) if its diameter is more than 50m
+(C) if the thickness of the roof is more than that of the cylindrical shell
+(D) whatever is the diameter
+Q.19
+Which of the following is desirable in gasoline but undesirable in kerosene?
+(A) Aromatics (B) Mercaptans
+(C) Naphthenic Acid (D) Paraffins
+Q.20
+In the Sulfite process for paper manufacture, the ‘cooking liquor’ is
+(A) magnesium bisulfite and sulfur dioxide in acid medium
+(B) magnesium sulfite and magnesium dicarbonate
+(C) sodium sulfite and magnesium sulfite
+(D) sodium sulfite, sodium bisulfite and sulfur dioxide
+CH- 5/36Q. 21 to Q. 75 carry two marks each.
+Q.21 ifz= x + iy is acomplex number, where i = V-1 then the derivative of zz at 2+i is
+(A) 0 (B) 2 (C) 4 (D) does not exist
+Q.22 Aand Bare two 3x3 matrix such that
+-2 46
+4=|1 2 11, B=9
+0 44
+and AB =0. Then the rank of matrix Bis
+(A) r=2 (B) r<3 (C) r<3 (D) r=3
+Q.23 The solution of the following differential equation
+& + yx? ~ 1)= 2x°
+is
+re
+(A)0 (B) 2+ce 2 (C) ex+e,x? (D) 2x+cxe ?
+Q.24 The directional derivative of
+fie
+f= 3 v+y?
+at (1,1) in the direction of b =i-7 is
+(A) 0 (B) 1/2 (C) v2 (D) 2
+Q.25 Evaluate the following integral (n + 0)
+{t xy"dx +x" 'ydy)
+within the area of a triangle with vertices (0,0), (1,0) and (1,1) (counter-clockwise)
+(A) 0 (B) 1/(n +1) (C) 1/2 (D) n/2
+CH- 6/36Q.26
+The family of curves that is orthogonal to
+xy=e
+is
+ial eh (B) y=e,/x ()y+x=c (Dy y?-x7 =,
+Q.27
+The Laplace transform of
+1
+f= Vr
+is
+(A) Ag (B) 4 eek
+s vs : (D) does not exist
+s?
+Q.28
+The thickness of a conductive coating in micrometers has a probability density
+function of 600x~ for 100 um< x < 120um. The mean and the variance of the
+coating thickness is
+(A) 1 pm, 108.39 xm? (B) 33.83 pm, 1 um?
+(C) 105 pm, 11 pm? (D) 109.39 yum, 33.83 pum?
+Q.29
+If the percent humidity of air (30 °C, total pressure 100 kPa ) is 24 % and the
+saturation pressure of water vapor at that temperature is 4 kPa, the percent relative
+humidity and the absolute humidity of air are
+(A) 25.2, 0.0062 (B) 25, 0.0035 (C) 20.7, 0.0055 (D) 18.2, 0.0035
+Q.30
+For the two paths as shown in the figure, one reversible and one irreversible, to
+change the state of the system from a to b,
+IRREV
+P
+REV
+a
+v
+(A) AU, Q, W are same (B) AU is same
+(C)Q, W are same (D) AU, Q are different
+CH- 7/36Q.31
+For a pure substance, the Maxwell’s relation obtained from the fundamental property
+relation du = Tds — Pdy is
+(A) (@T/dv), = - (AP/as)y (B) (@P/aT),
+(Os/Ov)y
+(C) (OT/AP), = (Ov/ds)p (D) (Ov/aT)p
+- (0s/OP);
+Q.32
+Which of the following represents the Carnot cycle ( ideal engine ) ?
+(A) (B)
+Pp \ |
+- T
+(C) (D)
+T r y
+Q.33
+2 kg of steam in a piston-cylinder device at 400 kPa and 175 °C undergoes a
+mechanically reversible, isothermal compression to a final pressure such that the
+steam becomes just saturated. What is the work, W, required for the process.
+Data:
+T= 175°C, P= 400 kPa -- v=0,503 m/kg , u = 2606 kJ/kg , s = 7.055 kJ/kg-K
+T=175°C, satd. vapor -- v=0.216 m/kg » U= 2579 kJ/kg , s = 6.622 kJ/kg-K
+(A) 0 kJ (B) 230 kJ (C) 334 kJ (D) 388 kJ
+CH- 8/36Q.34 Vapor phase hydration of C3Hs to ethanol by the following reaction
+CoH, (g) + H2O (g) C>:HsOH (g)
+attains equilibrium at 400 K and 3 bar. The standard Gibbs free energy change of
+reaction at these conditions is Ag® = 4000 J/mol. For 2 moles of an equimolar feed of
+ethylene and steam, the equation in terms of the extent of reaction & (in mols) at
+equilibrium is
+é(2-«) - l-ey
+See © ayn
+eae e2-«) ,o_
+ee aes tr
+Q.35 A pipeline system carries crude oil of density 800 kg/m’. The volumetric flow rate at
+point | is 0.28 m’/s. The cross sectional areas of the branches 1,2 and 3 are 0.012,
+0.008 and 0.004 m? respectively, All the three branches are in a horizontal plane and
+the friction is negligible. If the Pressures at the points | and 3 are 270 kPa and 240
+kPa respectively, then the pressure at point 2 is f
+= t outtet
+@ | 14
+(A) 202 kPa (B) 240 kPa (C) 284 kPa (D) 355 kPa
+$/121 Food/06-CH-2A iliesQ.36
+The figure shows the idealized view of a return elbow or U bend, which is connected
+to two pipes by flexible hoses that transmit no force. Water with density 1000 kg/m?
+flows at velocity of 10 m/s through the pipe, which has a uniform ID of 0.1m. The
+gauge pressure at points | and 2 are 304 kPa and 253 kPa respectively. The horizontal
+force F required to keep the elbow in position is
+2
+Flow out L ) - ]
+giles
+| F
+Flexible coupling
+Flow in ).
+oo
+1
+(A) 1574.N (B) 1970 N (C) 5942 N (D) 7533 N
+Qt
+A tube of diameter D and length L is initially filled with a liquid of density and
+viscosity 4 . It is then pushed out by the application of a constant force F to the
+plunger as shown in the figure. Assuming laminar flow and pseudo steady state, the
+time required to expel one half of the liquid out of the tube is
+3a?
+(A)
+F
+3mpD?
+(B) ,
+6m?
+(C) F
+(D) 67uDL
+eS
+CH- 10/36
+$/121 Food/06-CH-2BQ.38 The figure shows a series-parallel configuration of three identical centrifugal pumps.
+The head increase AH across a single such pump varies with flowrate Q according
+to AH =a—bQ’. The expression for the total head increase AH = H,—H, in terms
+of a and b and the total flowrate Q, for this configuration is given by
+/2
+Q,/2
+(A) 24-59?
+(B) 2a—bQ?
+(C) 2a-2bQ?
+(D) a—bQ?
+CH- 11/36Q.39 The pressure differential across a venturimeter, inclined at 45° to the vertical (as
+shown in the figure) is measured with the help of a manometer to estimate the
+flowrate of a fluid flowing through it. If the density of the flowing fluid is p and the
+density of the manometer fluid is Pm» the velocity of the fluid at the throat can be
+obtained from the expression
+A Flow
+(A) A =; & h(p,, — P)
++H sin 45°
+2g P
+(B) Yaa nn. Hsin as?
+2 2
+2g p
+(C) vi -ve =F Pn
+2g Pp
+2g p
+CH- 12/36Q.40 In the Stokes regime, the terminal velocity of particles for centrifugal sedimentation
+is given by
+U, = a*r(p, - pM? /i8u
+where, @ : angular velocity; r : distance of the particle from the axis of rotation;
+Pp: density of the particle; P : density of the fluid; d,: diameter of the particle and
+# : viscosity of the fluid.
+In a Bow! centrifugal classifier Operating at 60 rpm with water (1 = 0.001 kg/m.s ),
+the time taken for a particle (4d, = 0.0001 m, sp.gr = 2.5 ) in seconds to traverse a
+distance of 0.05 m from the liquid surface is
+Axis of
+Surface of 4
+Bow! wall liquid ee
+ey
+20 cm
+(A) 4.8 (B) 5.8 (C) 6.8 (D) 7.8
+Q.41 For the two long concentric cylinders with surface areas A,and 4A,, the view factor
+F,, is given by
+(A) 0 (B) 1 (C) 1-4/4, (D) 4/4,
+CH- 13/36Q.42 The composite wall of an oven consists of three materials A, B and C. Under steady
+state operating conditions, the outer surface temperature 7, is 20 °C, the inner surface
+temperature 7;, is 600 °C and the oven air temperature is 7, = 800 °C. For the
+following data
+thermal conductivities k, = 20 W/(m K) and kc=50 W/m K),
+thickness L4= 0.3m, Lg= 0.15m and Lc=0.15m,
+inner-wall heat transfer coefficient h = 25 Wim? K),
+the thermal conductivity k, (W/(mK) of the material B, is calculated as
+air Ss. Ts
+h=25 Wik | ky ky | ke
+a
+Ly Lg Le
+(A) 35 (B) 1.53 (C) 0.66 (D) 0.03
+Q.43 Water enters a thin walled tube (L=1 m, D =3 mm) at an inlet temperature of 97°C
+and mass flow rate 0.015 kg/s. The tube wall is maintained at a constant temperature
+of 27°C. Given the following data for water
+Density, p = 1000 kg/m?
+Viscosity, 4 = 489 10° Ns/m?
+Specific heat C,= 4184 J/kg/k
+Inside heat transfer coefficient h =12978 W/(m? K),
+the outlet temperature of water in °C is,
+(A) 28 (B) 37 (C) 62 (D) 96
+CH- 14/36A hot fluid entering a well-stirred vessel is cooled by feeding cold water through a
+Q.44
+jacket around the vessel. Assume the jacket is well-mixed. For the following data,
+mass flowrates of the hot fluid = 0.25 kg/s,
+mass flow rate of cold water = 0.4 kg/s,
+specific heats of oil = 6000 J/kgK
+specific heat of cold water = 4184 J/kgK
+the inlet and exit temperature of the hot fluid is 150 °C and 100 °C respectively.
+inlet temperature of cold water = 20 °C
+the overall heat transfer coefficient is 500 W/m?K.
+the heat transfer area in m?, is
+(A) 1.82 (B) 2.1 (Cy 3 (D) 4.26
+Q.45
+Consider a liquid stored in a container exposed to its saturated vapor at constant
+temperature Ts. The bottom surface of the container is maintained at a constant
+temperature T; < Ts while its side walls are insulated. The thermal conductivity k, of
+the liquid, its latent heat of vaporisation A and density p, are known. Assuming a
+linear temperature distribution in the liquid, the expression for the growth of the
+liquid layer 5 as a function of time t is given by
+6 (t)
+;
+Cooling water pipe
+[ 4k (Tay -7,)]"
+(A) 6(¢) =| —S
+pa
+_[ en -7,),)”
+(B) d(t)= oat |
+[ 2k, (Pa - 7.) ”
+(©C):6(¢)=|—S ss
+L pa
+tk (Tr SH |’
+(D) d(t) ~—
+D dt a iM sat t
+CH- 15/36Q.46 The following list of options P, Q, R and S are some of the important considerations
+in the design of a shell and tube heat exchanger.
+P) square pitch permits the use of more tubes in a given shell diameter
+Q) the tube side clearance should not be less than one fourth of the tube
+diameter
+R) baffle spacing is not greater than the diameter of the shell or less than
+one-fifth of the shell diameter
+S) The pressure drop on the tube side is less than 10 psi
+Pick out the correct combination of “TRUE” statements from the following:
+(A) P, Qand R
+(B) Q, Rand S$
+(C) R, S and P
+(D) P, Q, R and S
+Q.47
+The following figure depicts steady one-dimensional diffusion of water vapour from
+the surface of water taken in a conical flask at room temperature. Derive the
+governing equation for det.cmining the concentration profile of water vapour in the
+gas medium. Neglect change of level of water due to condensation. The temperatures
+of the gas and the liquid media are identical and constant. :
+ee
+Bla RIS Ris Ris
+las
+= PS
+a|>
+=
+an
+be
+!
+Pigae mare
+ee
+19
+S
+5
+NN
+=
+ies)
+~
+=
+So
+i]
+|
+gp &
+|
+be
+a |
+‘&
+S
+6
+=
+s
+A
+=
+*
+|
+=
+, a ae |
+a |
+g
+4
+S
+a
+=
+CH- 16/36In a distillation operation, it is desired to have a very high purity bottom product.
+Q.48
+Initially, a kettle-type reboiler is used at the bottom of the column and the following
+analytical equation is used to obtain the equilibrium trays in the exhausting section of
+the column
+where x,, is the composition of the liquid leaving tray m. Tray m is the last
+equilibrium tray obtained by a McCabe Thiele graph of the exhausting section. If the
+kettle-type reboiler is replaced by a thermo-syphon reboiler, the analytical equation,
+for the exhausting section will be
+Q.49
+A 50cm X 50 cm X | cm flat wet sheet weighing 2 kg initially, was dried from both
+the sides under constant drying rate period. It took 1000 secs for the weight of the
+sheet to reduce to 1.75 kg. Another Im X 1m X lcm flat sheet is to be dried from one
+side only. Under the same drying rate and other conditions, time required for drying
+(in secs) from initial weight of 4 kg to 3 kg is
+(A) 1000 (B) 1500 (C) 2000 (D) 2500
+Q.50
+It is desired to reduce the concentration of pyridine in 500 kg of aqueous solution
+from 20 weight percent to 5 wt percent in a single batch extraction using chloro-
+benzene as solvent. Equilibrium compositions (end points of the tie line) in terms of
+weight percent of pyridine-water-chlorobenzene are (5, 95, 0) and (11, 0, 89).
+The amount of pure solvent required in kg for the operation is
+(A) 607 ~(B) 639 (C) 931 (D) 1501
+CH- 17/36
+$/121 Food/06-CH-3Benzene in an air-benzene mixture is to be reduced from 5.2 mol % in the feed to 0.5
+Q.51
+mol % by contacting with wash oil in a multistage countercurrent gas absorber. The
+inlet flowrate of air-benzene mixture is 10 mol/s while benzene free wash oil comes
+in at 9.5 mol/s. If the equilibrium curve is given as Y° = X , where Y° and X are
+equilibrium mole ratios of benzene in air and benzene in oil, the number of
+equilibrium stages required to achieve the above separation is
+0.08
+0.07
+0.06
+0.05
+0.04 lY* vs X
+0.03
+0.02
+0.01
+0
+0 0.01 0.02 0.03 0.04 0.05 0.06 0.07 0.08
+x
+(A) 12 (B) 10 (C)8 (D) 6
+A well-stirred reaction vessel is operated as a semi-batch reactor in which it is
+Q.52
+proposed to conduct a liquid phase first order reaction of the type A— B. The
+reactor is fed with the reactant A at a constant rate of | liter/min having feed
+concentration equal to 1 mol/liter. The reactor is initially empty. Given k = 1 min a
+the conversion of reactant A based on moles of A fed at ¢=2 min is
+(A) 0.136 (B) 0.43 (C) 0.57 (D) 0.864
+CH- 18/36A liquid phase exothermic first order reaction is being conducted in a batch reactor
+Q.53
+under isothermal conditions by removing heat generated in the reactor with the help
+of cooling water. The cooling water flows at a very high rate through a coil immersed
+in the reactor such that there is negligible rise in its temperature from inlet to outlet of
+the coil. If the rate constant is given as k, heat of reaction (— AH ), volume of the
+reactor, V , initial concentration as C,,., overall heat transfer coefficient , U , heat
+transfer area of the coil is equal to A, the required cooling water inlet temperature, T.,
+is given by the following equation:
+(A) T. 27 -CAHV IC
+y IA
+(B) 7, =p CAH WIC pe"
+UA
+(©) y pear es C AH WC e™
+= UAt
+(D) 7, =T- C AHWC 4p
+~ UAt
+Q.54
+The following liquid phase reaction is taking place in an isothermal CSTR
+A—— B—2-5C
+2A—2->D
+Reaction mechanism is same as the stoichiometry given above. Given k, =1 min’;
+k,=1 min; k, =0.5 lit(mol)(min); Cy = 10 mol/litre, C,,=0 mol/litre and
+C, =1 mol/litre, the solution for F /V (flow rate/reactor volume in min’) yields
+(A) 6.7 (B) 6 and 0.5 (C) 2 and 4/3 (D) 8
+CH- 19/36Q.55
+A pulse of concentrated KCI solution is introduced as tracer into the fluid entering a
+reaction vessel having volume equal to 1 m* and flow rate equal to 1 m°/min. The
+concentration of tracer measured in the fluid leaving the vessel is shown in the figure
+given below. The flow model parameters that fit the measured RTD in terms of one or
+all of the following mixing elements, namely, volume of plug flow reactor, V,,, mixed
+flow volume, V,,, and dead space, V,, are
+¢
+(A) V, =1/6 m? V,, =1/2 m’, V, =1/3 m?
+(B) V, =V, =V, =1/3 m°
+(C) V, =1/3 m° V,, =1/2m’, V, =1/6 m?
+(D) V,, =5/6 m? V, =1/6m?
+Q.56
+The first order reaction of A to R is run in an experimental mixed flow reactor.Find
+the role played by pore diffusion in the run given below. C,,, is 100 and W is fixed.
+Agitation rate was found to have no effect on conversion.
+d, Fyo x4
+4 2 0.8
+6 4 0.4
+(A) strong pore diffusion control
+(B) diffusion free
+(C) intermediate role by pore diffusion
+(D) external mass transfer
+Q.57
+A packed bed reactor converts A to R by first order reaction with 9 mm pellets in
+strong pore diffusion regime to 63.2% level. If 18 mm pellets are used what is the
+conversion,
+(A) 0.39 (B) 0.61 (C) 0.632 (D) 0.865
+CH- 20/36Q.58 The following rate-concentration data are calculated from
+experiment. Find the
+activation energy temperature ( £/R) of the first order reaction.
+d, C, aay T
+] 20 1 480
+2 40 2 480
+2 40 3 500
+(A) 2432.8 (B) 4865.6 (C) 9731.2 (D) 13183.3
+Q.59 Determine the level of C,, (high, low, intermediate), temperature profile (high, low,
+increasing, decreasing) which will favor the formation of the desired product
+indicated in the reaction scheme given below,
+1 és
+A —— R ae B svar
+A—+>U
+n, E n, E, n, £,
+2 25 1 35 3 45
+(A) High C,,, increasing T, plug flow reactor
+(B) Low C,,, increasing 7, plug flow reactor
+(C) High C,,, decreasing 7, mixed flow reactor
+(D) High C,,, decreasing T, plug flow reactor
+CH- 21/36Q.60 The dynamic model for a mixing tank open to atmosphere at its top as shown below is
+to be written. The objective of mixing is to cool the hot water stream entering the tank
+at a flow rate q2 and feed temperature of 7, with a cold water feed stream entering the
+tank at a flow rate q; and feed temperature of To. A water stream is drawn from the
+tank bottom at a flow rate of qs by a pump and the level in the tank is proposed to be
+controlled by drawing another water stream at a flow rate q3. Neglect evaporation and
+other heat losses from the tank
+ ” T,
+qs T, |
+q3
+%W
+The dynamic model for the tank is given as
+dv aT :
+(A) an BRD ee ett GT
+B) Fh U> aT) «93, - at
+av a(VT
+©) —=4+%-U, WD) ar + a7 -a0
+dv a\VT
+at dt
+dv aT
+©) 4B 7h GSS — ee Vp = 4To-T)+ 9.{0, -T)
+CH- 22/36Match the transfer functions with the responses to a unit step input shown in the
+Q.61
+figure.
+os 2.5(- 45 +1)
+45° +4541
+—2¢e710
+10s+1
+-5
+—20s+1
+-0.1
+iv.
+s§
+4s +3
+2s+1
+(A) i-e, ii-c, iii-a, iv-d, v-b
+(B) i-a, ii-b, iii-c, iv-d, v-e
+(C) i-b, ii-a, iii-c, iv-e, v-d
+(D) i-e, ii-a, iii-c, iv-b, v-d
+CH- 23/36Q.62
+Consider the following instrumentation diagram for a chemical reactor. Cp represents
+a concentration setpoint.
+Match the items in group 1 with the corresponding items given in column B.
+Column A Column B
+P) control strategy 1) feed forward control
+Q) primary control variable 2) cascade control
+R) slowest controller 3) concentration in the reactor
+S) fastest controller 4) reactor temperature
+5) jacket temperature
+6) concentration controller
+7) reactor temperature controller
+8) jacket temperature controller
+9) flow controller
+10) selective control
+(A) P-2, Q-3, R-6, S-9 (B) P-1, Q-4, R-8, S-7
+(C) P-10, Q-7, R-9, S-6 (D) P-1, Q-8, R-5, S-9
+Q.63
+The first two rows of Routh’s tabulation of a third order equation are
+Select the correct answer from the following choices:
+(A) The equation has one root in the right half s-plane
+(B) The equation has two roots on the j axis at s = j and -~j. The third root is in the left
+half plane
+(C) The equation has two roots on the j axis at s = 2j and s= -2j. The third root is in
+the left half plane.
+(D) The equation has two roots on the j axis at s= 2j and s=-2j. The third root is in the
+right half plane
+CH- 24/36Q.64 Given the following statements listed from P to T, select the correct combination of
+TRUE statements from the choices that follow this list.
+P) Plate columns are preferred when the operation involves liquids containing
+suspended solids.
+Q) Packed towers are preferred if the liquids have a large foaming tendency.
+R) The pressure drop through packed towers is more than the pressure drop through
+plate columns designed for the same duty.
+S) Packed columns are preferred when large temperature changes are involved in
+distillation operations.
+T) Packed towers are cheaper than plate towers if highly corrosive fluids must be
+handled.
+(A) T, S, P (B) P, Q, T (C) S,R, T (D) R,Q,S
+Q.65 A pump has an installed cost of Rs. 40,000 and a’ 10 year estimated life. The salvage
+value of the pump is zero at the end of 10 years. The pump value (in rupees), after
+depreciation by the double declining balance method, at the end of 6 years is
+(A) 4295 (B) 10486 (C) 21257 (D) 37600
+Q.66 In a double pipe heat exchanger the ID and OD of the inner pipe are 4cm and Scm
+respectively. The ID of the outer pipe is 10cm with a wall thickness of 1cm. Then, the
+equivalent diameters (in cm) of the annulus for heat transfer and pressure drop
+respectively are
+(A) 15, 5 (B) 21, 6 (C) 6, 19 (D) 15, 21
+Q.67 Match the chemicals in Group! with their function in Group 2
+Group! Group 2
+P. styrene (1) buffer
+Q. tert-dodecyl mercaptan (2) catalyst
+R. potassium pyrophosphate (3) modifier
+(4) monomer
+(A) P-1, Q-4,R-4 — (B) P-4,Q-1,R-2. (C) P-4,Q-1,R-3 (DD) P-4, Q-3, R-1
+CH- 25/36Q.68 Match the product in Group1 with its application in the industries of Group 2.
+Group!
+Group 2
+P. lithium stearate
+(1) cosmetics
+Q. magnesium stearate
+(2) paper
+R. aluminium sulphate
+(3) dry Cleaning
+(4) greases
+(A) P-2, Q-3, R-1 (B) P-3, Q-4, R-2
+(C) P-4,Q-2,R-3 (D) P-4, Q-1, R-2
+Q.69 Match the synthetic fibres in Group] with their classification in Group 2.
+Group! Group 2
+P) Rayon (1) polyamide
+Q) Orlon (2) polyester
+R) Dacron (3) cellulose
+(4) acrylic
+(A) P-2, Q-3, R-1 (BB) P-3, Q-4, R-2
+(C) P-3,Q-1,R-3  (D) P-3, Q-3, R-4
+Q.70 Match the Petrochemical derivative in Group! with the raw materials in Group 2
+Group! Group 2
+P) acrylonitrile (1) methane
+Q) ammonia (2) ethane
+R) dodecene (3) ethylene
+(4) propylene
+(A) P-1, Q-2,R-1 — (B) P-2, Q-1, R-2
+(C) P-3, Q-4,R-3 — (D) P-4, Q-1, R-4
+CH- 26/36Common Data Questions
+Common Data for Questions 71,72,73:
+Q.71
+A cascade control system for pressure control is shown in the figure given below. The
+pressure transmitter has a range of 0 to 6 bar(g) and the flow transmitter range is 0 to
+81 nm*/hr. The normal flow rate through the valve is 32.4 nm*/hr corresponding to
+the value of set point for pressure = Ibar(g) and to give the flow, the valve must be
+40% opened. The control valve has linear characteristics and is fail-open (air to
+close). Error, set point and control variable are expressed in percentage transmitter
+output(% TO). Proportional gain is expressed in the units of % controller output
+(CO/%TO).
+The types of action for the two controllers are
+(A) direct acting for the pressure control and direct acting for the flow control
+(B) indirect acting for the pressure control and indirect acting for the flow control
+(C) direct acting for the pressure control and indirect acting for the flow control
+(D) indirect acting for the pressure control and direct acting for the flow control
+Q.72
+The bias values for the two controllers, so that no offset occurs in either controller are
+(A) Pressure controller : 40%; Flow controller : 60%
+(B) Pressure controller :33% ; Flow controller : 67%
+(C) Pressure controller: 67%; Flow controller: 33%
+(D) Pressure controller: 60% ; Flow controller: 40%
+Q.73
+Given that the actual tank pressure is 4 bar(g) and a proportional controller is
+employed for pressure control, the proportional band setting of the pressure controller
+required to obtain a set point to the flow controller equal to 54 nm*/hr is
+(A) 50% (B) 100% (C) 150% (D) 187%
+CH- 27/36Common Data for Questions 74, 75:
+Q.74 The following liquid phase reaction is taking place in an isothermal batch reactor
+af ky (first order), B k, (zero order) +c
+Feed concentration = | mol/litre
+The time at which the concentration of B will reach its maximum value is given by
+(A) r= El Ft
+Bis; mf &)
+(r= Emnl E
+(D) =F La
+2
+Q.75
+The time at which the concentration of B will become zero is given by the following
+equation:
+(A) (-e*)= kt (B) r=
+I 1
+be cable DD ie
+Linked Answer Questions: Q.76 to Q.85 carry two marks each.
+Statement for Linked Answer Questions 76 & 77:
+Q.76
+A methanol-water vapor liquid system is at equilibrium at 60 °C and 60 kPa. The
+mole fraction of methanol in liquid is 0.5 and in vapor is 0.8. Vapor pressure of
+methanol and water at 60 °C are 85 kPa and 20 kPa respectively. Assuming vapor
+phase to be an ideal gas mixture, what is the activity coefficient of water in the liquid
+phase ?
+(A) 0.3 (B) 1.2
+(C) 16 (D) 7.5
+CH- 28/36Q.77
+What is the excess Gibbs free energy (g" , in J/mol ) of the liquid mixture ?
+Ao (B) 388
+(C) 422 (D) 3227
+Statement for Linked Answer Questions 78 & 79:
+Q.78
+A simplified flowsheet is shown in the figure for production of ethanol from ethylene.
+The conversion of ethylene in the reactor is 30 % and the scrubber following the
+reactor completely separates ethylene (as top stream ) and ethanol and water as
+bottoms. The last (distillation) column gives an ethanol-water azeotrope (90 mol %
+ethanol) as the final product and water as waste. The recycle to purge ratio is 34.
+Recycle Purge
+eer)
+cu, | -———S azotrope
+Reactor
+an
+H,0
+a
+scrubber
+Waste water
+The reaction is: C)H4(g) + H2O (g) — C.HsOH (g)
+For an azeotrope product rate of 500 mols/hr, the recycle gas flowrate in mols/hr is
+(A) 30 (B) 420 (C) 1020 (D) 1500
+Q.79
+For the same process, if fresh H20 feed to the reactor is 600 mol/hr and wash water
+for scrubbing is 20 % of the condensables coming out of the reactor, the water
+flowrate in mols/hr from the distillation column as bottoms is
+(A) 170 (B) 220 (C) 270 (D) 430
+CH- 29/36Statement for Linked Answer Questions 80 & 81:
+44 kg of C3Hg is burnt with 1160 kg of air (Mol. Wt. = 29) to produce 88 kg of CO;
+Q.80
+and 14 kg of CO
+C3 Hg + 5 O2 = 3 CO? +4 H20
+What is the percent excess air used ?
+(A) 55 (B) 60 (C) 65 (D) 68
+Q.81
+What is the % carbon burnt?
+(A) 63.3 (B) 73.3 (C) 83.3 (D) 93.3
+Statement for Linked Answer Questions 82 & 83:
+A perfectly insulated cylinder of volume 0.6 m? is initially divided into two parts by a
+Q.82
+thin, frictionless piston, as shown in the figure. The smaller part of volume 0.2 m° has
+ideal gas at 6 bar pressure and 100 °C. The other part is evacuated.
+0.2m vacuum
+|
+stopper
+At certain instant of time t, the stopper is removed and the piston moves out freely to
+the other end. The final temperature is
+(A) - 149°C (B) - 33 °C (C) 33°C (D) 100°C
+Q.83
+The cylinder insulation is now removed and the piston is pushed back to restore the
+system to its initial state. If this is to be achieved only by doing work on the system
+(no heat addition, only heat removal allowed), what is the minimum work required ?
+(A) 3.4 kJ (B) 107 kJ (C) 132kJ (D) 240 kJ
+CH- 30/36Statement for Linked Answer Questions 84 & 85:
+Q.84 A fluidized bed (0.5m dia ,0.5m high) of spherical particles (diameter = 2000 um,
+specific gravity = 2.5) uses water as the medium. The porosity of the bed is 0.4, The
+Ergun eqn for the system is
+AP/L = 4 x 10° Ume +1 x 107 Ump?
+(SI unit, Une in m/s ),
+AP/L (SI unit) at minimum fluidization condition is
+(g = 9.8 m/sec?)
+(A) 900 (B) 8820 (C) 12400 (D) 17640
+Q.85 The minimum fluidization velocity (mm/sec) is
+(A) 12.8 (B) 15.8 (C) 24.8 ’ (D) 28.8
+END OF THE QUESTION PAPER
+CH- 31/36

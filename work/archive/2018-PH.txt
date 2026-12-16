@@ -1,0 +1,777 @@
+GATE 2018                                                                 General Aptitude (GA) Set-4
+
+Q. 1 – Q. 5 carry one mark each.
+ Q.1   “When she fell down the _______, she received many _______ but little help.”
+
+       The words that best fill the blanks in the above sentence are
+
+       (A) stairs, stares                            (B) stairs, stairs
+       (C) stares, stairs                            (D) stares, stares
+
+
+ Q.2   “In spite of being warned repeatedly, he failed to correct his _________ behaviour.”
+
+       The word that best fills the blank in the above sentence is
+
+       (A) rational                 (B) reasonable   (C) errant              (D) good
+
+
+ Q.3   For 0 ≤ 𝑥 ≤ 2𝜋, sin 𝑥 and cos 𝑥 are both decreasing functions in the interval ________.
+
+                𝜋                        𝜋                    3𝜋                  3𝜋
+       (A) (0, 2 )                  (B) ( 2 , 𝜋)     (C) (𝜋, 2 )             (D) ( 2 , 2𝜋)
+
+
+ Q.4   The area of an equilateral triangle is √3. What is the perimeter of the triangle?
+
+       (A) 2                        (B) 4            (C) 6                   (D) 8
+
+
+ Q.5   Arrange the following three-dimensional objects in the descending order of their volumes:
+         (i)  A cuboid with dimensions 10 cm, 8 cm and 6 cm
+        (ii)  A cube of side 8 cm
+       (iii)  A cylinder with base radius 7 cm and height 7 cm
+       (iv)   A sphere of radius 7 cm
+
+       (A) (i), (ii), (iii), (iv)
+       (B) (ii), (i), (iv), (iii)
+       (C) (iii), (ii), (i), (iv)
+       (D) (iv), (iii), (ii), (i)
+
+
+
+Q. 6 – Q. 10 carry two marks each.
+
+ Q.6   An automobile travels from city A to city B and returns to city A by the same route. The
+       speed of the vehicle during the onward and return journeys were constant at 60 km/h and
+       90 km/h, respectively. What is the average speed in km/h for the entire journey?
+
+       (A) 72                       (B) 73           (C) 74                  (D) 75
+
+
+GA                                                                                                 1/2
+GATE 2018                                                    General Aptitude (GA) Set-4
+ Q.7 A set of 4 parallel lines intersect with another set of 5 parallel lines. How many
+     parallelograms are formed?
+
+       (A) 20                (B) 48                 (C) 60                 (D) 72
+
+
+Q.8    To pass a test, a candidate needs to answer at least 2 out of 3 questions correctly. A total of
+       6,30,000 candidates appeared for the test. Question A was correctly answered by 3,30,000
+       candidates. Question B was answered correctly by 2,50,000 candidates. Question C was
+       answered correctly by 2,60,000 candidates. Both questions A and B were answered
+       correctly by 1,00,000 candidates. Both questions B and C were answered correctly by
+       90,000 candidates. Both questions A and C were answered correctly by 80,000 candidates.
+       If the number of students answering all questions correctly is the same as the number
+       answering none, how many candidates failed to clear the test?
+
+       (A) 30,000            (B) 2,70,000           (C) 3,90,000           (D) 4,20,000
+
+
+                                                         1
+Q.9    If 𝑥 2 + 𝑥 − 1 = 0 what is the value of 𝑥 4 +          ?
+                                                         𝑥4
+
+
+       (A) 1                 (B) 5                  (C) 7                  (D) 9
+
+
+Q.10 In a detailed study of annual crow births in India, it was found that there was relatively no
+     growth during the period 2002 to 2004 and a sudden spike from 2004 to 2005. In another
+     unrelated study, it was found that the revenue from cracker sales in India which remained
+     fairly flat from 2002 to 2004, saw a sudden spike in 2005 before declining again in 2006.
+     The solid line in the graph below refers to annual sale of crackers and the dashed line refers
+     to the annual crow births in India. Choose the most appropriate inference from the above
+     data.
+
+
+
+
+       (A) There is a strong correlation between crow birth and cracker sales.
+       (B) Cracker usage increases crow birth rate.
+       (C) If cracker sale declines, crow birth will decline.
+       (D) Increased birth rate of crows will cause an increase in the sale of crackers.
+
+                            END OF THE QUESTION PAPER
+
+
+GA                                                                                                   2/2
+GATE 2018                                                                                      Physics
+
+
+Q. 1 – Q. 25 carry one mark each.
+     Q.1    The eigenvalues of a Hermitian matrix are all
+            (A) real
+            (B) imaginary
+            (C) of modulus one
+            (D) real and positive
+
+
+     Q.2    Which one of the following represents the 3p radial wave function of hydrogen atom? (a0 is
+            the Bohr radius)
+            (A)                                                  (B)
+
+
+
+
+            (C)                                                  (D)
+
+
+
+
+     Q.3    Given the following table,
+
+                          Group I                                                 Group II
+             P: Stern-Gerlach experiment                    1: Wave nature of particles
+             Q: Zeeman effect                               2: Quantization of energy of electrons in the atoms
+             R: Frank-Hertz experiment                      3: Existence of electron spin
+             S: Davisson-Germer experiment                  4: Space quantization of angular momentum
+
+            which one of the following correctly matches the experiments from Group I to their
+            inferences in Group II?
+            (A) P-2, Q-3, R-4, S-1                               (B) P-1, Q-3, R-2, S-4
+            (C) P-3, Q-4, R-2, S-1                               (D) P-2, Q-1, R-4, S-3
+
+
+     Q.4    In spherical polar coordinates (𝑟, 𝜃, 𝜙), the unit vector 𝜃̂ at (10, 𝜋/4, 𝜋/2) is
+            (A) 𝑘̂                  (B)
+                                          1
+                                               (𝑗̂ + 𝑘̂ )        (C)
+                                                                       1
+                                                                            (−𝑗̂ + 𝑘̂)   (D)
+                                                                                               1
+                                                                                                    (𝑗̂ − 𝑘̂)
+                                          √2                           √2                      √2
+
+
+
+
+PH                                                                                                              1/12
+GATE 2018                                                                                       Physics
+
+
+
+     Q.5    The scale factors corresponding to the covariant metric tensor 𝑔𝑖𝑗 in spherical polar
+            coordinates are
+            (A) 1, 𝑟 2 , 𝑟 2 sin2 𝜃    (B) 1, 𝑟 2 , sin2 𝜃         (C) 1, 1, 1           (D) 1, 𝑟, 𝑟 sin 𝜃
+
+
+     Q.6    In the context of small oscillations, which one of the following does NOT apply to the
+            normal coordinates?
+            (A) Each normal coordinate has an eigen-frequency associated with it
+            (B) The normal coordinates are orthogonal to one another
+            (C) The normal coordinates are all independent
+            (D) The potential energy of the system is a sum of squares of the normal coordinates with
+                constant coefficients
+
+
+     Q.7    For the given unit cells of a two dimensional square lattice, which option lists all the
+            primitive cells?
+
+
+
+
+            (A)  and                                               (B) , and 
+            (C) ,, and                                           (D) ,,, and 
+
+
+     Q.8    Among electric field (𝐸⃗ ), magnetic field (𝐵
+                                                        ⃗ ), angular momentum (𝐿
+                                                                               ⃗ ), and vector potential
+            (𝐴), which is/are odd under parity (space inversion) operation?
+            (A) ⃗𝐸 only               (B) 𝐸⃗ & 𝐴 only            (C) ⃗𝐸 & ⃗𝐵 only              (D) ⃗𝐵 & ⃗𝐿 only
+
+
+     Q.9    The expression for the second overtone frequency in the vibrational absorption spectra of a
+            diatomic molecule in terms of the harmonic frequency 𝜔𝑒 and anharmonicity constant 𝑥𝑒 is
+            (A) 2𝜔𝑒 (1 − 𝑥𝑒 )          (B) 2𝜔𝑒 (1 − 3𝑥𝑒 )          (C) 3𝜔𝑒 (1 − 2𝑥𝑒 )    (D) 3𝜔𝑒 (1 − 4𝑥𝑒 )
+
+
+     Q.10 Match the physical effects and order of magnitude of their energy scales given below,
+                              𝑒2
+            where 𝛼 =                 is fine structure constant; 𝑚𝑒 and 𝑚𝑝 are electron and proton mass,
+                           4𝜋𝜖0 ℏ𝑐
+            respectively.
+
+                          Group I                                                   Group II
+                                                                      2     2
+             P: Lamb shift                                   1: ~𝒪(𝛼 𝑚𝑒 𝑐 )
+             Q: Fine structure                               2: ~𝒪(𝛼 4 𝑚𝑒 𝑐 2 )
+             R: Bohr energy                                  3: ~𝒪(𝛼 4 𝑚𝑒2 𝑐 2 /𝑚𝑝 )
+             S: Hyperfine structure                          4: ~𝒪(𝛼 5 𝑚𝑒 𝑐 2 )
+            (A) P-3, Q-1, R-2, S-4                           (B) P-2, Q-3, R-1, S-4
+            (C) P-4, Q-2, R-1, S-3                           (D) P-2, Q-4, R-1, S-3
+
+PH                                                                                                                2/12
+GATE 2018                                                                           Physics
+
+
+
+     Q.11 The logic expression 𝐴̅𝐵𝐶 + 𝐴̅𝐵̅ 𝐶 + 𝐴𝐵𝐶̅ + 𝐴𝐵̅ 𝐶̅ can be simplified to
+            (A) 𝐴 XOR 𝐶          (B) 𝐴 AND 𝐶̅          (C) 0                 (D) 1
+
+
+     Q.12 At low temperatures (𝑇), the specific heat of common metals is described by (with 𝛼 and 𝛽
+          as constants)
+            (A) 𝛼 𝑇 + 𝛽 𝑇 3      (B) 𝛽 𝑇 3             (C) exp(−𝛼/𝑇)         (D) 𝛼 𝑇 + 𝛽 𝑇 5
+
+
+     Q.13    In a 2-to-1 multiplexer as shown below, the output X = A0 if C = 0, and X = A1 if C = 1.
+
+                                                             C
+
+                                         A0
+                                                                         X
+                                         A1
+
+            Which one of the following is the correct implementation of this multiplexer?
+            (A)                                        (B)
+              A0                                               A0
+              C                                 X              C                                X
+              A1                                               A1
+            (C)                                        (D)
+              A0                                               A0
+              C                                 X              C                                X
+              A1                                               A1
+
+
+     Q.14 The elementary particle Ξ0 is placed in the baryon decuplet, shown below, at
+
+
+
+
+                  (A) P               (B) Q                      (C) R                  (D) S
+
+
+
+PH                                                                                                  3/12
+GATE 2018                                                                           Physics
+
+
+
+     Q.15 The intrinsic/permanent electric dipole moment in the ground state of hydrogen atom is
+          (𝑎0 is the Bohr radius)
+
+            (A) −3𝑒𝑎0             (B) zero               (C) 𝑒𝑎0                (D) 3𝑒𝑎0
+
+
+     Q.16 The high temperature magnetic susceptibility of solids having ions with magnetic moments
+                                    1
+          can be described by 𝜒 ∝ 𝑇+𝜃 with 𝑇 as absolute temperature and 𝜃 as constant. The three
+          behaviors i.e. paramagnetic, ferromagnetic and anti-ferromagnetic are described,
+          respectively, by
+
+            (A) 𝜃 < 0, 𝜃 > 0, 𝜃 = 0                      (B) 𝜃 > 0, 𝜃 < 0, 𝜃 = 0
+            (C) 𝜃 = 0, 𝜃 < 0, 𝜃 > 0                      (D) 𝜃 = 0, 𝜃 > 0, 𝜃 < 0
+
+
+     Q.17 Which one of the following is an allowed electric dipole transition?
+
+            (A) 1 S0 → 3 S1       (B) 2 P3/2 → 2 D5/2    (C) 2 D5/2 → 2 P1/2    (D) 3 P0 → 5 D0
+
+
+     Q.18 In the decay, 𝜇 + → 𝑒 + + 𝜈𝑒 + 𝑋, what is 𝑋?
+
+            (A) 𝛾                 (B) 𝜈̅𝑒                (C) 𝜈𝜇                 (D) 𝜈̅𝜇
+
+
+     Q.19 A spaceship is travelling with a velocity of 0.7c away from a space station. The spaceship
+          ejects a probe with a velocity 0.59c opposite to its own velocity. A person in the space station
+          would see the probe moving at a speed Xc, where the value of X is ________ (up to three
+          decimal places).
+
+
+
+     Q.20 For an operational amplifier (ideal) circuit shown below,
+
+                                                            4 kΩ
+
+                                             2 kΩ             +10 V
+                                     V1                   -
+                                                                               V0
+                                     V2                   +         RL
+                                             5 kΩ
+                                                           -10 V
+
+            if V1 = 1 V and V2 = 2 V, the value of V0 is ________V (up to one decimal place).
+
+
+
+     Q.21 An infinitely long straight wire is carrying a steady current I. The ratio of magnetic energy
+          density at distance 𝑟1 to that at 𝑟2 (= 2 𝑟1 ) from the wire is ________.
+
+
+PH                                                                                                     4/12
+GATE 2018                                                                           Physics
+
+
+
+
+     Q.22 A light beam of intensity 𝐼0 is falling normally on a surface. The surface absorbs 20% of the
+          intensity and the rest is reflected. The radiation pressure on the surface is given by 𝑋 𝐼0 ⁄𝑐 ,
+          where X is ________ (up to one decimal place). Here 𝑐 is the speed of light.
+
+
+
+     Q.23 The number of independent components of a general electromagnetic field tensor is
+          ________.
+
+
+
+     Q.24 If 𝑋 is the dimensionality of a free electron gas, the energy (𝐸) dependence of density of
+                                1
+            states is given by 𝐸 2𝑋−𝑌 , where 𝑌 is ________.
+
+
+
+     Q.25 For nucleus 164Er, a 𝐽𝜋 = 2+ state is at 90 keV. Assuming 164Er to be a rigid rotor, the
+          energy of its 4+ state is ________ keV (up to one decimal place).
+
+
+
+
+PH                                                                                                     5/12
+GATE 2018                                                                                  Physics
+
+Q. 26 – Q. 55 carry two marks each.
+
+     Q.26 Given ⃗𝑉1 = 𝑖̂ − 𝑗̂ and ⃗𝑉2 = −2𝑖̂ + 3𝑗̂ + 2𝑘̂, which one of the following ⃗𝑉3 makes
+           ⃗ 1 , ⃗𝑉2 , ⃗𝑉3) a complete set for a three dimensional real linear vector space ?
+          (𝑉
+            (A) ⃗𝑉3 = 𝑖̂ + 𝑗̂ + 4𝑘̂                       (B) ⃗𝑉3 = 2𝑖̂ − 𝑗̂ + 2𝑘̂
+            (C) ⃗𝑉3 = 𝑖̂ + 2𝑗̂ + 6𝑘̂                      (D) ⃗𝑉3 = 2𝑖̂ + 𝑗̂ + 4𝑘̂
+
+
+     Q.27 An interstellar object has speed 𝑣 at the point of its shortest distance 𝑅 from a star of much
+          larger mass 𝑀. Given 𝑣 2 = 2 𝐺𝑀/𝑅, the trajectory of the object is
+            (A) circle                 (B) ellipse        (C) parabola               (D) hyperbola
+
+
+     Q.28 A particle moves in one dimension under a potential 𝑉(𝑥) = 𝛼|𝑥| with some non-zero total
+          energy. Which one of the following best describes the particle trajectory in the phase
+          space?
+            (A)                        (B)                (C)                        (D)
+
+
+
+
+     Q.29 Consider an infinitely long solenoid with 𝑁 turns per unit length, radius 𝑅 and carrying a
+          current 𝐼(𝑡) = 𝛼 cos 𝜔𝑡, where 𝛼 is a constant and 𝜔 is the angular frequency. The
+          magnitude of electric field at the surface of the solenoid is
+
+                  1                                             1
+            (A) 2 𝜇0 𝑁𝑅𝜔𝛼 sin 𝜔𝑡                          (B) 2 𝜇0 𝜔𝑁𝑅 cos 𝜔𝑡
+
+            (C) 𝜇0 𝑁𝑅𝜔𝛼 sin 𝜔𝑡                            (D) 𝜇0 𝜔𝑁𝑅 cos 𝜔𝑡
+
+
+
+     Q.30 A constant and uniform magnetic field 𝐵     ⃗ = 𝐵0 𝑘̂ pervades all space. Which one of the
+          following is the correct choice for the vector potential in Coulomb gauge?
+
+            (A) −𝐵0 (𝑥 + 𝑦)𝑖̂          (B) 𝐵0 (𝑥 + 𝑦)𝑗̂   (C) 𝐵0 𝑥𝑗̂                          1
+                                                                                     (D) − 2 𝐵0 (𝑥𝑖̂ − 𝑦𝑗̂)
+
+
+     Q.31 If 𝐻 is the Hamiltonian for a free particle with mass 𝑚, the commutator [𝑥, [𝑥, 𝐻]] is
+
+            (A) ℏ2 /𝑚                  (B) −ℏ2 /𝑚         (C) −ℏ2 /(2𝑚)              (D) ℏ2 /(2𝑚)
+
+
+
+
+PH                                                                                                            6/12
+GATE 2018                                                                             Physics
+
+
+
+
+     Q.32 A long straight wire, having radius 𝑎 and resistance per unit length 𝑟, carries a current 𝐼. The
+          magnitude and direction of the Poynting vector on the surface of the wire is
+
+                  2
+            (A) 𝐼 𝑟⁄2𝜋𝑎 , perpendicular to axis of the wire and pointing inwards
+                  2
+            (B) 𝐼 𝑟⁄2𝜋𝑎 , perpendicular to axis of the wire and pointing outwards
+                  2
+            (C) 𝐼 𝑟⁄𝜋𝑎 , perpendicular to axis of the wire and pointing inwards
+                  2
+            (D) 𝐼 𝑟⁄𝜋𝑎 , perpendicular to axis of the wire and pointing outwards
+
+
+
+     Q.33 Three particles are to be distributed in four non-degenerate energy levels. The possible
+          number of ways of distribution: (i) for distinguishable particles, and (ii) for identical Bosons,
+          respectively, is
+
+            (A) (i) 24, (ii) 4     (B) (i) 24, (ii) 20   (C) (i) 64, (ii) 20     (D) (i) 64, (ii) 16
+
+
+     Q.34 The term symbol for the electronic ground state of oxygen atom is
+
+            (A) 1𝑆0                (B) 1𝐷2               (C) 3𝑃0                (D) 3𝑃2
+
+
+     Q.35 The energy dispersion for electrons in one dimensional lattice with lattice parameter 𝑎 is
+                                  1
+          given by 𝐸(𝑘) = 𝐸0 − 2 𝑊 cos 𝑘𝑎, where 𝑊 and 𝐸0 are constants. The effective mass of
+          the electron near the bottom of the band is
+
+                  2ℏ2                    ℏ2                     ℏ2                     ℏ2
+            (A)                    (B)                   (C)                    (D)
+                  𝑊𝑎2                    𝑊𝑎2                   2𝑊𝑎2                   4𝑊𝑎2
+
+
+
+     Q.36 Amongst electrical resistivity (𝜌), thermal conductivity (𝜅), specific heat (𝐶), Young’s
+          modulus (Y), and magnetic susceptibility (𝜒), which quantities show a sharp change at the
+          superconducting transition temperature?
+
+            (A) 𝜌, 𝜅, 𝐶, Y         (B) 𝜌, 𝐶, 𝜒           (C) 𝜌, 𝜅, 𝐶, 𝜒         (D) 𝜅, Y, 𝜒
+
+
+
+
+PH                                                                                                      7/12
+GATE 2018                                                                           Physics
+
+
+
+
+     Q.37 A quarter wave plate introduces a path difference of 𝜆/4 between the two components of
+          polarization parallel and perpendicular to the optic axis. An electromagnetic wave with
+          ⃗𝐸 = (𝑥̂ + 𝑦̂) 𝐸0 𝑒 𝑖(𝑘𝑧−𝜔𝑡) is incident normally on a quarter wave plate which has its optic
+          axis making an angle 135° with the 𝑥-axis as shown.
+
+
+
+
+            The emergent electromagnetic wave would be
+            (A) elliptically polarized
+            (B) circularly polarized
+            (C) linearly polarized with polarization as that of incident wave
+            (D) linearly polarized but with polarization at 90° to that of the incident wave
+
+
+
+     Q.38 A p-doped semiconductor slab carries a current 𝐼 = 100 mA in a magnetic field 𝐵 = 0.2 T
+          as shown. One measures 𝑉𝑦 = 0.25 mV and 𝑉𝑥 = 2 mV. The mobility of holes in the
+          semiconductor is ________ m2V–1s–1 (up to two decimal places).
+
+
+
+
+PH                                                                                                    8/12
+GATE 2018                                                                           Physics
+
+
+
+     Q.39 An n-channel FET having Gate-Source switch-off voltage VGS(OFF) = – 2 V is used to invert
+          a 0 – 5 V square-wave signal as shown. The maximum allowed value of R would be
+          ________ k (up to two decimal places).
+
+                                                                  +5V
+                                                                   5 kΩ
+                                            Vin R                       Vout
+                              5V                                                   5V
+                                                                                   0V
+                              0V                                   100 Ω
+                                                 1 kΩ
+
+                                                    - 12 V
+
+
+     Q.40 Inside a large nucleus, a nucleon with mass 939 MeVc–2 has Fermi momentum 1.40 fm–1 at
+          absolute zero temperature. Its velocity is Xc, where the value of X is ________ (up to two
+          decimal places).
+
+            (ℏ𝑐 = 197 MeV-fm)
+
+
+
+     Q.41 4 MeV 𝛾-rays emitted by the de-excitation of 19F are attributed, assuming spherical
+          symmetry, to the transition of protons from 1d3/2 state to 1d5/2 state. If the contribution of
+          spin-orbit term to the total energy is written as 𝐶〈𝑙 ⋅ 𝑠〉, the magnitude of 𝐶 is ________
+          MeV (up to one decimal place).
+
+
+
+     Q.42 An 𝛼 particle is emitted by a 230
+                                         90Th nucleus. Assuming the potential to be purely
+          Coulombic beyond the point of separation, the height of the Coulomb barrier is
+          ________ MeV (up to two decimal places).
+
+              𝑒2
+            (4𝜋𝜖 = 1.44 MeV-fm, 𝑟0 = 1.30 fm)
+                   0
+
+
+
+
+     Q.43 For the transformation
+                                   𝑄 = √2𝑞 𝑒 −1+2𝛼 cos 𝑝, 𝑃 = √2𝑞 𝑒 −𝛼−1 sin 𝑝
+            (where 𝛼 is a constant) to be canonical, the value of 𝛼 is________.
+
+
+
+
+PH                                                                                                     9/12
+GATE 2018                                                                           Physics
+
+
+
+
+     Q.44 Given
+                                          𝑑 2 𝑓(𝑥)    𝑑𝑓(𝑥)
+                                                2
+                                                   −2       + 𝑓(𝑥) = 0,
+                                            𝑑𝑥         𝑑𝑥
+
+            and boundary conditions 𝑓(0) = 1 and 𝑓(1) = 0, the value of 𝑓(0.5) is ________ (up to
+            two decimal places).
+
+
+
+     Q.45 The absolute value of the integral
+                                                      5𝑧 3 + 3𝑧 2
+                                                  ∫               𝑑𝑧,
+                                                       𝑧2 − 4
+            over the circle |𝑧 − 1.5| = 1 in complex plane, is ________ (up to two decimal places).
+
+
+
+     Q.46 A uniform circular disc of mass 𝑚 and radius 𝑅 is rotating with angular speed 𝜔 about an
+          axis passing through its center and making an angle 𝜃 = 30∘ with the axis of the disc. If the
+          kinetic energy of the disc is 𝛼𝑚𝜔2 𝑅 2, the value of 𝛼 is ________ (up to 2 decimal places).
+
+
+
+
+     Q.47 The ground state energy of a particle of mass 𝑚 in an infinite potential well is 𝐸0 . It
+          changes to 𝐸0 (1 + 𝛼 × 10−3 ), when there is a small potential bump of height
+                  𝜋 2 ℏ2
+            𝑉0 =        and width 𝑎 = 𝐿/100, as shown in the figure. The value of 𝛼 is ________ (up
+                 50𝑚𝐿2
+            to two decimal places).
+
+
+
+
+PH                                                                                                   10/12
+GATE 2018                                                                           Physics
+
+
+
+     Q.48 An electromagnetic plane wave is propagating with an intensity 𝐼 = 1.0 × 105 Wm–2 in a
+          medium with 𝜖 = 3𝜖0 and 𝜇 = 𝜇0 . The amplitude of the electric field inside the medium is
+          ________ × 103 Vm–1 (up to one decimal place).
+
+            (𝜖0 = 8.85 × 10−12 C2 N–1 m–2, 𝜇0 = 4𝜋 × 10−7NA–2, 𝑐 = 3 × 108 ms–1)
+
+
+     Q.49 A microcanonical ensemble consists of 12 atoms with each taking either energy 0 state, or
+          energy 𝜖 state. Both states are non-degenerate. If the total energy of this ensemble is 4𝜖, its
+          entropy will be ________ 𝑘𝐵 (up to one decimal place), where 𝑘𝐵 is the Boltzmann
+          constant.
+
+
+     Q.50 A two-state quantum system has energy eigenvalues ±𝜖 corresponding to the normalized
+                                                                     1
+          states |𝜓± ⟩. At time 𝑡 = 0, the system is in quantum state [|𝜓+ ⟩ + |𝜓− ⟩]. The
+                                                                       √2
+            probability that the system will be in the same state at 𝑡 = ℎ/(6𝜖) is ________ (up to two
+            decimal places).
+
+
+
+     Q.51 An air-conditioner maintains the room temperature at 27 oC while the outside temperature
+          is 47 oC. The heat conducted through the walls of the room from outside to inside due to
+          temperature difference is 7000 W. The minimum work done by the compressor of the air-
+          conditioner per unit time is ________ W.
+
+
+
+     Q.52 Two solid spheres A and B have same emissivity. The radius of A is four times the radius of
+          B, and temperature of A is twice the temperature of B. The ratio of the rate of heat radiated
+          from A to that from B is ________.
+
+
+
+     Q.53 The partition function of an ensemble at a temperature 𝑇 is
+                                                            𝜀 𝑁
+                                             𝑍 = (2 cosh       ) ,
+                                                          𝑘𝐵 𝑇
+                                                                                         𝜀
+          where 𝑘𝐵 is the Boltzmann constant. The heat capacity of this ensemble at 𝑇 = 𝑘 is
+                                                                                              𝐵
+            𝑋 𝑁𝑘𝐵 , where the value of 𝑋 is ________ (up to two decimal places).
+
+
+
+     Q.54 An atom in its singlet state is subjected to a magnetic field. The Zeeman splitting of its
+          650 nm spectral line is 0.03 nm. The magnitude of the field is ________ Tesla (up to two
+          decimal places).
+
+            ( 𝑒 = 1.60 × 10−19 C, 𝑚𝑒 = 9.11 × 10−31 kg, 𝑐 = 3.0 × 108 ms–1)
+
+
+
+
+PH                                                                                                    11/12
+GATE 2018                                                                      Physics
+
+
+
+
+     Q.55 The quantum effects in an ideal gas become important below a certain temperature 𝑇𝑄
+          when de Broglie wavelength corresponding to the root mean square thermal speed
+          becomes equal to the inter-atomic separation. For such a gas of atoms of mass 2 × 10−26
+          kg and number density 6.4 × 1025 m–3, 𝑇𝑄 = __________ × 10−3 K (up to one decimal
+          place).
+
+            (𝑘𝐵 = 1.38 × 10−23 J/K, ℎ = 6.6 × 10−34 J-s)
+
+
+
+
+                               END OF THE QUESTION PAPER
+
+
+
+
+PH                                                                                              12/12
+Q.No.   Type   Section   Key/Range   Marks
+
+ 1      MCQ      GA         A          1
+
+ 2      MCQ      GA         C          1
+
+ 3      MCQ      GA         B          1
+
+ 4      MCQ      GA         C          1
+
+ 5      MCQ      GA         D          1
+
+ 6      MCQ      GA         A          2
+
+ 7      MCQ      GA         C          2
+
+ 8      MCQ      GA         D          2
+
+ 9      MCQ      GA         C          2
+
+ 10     MCQ      GA         A          2
+
+ 1      MCQ      PH         A          1
+
+ 2      MCQ      PH         B          1
+
+ 3      MCQ      PH          C         1
+
+ 4      MCQ      PH         D          1
+
+ 5      MCQ      PH         D          1
+
+ 6      MCQ      PH         B          1
+
+ 7      MCQ      PH          C         1
+
+ 8      MCQ      PH         B          1
+
+ 9      MCQ      PH         D          1
+
+ 10     MCQ      PH          C         1
+
+ 11     MCQ      PH         A          1
+
+ 12     MCQ      PH         A          1
+
+ 13     MCQ      PH         A          1
+
+ 14     MCQ      PH          C         1
+Q.No.   Type   Section    Key/Range       Marks
+
+ 15     MCQ      PH            B            1
+
+ 16     MCQ      PH            C            1
+
+ 17     MCQ      PH            B            1
+
+ 18     MCQ      PH            D            1
+
+ 19     NAT      PH      0.185 to 0.189     1
+
+ 20     NAT      PH       ‐3.7 to ‐3.5      1
+
+ 21     NAT      PH         4 to 4          1
+
+ 22     NAT      PH        1.8 to 1.8       1
+
+ 23     NAT      PH          6 to 6         1
+
+ 24     NAT      PH          1 to 1         1
+
+ 25     NAT      PH      297.0 to 300.1     1
+
+ 26     MCQ      PH            D            2
+
+ 27     MCQ      PH            C            2
+
+ 28     MCQ      PH            A            2
+
+ 29     MCQ      PH            A            2
+
+ 30     MCQ      PH            C            2
+
+ 31     MCQ      PH            B            2
+
+ 32     MCQ      PH            A            2
+
+ 33     MCQ      PH            C            2
+
+ 34     MCQ      PH            D            2
+
+ 35     MCQ      PH            A            2
+
+ 36     MCQ      PH            B            2
+
+ 37     MCQ      PH            C            2
+
+ 38     NAT      PH       1.55 to 1.58      2
+Q.No.   Type   Section    Key/Range       Marks
+
+ 39     NAT      PH       0.70 to 0.73      2
+
+ 40     NAT      PH       0.28 to 0.31      2
+
+ 41     NAT      PH        1.6 to 1.6       2
+
+ 42     NAT      PH       24.4 to 27.6      2
+
+ 43     NAT      PH          2 to 2         2
+
+ 44     NAT      PH       0.81 to 0.84      2
+
+ 45     NAT      PH      81.60 to 81.80     2
+
+ 46     NAT      PH       0.21 to 0.23      2
+
+ 47     NAT      PH       0.78 to 0.82      2
+
+ 48     NAT      PH        6.5 to 6.7       2
+
+ 49     NAT      PH        6.1 to 6.3       2
+
+ 50     NAT      PH       0.25 to 0.25      2
+
+ 51     NAT      PH       466 to 467        2
+
+ 52     NAT      PH       256 to 256        2
+
+ 53     NAT      PH       0.41 to 0.43      2
+
+ 54     NAT      PH       1.51 to 1.53      2
+
+ 55     NAT      PH         78 to 90        2
+

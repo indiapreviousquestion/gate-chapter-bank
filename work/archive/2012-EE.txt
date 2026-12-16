@@ -1,0 +1,838 @@
+2012                                                                       Question Booklet Code          A
+                               EE : ELECTRICAL ENGINEERING
+Duration: Three Hours                                                                    Maximum Marks: 100
+
+Read the following instructions carefully.
+
+    1. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator.
+    2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal
+       and read the instructions printed on the ORS carefully. If you find that the Question Booklet Code
+       printed at the right hand top corner of this page does not match with the Booklet Code on the ORS,
+       exchange the booklet immediately with a new sealed Question Booklet.
+    3. On the right half of the ORS, using ONLY a black ink ball point pen, (i) darken the bubble
+       corresponding to your test paper code and the appropriate bubble under each digit of your registration
+       number and (ii) write your registration number, your name and name of the examination centre and
+       put your signature at the specified location.
+    4. This Question Booklet contains 20 pages including blank pages for rough work. After you are
+       permitted to open the seal, please check all pages and report discrepancies, if any, to the invigilator.
+    5. There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each
+       question has only one correct answer. Questions must be answered on the left hand side of the ORS
+       by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ball point pen
+       against the question number. For each question darken the bubble of the correct answer. More
+       than one answer bubbled against a question will be treated as an incorrect response.
+    6. Since bubbles darkened by the black ink ball point pen cannot be erased, candidates should darken
+       the bubbles in the ORS very carefully.
+    7. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks
+       questions include two pairs of common data questions and two pairs of linked answer questions. The
+       answer to the second question of the linked answer questions depends on the answer to the first
+       question of the pair. If the first question in the linked pair is wrongly answered or is unattempted, then
+       the answer to the second question in the pair will not be evaluated.
+    8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks.
+       Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each.
+    9. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.
+       For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks questions,
+       ⅔ mark will be deducted for each wrong answer. However, in the case of the linked answer question
+       pair, there will be negative marks only for wrong answer to the first question and no negative marks
+       for wrong answer to the second question.
+    10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall.
+    11. Rough work can be done on the question paper itself. Blank pages are provided at the end of the
+        question paper for rough work.
+    12. Before the start of the examination, write your name and registration number in the space provided
+        below using a black ink ball point pen.
+
+              Name
+
+              Registration Number            EE
+EE-A                                                                                                         1/20
+2012                                                                                          ELECTRICAL ENGINEERING - EE
+
+
+Q. 1 – Q. 25 carry one mark each.
+ Q.1   Two independent random variables X and Y are uniformly distributed in the interval [–1,1]. The
+       probability that max[X, Y] is less than 1 2 is
+
+       (A) 3 4                   (B) 9 16                        (C) 1 4                     (D) 2 3
+ Q.2   If x   1 , then the value of x isx
+
+
+       (A) e  / 2                  (B) e / 2              (C) x                    (D) 1
+ Q.3   Given
+                   1         2
+        f ( z)                  . If C is a counterclockwise path in the z-plane such that z  1  1 , the value
+                 z 1 z  3
+               1
+       of        
+             2 j C
+                     f ( z ) dz is
+
+       (A) –2                  (B) –1                   (C) 1                                (D) 2
+ Q.4   In the circuit shown below, the current through the inductor is
+
+
+                                                                                      j1 W
+                                               1W
+                                                                     1       0A
+
+                                                    1       0V           1       0V
+                                               -         +                   +          -
+                                                        1     0A
+
+                                              - j1 W                              1W
+
+
+
+
+             2                     1                       1
+       (A)       A           (B)       A             (C)        A                            (D) 0 A
+            1 j                  1 j                     1 j
+ Q.5   The impedance looking into nodes 1 and 2 in the given circuit is
+                                                         ib
+
+
+                                                        1kW                  99ib
+
+                                                   9kW
+                                                                         1
+                                                          100W
+                                                                         2
+
+
+       (A) 50 W                (B) 100 W                         (C) 5 kW                    (D) 10.1 kW
+ Q.6   A system with transfer function
+                                                        ( s 2  9 ) ( s  2)
+                                           G( s) 
+                                                    ( s  1) ( s  3) ( s  4)
+       is excited by sin ( t ) . The steady-state output of the system is zero at
+       (A)   1 rad/s                                           (B)   2 rad/s
+       (C)   3 rad/s                                           (D)   4 rad/s
+EE-A                                                                                                                 2/20
+2012                                                                                            ELECTRICAL ENGINEERING - EE
+
+
+ Q.7    In the sum of products function f ( X , Y , Z )       (2, 3, 4, 5) , the prime implicants are
+        (A) X Y , X Y                                           (B) X Y , X Y Z , X Y Z
+        (C) X Y Z , X Y Z , X Y                                 (D) X Y Z , X Y Z , X Y Z , X Y Z
+
+        If x [n]  (1 / 3)        (1 / 2) n u[n] , then the region of convergence (ROC) of its Z-transform in the
+                             n
+ Q.8
+        Z-plane will be
+        (A)   1
+              3
+                   z 3               (B)   1
+                                             3
+                                                  z  12       (C)   1
+                                                                      2
+                                                                            z 3             (D)    1
+                                                                                                     3
+                                                                                                          z
+
+ Q.9    The bus admittance matrix of a three-bus three-line system is
+              13 10  5 
+        Y  j 10  18 10 
+             
+                          
+              5  10  13
+
+        If each transmission line between the two buses is represented by an equivalent network, the
+        magnitude of the shunt susceptance of the line connecting bus 1 and 2 is
+        (A) 4                          (B) 2                    (C) 1                         (D) 0
+
+ Q.10   The slip of an induction motor normally does not depend on
+        (A) rotor speed                                         (B) synchronous speed
+        (C) shaft torque                                        (D) core-loss component
+
+ Q.11   A two-phase load draws the following phase currents:                                         i1 (t )  I m sin( t  1 ) ,
+        i2 (t )  I m cos( t  2 ) . These currents are balanced if 1 is equal to
+
+        (A)  2                       (B) 2                   (C) ( / 2  2 )             (D) ( / 2  2 )
+
+ Q.12   A periodic voltage waveform observed on an oscilloscope across a load is shown. A permanent
+        magnet moving coil (PMMC) meter connected across the same load reads
+                                                       v(t)
+                                               10V
+
+                                                5V
+
+
+                                                   0             10     12          20
+                                                                                         time (ms)
+                                                -5V
+
+
+        (A) 4 V                        (B) 5 V                  (C) 8 V                       (D) 10 V
+
+ Q.13   The bridge method commonly used for finding mutual inductance is
+        (A) Heaviside Campbell bridge                           (B) Schering bridge
+        (C) De Sauty bridge                                     (D) Wien bridge
+
+EE-A                                                                                                                            3/20
+2012                                                                                          ELECTRICAL ENGINEERING - EE
+
+
+ Q.14   With initial condition x(1)  0.5 , the solution of the differential equation
+         dx
+        t  x  t is
+         dt
+
+        (A) x  t 
+                      1
+                                 (B) x  t 2 
+                                                 1                            t2            (D) x 
+                                                                                                      t
+                                                                    (C) x 
+                      2                          2                            2                       2
+
+                                                          1
+ Q.15   The unilateral Laplace transform of f (t) is            . The unilateral Laplace transform of t f (t ) is
+                                                       s  s 1
+                                                           2
+
+
+                    s                                                          2s  1
+        (A)                                                        (B) 
+              ( s  s  1) 2
+                 2
+                                                                           ( s  s  1) 2
+                                                                              2
+
+
+                  s                                                          2s  1
+        (C)                                                         (D)
+            ( s  s  1) 2
+               2
+                                                                        ( s  s  1) 2
+                                                                           2
+
+
+
+ Q.16   The average power delivered to an impedance (4  j3) Wby a current 5cos(100 t  100) A is
+
+        (A) 44.2 W               (B) 50 W                           (C)   62.5 W            (D) 125 W
+
+ Q.17   In the following figure, C1 and C2 are ideal capacitors. C1 has been charged to 12 V before the ideal
+        switch S is closed at t = 0. The current i(t) for all t is
+                                                                S         t =0
+
+                                                C1                                     C2
+                                                               i(t)
+
+
+
+
+        (A) zero                                                    (B) a step function
+        (C) an exponentially decaying function                      (D) an impulse function
+
+ Q.18   The i-v characteristics of the diode in the circuit given below are
+                                             v  0.7
+                                                     A, v  0.7 V
+                                        i   500
+                                            
+                                                  0 A, v  0.7 V
+        The current in the circuit is
+                                                                    1kW
+                                                                                   i
+                                                       +                           +
+                                                                                       v
+                                                       - 10V                       -
+
+
+
+        (A) 10 mA                (B) 9.3 mA                         (C) 6.67 mA             (D) 6.2 mA
+
+ Q.19   The output Y of a 2-bit comparator is logic 1 whenever the 2-bit input A is greater than the 2-bit
+        input B. The number of combinations for which the output is logic 1, is
+        (A) 4                    (B) 6                              (C) 8                   (D) 10
+EE-A                                                                                                                 4/20
+2012                                                                                        ELECTRICAL ENGINEERING - EE
+
+
+ Q.20   Consider the given circuit.
+                                              A
+
+                                              CLK
+
+
+
+                                              B
+        In this circuit, the race around
+        (A) does not occur                                    (B) occurs when CLK = 0
+        (C) occurs when CLK = 1 and A = B = 1                 (D) occurs when CLK = 1 and A = B = 0
+
+ Q.21   The figure shows a two-generator system supplying a load of PD = 40 MW, connected at bus 2.
+                                              Bus 1                      Bus 2
+                                       G1                                             G2
+                                                                             PG2
+                                             PG1
+
+                                                                           PD = 40 MW
+        The fuel cost of generators G1 and G2 are :
+        C1 ( PG1 )  10,000 Rs / MWh and C2 ( PG 2 )  12,500 Rs / MWh
+        and the loss in the line is Ploss( pu)  0.5 PG21 ( pu) , where the loss coefficient is specified in pu on a
+        100 MVA base. The most economic power generation schedule in MW is
+        (A) PG1 = 20, PG2 = 22                                (B) PG1 = 22, PG2 = 20
+        (C) PG1 = 20, PG2 = 20                                (D) PG1 = 0, PG2 = 40
+
+ Q.22   The sequence components of the fault current are as follows: Ipositive = j1.5 pu, Inegative = –j0.5 pu,
+        Izero = –j1 pu. The type of fault in the system is
+        (A) LG                     (B) LL                     (C) LLG                      (D) LLLG
+
+ Q.23   A half-controlled single-phase bridge rectifier is supplying an R-L load. It is operated at a firing
+        angle α and the load current is continuous. The fraction of cycle that the freewheeling diode
+        conducts is
+
+        (A) 1
+                2
+                                        
+                                   (B) 1  
+                                                            (C) 
+                                                                      2
+                                                                                           (D) 
+                                                                                                   
+
+ Q.24   The typical ratio of latching current to holding current in a 20 A thyristor is
+        (A) 5.0
+        (B) 2.0
+        (C) 1.0
+        (D) 0.5
+
+
+
+
+EE-A                                                                                                                   5/20
+2012                                                                                                        ELECTRICAL ENGINEERING - EE
+
+
+ Q.25   For the circuit shown in the figure, the voltage and current expressions are
+         v(t )  E1 sin ( t )  E3 sin (3 t ) and i (t )  I1 sin ( t  1 )  I 3 sin (3 t  3 )  I 5 sin (5 t ) .
+        The average power measured by the Wattmeter is
+                                                                                    i(t)
+
+                                                  +            Wattmeter
+
+                                                  v(t)                                         Load
+
+
+
+
+              1                                                                  1
+        (A)     E1 I 1 cos1                                           (B)         [ E1 I 1 cos1  E1 I 3 cos3  E1 I 5 ]
+              2                                                                  2
+              1                                                                  1
+        (C)     [ E1 I 1 cos1  E3 I 3 cos3 ]                        (D)         [ E1 I 1 cos1  E3 I 1 cos1 ]
+              2                                                                  2
+
+Q. 26 to Q. 55 carry two marks each.
+ Q.26   Given that
+           5  3         1 0
+        A        and I       , the value of A 3 is
+          2    0          0 1 
+
+        (A) 15 A + 12 I                                                (B) 19 A + 30 I
+        (C) 17 A + 15 I                                                (D) 17 A + 21 I
+
+ Q.27   The maximum value of f ( x)  x 3  9 x 2  24 x  5 in the interval [1, 6] is
+
+        (A) 21                        (B) 25                           (C) 41                           (D) 46
+
+ Q.28   If VA  VB  6 V, then VC  VD is
+                                         R                VA       2W             VB R
+
+                                     R
+                                          R                                                R            -
+                                                                                                            10 V
+                                                      R           1W         R                          +
+                                                                                                R
+                                             + -          VC                      VD
+                                              5V                   2A
+
+        (A) –5 V                      (B) 2 V                          (C) 3 V                          (D) 6 V
+
+
+
+
+EE-A                                                                                                                               6/20
+2012                                                                                          ELECTRICAL ENGINEERING - EE
+
+
+ Q.29   The voltage gain Av of the circuit shown below is
+                                                                     13.7 Volts
+
+                                                                            12kW
+
+                                                                                  C   vo
+                                                          100kW
+                                                      C
+                                                                            b=100
+                                           vi                 10kW
+
+
+
+
+        (A)     Av  200         (B)   Av  100                 (C)     Av  20              (D)    Av  10
+
+ Q.30   The state transition diagram for the logic circuit shown is
+
+                                                                      2-1 MUX
+                                                D         Q
+                                                                      X1
+                                                                           Y
+                                                CLK                   X0
+                                                      Q                Select
+
+                                                                        A
+
+
+                   A=1           A=0                                        A=0              A=0
+
+                           A=1                                                        A=1
+        (A)                                                     (B)
+                   Q=0           Q=1                                        Q=0              Q=1
+                           A=0                                                        A=1
+
+
+
+                   A=0           A=1                                         A=1              A=1
+
+                           A=0                                                         A=0
+        (C)                                                     (D)
+                   Q=0           Q=1                                         Q=0              Q=1
+                           A=1                                                         A=0
+
+
+ Q.31   Let y[n] denote the convolution of h[n] and g[n], where h [n]  (1 / 2) n u[n] and g[n] is a causal
+        sequence. If y[0] = 1 and y[1] = 1/2, then g[1] equals
+        (A) 0                    (B) 1/2                        (C) 1                        (D) 3/2
+
+
+
+
+EE-A                                                                                                                 7/20
+2012                                                                                            ELECTRICAL ENGINEERING - EE
+
+
+ Q.32   The circuit shown is a
+                                                                    R2
+
+                                                   C   R1           +5V
+                                               +                -               +
+                                       Input                                      Output
+                                               -                +               -
+                                                                    -5V
+
+                                               1
+        (A) low pass filter with f3dB =                rad/s
+                                         ( R1  R2 ) C
+                                           1
+        (B) high pass filter with f3dB =       rad/s
+                                         R1C
+                                          1
+        (C) low pass filter with f3dB =        rad/s
+                                         R1C
+                                                1
+        (D) high pass filter with f3dB =                rad/s
+                                          ( R1  R2 ) C
+ Q.33   For the system shown below, SD1 and SD2 are complex power demands at bus 1 and bus 2
+        respectively. If V2  1 pu , the VAR rating of the capacitor (QG2) connected at bus 2 is
+
+                                          Bus 1                                Bus 2
+                                          V1=1 0 pu                              V2
+                                 SG1
+                                                       Z = j 0.5 pu
+                                                                 p.u
+                                                                                            QG2
+
+
+                                               SD1 = 1 pu                SD2 = 1 pu
+
+        (A) 0.2 pu                (B) 0.268 pu              (C) 0.312 pu                   (D) 0.4 pu
+ Q.34   A cylindrical rotor generator delivers 0.5 pu power in the steady-state to an infinite bus through a
+        transmission line of reactance 0.5 pu. The generator no-load voltage is 1.5 pu and the infinite bus
+        voltage is 1 pu. The inertia constant of the generator is 5 MW-s/MVA and the generator reactance
+        is 1 pu. The critical clearing angle, in degrees, for a three-phase dead short circuit fault at the
+        generator terminal is
+        (A) 53.5                  (B) 60.2                  (C) 70.8                       (D) 79.6
+ Q.35   In the circuit shown, an ideal switch S is operated at 100 kHz with a duty ratio of 50 %. Given that
+        Δic is 1.6 A peak-to-peak and I0 is 5 A dc, the peak current in S is
+                                                   S
+                                                                     L                      +
+                                                                          ∆ic     I0
+                                    +                                                      v0
+                                    - 24 V                  D              C
+                                                                                   R
+                                                                                            -
+        (A) 6.6 A                 (B) 5.0 A                 (C) 5.8 A                      (D) 4.2 A
+EE-A                                                                                                                   8/20
+2012                                                                                            ELECTRICAL ENGINEERING - EE
+
+
+ Q.36   A 220 V, 15 kW, 1000 rpm shunt motor with armature resistance of 0.25 W has a rated line current
+        of 68 A and a rated field current of 2.2 A. The change in field flux required to obtain a speed of
+        1600 rpm while drawing a line current of 52.8 A and a field current of 1.8 A is
+        (A) 18.18 % increase       (B) 18.18 % decrease       (C) 36.36 % increase          (D) 36.36 % decrease
+
+ Q.37   A fair coin is tossed till a head appears for the first time. The probability that the number of
+        required tosses is odd, is
+        (A) 1/3                    (B) 1/2                    (C) 2/3                       (D) 3/4
+
+ Q.38   The direction of vector A is radially outward from the origin, with                             A  k r n where
+        r 2  x 2  y 2  z 2 and k is a constant. The value of n for which   A  0 is
+
+        (A) –2                     (B) 2                      (C) 1                         (D) 0
+
+ Q.39   Consider the differential equation
+         d 2 y (t )    dy(t )                                              dy
+              2
+                    2         y (t )   (t ) with y (t ) t 0  2 and           0.
+           dt           dt                                                 dt t 0
+                                    dy
+        The numerical value of               is
+                                    dt t 0
+
+        (A) –2                     (B) –1                     (C) 0                         (D) 1
+
+ Q.40   Assuming both the voltage sources are in phase, the value of R for which maximum power is
+        transferred from circuit A to circuit B is
+                                                      2W             R
+
+
+
+
+                                             +                           - j1 W      +
+                                              10 V                                         3V
+                                              -                                       -
+
+                                                  Circuit A         Circuit B
+
+
+        (A) 0.8 W                  (B) 1.4 W                  (C) 2 W                       (D) 2.8 W
+
+ Q.41   The state variable description of an LTI system is given by
+                                           x1   0 a1 0   x1   0 
+                                                               
+                                           x 2    0 0 a 2   x2    0  u
+                                           x   a              
+                                           3   3 0 0   x3   1 
+                                                                 x1 
+                                                                 
+                                                   y  1 0 0  x2 
+                                                                x 
+                                                                 3
+        where y is the output and u is the input. The system is controllable for
+        (A) a1  0 , a 2  0 , a3  0                         (B) a1  0 , a 2  0 , a3  0
+        (C) a1  0 , a 2  0 , a3  0                         (D) a1  0 , a 2  0 , a3  0
+
+EE-A                                                                                                                   9/20
+2012                                                                                   ELECTRICAL ENGINEERING - EE
+
+
+ Q.42   The Fourier transform of a signal h(t) is H ( j )  (2 cos) (sin 2) /  . The value of h(0) is
+
+        (A) 1/4                  (B) 1/2                  (C) 1                       (D) 2
+
+
+ Q.43   The feedback system shown below oscillates at 2 rad/s when
+
+
+
+                               R(s) +                  K ( s  1)                     Y(s)
+                                                    s  as 2  2 s  1
+                                                     3
+
+                                        -
+
+
+
+
+        (A) K = 2 and a = 0.75                            (B) K = 3 and a = 0.75
+        (C) K = 4 and a = 0.5                             (D) K = 2 and a = 0.5
+
+                                                                              t
+
+ Q.44   The input x(t) and output y(t) of a system are related as y (t )     x( ) cos(3 ) d . The system is
+                                                                             
+
+        (A) time-invariant and stable                     (B) stable and not time-invariant
+        (C) time-invariant and not stable                 (D) not time-invariant and not stable
+
+ Q.45   An analog voltmeter uses external multiplier settings. With a multiplier setting of 20 kWit reads
+        440 V and with a multiplier setting of 80 kWit reads 352 V. For a multiplier setting of 40 kW the
+        voltmeter reads
+        (A) 371 V                (B) 383 V                (C) 394 V                   (D) 406 V
+
+ Q.46   The locked rotor current in a 3-phase, star connected 15 kW, 4-pole, 230 V, 50 Hz induction motor
+        at rated conditions is 50 A. Neglecting losses and magnetizing current, the approximate locked
+        rotor line current drawn when the motor is connected to a 236 V, 57 Hz supply is
+        (A) 58.5 A               (B) 45.0 A               (C) 42.7 A                  (D) 55.6 A
+
+ Q.47   A single phase 10 kVA, 50 Hz transformer with 1 kV primary winding draws 0.5 A and 55 W, at
+        rated voltage and frequency, on no load. A second transformer has a core with all its linear
+        dimensions 2 times the corresponding dimensions of the first transformer. The core material and
+        lamination thickness are the same in both transformers. The primary windings of both the
+        transformers have the same number of turns. If a rated voltage of 2 kV at 50 Hz is applied to the
+        primary of the second transformer, then the no load current and power, respectively, are
+        (A) 0.7 A, 77.8 W        (B) 0.7 A, 155.6 W       (C) 1 A, 110 W              (D) 1 A, 220 W
+
+
+
+
+EE-A                                                                                                               10/20
+2012                                                                                  ELECTRICAL ENGINEERING - EE
+
+
+Common Data Questions
+
+ Common Data for Questions 48 and 49:
+ In the 3-phase inverter circuit shown, the load is balanced and the gating scheme is 1800-conduction mode.
+ All the switching devices are ideal.
+
+
+
+                                S1          S3    S5
+                       +                                              vph       R=20 Ω
+                       - Vd
+                                                                                  R
+                                S4          S6    S2
+                                                                        R
+
+                                 3-phase inverter         3-phase balanced load
+
+ Q.48   The rms value of load phase voltage is
+        (A) 106.1 V             (B) 141.4 V             (C) 212.2 V               (D) 282.8 V
+
+ Q.49    If the dc bus voltage Vd =300 V, the power consumed by 3-phase load is
+
+        (A) 1.5 kW              (B) 2.0 kW              (C) 2.5 kW                (D) 3.0 kW
+
+
+ Common Data for Questions 50 and 51:
+
+ With 10 V dc connected at port A in the linear nonreciprocal two-port network shown below, the following
+ were observed:
+
+              (i) 1 W connected at port B draws a current of 3 A
+              (ii) 2.5 W connected at port B draws a current of 2 A
+
+                                       +
+                                   A                                        B
+
+                                        -
+ Q.50   For the same network, with 6 V dc connected at port A, 1 W connected at port B draws 7/3 A.
+        If 8 V dc is connected to port A, the open circuit voltage at port B is
+        (A) 6 V                 (B) 7 V                 (C) 8 V                   (D) 9 V
+
+
+ Q.51   With 10 V dc connected at port A, the current drawn by 7 W connected at port B is
+
+        (A) 3/7 A               (B) 5/7 A               (C) 1 A                   (D) 9/7 A
+
+EE-A                                                                                                         11/20
+2012                                                                                          ELECTRICAL ENGINEERING - EE
+
+
+Linked Answer Questions
+ Statement for Linked Answer Questions 52 and 53:
+
+ In the circuit shown, the three voltmeter readings are V1  220 V , V2  122 V , V3  136 V .
+
+                                                            R           I
+                                                            V2
+                                                                                RL
+                                                V1                      V3            Load
+                                                                                X
+
+
+ Q.52   The power factor of the load is
+        (A) 0.45                 (B) 0.50                         (C) 0.55                   (D) 0.60
+
+ Q.53   If RL  5 W , the approximate power consumption in the load is
+
+        (A) 700 W                (B) 750 W                        (C) 800 W                  (D) 850 W
+
+
+ Statement for Linked Answer Questions 54 and 55:
+
+ The transfer function of a compensator is given as
+                                                                  sa
+                                                     Gc ( s )        .
+                                                                  sb
+ Q.54    Gc (s) is a lead compensator if
+
+        (A) a =1, b = 2                                           (B) a = 3, b = 2
+        (C) a = –3, b = –1                                        (D) a = 3, b = 1
+
+ Q.55   The phase of the above lead compensator is maximum at
+
+        (A)    2 rad/s           (B)       3 rad/s                (C)       6 rad/s          (D) 1 / 3 rad/s
+
+
+
+
+EE-A                                                                                                                 12/20
+2012                                                                            ELECTRICAL ENGINEERING - EE
+
+
+
+General Aptitude (GA) Questions (Compulsory)
+
+Q. 56 – Q. 60 carry one mark each.
+ Q.56   One of the parts (A, B, C, D) in the sentence given below contains an ERROR. Which one of the
+        following is INCORRECT?
+
+        I requested that he should be given the driving test today instead of tomorrow.
+        (A) requested that
+        (B) should be given
+        (C) the driving test
+        (D) instead of tomorrow
+
+ Q.57   If (1.001)1259 = 3.52 and (1.001)2062 = 7.85, then (1.001)3321 =
+        (A) 2.23                 (B) 4.33                 (C) 11.37           (D) 27.64
+
+ Q.58   Choose the most appropriate alternative from the options given below to complete the following
+        sentence:
+        If the tired soldier wanted to lie down, he ___ the mattress out on the balcony.
+        (A) should take
+        (B) shall take
+        (C) should have taken
+        (D) will have taken
+
+ Q.59   Choose the most appropriate word from the options given below to complete the following
+        sentence:
+
+        Given the seriousness of the situation that he had to face, his ___ was impressive.
+        (A) beggary              (B) nomenclature         (C) jealousy        (D) nonchalance
+
+ Q.60   Which one of the following options is the closest in meaning to the word given below?
+
+        Latitude
+        (A) Eligibility          (B) Freedom              (C) Coercion        (D) Meticulousness
+
+
+
+Q. 61 - Q. 65 carry two marks each.
+ Q.61   A and B are friends. They decide to meet between 1 PM and 2 PM on a given day. There is a
+        condition that whoever arrives first will not wait for the other for more than 15 minutes. The
+        probability that they will meet on that day is
+        (A) 1/4                  (B) 1/16                 (C) 7/16            (D) 9/16
+
+
+
+
+EE-A                                                                                                   13/20
+2012                                                                               ELECTRICAL ENGINEERING - EE
+
+
+ Q.62   One of the legacies of the Roman legions was discipline. In the legions, military law prevailed
+        and discipline was brutal. Discipline on the battlefield kept units obedient, intact and fighting,
+        even when the odds and conditions were against them.
+
+        Which one of the following statements best sums up the meaning of the above passage?
+        (A) Thorough regimentation was the main reason for the efficiency of the Roman legions even in
+            adverse circumstances.
+        (B) The legions were treated inhumanly as if the men were animals.
+        (C) Discipline was the armies’ inheritance from their seniors.
+        (D) The harsh discipline to which the legions were subjected to led to the odds and conditions being
+            against them.
+
+ Q.63   Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total
+        money value of the notes is Rs. 230. The number of Rs. 10 notes that Raju has is
+        (A) 5                   (B) 6                    (C) 9                   (D) 10
+
+ Q.64   There are eight bags of rice looking alike, seven of which have equal weight and one is slightly
+        heavier. The weighing balance is of unlimited capacity. Using this balance, the minimum number
+        of weighings required to identify the heavier bag is
+        (A) 2                   (B) 3                    (C) 4                   (D) 8
+
+ Q.65   The data given in the following table summarizes the monthly budget of an average household.
+
+                                        Category              Amount (Rs.)
+                                        Food                     4000
+                                        Clothing                 1200
+                                        Rent                     2000
+                                        Savings                  1500
+                                        Other expenses           1800
+
+        The approximate percentage of the monthly budget NOT spent on savings is
+        (A) 10%                 (B) 14%                  (C) 81%                 (D) 86%
+
+
+
+
+                              END OF THE QUESTION PAPER
+
+
+
+
+EE-A                                                                                                       14/20
+                       GATE 2012 ‐ Answer Key ‐ Paper : EE
+
+Paper Question no. Code : A       Code : B       Code : C       Code : D
+ EE        1       B              C              A              D
+ EE        2       A              Marks to All   B              D
+ EE        3       C              D              D              B
+ EE        4       C              C              A              D
+ EE        5       A              A              B              D
+ EE        6       C              A              C              B
+ EE        7       A              B              A              A
+ EE        8       C              D              C              A
+ EE        9       B              D              A              C
+ EE       10       D              B              C              D
+ EE       11       B              D              C              Marks to All
+ EE       12       A              D              B              C
+ EE       13       A              B              C              A
+ EE       14       D              D              A              B
+ EE       15       D              B              Marks to All   C
+ EE       16       B              A              D              C
+ EE       17       D              C              C              A
+ EE       18       D              C              A              C
+ EE       19       B              A              A              A
+ EE       20       A              A              B              C
+ EE       21       A              A              D              B
+ EE       22       C              C              D              D
+ EE       23       D              C              B              B
+ EE       24       Marks to All   B              D              A
+ EE       25       C              A              D              A
+ EE       26       B              B              D              Marks to All
+ EE       27       C              Marks to All   C              C
+ EE       28       A              Marks to All   D              D
+ EE       29       D              D              B              A
+ EE       30       D              A              B              D
+ EE       31       A              C              A              C
+ EE       32       B              D              D              A
+ EE       33       B              A              D              D
+ EE       34       D              D              A              Marks to All
+ EE       35       C              Marks to All   C              Marks to All
+ EE       36       D              C              B              B
+ EE       37       C              D              B              B
+ EE       38       Marks to All   C              Marks to All   C
+ EE       39       D              D              Marks to All   A
+ EE       40       A              B              D              D
+                       GATE 2012 ‐ Answer Key ‐ Paper : EE
+
+Paper Question no. Code : A       Code : B    Code : C       Code : D
+ EE       41       D              B           A              D
+ EE       42       C              A           C              A
+ EE       43       A              D           D              B
+ EE       44       D              D           A              B
+ EE       45       Marks to All   A           D              D
+ EE       46       Marks to All   C           Marks to All   D
+ EE       47       B              B           C              C
+ EE       48       B              C           C              D
+ EE       49       D              C           C              B
+ EE       50       C              D           B              C
+ EE       51       C              B           D              C
+ EE       52       A              A           A              A
+ EE       53       B              A           B              A
+ EE       54       A              A           A              A
+ EE       55       A              B           A              B
+ EE       56       B              D           B              B
+ EE       57       D              D           A              D
+ EE       58       A              B           B              D
+ EE       59       D              A           D              B
+ EE       60       B              B           D              A
+ EE       61       C              A           D              C
+ EE       62       A              A           A              A
+ EE       63       A              D           C              A
+ EE       64       A              A           A              D
+ EE       65       D              C           A              A
+

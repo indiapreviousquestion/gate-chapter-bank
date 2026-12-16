@@ -1,0 +1,580 @@
+EE
+EE : ELECTRICAL ENGINEERING
+Duration : Three Hours Maximum Marks :100
+Read the following instructions carefully.
+This question paper contains 24 printed pages including pages for rough work. Please check all pages and
+report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified locations
+on the right half of the Optical Response Sheet (ORS).
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All questions in this paper are of objective type.
+Questions must be answered on Optical Response Sheet (ORS) by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number on the left hand side of the ORS. Each
+question has only one correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+There are a total of 60 questions carrying 100 marks. Questions 1 through 20 are 1-mark questions,
+questions 21 through 60 are 2-mark questions.
+Questions 51 through 56 (3 pairs) are common data questions and question pairs (57, 58) and (59, 60) are
+linked answer questions. The answer to the second question of the above 2 pairs depends on the answer
+to the first question of ihe pair. If the first question in the linked pair is wrongly answered or is
+un-attempted, then the answer to the second question in the pair will not be evaluated.
+Un-attempted questions will carry zero marks.
+Wrong answers will carry NEGATIVE marks. For Q.1 to Q.20, % mark will be deducted for each wrong
+answer. For Q. 21 to Q. 56, % mark will be deducted for each wrong answer. The question pairs
+(Q.57, Q.58), and (Q.59, Q.60) are questions with linked answers. There will be negative marks only for
+wrong answer to the first question of the linked answer question pair i.e. for Q.57 ‘and Q.59, % mark will
+be deducted for each wrong answer. There is no negative marking for Q.58 and Q.60.
+10.
+Calculator (without data connectivity) is allowed in the examination hall.
+11.
+Charts, graph sheets or tables are NOT allowed in the examination hall.
+12.
+Rough work can be done on the question paper itself. Additionally, blank pages are given at the end of
+the question paper for rough work.
+EE2009
+EE
+Q. 1-Q. 20 carry one mark each.
+Q.1
+The pressure coil of a dynamometer type wattmeter is
+(A) highly inductive (B) highly resistive (C) purely resistive
+(D) purely inductive
+Q.2
+The measurement system shown in the figure uses three sub-systems in cascade whose gains are
+1
+specified as G,,G, and —. The relative small errors associated with each respective subsystem
+3
+G,,G, and G, are €,,€, and €,. The error associated with the output is:
+1
+Input |. GS. Ct
+3
+1 E,°€,
+(A) €, +€, +— (B) (C) €,+&-€; (D) €,+€, +&,
+&3 é,
+Q.3
+The following circuit has a source voltage Vs as shown in the graph. The current through the circuit is
+also shown.
+18
+10} -----—
+g Ae =
+a ee =
+~ 4
+n Ss
+CE RR ORRIN, IRR ey E
+-10|--- aan o
+-15) : u - i { |
+° n68 iad ane ae 1.8 700 200 300 400
+Time (ms) Time (ms)
+The element connected between a and b could be
+(A) a ae (B) a— ae
+(© a—K}—» ge oP
+EEEE
+Q.4 The two inputs of a CRO are fed with two stationary periodic signals. In the X-Y mode, the screen
+shows a figure which changes from ellipse to circle and back to ellipse with its major axis changing
+orientation slowly and repeatedly. The following inference can be made from this.
+(A) The signals are not sinusoidal
+(B) The amplitudes of the signals are very close but not equal
+(C) The signals are sinusoidal with their frequencies very close but not equal
+(D) There is a constant but small phase difference between the signals
+Q.5 The increasing order of speed of data access for the following devices is
+(i) Cache Memory (ii) CDROM (iii) Dynamic RAM (iv) Processor Registers (v) Magnetic Tape
+(A) (v), Gi), Gili), Gv), (B) (v), (ii), (iii), (i), (iv)
+(C) (ii), (i), (iii), (iv), (v) (D) (v), (ii), (i), (iii) , (iv)
+Q.6 A field excitation of 20 A in a certain alternator results in an armature current of 400 A in short circuit
+and a terminal voltage of 2000 V on open circuit. The magnitude of the internal voltage drop within the
+machine at a load current of 200 A is
+(A) 1V (B) 10 V (C) 100 V (D) 1000 V
+Q.7 The current through the 2 kQ resistance in the circuit shown is 1kQ \ c1ka w
+A 2kQ B
+Q D Vika |
+Ih
+lev
+(A) 0 mA (B) 1 mA (C) 2mA (D) 6mA
+Q.8 Out of the following plant categories
+(i) Nuclear (ii) Run-of-river (iii) Pump Storage (iv) Diesel
+the base load power plants are
+(A) (i) and (ii) (B) (ii) and (iii) (C) (i), ii) and (iv) — (D) (i), (iii) and (iv)
+Q.9 For a fixed value of complex power flow in a transmission line having a sending end voltage V, the
+real power loss will be proportional to
+(A) V (B) V2 (C) /v? (D) 1/V
+EE 3/242009
+EE
+Q.10
+How many 200W/220V incandescent lamps connected in series would consume the sare total power
+as a single 100W/220V incandescent lamp ?
+(A) not possible (B)4 (C) 3 : (D) 2
+Q.1
+A Linear Time Invariant system with an impulse response h(r) produces output y(r) when input
+x(t)is applied. When the input x(*—7)is applied to a system with impulse response h(t—7), the
+output will be
+(A) y(t) (B) y(2¢-7)) (C) y(t-7) (D) y(t-2r)
+Q.12
+The nature of feedback in the opamp circuit shown is
+(A) Current — Current feedback (B) Voltage — Voltage feedback
+(C) Current — Voltage feedback (D) Voltage —- Current feedback
+Q.13
+The complete set of only those Logic Gates designated as Universal Gates is
+(A) NOT, OR and AND Gates (B) XNOR, NOR and NAND Gates
+(C) NOR and NAND Gates (D) XOR, NOR and NAND Gates
+Q.14
+The single phase, 5O0Hz, iron core transformer in the circuit has both the
+vertical arms of cross sectional area 20cm? and both the horizontal arms of
+i”
+cross sectional area 10cm’. If the two windings shown were wound instead =
+on opposite horizontal arms, the mutual inductance will
+(A) double (B) remain same
+(C) be halved (D) become one quarter
+EE2009
+EE
+Q.15
+A 3-phase squirrel cage induction motor supplied from a
+balanced 3-phase source drives a mechanical load. The
+Torque
+torque-speed characteristics of the motor (solid curve) and
+of the load (dotted curve) are shown. Of the two
+equilibrium points A and B, which of the following
+options correctly describes the stability of A and B?
+N
+N syne
+(A) A is stable B is unstable
+(B) A is unstable B is stable
+(C) Both are stable
+(D) Both are unstable
+Q.16
+An SCR is considered to be a semi-controlled device because
+(A) it can be turned OFF but not ON with a gate pulse
+(B) it conducts only during one half-cycle of an alternating current wave
+(C) it can be turned ON but not OFF with a gate pulse
+(D) it can be turned ON only during one half-cycle of an alternating voltage wave
+Q.17
+The polar plot of an open loop stable system is shown below. The closed loop system is
+all
+-1.42 Real
+(A) always stable
+(B) marginally stable
+(C) unstable with one pole on the RH s-plane
+(D) unstable with two poles on the RH s-plane2009
+Q.18
+The first two rows of Routh’s tabulation of a third order equation are as follows.
+s 2 2
+3 4 4
+This means there are
+(A) two roots at s =+j and one root in right half s-plane
+(B) two roots at s =+j2 and one root in left half s-plane
+(C) two roots at s =+ 2 and one root in right half s-plane
+(D) two roots at s =+j and one root in left half s-plane
+Q.19
+The asymptotic approximation of the log-magnitude
+80 dB aida =60 dB/ dec
+-40
+vs frequency plot of a system containing only real
+poles and zeros is shown. Its transfer function is
+0.1 25 SNe AE
+10(s +5)
+CO) Sacra
+S(s + 2)(s + 25)
+1000(s + 5)
+®) s?(s +2)(s + 25)
+B) -——__—_—_—————_.
+100(s +5)
+5(s + 2)(s + 25)
+80(s +5)
+s?(s +2)(s +25)
+Q.20
+The trace and determinant of a 2x2 matrix are known to be —2 and —35 respectively. Its
+eigenvalues are
+(A) -30 and -5 (B) -37and-1
+(C) -7and5 (D) 17.5 and -2EE
+Q. 21 to Q. 60 carry two marks each.
+Q.21
+The following circuit has R=10kQ, C = 10yF The input
+voltage is a sinusoid at S5OHz with an rms value of 10V. Under
+10 kQ
+ideal conditions, the current Zs; from the source is
+Vg=10V rms, 50 Hz
+OPAMP
+10 kQ
+Col
+10 pF
+(A) 10m mA leading by 90°
+(B) 20m mA leading by 90°
+(C) 10 mA leading by 90°
+(D) 10x mA lagging by 90°
+Q.22
+In the figure shown, all elements used are ideal.
+Si
+For time f <Q, S; remained closed and S> open.
+At t=0, S, is opened and S> is closed. If the
+||
+will
+voltage V,, across the capacitor C, at r=0 is
+Sve
+e)
+nv
+sj
+rT
+zero, the voltage across the capacitor
+combination at t=0* will be
+(A) 1V (B)2V (C) 1.5 V
+(D) 3 V
+Q.23
+Transformer and emitter follower can both be used for impedance matching at the output of an audio
+amplifier. The basic relationship between the input power Pj, and output power Pu in both the cases is
+(A) P,, = P,,, for both transformer and emitter follower
+(B) P,, > P,,, for both transformer and emitter follower
+(C) P,, <P,,, for transformer and P,, = P,,, for emitter follower
+(D) P;,, = P,y, for transformer and P,, < P,,, for emitter follower
+EE
+7R4EE
+2009
+Q.24 The equivalent capacitance of the input loop of the
+circuit shown is
+Aka 1kQ
+== 100 pF
+(A) 2 pF (B) 100 pF (C) 200 pF (D) 4 pF
+In an 8085 microprocessor, the contents of the Accumulator, after the following instructions are
+Q.25
+executed will become
+XRA A
+MVIB FOH
+SUBB
+(A) 01H (B) OF H (C) FOH (D) 10H
+Q.26 For the Y-bus matrix of a 4-bus system given in per unit, the buses having shunt elements are
+=) 2. 25 20
+2..0=-10' 2.54
+Yaus = /
+we 85.35 9 4
+0 4 4 -8
+(A) 3 and 4 (B) 2 and 3 (C) land 2 (D) 1,2 and 4
+Q.27 The unit-step response of a unity feedback 1 : , .
+system with open loop transfer function p H '
+G(s) = K/((s+1)(s+2)) is shown in the figure. 0.75) ~~~ - <7 hr
+The value of K is : OB pom ayer ey eater ney ees Seas ye reer Ses
+0.25+-f---- Sowleae VRP eee
+% 1 2 3 4
+time(s)
+(A) 0.5 (B) 2 (C) 4 (D) 6
+Q.28 The open loop transfer function of a unity feedback system is given by G(s) =(e"")/s. The gain
+margin of this system is
+(A) 11.95 dB (B) 17.67 dB (C) 21.33 dB (D) 23.9 dB
+EE 8/242009 EE
+Q.29 Match the items in List-I with the items in List-II and select the correct answer using the codes given
+below the lists.
+List I List II
+To Use
+a. improve power factor 1. shunt reactor
+b. reduce the current ripples 2. shunt capacitor
+| c. increase the power flow in line 3. series capacitor
+| d. reduce the Ferranti effect 4. series reactor
+(A) a2, b-3, c4, da 1 (B) a2, b-4, c3, d>1
+(C) a4, b-3, c91, d2 (D) a4, b> 1, c33, d2
+Q.30 Match the items in List-I with the items in List-II and select the correct answer using the codes given
+below the lists.
+List I List II
+Type of transmission line Type of distance relay preferred
+a. Short Line 1. Ohm Relay
+b. Medium Line 2. Reactance Relay
+c. Long Line 3. Mho Relay
+(A) a>2,b—1,c-3 6B) a3, b2, c31 (C) a1, b-2, c3 (D) a1, b-3, c>2
+Q.31 Three generators are feeding a load of 100 MW. The details of the generators are
+Rating(MW) Efficiency (%) Regulation(p.u.) on 100 MVA base
+Generator-1 100 20 0.02
+Generator-2 100 30 0.04
+Generator-3 100 40 0.03
+In the event of increased load power demand, which of the following will happen ?
+(A) All the generators will share equal power
+(B) Generator-3 will share more power compared to Generator-1
+(C) Generator-1 will share more power compared to Generator-2
+(D) Generator-2 will share more power compared to Generator-3EE
+2009
+A 500 MW, 21 kV, 50 Hz, 3-phase, 2-pole synchronous generator having a ratedp.f.=0.9, has a
+Q.32
+moment of inertia of 27.5 x 10° kg-m*. The inertia constant (H) will be
+(A) 2.44 s (B) 2.71s (C) 4.88 s (D) 5.42 s
+f (x,y) is a continuous function defined over (x, y)€ [0,1]x[0,1]. Given the two constraints, x > y
+Q.33
+and y > x*, the volume under f (x, y) is
+yal x= Jy y=l xe
+(A) i” f (x, y)dxdy w f J f(xy)dxdy
+y=0 x=y? y=x? x=y?
+ysl xl yay x=
+© f J f(sy)dxdy wm f J f(sy)dxdy
+y=0.x=0 y=0 x=0
+Assume for simplicity that N people, all born in April (a month of 30 days), are collected in a room.
+Q.34
+Consider the event of at least two people in the room being born on the same date of the month, even if
+in different years, e.g. 1980 and 1985. What is the smallest N so that the probability of this event
+exceeds 0.5 ?
+(A) 20 (B) 7 (C) 15 (D) 16
+A cascade of 3 Linear Time Invariant systems is causal and unstable. From this, we conclude that
+Q.35
+(A) each system in the cascade is individually causal and unstable
+(B) at least one system is unstable and at least one system is causal
+(C) at least one system is causal and all systems are unstable
+(D) the majority are unstable and the majority are causal
+The Fourier Series coefficients, of a periodic signal x(t), expressed as x(t) = Y jew % etre
+Q.36
+are given by a, =2- jl; a, =0.5+ j0.2; a, = j2; a, = 0.5- j0.2; a, =2+ jl; and
+a, =0; for |k| > 2. Which of the following is true ?
+(A) x(t) has finite energy because only finitely many coefficients are non-zero
+(B) x(t) has zero average value because it is periodic
+(C) The imaginary part of x(t) is constant
+(D) The real part of x(t) is even
+10/24
+EEEE
+The z-transform of a signal x{n] is given by 4z° +3z7' +2—6z’ + 22’. It is applied to a system, with
+Q.37
+a transfer function H(z) = 3z_'—2. Let the output be y(n). Which of the following is true ?
+(A) y(n) is non causal with finite support
+(B) y(n) is causal with infinite support
+(C) y@)=0;|n|>3
+(D) Re[¥(z)] 40 =-Re[Y¥(z)] _.-i0 ; Im[¥ (z)],_.10 = Im[¥(z)],_,-10 ja S0<2
+A cubic polynomial with real coefficients
+Q.38
+(A) can possibly have no extrema and no zero crossings
+(B) may have up to three extrema and upto 2 zero crossings
+(C) cannot have more than two extrema and more than three zero crossings
+(D) will always have an equal number of extrema and zero crossings
+Q.39
+Let x? -117 =0. The iterative steps for the solution using Newton-Raphson’s method is given by
+(A) X44 = 3+ a
+1 117
+2 x,
+117
+(B) X41. = % ———
+x
+x,
+©) X=
+(D) x.) =%; “fs ad
+1 Wy
+F (x,y) = (x? + xy), +(? + xy ay. W's tine imepil ave tis eraight tine thom
+Q.40
+(x,y) = (0,2) to (x,y) = (2,0) evaluates to
+(A) -8 (B) 4 (C)8 (D) 0
+EE
+11/242009 EE
+Q.41 An ideal opamp circuit and its input waveform are shown in the figures. The output waveform of this
+circuit will be
+| 1kQ 6V
+a > Vout
+2b-- Vino
+1
+0
+1
+1kQ
+2
+3
+(A) (B)
+(C) (D)
+tv hv
+t2 ta
+t4
+Q.42 A 220V, 50 Hz, single-phase induction motor has
+the following connection diagram and winding
+orientations shown. MM ‘is the axis of the main My
+stator winding (M\M2) and AA’ is that of the Im = 0.10
+auxiliary winding (A;A2). Directions of the Lm=0,usnH
+winding axes indicate direction of flux when M2
+currents in the windings are in the directions M
+shown. Parameters of each winding are indicated.
+When switch S is closed, the motor «
+Rotor
+Yur
+(A) rotates clockwise (B) rotates anticlockwise
+(C) does not rotate (D) rotates momentarily and comes to a halt
+EE 12/24EE
+2009
+Q.43 The circuit shows an ideal diode connected D
+to a pure inductor and is connected to a
+purely sinusoidal 50Hz voltage source. +
+Under ideal conditions the current y,=10sin 100nt L = (0.1/x)H
+waveform through the inductor will look Me:
+like
+(A) (B)
+15 1.5
+- 1 1
+S05) 0.5
+10 20 30 40 50 10 20 30 40 50
+time(ms) time(ms)
+(C)
+15) ©).
+= 1 ,
+i
+305 0.5
+% qo. 2 30 +40 ~° 60 % 10. 20. 30. 40 60
+time(ms) time(ms)
+Q.44 The Current Source Inverter shown in figure, 13
+is operated by alternately turning on thyristor 0.1 aF
+pairs (T,, T2) and (Ts, T,). If the load is purely —|} >
+resistive, the theoretical maximum output 01
+frequency obtainable will be D3 O*
+102
+D4 ¥ D2
+ce |
+“¥ 0.1 #F x T2
+TT
+(A) 125 kHz (B) 250 kHz
+(C) 500 kHz (D) 50 kHz
+13/24
+EEEE
+2009
+In the chopper circuit shown, the main thyristor (Ty) is
++
+Q.45
+operated at a duty ratio of 0.8 which is much larger the & Tw
+commutation interval. If the maximum allowable
+reapplied dv/dt on Ty is 50 V/us, what should be the 190v__ | cs a
+theoretical minimum value of C; ? Assume current ¢ A -
+8
+ripple through Lo to be negligible.
+Dy hi ‘ik
+9r
+(A) 0.2 pF (B) 0.02 pF
+(C) 2uF (D) 20 pF
+Match the switch arrangements on the top row to the steady-state V-I characteristics on the lower row.
+* Q46
+The steady state operating points are shown by large black dots.
+(A) (B) (c) (D)
+> pee, LALO
+* -
+SS
+Is is is is
+() (i) (il) (IV)
+_—> + * > | ad
+Vs | Vs | Vs Vs
+(A) A-I,  B-I, C-Ill, ~=D-IV (B) A-II, B-IV, C-I, D-II
+(C) A-IV, B-IIl, C-I, D-II (D) A-IV, B-Ill, C-l, D-l
+‘ Q.47
+For the circuit shown, find out the current flowing through the 2 yeav
+resistance. Also identify the changes to be made to double the s (*) (K) 22 2
+current through the 2Q resistance.
+(A) (SA; Put Vs = 20V) (B) (2A; Put Vs = 8V)
+(C) (SA; Put Js = 10A) (D) (7A; Put Js = 12A)
+14/242009 EE
+Q.48 The figure shows a three-phase delta
+connected load supplied from a 400V,
+50 Hz, 3-phase balanced source. The at
+pressure coil (PC) and current coil (CC) euinced
+of a wattmeter are connected to the load Supply
+as shown, with the coil polarities suitably
+selected to ensure a positive deflection. 400 Volts
+The wattmeter reading will be oe
+(A) 0 (B) 1600 Watt (C) 800 Watt (D) 400 Watt
+Q.49 An average-reading digital multimeter reads 10V when fed with a triangular wave, symmetric about the
+time-axis. For the same input an rms-reading meter will read
+(A) 20/3 (B) 10/3 (C) 20¥3 (D) 10V3
+Q.50 Figure shows the extended view of a 2 pole de
+machine with 10 armature conductors. Normal
+brush positions are shown by A and B, placed at
+the interpolar axis. If the brushes are now
+shifted, in the direction of rotation, to A' and B'
+as shown, the voltage waveform V,,, will
+resemble
+rotation at speed @ rad/sec
+(A) (B)
+(C) (D)
+Vx! | | |
+i fl ' ! i ,
+T y \
+: | ; ot
+- —
+0.20. 0.4m 10.6% (0.87 Im
+EE 15/24EE
+Common Data Questions
+Common Data for Questions 51 and 52 : A —T a
+$1 $2
+The star-delta transformer shown above is excited on the star side with a balanced, 4-wire, 3-phase,
+sinusoidal voltage supply of rated magnitude. The transformer is under no load condition.
+Q.51 With both S1 and S2 open, the core flux waveform will be
+(A) a sinusoid at fundamental frequency (B) flat-topped with third harmonic
+(C) peaky with third-harmonic (D) none of these
+Q.52 With $2 closed and S1 open, the current waveform in the delta winding will be
+(A) a sinusoid at fundamental frequency
+(B) flat-topped with third harmonic
+(C) only third-harmonic
+(D) none of these
+Common Data for Questions 53 and 54 :
+The circuit diagram shows a two-winding, lossless transformer with no leakage flux, excited from a current
+source, i(t), whose waveform is also shown. The transformer has a magnetizing inductance of 400/z mH.
+1:1 A
+\s
+i(t) 3 | 302
+-
+B
+Q.53 The peak voltage across A and B, with S open is
+(A) 400/z Vv (B) 800 Vv
+(C) 4000/xV : (D) 800/z Vv
+16/24
+EE2009
+EE
+If the waveform of i(t) is changed to i(t)=10sin(10071) A, the peak voltage across A and B with S
+Q.54
+closed is
+(B) 240 V
+(A) 400 V
+(D) 160 V
+(C) 320V
+Common Data for Questions 55 and 56:
+A system is described by the following state and output equations
+Fil) (t)+ x, (t)+ 2u(t)
+al). -25, (t)+u(t)
+y(t)=a(1)
+where u(r) is the input and y(t) is the output
+Q.55
+The system transfer function is
+s+2 s+3
+2s+5
+2s =5
+‘ es ‘ ) a arak
+Ay ————- B) ————_
+(C)
+(D)
+Ss +55+6
+5° +5s-6
+Q.56
+The state-transition matrix of the above system is
+qf 3
+e 0
+(A) 21 -3t 21
+[ -3t 2 3
+e é te.
+(B) see
+(C)
+(D)
+17/242009 EE
+Linked Answer Questions
+Statement for Linked Answer Questions 57 and 58:
+ae oc
+e J
+Coil1 Coil2
+Be @D
+The figure above shows coils 1 and 2, with dot markings as shown, having 4000 and 6000 turns
+respectively. Both the coils have a rated current of 25 A. Coil 1 is excited with single phase, 400 V, 50 Hz
+supply.
+Q.57 _ The coils are to be connected to obtain a single phase, 400/1000 V, auto-transformer to drive a
+load of 10kVA. Which of the options given should be exercised to realize the required
+auto-transformer ?
+(A) Connect A and D; Common B
+(B) Connect B and D; Common ic
+(C) Connect A and C; Common B
+(D) Connect A and C; Common D
+Q.58 In the autotransformer obtained in Question 57, the current in each coil is
+(A) Coil-1 is 25 A and Coil-2 is 10 A
+(B) Coil-1 is 10 A and Coil-2 is 25 A
+(C) Coil-1 is 10 A and Coil-2 is 15 A
+(D) Coil-1 is 15 A and Coil-2 is 10 A
+EE 18/242009 EE
+Statement for Linked Answer Questions 59 and 60:
+2kQ 3V;
+/\ 2s a OA
+5 al
+sv( + <—sae <tka
+oB
+Q.59 For the circuit given above, the Thevenin’s resistance across the terminals A and B is
+(A) 0.5 kQ (B) 0.2 kQ
+(C) 1kQ (D) 0.11 kQ
+Q.60 For the circuit given above, the Thevenin’s voltage across the terminals A and B is
+(A) 1.25 V (B) 0.25 V
+(C) 1V (D) 0.5 V
+END OF THE QUESTION PAPER
+EE 19/24

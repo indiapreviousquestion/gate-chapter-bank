@@ -1,0 +1,849 @@
+= fT
+Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+|
+i
+Chemical Engineering (CH)
+General Aptitude (GA)
+Q.1 — Q.5 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: — 1/3).
+Q.1 The ratio of boys to girls in a class is 7 to 3.
+Among the options below, an acceptable value for the total number of
+students in the class is:
+(A) | 21
+(B) | 37
+(C) | 50
+(D) | 73
+CH - Copyright © GATE 2021 Page 1 of 32(e7-¥ 8 <a Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.2 A polygon is convex if, for every pair of points, P and Q belonging to the
+polygon, the line segment PQ lies completely inside or on the polygon.
+Which one of the following is NOT a convex polygon?
+(A)
+(B)
+: Py
+()
+CH - Copyright © GATE 2021 Page 2 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.3 Consider the following sentences:
+(i) Everybody in the class is prepared for the exam.
+(ii) Babu invited Danish to his home because he enjoys playing chess.
+Which of the following is the CORRECT observation about the above two
+sentences?
+(A) | (i) is grammatically correct and (ii) is unambiguous
+(B) | (i) is grammatically incorrect and (11) is unambiguous
+(C) | @ is grammatically correct and (ii) is ambiguous
+(D) | (i) is grammatically incorrect and (ii) is ambiguous
+CH - Copyright © GATE 2021 Page 3 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+©
+Pe
+A circular sheet of paper is folded along the lines in the directions shown. The
+paper, after being punched in the final folded state as shown and unfolded in
+the reverse order of folding, will look like
+(A) —s
+oC )0
+ela
+a()o
+(©) a
+JO]
+co
+(D)
+=Oe
+| |
+a
+CH - Copyright © GATE 2021 Page 4 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.5 is to surgery as writer is to
+Which one of the following options maintains a similar logical relation in the
+above sentence?
+(A) | Plan, outline
+(B) | Hospital, library
+(C) | Doctor, book
+(D) | Medicine, grammar
+CH - Copyright © GATE 2021 Page 5 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q. 6-Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer: — 2/3).
+Q.6
+We have 2 rectangular sheets of paper, M and N, of dimensions 6 cm x 1 cm
+each. Sheet M is rolled to form an open cylinder by bringing the short edges
+of the sheet together. Sheet N is cut into equal square patches and assembled
+to form the largest possible closed cube. Assuming the ends of the cylinder are
+closed, the ratio of the volume of the cylinder to that of the cube is
+ALO };ALwW INIA
+(A)
+(B)
+(©)
+(D)
+w
+a
+CH - Copyright © GATE 2021 Page 6 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.7
+Items Cost Profit % | Marked Price
+@) ®
+2 5,400 --- 5,860
+Q --- 25 10,000
+Details of prices of two items P and Q are presented in the above table. The
+ratio of cost of item P to cost of item Q is 3:4. Discount is calculated as the
+difference between the marked price and the selling price. The profit
+percentage is calculated as the ratio of the difference between selling price and
+cost, to the cost
+. Selli ice—C
+(Profit % = ~—"seeee’ x 100).
+Cost
+The discount on item Q, as a percentage of its marked price, is
+(A) | 25
+(B) | 12.5
+(C) | 10
+() | 5
+Q.8 There are five bags each containing identical sets of ten distinct chocolates.
+One chocolate is picked from each bag.
+The probability that at least two chocolates are identical is
+(A) | 0.3024
+(B) | 0.4235
+(C) | 0.6976
+(D) | 0.8125
+CH - Copyright © GATE 2021 Page 7 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.9
+Given below are two statements 1 and 2, and two conclusions I and IT.
+Statement 1: All bacteria are microorganisms.
+Statement 2: All pathogens are microorganisms.
+Conclusion I: Some pathogens are bacteria.
+Conclusion II: All pathogens are not bacteria.
+Based on the above statements and conclusions, which one of the following
+options is logically CORRECT?
+Only conclusion I is correct
+(A)
+Only conclusion II is correct
+®)
+(©)
+Either conclusion I or II is correct.
+Neither conclusion I nor II is correct.
+)
+Q.10
+Some people suggest anti-obesity measures (AOM) such as displaying calorie
+information in restaurant menus. Such measures sidestep addressing the
+core problems that cause obesity: poverty and income inequality.
+Which one of the following statements summarizes the passage?
+(A)
+The proposed AOM addresses the core problems that cause obesity.
+If obesity reduces, poverty will naturally reduce, since obesity causes poverty.
+(B)
+(©)
+AOM are addressing the core problems and are likely to succeed.
+(D)
+AOM are addressing the problem superficially.
+CH - Copyright © GATE 2021 Page 8 of 32(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Chemical Engineering (CH)
+Q.1-— Q.15 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: — 1/3).
+Q.1
+An ordinary differential equation (ODE), e = 2y, with an initial condition
+Xx
+y(0) = 1, has the analytical solution y =e”.
+Using Runge-Kutta second order method, numerically integrate the ODE to
+calculate y at x = 0.5 using a step size of h = 0.5.
+If the relative percentage error is defined as,
+&= | * x 100
+Yanalytical — Ynumerical
+y analytical
+then the value of € at x = 0.5 is
+(A)
+0.06
+®)
+0.8
+(©)
+4.0
+)
+8.0
+Q.2
+The function cos(x) is approximated using Taylor series around x = 0 as
+cos(x) ~1+ax+bx*+ cx? +d x*. The values of a,b, c and d are
+(A)
+a=1, b=-05, c=—-1, d=—0.25
+(8)
+a=0, b=—05, c=0, d=0.042
+()
+a=0, b=05, c=0, d=0.042
+a=-05, b=0, c=0.042, d=0
+)
+CH - Copyright © GATE 2021 Page 9 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.3 The heat of combustion of methane, carbon monoxide and hydrogen are P,
+Q and R respectively. For the reaction below,
+CH, + H,O—>C0O+3H,
+the heat of reaction is given by
+(A)| P—Q—3R
+(B)|Q+3R—P
+(C)|P—Q-R
+(D)|} Q@+R-P
+Q.4 A batch settling experiment is performed in a long column using a dilute
+dispersion containing equal number of particles of type A and type B in
+water (density 1000 kg m™) at room temperature.
+Type A are spherical particles of diameter 30 pm and density 1100 kg m-°.
+Type B are spherical particles of diameter 10 1m and density 1900 kg m>.
+Assuming that Stokes’ law is valid throughout the duration of the
+experiment, the settled bed would
+(A) | consist of a homogeneous mixture of type A and type B particles
+(B) | consist of type B particles only
+(C) | be completely segregated with type B particles on top of type A particles
+(D) | be completely segregated with type A particles on top of type B particles
+CH - Copyright © GATE 2021 Page 10 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.5 A three-dimensional velocity field is given by V = 5x”y i+ Cy j — 10xyz k,
+where i, j,k are the unit vectors in x, y,z directions, respectively, describing
+a cartesian coordinate system. The coefficient C is a constant. If V describes
+an incompressible fluid flow, the value of C is
+(A) }-1
+(B) | 0
+©] 1
+(D) | 5
+Q.6 Heat transfer coefficient for a vapor condensing as a film on a vertical
+surface is given by
+(A) | Dittus-Boelter equation
+(B) | Nusselt theory
+(C) | Chilton-Colburn analogy
+(D) | Sieder-Tate equation
+Q.7 In a double-pipe heat exchanger of 10 m length, a hot fluid flows in the
+annulus and a cold fluid flows in the inner pipe. The temperature profiles of
+the hot (T;,) and cold (T,) fluids along the length of the heat exchanger (x,
+such that x > 0), are given by
+T;,(x) = 80 — 3x
+T(x) = 20+2x
+where T;, and T, are in °C, and x is in meter.
+The logarithmic mean temperature difference (in °C) is
+(A) | 24.6
+(B) | 27.9
+(C) | 30.0
+(D) | 50.0
+CH - Copyright © GATE 2021 Page 11 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.8 For a shell-and-tube heat exchanger, the clean overall heat transfer
+coefficient is calculated as 250 W mK" for a specific process condition. It
+is expected that the heat exchanger may be fouled during the operation, and
+a fouling resistance of 0.001 m? K W~ is prescribed. The dirt overall heat
+transfer coefficient is Wwm’kK.
+(A) } 100
+(B) | 150
+(C) | 200
+(D) } 250
+Q.9 In reverse osmosis, the hydraulic pressure and osmotic pressure at the feed
+side of the membrane are Pi and 71, respectively. The corresponding values
+are P2 and 72 at the permeate side. The membrane, feed, and permeate are
+at the same temperature. For equilibrium to prevail, the general criterion
+that should be satisfied is
+(A) | m= 7m
+(B) | Pi= Po
+(C) | Pi+m=P2+m
+(D) | Pi-m=P2-m
+CH - Copyright © GATE 2021 Page 12 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.10 Ethylene adsorbs on the vacant active sites V of a transition metal catalyst
+according to the following mechanism.
+CH,
+C,H,+2V == Vv V
+If N,, N, and N¢,,, denote the total number of active sites, number of
+vacant active sites and number of adsorbed C2H4 molecules, respectively,
+the balance on the total number of active sites is given by
+(A) N; =N, +Non,
+(B)| N, =N,+2Non,
+(| N, =2Ny +Now,
+©)| N,=N,+0.5Nou,
+Q.11 Which of the following is NOT a standard to transmit measurement and
+control signals?
+(A) | 4-20 mA
+(B) | 3-15 psig
+(C) | 0-100 %
+(D)| 1-5 VDC
+CH - Copyright © GATE 2021 Page 13 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.12 A feedforward controller can be used only if
+(A) | the disturbance variable can be measured
+(B) | the disturbance variable can be manipulated
+(C) | the disturbance variable can be ignored
+(D) | regulatory control is not required
+Q.13 Turnover ratio is defined as
+(A) | Fixed capital investment
+Gross annual sales
+(B) Gross annual sales
+Fixed capital investment
+(C) Fixed capital investment
+Average selling price of the product
+(D) Gross annual sales
+Average selling price of the product
+Q.14 A principal amount is charged a nominal annual interest rate of 10%. If the
+interest rate is compounded continuously, the final amount at the end of one
+year would be
+(A) | higher than the amount obtained when the interest rate is compounded monthly
+(B) | lower than the amount obtained when the interest rate is compounded annually
+(C) | equal to 1.365 times the principal amount
+(D) | equal to the amount obtained when using an effective interest rate of 27.18%
+CH - Copyright © GATE 2021 Page 14 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.15 Match the common name of chemicals in Group — 1 with their chemical
+formulae in Group — 2.
+Group — 1 Group — 2
+P| Gypsum I Ca(H2POs)2
+Q_ | Dolomite II | CaSO4.2H2O
+R__| Triple superphosphate I | CaCO3.MgCO3
+The correct combination is:
+(A) | P-Ill, Q-IL,R-I
+(B) | P-I, Q-L R-II
+(C)| P-I Q-ILR-I
+(D) | P-0, Q-L R-II
+CH - Copyright © GATE 2021 Page 15 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.16 — Q.18 Multiple Select Question (MSQ), carry ONE mark each (no negative
+marks).
+a For the function f(x) = {
+—x, x<0
+x?, x>0
+the CORRECT statement(s) is/are
+(A) | f(x) is continuous at x = 1
+(B) | f(x) is differentiable at x = 1
+(C) | f(x) is continuous at x = 0
+(D) | f (x) is differentiable at x = 0
+Q.17 Feed solution F is contacted with solvent B in an extraction process. Carrier liquid
+in the feed is A and the solute is C. The ternary diagram depicting a single ideal
+stage extraction is given below. The dashed lines represent the tie-lines.
+c
+The CORRECT option(s) is/are
+(A) | For the tie-lines shown, concentration of solute in the extract is higher than that
+in the raffinate
+(B) | Maximum amount of solvent is required if the mixture composition is at W
+(C) | Y represents the composition of extract when minimum amount of solvent is
+used
+(D) | U represents the raffinate composition if the mixture composition is at M
+CH - Copyright © GATE 2021 Page 16 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.18 The inherent characteristics of three control valves P, Q and R are shown in
+the figure.
+100
+z
+i=)
+=
+=|
+=
+=
+*
+2 so
+-
+°
+7
+Of
+sS
+=
+I .
+2 :
+a
+Fa ; R-
+0 ee _
+t) 50 100
+Percentage of maximum lift
+The CORRECT option(s) is/are
+(A) | P is a quick opening valve
+(B) | Q is a quick opening valve
+(C) | P is an equal percentage valve
+(D) | R is an equal percentage valve
+CH - Copyright © GATE 2021 Page 17 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.19 — Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative marks).
+Q.19 A source placed at the origin of a circular sample holder (radius r = 1 m)
+emits particles uniformly in all directions. A detector of length | = 1 cm has
+been placed along the perimeter of the sample holder. During an
+experiment, the detector registers 14 particles.
+The total number of particles emitted during the experiment is
+Q.20 A, B,C and D are vectors of length 4.
+A= [aq a) % 4]
+B= [by bz bz ba]
+c= [4 ce & “]
+D= [dy dz dg dy]
+It is known that B is not a scalar multiple of A. Also, C is linearly independent of
+A and B. Further, D=3A+2B+C.
+a, az 4% 4
+- [by bz bg bal.
+The rank of the matrix C Cp ty |
+d, d, dz dy
+Q.21 The van der Waals equation of state is given by
+8T, 3
+P,
+~3v,-1 v2
+where P,.,T, and v,. represent reduced pressure, reduced temperature and
+reduced molar volume, respectively. The compressibility factor at critical
+point (z,) is 3/8.
+If v, = 3 and T, = 4/3 , then the compressibility factor based on the van
+der Waals equation of state is (round off to 2 decimal
+places).
+CH - Copyright © GATE 2021 Page 18 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.22 | Consider a steady flow of an incompressible, Newtonian fluid through a
+smooth circular pipe. Let Qjqminar 204 Q,yybulent denote the kinetic energy
+correction factors for laminar and turbulent flow through the pipe,
+respectively. For turbulent flow through the pipe
+2) 2n?
+a =|—) —_———_
+turbulent “\V) (+n) + 2n)
+Here, V is the average velocity, Vo is the centerline velocity, and 7 is a
+parameter. The ratio of average velocity to the centerline velocity for
+turbulent flow through the pipe is given by
+Vat 2n?
+Vo (n+1)(2n+1)
+For n = 7, the value of S222" is (round off to 2 decimal
+places).
+Q.23 The molar heat capacity at constant pressure C, (in J mol K-}) for n-
+pentane as a function of temperature (T in K) is given by
+G
+R =2464+45.4x10°T—14.1x10°T*. Take R = 8.314 J mol? K1.
+At 1000 K, the rate of change of molar entropy of n-pentane with respect to
+temperature at constant pressure is J mol K~ (round off to 2
+decimal places).
+Q.24 The following homogeneous liquid phase reactions are at equilibrium.
+A= B
+The values of rate constants are given by: A; = 0.1 s1, A-7 = 0.2 s1, k2=157,
+k-2=10 s1, k3 =10 s7.
+The value of rate constant /-3 is s (round off to 1 decimal
+place).
+CH - Copyright © GATE 2021 Page 19 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.25 A company invests in a recovery unit to separate valuable metals from
+effluent streams. The total initial capital investment of this unit is Rs. 10 lakhs.
+The recovered metals are worth Rs. 4 lakhs per year.
+If the annual return on this investment is 15%, the annual operating costs
+should be lakhs of rupees (correct to 1 decimal place).
+CH - Copyright © GATE 2021 Page 20 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.26 — Q.33 Multiple Choice Question (MCQ), carry TWO mark each (for each wrong
+answer: — 2/3).
+Q.26 Let A be a square matrix of size n x n (n > 1). The elements of A = {a;;}
+are given by
+_ f xj, fiji
+%j— led, if i<j
+The determinant of A is
+(A) | 0
+(B)}1
+(C) | n!
+(D) | (nt)?
+Q.27 Consider a fluid confined between two horizontal parallel plates and
+subjected to shear flow.
+In the first experiment, the plates are separated by a distance of 1 mm. It is
+found that a shear stress of 2 N m7 has to be applied to keep the top plate
+moving with a velocity of 2 m s", while the other plate is fixed.
+In the second experiment, the plates are separated by a distance of 0.25
+mm. It is found that a shear stress of 3 N m™~ has to be applied to keep the
+top plate moving with a velocity of 1 m s“!, while the other plate is fixed.
+In the range of shear rates studied, the rheological character of the fluid is
+(A) | Newtonian
+(B) | Pseudoplastic
+(C) | Dilatant
+(D) } Ideal and inviscid
+CH - Copyright © GATE 2021 Page 21 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.28 Water of density 1000 kg mr flows in a horizontal pipe of 10 cm diameter
+at an average velocity of 0.5 ms. The following plot shows the pressure
+measured at various distances from the pipe entrance.
+1250
+1205
+1200
+&
+@ 1150
+ev
+5
+3 1100
+—
+ev
+3
+% 1050
+a
+1000
+950
+i) 1 2 3 4 5 6 7
+Distance from the entrance of the pipe, m
+Using the data shown in the figure, the Fanning friction factor in the pipe
+when the flow is FULLY DEVELOPED is
+(A) | 0.0012
+(B) | 0.0074
+(C) | 0.0082
+(D) | 0.0106
+CH - Copyright © GATE 2021 Page 22 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.29 In a solvent regeneration process, a gas is used to strip a solute from a
+liquid in a countercurrent packed tower operating under isothermal
+condition. Pure gas is used in this stripping operation. All solutions are
+dilute and Henry’s law, y* = mx, is applicable. Here, y* is the mole fraction
+of the solute in the gas phase in equilibrium with the liquid phase of solute
+mole fraction x, and m is the Henry’s law constant.
+Let x1 be the mole fraction of the solute in the leaving liquid, and x2 be the
+mole fraction of solute in the entering liquid.
+When the value of the ratio of the liquid-to-gas molar flow rates is equal to
+m, the overall liquid phase Number of Transfer Units, NTUot, is given by
+(A) | 2%
+4
+(B) | x2 + %1
+X2— Xy
+©) in(2)
+x4
+(D) a ( 2 +)
+Xq + x.
+a X%
+Q.30 Which of these symbols can be found in piping and instrumentation
+diagrams?
+Vy é €) =
+——
+(P) (Q) (R) (S)
+(A) | Q and (S) only
+() | ©), Q and (R) only
+(© | @), ®) and (S) only
+©) | ©), Q, @) and (S)
+CH - Copyright © GATE 2021 Page 23 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.31 It is required to control the volume of the contents in the jacketed reactor
+shown in the figure.
+Reactants rel Cooling
+Water
+V-1 Pt)
+Cooling
+Water
+<<
+v-3 Product
+Which one of the following schemes can be used for feedback control?
+(A) | Measure L101 and manipulate valve V-2
+(B) | Measure T101 and manipulate valve V-1
+(C) | Measure L101 and manipulate valve V-3
+(D) | Measure F101 and manipulate valve V-1
+Q.32 Which of the following is NOT a necessary condition for a process under
+closed-loop control to be stable?
+(A) | Dead-time term(s) must be absent in the open-loop transfer function
+(B) | Roots of the characteristic equation must have negative real part
+(C) | All the elements in the left (first) column of the Routh array must have the same
+sign
+(D) | Open-loop transfer function must have an amplitude ratio less than 1 at the
+critical frequency
+CH - Copyright © GATE 2021 Page 24 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.33 Match the reaction in Group — 1 with the reaction type in Group — 2.
+Group - 1 Group — 2
+P | Methylcyclohexane — Toluene + 3H2 I | Dehydrocyclization
+Q | Ethylcyclopentane — Methylcyclohexane | II | Cracking
+R | n-Octane — Ethylbenzene + 4H2 Il | Dehydrogenation
+S | n-Octane — n-Pentane + Propylene IV | Isomerization
+The correct combination is:
+(A) | P-I Q-ILR-LS-IV
+(B) | P-L, Q-IV,R-LS-I
+(C) | P-IL, Q-IV,R-IL,S-I
+(D) | P-L Q-IV,R-IIS-I
+CH - Copyright © GATE 2021 Page 25 of 32GATE
+Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.34 — Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative
+marks).
+Q.34 To solve an algebraic equation /(x)=0, an iterative scheme of the type
+X41 = Z(X,) is proposed, where g(x) — x — LG) :
+x
+ff)
+At the solution x =s, g'(s)=0 and g"(s) #0.
+The order of convergence for this iterative scheme near the solution is
+The probability distribution function of a random variable X is shown in
+the following figure.
+a
+f(x)
+05 peesse"=
+>X
+1 3
+From this distribution, random samples with sample size = 68 are taken.
+If X is the sample mean, the standard deviation of the probability
+distribution of X, ie. OF is (round off to 3 decimal places).
+Q.36 For the ordinary differential equation
+ay a y
+¥ 67 1” yp 6y=1
+dt dt dt
+with initial conditions y(O) = y’(O) = v”(O) = v”(O) =0, the value
+of lim (0) =
+(round off to 3 decimal places).
+CH - Copyright © GATE 2021 Page 26 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.37
+Formaldehyde is produced by the oxidation of methane in a reactor. The
+following two parallel reactions occur.
+CH, +O, ——> HCHO + H,O
+CH, +20, —>CO, +2H,O
+Methane and oxygen are fed to the reactor. The product gases leaving the
+reactor include methane, oxygen, formaldehyde, carbon dioxide and water
+vapor.
+60 mol s of methane enters the reactor. The molar flowrate (in mol s~!) of
+CHa, O2 and CO: leaving the reactor are 26, 2 and 4, respectively. The
+molar flowrate of oxygen entering the reactor is mol s.
+Q.38
+The combustion of carbon monoxide is carried out in a closed, rigid and
+insulated vessel. 1 mol of CO, 0.5 mol of O2 and 2 mol of N2 are taken
+initially at 1 bar and 298 K, and the combustion is carried out to
+completion.
+The standard molar internal energy change of reaction (Au; ) for the
+combustion of carbon monoxide at 298 K = -282 kJ mol. At constant
+pressure, the molar heat capacities of N2 and CO? are 33.314 J mol! K-
+1 and 58.314 J mol K-, respectively. Assume the heat capacities to be
+independent of temperature, and the gases are ideal. Take R = 8.314 J mol
+1K.
+The final pressure in the vessel at the completion of the reaction is
+bar (round off to 1 decimal place).
+Q.39
+A gaseous mixture at 1 bar and 300 K consists of 20 mol % CO: and 80
+mol% inert gas.
+Assume the gases to be ideal. Take R = 8.314 J mol K".
+The magnitude of minimum work required to separate 100 mol of this
+mixture at 1 bar and 300 K into pure CO: and inert gas at the same
+temperature and pressure is kJ (round off to nearest
+integer).
+CH - Copyright © GATE 2021 Page 27 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.40
+A binary liquid mixture consists of two species 1 and 2. Let y and x
+represent the activity coefficient and the mole fraction of the species,
+respectively. Using a molar excess Gibbs free energy model, In y; vs. x;
+and In y2 vs. x, are plotted. A tangent drawn to the Iny, vs. x, curve ata
+mole fraction of x, = 0.2 has a slope = —1.728.
+The slope of the tangent drawn to the In yz vs. x, curve at the same mole
+fraction is (correct to 3 decimal places).
+Consider a tank filled with 3 immiscible liquids A, B and C at static
+Q.41
+equilibrium, as shown in the figure. At 2 cm below the liquid A — liquid B
+interface, a tube is connected from the side of the tank. Both the tank and
+the tube are open to the atmosphere.
+WZ
+4cm
+8
+2cm
+2cm
+SN
+2cm | F
+At the operating temperature and pressure, the specific gravities of liquids
+A, B and C are 1, 2 and 4, respectively. Neglect any surface tension effects
+in the calculations. The length of the tube L that is wetted by liquid B is
+cm.
+Q.42
+Seawater is passed through a column containing a bed of resin beads.
+Density of seawater = 1025 kg m?
+Density of resin beads = 1330 kg m=?
+Diameter of resin beads = 50 pm
+Void fraction of the bed at the onset of fluidization = 0.4
+Acceleration due to gravity = 9.81 m s
+The pressure drop per unit length of the bed at the onset of fluidization is
+Pa nr! (round off to nearest integer).
+CH - Copyright © GATE 2021 Page 28 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.43 A straight fin of uniform circular cross section and adiabatic tip has an
+aspect ratio (length/diameter) of 4. If the Biot number (based on radius of
+the fin as the characteristic length) is 0.04, the fin efficiency is
+% (round off to nearest integer).
+Q.44 A double-effect evaporator is used to concentrate a solution. Steam is sent
+to the first effect at 110 °C and the boiling point of the solution in the
+second effect is 63.3 °C. The overall heat transfer coefficient in the first
+effect and second effect are 2000 W m7 K~ and 1500 W m2? K-,
+respectively. The heat required to raise the temperature of the feed to the
+boiling point can be neglected. The heat flux in the two evaporators can be
+assumed to be equal.
+The temperature at which the solution boils in the first effect is °C
+(round off to nearest integer).
+Q.45 Consider a solid slab of thickness 2L and uniform cross section A. The
+volumetric rate of heat generation within the slab is g (W m°). The slab
+loses heat by convection at both the ends to air with heat transfer
+coefficient . Assuming steady state, one-dimensional heat transfer, the
+temperature profile within the slab along the thickness is given by:
+Tx) = 22 |1-(2) |+7. for-L<x<L
+. 2
+where k is the thermal conductivity of the slab and T, is the surface
+temperature. If T, = 350 K, ambient air temperature T,, = 300 K, and
+Biot number (based on L as the characteristic length) is 0.5, the maximum
+temperature in the slab is K (round off to nearest
+integer).
+Q.46 A distillation column handling a binary mixture of A and B is operating at
+total reflux. It has two ideal stages including the reboiler. The mole fraction
+of the more volatile component in the residue (x;,, ) is 0.1. The average
+relative volatility @ 4, is 4. The mole fraction of A in the distillate (x,) is
+(round off to 2 decimal places).
+CH - Copyright © GATE 2021 Page 29 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.47
+In a batch drying experiment, a solid with a critical moisture content of 0.2
+kg H2O/kg dry solid is dried from an initial moisture content of 0.35 kg
+H2O/kg dry solid to a final moisture content of 0.1 kg H2O/kg dry solid in
+5h. In the constant rate regime, the rate of drying is 2 kg H2O/(m/.h).
+The entire falling rate regime is assumed to be uniformly linear. The
+equilibrium moisture content is assumed to be zero.
+The mass of the dry solid per unit area is kg/m? (round off
+to nearest integer).
+As shown in the figure below, air flows in parallel to a freshly painted solid
+Q.48
+surface of width 10 m, along the z-direction.
+Painted surface Cai
+The equilibrium vapor concentration of the volatile component A in the
+paint, at the air-paint interface, is Cai. The concentration Ca decreases
+linearly from this value to zero along the y-direction over a distance 5 of
+0.1 m in the air phase. Over this distance, the average velocity of the air
+stream is 0.033 m s~ and its velocity profile (in m s“) is given by
+v,(y) = 10y?
+where y is in meter.
+Let Cam represent the flow averaged concentration. The ratio of Cam to
+Caji,is (round off to 2 decimal places).
+CH - Copyright © GATE 2021 Page 30 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.49 The following isothermal autocatalytic reaction,
+A+B—>2B  (-r,)=0.1C,C, (mol L' s")
+is carried out in an ideal continuous stirred tank reactor (CSTR) operating
+at steady state. Pure A at 1 mol L~ is fed, and 90% of A is converted in the
+CSTR. The space time of the CSTR is seconds.
+Q.50 Reactant A decomposes to products B and C in the presence of an enzyme
+in a well-stirred batch reactor. The kinetic rate expression is given by
+0.01C,
+=———+__ (mol L! min’)
+=r;
+0.05+C,
+If the initial concentration of A is 0.02 mol L~, the time taken to achieve
+50% conversion of A is min (round off to 2 decimal
+places).
+Q.51 The following homogeneous, irreversible reaction involving ideal gases,
+A—>B+C  (~r,)=0.5C, (mol L’ s”)
+is carried out in a steady state ideal plug flow reactor (PFR) operating at
+isothermal and isobaric conditions. The feed stream consists of pure A,
+entering at 2 ms.
+In order to achieve 50% conversion of A, the required length of the PFR is
+meter (round off to 2 decimal places).
+Q.52 3e**
+A system has a transfer function G(s) = sel
+. When a step change of
+S+
+magnitude M is given to the system input, the final value of the system
+output is measured to be 120. The value of M is
+as A process has a transfer function G(s) = Fl) = be i
+X(s) 90000s° + 240s +1
+Initially the process is at steady state with x(t = 0) = 0.4 and y(t = 0) =
+100. If a step change in x is given from 0.4 to 0.5, the maximum value of
+y that will be observed before it reaches the new steady state is
+(round off to 1 decimal place).
+CH - Copyright © GATE 2021 Page 31 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Chemical Engineering (CH)
+Q.54 Operating labor requirements L in the chemical process industry is
+described in terms of the plant capacity C (kg day~') over a wide range (10°
+— 10°) by a power law relationship
+L=aC’
+where a and f are constants. It is known that
+L is 60 when C is 2 x 10¢
+L is 70 when C is 6 x 10*
+The value of L when C is 10° kg day* is (round off to
+nearest integer).
+Q.55 A viscous liquid is pumped through a pipe network in a chemical plant.
+The annual pumping cost per unit length of pipe is given by
+_ 48.13 qn
+pump ~~ D+
+The annual cost of the installed piping system per unit length of pipe is
+given by
+C = 45.92D
+‘piping
+Here, D is the inner diameter of the pipe in meter, q is the volumetric
+flowrate of the liquid in m’ s and p is the viscosity of the liquid in Pa.s.
+If the viscosity of the liquid is 20 x 10 Pa.s and the volumetric flow rate of
+the liquid is 10+ m’ s"!, the economic inner diameter of the pipe is
+meter (round off to 3 decimal places).
+END OF THE QUESTION PAPER
+CH - Copyright © GATE 2021 Page 32 of 32GATE 2021 Answer Key for Chemical Engineering (CH)
+Graduate Aptitude Test in Engineering (GATE 2021)
+Answer Keys and Marks for Subject/Paper: Chemical Engineering (CH)
+Q.No. | Session nani _ asa Minnke pag
+1 5 McQ GA c 1 1/3
+2 5 McQ GA A : 8
+3 5 MCQ GA c - vids
+4 5 McQ GA A - a
+5 5 McQ GA Cc 1 1/3
+6 5 McQ GA c 2 hd
+7 5 McQ GA c 2 ad
+8 5 McQ GA c 2 2/3
+: & Mca GA CORD 2 2/3
+10 5 McQ GA D 2 2/3
+1 5 McQ CH D 1 13
+2 5 McQ CH B 0 1/3
+3 5 McQ CH A 1 1/3
+4 5 McQ CH A 1 1/3
+5 5 McQ CH B 1 1/3
+; 5 mca cH B 1 13
+7 5 McQ cH B 1 ¥/8
+8 5 McQ CH c 1 1/3
+9 5 MCQ CH D 1 1/3
+10 5 McQ CH B 1 1/3GATE 2021 Answer Key for Chemical Engineering (CH)
+11 5 McQ CH c 1 1/3
+12 5 McQ CH A 1 1/3
+13 5 McQ CH B 1 1/3
+14 5 McQ CH A 1 1/3
+15 5 McQ CH c 1 1/3
+16 5 MSQ CH A; B;C 1 t)
+17 5 MSQ CH A; C;D 1 0
+18 5 MSQ CH A;D 1 0
+19 5 NAT CH 8790 to 8800 1 ty)
+20 5 NAT CH 3to3 1 r)
+21 5 NAT CH 0.83 to 0.85 1 ry)
+22 5 NAT CH 0.52 to 0.54 1 r)
+23 5 NAT CH 0.27 to 0.29 1 )
+24 5 NAT CH 0.5 to 0.5 1 0
+25 5 NAT CH 2.5 to 2.5 1 0
+26 5 McQ CH D 2 2/3
+27 5 McQ CH B 2 2/3
+28 5 McQ CH B 2 2/3
+29 5 McQ CH A 2 2/3
+30 5 McQ CH c 2 2/3
+31 5 McQ CH c 2 2/3
+32 5 McQ CH A 2 2/3
+33 5 McQ CH B 2 2/3GATE 2021 Answer Key for Chemical Engineering (CH)
+34 5 NAT CH 2to2 2 0
+35 5 NAT CH 0.069 to 0.071 2 ie}
+36 5 NAT CH 0.161 to 0.169 2 0
+37 5 NAT CH 40 to 40 2 0
+38 5 NAT CH 8.9 to 9.1 2 0
+39 5 NAT CH 124 to 126 2 0
+40 5 NAT CH 0.432 to 0.432 2 10)
+41 5 NAT CH 8to8 2 ie}
+42 5 NAT CH 1790 to 1800 2 ie}
+43 5 NAT CH 42 to 44 2 0
+44 5 NAT CH 89 to 91 2 0
+45 5 NAT CH 362 to 363 2 0
+46 5 NAT CH 0.63 to 0.65 2 10)
+47 5 NAT CH 34 to 35 2 10)
+48 5 NAT CH 0.24 to 0.26 2 10)
+49 5 NAT CH 100 to 100 2 0
+50 5 NAT CH 4.44 to 4.51 2 10)
+51 5 NAT CH 3.49 to 3.61 2 0
+52 5 NAT CH 40 to 40 2 0
+53 5 NAT CH 102.4 to 102.6 2 0
+54 5 NAT CH 73 to 77 2 10)
+55 5 NAT CH 0.014 to 0.016 2 0

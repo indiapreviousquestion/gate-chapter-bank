@@ -1,0 +1,3755 @@
+SESSION - 1
+               GATE 2014: General Instructions during Examination
+
+   1. Total duration of the GATE examination is 180 minutes.
+   2. The clock will be set at the server. The countdown timer at the top right corner of
+      screen will display the remaining time available for you to complete the examination.
+      When the timer reaches zero, the examination will end by itself. You need not
+      terminate the examination or submit your paper.
+   3. Any useful data required for your paper can be viewed by clicking on the Useful
+      Common Data button that appears on the screen.
+   4. Use the scribble pad provided to you for any rough work. Submit the scribble pad at
+      the end of the examination.
+   5. You are allowed to use a non-programmable type calculator, however, sharing of
+      calculators is not allowed.
+   6. The Question Palette displayed on the right side of screen will show the status of
+      each question using one of the following symbols:
+
+
+
+
+The Marked for Review status for a question simply indicates that you would like to look at
+that question again. If a question is answered, but marked for review, then the answer will
+be considered for evaluation unless the status is modified by the candidate.
+
+Navigating to a Question :
+
+   7. To answer a question, do the following:
+         a. Click on the question number in the Question Palette to go to that question
+            directly.
+         b. Select an answer for a multiple choice type question by clicking on the bubble
+            placed before the 4 choices, namely A, B, C and D. Use the virtual numeric
+            keypad to enter a number as answer for a numerical type question.
+         c. Click on Save & Next to save your answer for the current question and then go
+            to the next question.
+         d. Click on Mark for Review & Next to save your answer for the current question
+            and also mark it for review, and then go to the next question.
+Caution: Note that your answer for the current question will not be saved, if you navigate
+to another question directly by clicking on a question number without saving the answer to
+the previous question.
+
+You can view all the questions by clicking on the Question Paper button. This feature is
+provided, so that if you want you can just see the entire question paper at a glance.
+
+Answering a Question :
+
+   8. Procedure for answering a multiple choice (MCQ) type question:
+         a. Choose one answer from the 4 options (A,B,C,D) given below the question,
+            click on the bubble placed before the chosen option.
+         b. To deselect your chosen answer, click on the bubble of the chosen option again
+            or click on the Clear Response button.
+         c. To change your chosen answer, click on the bubble of another option.
+         d. To save your answer, you MUST click on the Save & Next button.
+
+   9. Procedure for answering a numerical answer type question:
+         a. To enter a number as your answer, use the virtual numerical keypad.
+         b. A fraction (e.g. -0.3 or -.3) can be entered as an answer with or without '0'
+             before the decimal point. As many as four decimal points, e.g. 12.5435 or
+             0.003 or -932.6711 or 12.82 can be entered.
+         c. To clear your answer, click on the Clear Response button.
+         d. To save your answer, you MUST click on the Save & Next button
+   10. To mark a question for review, click on the Mark for Review & Next button. If an
+      answer is selected (for MCQ) or entered (for numerical answer type) for a question
+      that is Marked for Review, that answer will be considered in the evaluation unless
+      the status is modified by the candidate.
+
+   11. To change your answer to a question that has already been answered, first select
+      that question for answering and then follow the procedure for answering that type of
+      question.
+   12. Note that ONLY Questions for which answers are saved or marked for review after
+      answering will be considered for evaluation.
+
+
+      Choosing a Section :
+
+   13. Sections in this question paper are displayed on the top bar of the screen. Questions
+      in a Section can be viewed by clicking on the name of that Section. The Section you
+      are currently viewing will be highlighted.
+   14. A checkbox is displayed for every optional Section, if any, in the Question Paper. To
+      select the optional Section for answering, click on the checkbox for that Section.
+   15. If the checkbox for an optional Section is not selected, the Save & Next button and
+      the Mark for Review & Next button will NOT be enabled for that Section. You will
+      only be able to see questions in this Section, but you will not be able to answer
+      questions in the Section.
+   16. After clicking the Save & Next button for the last question in a Section, you will
+      automatically be taken to the first question of the next Section in sequence.
+   17. You can move the mouse cursor over the name of a Section to view the answering
+      status for that Section.
+
+
+Changing the Optional Section :
+
+   18. After answering the chosen optional Section, partially or completely, you can change
+      the optional Section by selecting the checkbox for a new Section that you want to
+      attempt. A warning message will appear along with a table showing the number of
+      questions answered in each of the previously chosen optional Sections and a
+      checkbox against each of these Sections. Click on a checkbox against a Section that
+      you want to reset and then click on the RESET button. Note that RESETTING a Section
+      will DELETE all the answers for questions in that Section. Hence, if you think that you
+      may want to select this Section again later, you will have to note down your answers
+      for questions in that Section. If you do not want to reset the Section and want to
+      continue answering the previously chosen optional Section, then click on the BACK
+      button.
+
+   19. If you deselect the checkbox for an optional Section in the top bar, the following
+      warning message will appear: "Deselecting the checkbox will DELETE all the answers
+      for questions in this Section. Do you want to deselect this Section?” If you want to
+      deselect, click on the RESET button. If you do not want to deselect, click on the BACK
+      button.
+
+   20. You can shuffle between different Sections or change the optional Sections any
+      number of times.
+                                       GATE 2014 Examination
+                        CS: Computer Science & Information Technology
+Duration: 180 minutes                                                                        Maximum Marks: 100
+
+Read the following instructions carefully.
+
+    1. To login, enter your Registration Number and password provided to you. Kindly go through the various
+       symbols used in the test and understand their meaning before you start the examination.
+    2. Once you login and after the start of the examination, you can view all the questions in the question
+       paper, by clicking on the View All Questions button in the screen.
+    3. This question paper consists of 2 sections, General Aptitude (GA) for 15 marks and the subject
+       specific GATE paper for 85 marks. Both these sections are compulsory.
+       The GA section consists of 10 questions. Question numbers 1 to 5 are of 1-mark each, while question
+       numbers 6 to 10 are of 2-mark each.
+       The subject specific GATE paper section consists of 55 questions, out of which question numbers 1 to
+       25 are of 1-mark each, while question numbers 26 to 55 are of 2-mark each.
+    4. Depending upon the GATE paper, there may be useful common data that may be required for
+       answering the questions. If the paper has such useful data, the same can be viewed by clicking on the
+       Useful Common Data button that appears at the top, right hand side of the screen.
+    5. The computer allotted to you at the examination center runs specialized software that permits only one
+        answer to be selected for multiple-choice questions using a mouse and to enter a suitable number for
+        the numerical answer type questions using the virtual keyboard and mouse.
+    6. Your answers shall be updated and saved on a server periodically and also at the end of the
+        examination. The examination will stop automatically at the end of 180 minutes.
+    7. In each paper a candidate can answer a total of 65 questions carrying 100 marks.
+    8. The question paper may consist of questions of multiple choice type (MCQ) and numerical answer
+        type.
+    9. Multiple choice type questions will have four choices against A, B, C, D, out of which only ONE is the
+        correct answer. The candidate has to choose the correct answer by clicking on the bubble (⃝) placed
+        before the choice.
+    10. For numerical answer type questions, each question will have a numerical answer and there will not be
+        any choices. For these questions, the answer should be enteredby using the virtual keyboard that
+        appears on the monitor and the mouse.
+    11. All questions that are not attempted will result in zero marks. However, wrong answers for multiple
+        choice type questions (MCQ) will result in NEGATIVE marks. For all MCQ questions a wrong
+        answer will result in deduction of⅓ marks for a 1-mark question and ⅔ marks for a 2-mark question.
+    12. There is NO NEGATIVE MARKING for questions of NUMERICAL ANSWER TYPE.
+    13. Non-programmable type Calculator is allowed. Charts, graph sheets, and mathematical tables are NOT
+        allowed in the Examination Hall. You must use the Scribble pad provided to you at the examination
+        centre for all your rough work. The Scribble Pad has to be returned at the end of the examination.
+
+    Declaration by the candidate:
+
+    “I have read and understood all the above instructions. I have also read and understood clearly the
+    instructions given on the admit card and shall follow the same. I also understand that in case I am found to
+    violate any of these instructions, my candidature is liable to be cancelled. I also confirm that at the start of
+    the examination all the computer hardware allotted to me are in proper working condition”.
+GATE 2014             SET- 7                                                              General Aptitude -GA
+
+Q. 1 – Q. 5 carry one mark each.
+Q.1    Which of the following options is the closest in meaning to the phrase underlined in the sentence
+       below?
+
+       It is fascinating to see life forms cope with varied environmental conditions.
+      (A) adopt to               (B) adapt to               (C) adept in              (D) accept with
+
+Q.2    Choose the most appropriate word from the options given below to complete the following
+       sentence.
+
+       He could not understand the judges awarding her the first prize, because he thought that her
+       performance was quite __________.
+
+
+
+Q.3
+      (A) superb                 (B) medium
+                                                                   20
+                                                            (C) mediocre
+
+
+
+                                                                     14
+                                                                                      (D) exhilarating
+
+       In a press meet on the recent scam, the minister said, "The buck stops here". What did the minister
+       convey by the statement?
+
+
+
+
+Q.4
+      (A) He wants all the money
+      (C) He will assume final responsibility
+
+       If (𝑧𝑧 + 1/𝑧𝑧)2 = 98, compute (𝑧𝑧 2 + 1/𝑧𝑧 2 ).
+                                                                        )
+                                                            (B) He will return the money
+                                                            (D) He will resist all enquiries
+
+
+
+
+Q.5
+                                                         E
+       The roots of 𝑎𝑎𝑥𝑥 2 + 𝑏𝑏𝑏𝑏 + 𝑐𝑐 = 0 are real and positive. a, b and c are real. Then 𝑎𝑎𝑥𝑥 2 + 𝑏𝑏|𝑥𝑥| + 𝑐𝑐 = 0
+       has
+      (A) no roots
+      (C) 3 real roots
+                          (G                                (B) 2 real roots
+                                                            (D) 4 real roots
+
+
+
+                            AT
+Q. 6 – Q. 10 carry two marks each.
+
+
+
+Q.6
+                7
+       The Palghat Gap (or Palakkad Gap), a region about 30 km wide in the southern part of the Western
+       Ghats in India, is lower than the hilly terrain to its north and south. The exact reasons for the
+
+     A0formation of this gap are not clear. It results in the neighbouring regions of Tamil Nadu getting
+       more rainfall from the South West monsoon and the neighbouring regions of Kerala having higher
+       summer temperatures.
+
+       What can be inferred from this passage?
+
+G     (A) The Palghat gap is caused by high rainfall and high temperatures in southern Tamil Nadu and
+          Kerala
+      (B) The regions in Tamil Nadu and Kerala that are near the Palghat Gap are low-lying
+      (C) The low terrain of the Palghat Gap has a significant impact on weather patterns in neighbouring
+          parts of Tamil Nadu and Kerala
+      (D) Higher summer temperatures result in higher rainfall near the Palghat Gap area
+
+
+
+
+GA                                                                                                                     1/2
+GATE 2014             SET- 7                                                          General Aptitude -GA
+Q.7    Geneticists say that they are very close to confirming the genetic roots of psychiatric illnesses such
+       as depression and schizophrenia, and consequently, that doctors will be able to eradicate these
+       diseases through early identification and gene therapy.
+
+       On which of the following assumptions does the statement above rely?
+       (A) Strategies are now available for eliminating psychiatric illnesses
+       (B) Certain psychiatric illnesses have a genetic basis
+       (C) All human diseases can be traced back to genes and how they are expressed
+       (D) In the future, genetics will become the only relevant field for identifying psychiatric illnesses
+
+Q.8    Round-trip tickets to a tourist destination are eligible for a discount of 10% on the total fare. In
+       addition, groups of 4 or more get a discount of 5% on the total fare. If the one way single person
+       fare is Rs 100, a group of 5 tourists purchasing round-trip tickets will be charged Rs _________.
+
+Q.9
+                                                               20
+       In a survey, 300 respondents were asked whether they own a vehicle or not. If yes, they were
+
+
+                                                                 14
+       further asked to mention whether they own a car or scooter or both. Their responses are tabulated
+       below. What percent of respondents do not own a scooter?
+
+
+
+
+                                    Own vehicle
+                                                        Car
+                                                        Scooter
+                                                        Both
+                                                                    )
+                                                                    Men
+                                                                     40
+                                                                     30
+                                                                     60
+                                                                             Women
+                                                                               34
+                                                                               20
+                                                                               46
+
+                                                    E
+                                     Do not own vehicle               20         50
+
+Q.10
+
+                         (G
+       When a point inside of a tetrahedron (a solid with four triangular surfaces) is connected by straight
+       lines to its corners, how many (new) internal planes are created with these lines? _____________
+
+
+
+                           AT END OF THE QUESTION PAPER
+
+
+               7
+     A0
+G
+
+GA                                                                                                             2/2
+GATE 2014                                         SET-1                           COMPUTER – CS
+
+Q. 1 – Q. 25 carry one mark each.
+
+ Q.1   Consider the statement
+
+                                            “Not all that glitters is gold”
+
+       Predicate          ( ) is true if glitters and predicate    ( ) is true if      is gold. Which one of
+       the following logical formulae represents the above statement?
+
+       (A) ∀ :           ( ) ⇒¬         ( )
+       (B) ∀ :
+       (C) ∃ :
+                      ( ) ⇒
+                     ( )∧¬
+                                      ( )
+                                        ( )
+                                                                                       4)
+ Q.2
+       (D) ∃ :           ( ) ∧¬         ( )
+
+                                                                  20 1
+       Suppose you break a stick of unit length at a point chosen uniformly at random. Then the expected
+       length of the shorter stick is ________ .
+
+ Q.3   Let G=(V,E) be a directed graph where V is the set of vertices and E the set of edges. Then which
+
+
+
+
+                     (G
+       one of the following graphs has the same strongly connected components as G ?
+       (A)    =( ,     ) where     = {( , )|( , ) ∉ }
+       (B)    =( ,     ) where    = {( , )|( , ) ∈ }
+       (C)
+       (D)
+              =( ,
+
+                       AT
+                       ) where
+              = ( , ) where
+                                   = {( , )| ℎ
+                                  is the set of vertices in
+                                                              ℎ           ℎ≤2
+                                                              which are not isolated
+                                                                                                   }
+
+
+
+ Q.4
+
+                          E
+       Consider the following system of equations:
+
+       3x + 2y = 1
+       4x + 7z = 1
+       x + y + z = 3
+       x – 2y + 7z = 0
+             1
+       The number of solutions for this system is __________________
+
+
+S0
+ Q.5   The value of the dot product of the eigenvectors corresponding to any pair of different eigenvalues
+       of a 4-by-4 symmetric positive definite matrix is _____________________.
+
+
+
+C
+CS                                                                                                             1/14
+GATE 2014                                                SET-1                           COMPUTER – CS
+ Q.6    Let the function
+                                                 sin θ            cos          tan
+                                          ( )= sin(   6)         cos( 6)     tan( 6)
+                                                  sin(    3)     cos( 3)     tan(   3)
+
+        where ∈ , and ′( ) denote the derivative of                      with respect to . Which of the following
+        statements is/are TRUE?
+
+              (I)        There exists   ∈ ( , ) such that ′( ) = 0.
+
+              (II)       There exists   ∈ ( , ) such that ′( ) ≠ 0.
+
+
+        (A) I only                  (B) II only                (C) Both I and II
+                                                                                           4)
+                                                                                         (D) Neither I nor II
+
+
+ Q.7    Consider the following Boolean expression for F:
+
+                                               ( , , , )=
+
+        The minimal sum-of-products form of F is
+                                                                     +
+                                                                         20 1+
+
+
+
+
+        (A)          +      +       (B)    +      +   +        (C)               + ̅     (D)
+
+
+
+                           (G
+                                                                         +   +                    +       +
+
+ Q.8    The base (or radix) of the number system such that the following equation holds is____________.
+
+
+
+
+                             AT
+                                                          312
+                                                              = 13.1
+                                                           20
+
+
+
+
+                                E
+ Q.9    A machine has a 32-bit architecture, with 1-word long instructions. It has 64 registers, each of
+        which is 32 bits long. It needs to support 45 instructions, which have an immediate operand in
+        addition to two register operands. Assuming that the immediate operand is an unsigned integer, the
+        maximum value of the immediate operand is ____________.
+
+ Q.10   Consider the following program in C language:
+
+              1
+        #include <stdio.h>
+
+
+
+S0      main()
+        {
+         int i;
+         int *pi = &i;
+
+
+C       }
+         scanf(“%d”,pi);
+         printf(“%d\n”, i+5);
+
+
+        Which one of the following statements is TRUE?
+        (A) Compilation fails.
+        (B) Execution results in a run-time error.
+        (C) On execution, the value printed is 5 more than the address of variable i.
+        (D) On execution, the value printed is 5 more than the integer value entered.
+
+CS                                                                                                              2/14
+GATE 2014                                              SET-1                          COMPUTER – CS
+
+Q.11   Let be a graph with vertices and edges. What is the tightest upper bound on the running time
+       of Depth First Search on , when is represented as an adjacency matrix?
+       (A) Θ( )                 (B) Θ( +           )          (C) Θ(       )          (D) Θ(    )
+
+Q.12   Consider a rooted node binary tree represented using pointers. The best upper bound on the time
+       required to determine the number of subtrees having exactly 4 nodes is ( log ). Then the
+       value of + 10 is __________.
+
+
+
+
+Q.13   Consider the directed graph given below.
+                                                                                        4)
+                                                                       20 1
+                     (G
+       Which one of the following is TRUE?
+
+
+
+
+                       AT
+       (A)   The graph does not have any topological ordering.
+       (B)   Both PQRS and SRQP are topological orderings.
+       (C)   Both PSRQ and SPRQ are topological orderings.
+
+
+
+Q.14
+       (D)
+
+                          E
+             PSRQ is the only topological ordering.
+
+       Let be a quicksort program to sort numbers in ascending order using the first element as the
+       pivot. Let and     be the number of comparisons made by for the inputs [1 2 3 4 5] and
+       [4 1 5 3 2] respectively. Which one of the following holds?
+       (A)
+       (C)
+             1
+             =5
+             >
+                                                              (B)
+                                                              (D)
+                                                                       <
+                                                                       =
+
+
+S0
+Q.15   Which one of the following is TRUE?
+
+       (A) The language    ={             |   ≥ 0} is regular.
+
+
+C      (B) The language
+       (C) The language
+       (D) The language
+                           ={
+                           ={ |
+                           ={
+                                  |
+
+
+                                      |
+                                          ℎ   3 +1
+                                              Σ∗
+                                                       } is regular.
+
+
+                                                       ℎ Σ = {0,1}} is regular.
+                                                                               ∈   ℎ Σ = { , }} is regular.
+GATE 2014                                           SET-1                           COMPUTER – CS
+ Q.16   Consider the finite automaton in the following figure.
+
+
+
+                            0,1                               1
+
+                                  1               0,1             0,1
+
+
+        What is the set of reachable states for the input string 0011?
+
+
+        (A) { ,
+        (B) { ,
+        (C) { ,
+                    ,
+                    }
+                    ,
+                        }
+
+
+                        ,   }
+                                                                                      4)
+        (D) { }
+                                                                  20 1
+ Q.17   Which one of the following is FALSE?
+
+
+
+
+                            (G
+        (A) A basic block is a sequence of instructions where control enters the sequence at the beginning
+              and exits at the end.
+        (B) Available expression analysis can be used for common subexpression elimination.
+
+
+        (D)
+                              AT
+        (C) Live variable analysis can be used for dead code elimination.
+               =4∗5 ⇒           = 20 is an example of common subexpression elimination.
+
+
+
+ Q.18   Match the following:
+
+         1) Waterfall model
+                                 E                           a) Specifications can be developed
+                                                                incrementally
+
+              1
+         2) Evolutionary model                               b) Requirements compromises are inevitable
+
+
+
+S0       3) Component-based software engineering
+
+         4) Spiral development
+                                                             c) Explicit recognition of risk
+
+                                                             d) Inflexible partitioning of the project into
+                                                                 stages
+
+
+C       (A) 1-a, 2-b, 3-c, 4-d
+        (C) 1-d, 2-b, 3-a, 4-c
+                                                          (B) 1-d, 2-a, 3-b, 4-c
+                                                          (D) 1-c, 2-a, 3-b, 4-d
+
+
+
+
+CS                                                                                                            4/14
+GATE 2014                                         SET-1                          COMPUTER – CS
+ Q.19   Suppose a disk has 201 cylinders, numbered from 0 to 200. At some time the disk arm is at cylinder
+        100, and there is a queue of disk access requests for cylinders 30, 85, 90, 100, 105, 110, 135 and
+        145. If Shortest-Seek Time First (SSTF) is being used for scheduling the disk access, the request for
+        cylinder 90 is serviced after servicing ____________ number of requests.
+
+
+
+ Q.20   Which one of the following is FALSE?
+
+        (A) User level threads are not scheduled by the kernel.
+        (B) When a user level thread is blocked, all other threads of its process are blocked.
+        (C) Context switching between user level threads is faster than context switching between kernel
+            level threads.
+        (D) Kernel level threads cannot share the code segment.
+                                                                                    4)
+ Q.21
+                                                               20
+        Consider the relation scheme = ( , , , , , , , , , ) and the set of functional dependencies
+        {{ , } → { }, {F} → { , }, { , } → { , }, { } → { }, { } → { }} on R. What is the key for
+        R?
+
+                                                                  1
+        (A) { , }               (B) { , , }             (C) { , , , , }          (D) { }
+
+ Q.22 Given the following statements:
+
+
+
+                      (G
+                    S1: A foreign key declaration can always be replaced by an equivalent check
+                        assertion in SQL.
+
+
+
+                        AT
+                    S2: Given the table R(a,b,c) where a and b together form the primary key,
+                        the following is a valid table definition.
+                        CREATE TABLE S (
+
+
+
+                           E
+                                 a INTEGER,
+                                 d INTEGER,
+                                 e INTEGER,
+                                 PRIMARY KEY (d),
+                                 FOREIGN KEY (a) references R)
+
+        Which one of the following statements is CORRECT?
+            1
+        (A) S1 is TRUE and S2 is FALSE.
+
+
+S0      (B) Both S1 and S2 are TRUE.
+        (C) S1 is FALSE and S2 is TRUE.
+        (D) Both S1 and S2 are FALSE.
+
+
+C
+CS                                                                                                         5/14
+GATE 2014                                             SET-1                         COMPUTER – CS
+ Q.23      Consider the following three statements about link state and distance vector routing protocols, for a
+           large network with 500 network nodes and 4000 links.
+
+           [S1] The computational overhead in link state protocols is higher than in distance vector protocols.
+           [S2] A distance vector protocol (with split horizon) avoids persistent routing loops, but not a link
+                state protocol.
+           [S3] After a topology change, a link state protocol will converge faster than a distance vector
+                protocol.
+
+           Which one of the following is correct about S1, S2, and S3 ?
+           (A) S1, S2, and S3 are all true.                (B) S1, S2, and S3 are all false.
+           (C) S1 and S2 are true, but S3 is false.        (D) S1 and S3 are true, but S2 is false.
+                                                                                       4)
+ Q.24
+
+                                                                  20
+           Which of the following are used to generate a message digest by the network security protocols?
+           (P) RSA
+
+           (A) P and R only
+                                    (Q) SHA-1              (R) DES
+
+
+                                                                     1
+                                                           (B) Q and R only
+                                                                                    (S) MD5
+
+
+
+           (C) Q and S only                                (D) R and S only
+
+
+
+
+                          (G
+     Q.25 Identify the correct order in which the following actions take place in an interaction between a web
+          browser and a web server.
+
+               1.    The web browser requests a webpage using HTTP.
+               2.
+               3.
+               4.
+                            AT
+                     The web browser establishes a TCP connection with the web server.
+                     The web server sends the requested webpage using HTTP.
+                     The web browser resolves the domain name using DNS.
+
+           (A) 4,2,1,3
+
+                               E    (B) 1,2,3,4            (C) 4,1,2,3              (D) 2,4,1,3
+
+
+
+
+               1
+Q. 26 – Q. 55 carry two marks each.
+
+
+
+S0
+ Q.26      Consider a token ring network with a length of 2 km having 10 stations including a monitoring
+           station. The propagation speed of the signal is 2 × 10 m/s and the token transmission time is
+           ignored. If each station is allowed to hold the token for 2 µsec, the minimum time for which the
+           monitoring station should wait (in µsec)before assuming that the token is lost is _______.
+
+
+C
+Q.27       Let the size of congestion window of a TCP connection be 32 KB when a timeout occurs. The round
+           trip time of the connection is 100 msec and the maximum segment size used is 2 KB. The time taken
+           (in msec) by the TCP connection to get back to 32 KB congestion window is _________.
+
+
+
+Q.28       Consider a selective repeat sliding window protocol that uses a frame size of 1 KB to send data on a
+           1.5 Mbps link with a one-way latency of 50 msec. To achieve a link utilization of 60%, the
+           minimum number of bits required to represent the sequence number field is ________.
+
+
+
+CS                                                                                                            6/14
+GATE 2014                                        SET-1                          COMPUTER – CS
+
+ Q.29   Consider the following four schedules due to three transactions (indicated by the subscript) using
+        read and write on a data item x, denoted by r(x) and w(x) respectively. Which one of them is
+        conflict serializable?
+
+          (A) r1(x); r2(x); w1(x); r3(x); w2(x)
+          (B) r2(x);r1(x);w2(x);r3(x);w1(x)
+          (C) r3(x);r2(x);r1(x);w2(x);w1(x)
+          (D) r2(x);w2(x);r3(x);r1(x);w1(x)
+
+
+
+
+ Q.30   Given the following two statements:
+                                                                                 4)
+            and BCNF.                                        20
+        S1: Every table with two single-valued attributes is in 1NF, 2NF, 3NF
+
+
+
+                                                                1
+        S2: AB→C, D→E, E→C is a minimal cover for the set of functional
+            dependencies AB→C, D→E, AB→E, E→C.
+
+        Which one of the following is CORRECT?
+
+
+
+
+                      (G
+        (A) S1 is TRUE and S2 is FALSE.
+        (B) Both S1 and S2 are TRUE.
+
+
+
+
+                        AT
+        (C) S1 is FALSE and S2 is TRUE.
+        (D) Both S1 and S2 are FALSE.
+
+
+
+
+                           E
+            1
+S0
+C
+CS                                                                                                      7/14
+GATE 2014                                          SET-1                           COMPUTER – CS
+ Q.31   An operating system uses the Banker’s algorithm for deadlock avoidance when managing the
+        allocation of three resource types X, Y, and Z to three processes P0, P1, and P2. The table given
+        below presents the current system state. Here, the Allocation matrix shows the current number of
+        resources of each type allocated to each process and the Max matrix shows the maximum number
+        of resources of each type required by each process during its execution.
+
+                                           Allocation               Max
+                                         X     Y     Z          X    Y  Z
+                                      P0 0     0     1          8    4  3
+                                      P1 3     2     0          6    2  0
+                                      P2 2     1     1          3    3  3
+
+
+
+        current state:
+                                                                                     4)
+        There are 3 units of type X, 2 units of type Y and 2 units of type Z still available. The system is
+        currently in a safe state. Consider the following independent requests for additional resources in the
+
+
+
+
+        Which one of the following is TRUE?
+                                                                   20
+        REQ1: P0 requests 0 units of X, 0 units of Y and 2 units of Z
+        REQ2: P1 requests 2 units of X, 0 units of Y and 0 units of Z
+
+
+
+                                                                      1
+        (A)   Only REQ1 can be permitted.
+        (B)   Only REQ2 can be permitted.
+        (C)
+        (D)
+                       (G
+              Both REQ1 and REQ2 can be permitted.
+              Neither REQ1 nor REQ2 can be permitted.
+
+ Q.32
+
+                         AT
+        Consider the following set of processes that need to be scheduled on a single CPU. All the times are
+        given in milliseconds.
+
+
+
+
+                            E Process Name
+
+                              A
+                              B
+                              C
+                              D
+                                                  Arrival Time
+
+                                                  0
+                                                  3
+                                                  5
+                                                  7
+                                                                        Execution Time
+
+                                                                        6
+                                                                        2
+                                                                        4
+                                                                        6
+                              E                   10                    3
+              1
+        Using the shortest remaining time first scheduling algorithm, the average process turnaround time
+
+S0
+ Q.33
+        (in msec) is ____________________.
+
+        Assume that there are 3 page frames which are initially empty. If the page reference string is 1, 2, 3,
+        4, 2, 1, 5, 3, 2, 4, 6, the number of page faults using the optimal replacement policy is__________.
+
+CQ.34   A canonical set of items is given below
+                                                           ⟶ .>
+                                                            ⟶ .
+        On input symbol < the set has
+        (A) a shift-reduce conflict and a reduce-reduce conflict.
+        (B) a shift-reduce conflict but not a reduce-reduce conflict.
+        (C) a reduce-reduce conflict but not a shift-reduce conflict.
+        (D) neither a shift-reduce nor a reduce-reduce conflict.
+
+CS                                                                                                           8/14
+GATE 2014                                               SET-1                            COMPUTER – CS
+
+
+ Q.35   Let be a language and                 be its complement. Which one of the following is NOT a viable
+        possibility?
+        (A) Neither     nor     is recursively enumerable (r.e.).
+        (B) One of     and      is r.e. but not recursive; the other is not r.e.
+        (C) Both     and      are r.e. but not recursive.
+        (D) Both      and     are recursive.
+
+
+
+ Q.36   Which of the regular expressions given below represent the following DFA?
+
+                                          0                 0                 1
+                                                                                          4)
+         I) 0*1(1+00*1)*
+                                                                1
+                                                                           20 1
+         II) 0*1*1+11*0*1
+         III) (0+1)*1
+
+
+
+                        (G
+        (A) I and II only
+        (C) II and III only
+                                                                    (B) I and III only
+                                                                    (D) I, II, and III
+
+ Q.37
+
+                          AT
+        There are 5 bags labeled 1 to 5. All the coins in a given bag have the same weight. Some bags
+        have coins of weight 10 gm, others have coins of weight 11 gm. I pick 1, 2, 4, 8, 16 coins
+        respectively from bags 1 to 5. Their total weight comes out to 323 gm. Then the product of the
+
+
+
+                             E
+        labels of the bags having 11 gm coins is ___.
+
+
+
+
+            1
+S0
+C
+CS                                                                                                       9/14
+GATE 2014                                         SET-1                         COMPUTER – CS
+ Q.38   Suppose a polynomial time algorithm is discovered that correctly computes the largest clique in a
+        given graph. In this scenario, which one of the following represents the correct Venn diagram of the
+        complexity classes P, NP and NP Complete (NPC)?
+
+        (A)                                             (B)
+                                             NP
+                                                                  P                   NP
+                        P
+
+
+
+                              NPC
+
+
+
+        (C)                                             (D)
+                                                                             NPC
+                                                                                   4)         P=NP=NPC
+                        NPC
+                                               P=NP
+
+                                                              20 1
+ Q.39
+
+                      (G
+        The minimum number of comparisons required to find the minimum and the maximum of 100
+        numbers is _________________.
+
+ Q.40
+
+                        AT
+        Consider a hash table with 9 slots. The hash function is ℎ( ) =              9. The collisions are
+        resolved by chaining. The following 9 keys are inserted in the order: 5, 28, 19, 15, 20, 33, 12, 17,
+        10. The maximum, minimum, and average chain lengths in the hash table, respectively, are
+
+        (A)
+        (B)
+        (C)
+              3, 0, and 1
+              3, 3, and 3
+              4, 0, and 1
+                           E
+        (D)
+              1
+              3, 0, and 2
+
+
+
+S0
+C
+CS                                                                                                       10/14
+GATE 2014                                         SET-1                          COMPUTER – CS
+ Q.41   Consider the following C function in which size is the number of elements in the array E:
+
+        int MyX(int *E, unsigned int size)
+        {
+          int Y = 0;
+          int Z;
+          int i, j, k;
+
+            for(i = 0; i < size; i++)
+                Y = Y + E[i];
+
+            for(i = 0; i < size; i++)
+                for(j = i; j < size; j++)
+                {
+                   Z = 0;
+                   for(k = i; k <= j; k++)
+                                                                                   4)
+        }
+                 }
+                       Z = Z + E[k];
+                   if (Z > Y)
+
+
+            return Y;
+                       Y = Z;
+                                                                 20 1
+        The value returned by the function MyX is the
+
+
+
+
+                      (G
+        (A) maximum possible sum of elements in any sub-array of array E.
+        (B) maximum element in any sub-array of array E.
+
+
+
+
+                        AT
+        (C) sum of the maximum elements in all possible sub-arrays of array E.
+        (D) the sum of all the elements in the array E.
+
+
+
+
+ Q.42                      E
+        Consider the following pseudo code. What is the total number of multiplications to be performed?
+
+         D = 2
+         for i = 1 to n do
+            1for j = i to n do
+                 for k = j + 1 to n do
+
+
+S0                   D = D * 3
+        (A) Half of the product of the 3 consecutive integers.
+        (B) One-third of the product of the 3 consecutive integers.
+        (C) One-sixth of the product of the 3 consecutive integers.
+
+CQ.43
+        (D) None of the above.
+
+        Consider a 6-stage instruction pipeline, where all stages are perfectly balanced.Assume that there is
+        no cycle-time overhead of pipelining. When an application is executing on this 6-stage pipeline, the
+        speedup achieved with respect to non-pipelined execution if 25% of the instructions incur 2
+        pipeline stall cycles is ______________________.
+
+
+
+
+CS                                                                                                        11/14
+GATE 2014                                           SET-1                         COMPUTER – CS
+Q.44   An access sequence of cache block addresses is of length N and contains n unique block addresses.
+       The number of unique block addresses between two consecutive accesses to the same block address
+       is bounded above by k. What is the miss ratio if the access sequence is passed through a cache of
+       associativity A ≥ k exercising least-recently-used replacement policy?
+       (A) n/N                    (B) 1/N                 (C) 1/A                 (D) k/n
+
+
+
+Q.45   Consider the 4-to-1 multiplexer with two select lines        and   given below.
+
+
+
+
+                                                                                    4)
+                                                                20 1
+                       (G
+       The minimal sum-of-products form of the Boolean expression for the output F of the multiplexer is
+
+
+       (A)
+       (B)
+                 +
+                 +
+                       +
+                       +
+                         AT       +
+
+
+
+
+Q.46
+       (C)
+       (D)
+                 +
+
+
+
+       The function ( ) =
+       value of is _____.
+                            E
+                            +      +
+
+
+
+                                  sin satisfies the following equation:    ( ) + ( ) + cos      = 0. The
+
+
+
+Q.47
+             1
+       A function ( ) is continuous in the interval 0,2 . It is known that (0) = (2) = −1 and
+
+
+S0      (1) = 1. Which one of the following statements must be true?
+
+
+       (A) There exists a
+       (B) For every
+                                in the interval (0,1) such that ( ) = ( + 1)
+                           in the interval (0,1), ( ) = (2 − )
+
+C      (C) The maximum value of the function in the interval (0,2) is 1
+       (D) There exists a       in the interval (0,1) such that ( ) = − (2 − )
+
+
+
+Q.48   Four fair six-sided dice are rolled. The probability that the sum of the results being 22 is   1296.
+       The value of is _____________.
+GATE 2014                                        SET-1                              COMPUTER – CS
+ Q.49   A pennant is a sequence of numbers, each number being 1 or 2. An n-pennant is a sequence of
+        numbers with sum equal to n. For example, (1,1,2) is a 4-pennant. The set of all possible 1-pennants
+        is {(1)}, the set of all possible 2-pennants is {(2), (1,1)}and the set of all 3-pennants is {(2,1),
+        (1,1,1), (1,2)}. Note that the pennant (1,2) is not the same as the pennant (2,1). The number of 10-
+        pennants is ______________.
+
+ Q.50   Let denote the set of all functions : {0,1} → {0,1}. Denote by            the number of functions
+        from to the set {0,1}. The value of              is ______.
+
+ Q.51   Consider an undirected graph where self-loops are not allowed. The vertex set of is {( , ): 1 ≤
+         ≤ 12, 1 ≤ ≤ 12}. There is an edge between ( , ) and ( , ) if | − | ≤ 1 and | − | ≤ 1.
+
+
+
+Q.52
+        The number of edges in this graph is __________.
+
+        An ordered -tuple ( , , … , ) with      ≥    ≥⋯≥
+        undirected graph with vertices having degrees , , … ,
+                                                                                      4)
+                                                              is called graphic if there exists a simple
+                                                                 respectively. Which of the following
+        6-tuples is NOT graphic?
+        (A) (1, 1, 1, 1, 1, 1)
+        (C) (3, 3, 3, 1, 0, 0)
+                                                               20
+                                                         (B) (2, 2, 2, 2, 2, 2)
+
+
+                                                                  1
+                                                         (D) (3, 2, 1, 1, 1, 0)
+
+
+
+ Q.53   Which one of the following propositional logic formulas is TRUE when exactly two of , , and
+
+
+
+                        (G
+        are TRUE?
+        (A) ( ↔ ) ∧          ∨( ∧   ∧∼ )
+
+
+
+
+                          AT
+        (B) (∼ ( ↔ ) ∧ ) ∨ ( ∧        ∧∼ )
+        (C) ( → ) ∧          ∨( ∧   ∧∼ )
+        (D) (∼ ( ↔ ) ∧ ) ∧ ( ∧        ∧∼ )
+
+
+
+                             E
+            1
+S0
+C
+CS                                                                                                          13/14
+GATE 2014                                          SET-1                           COMPUTER – CS
+ Q.54   Given the following schema:
+                employees(emp-id, first-name, last-name, hire-date,
+                              dept-id, salary)
+                departments(dept-id, dept-name, manager-id, location-id)
+
+        You want to display the last names and hire dates of all latest hires in their respective departments
+        in the location ID 1700. You issue the following query:
+
+
+                         SQL>SELECT last-name, hire-date
+                             FROM employees
+                             WHERE (dept-id, hire-date) IN
+                             (SELECT dept-id, MAX(hire-date)
+                             FROM employees JOIN departments USING(dept-id)
+                             WHERE location-id = 1700
+                             GROUP BY dept-id);
+                                                                                     4)
+        What is the outcome?
+
+        (A) It executes but does not give the correct result.
+                                                                20 1
+        (B) It executes and gives the correct result.
+        (C) It generates an error because of pairwise comparison.
+
+            query.
+                       (G
+        (D) It generates an error because the GROUP BY clause cannot be used with table joins in a sub-
+
+
+
+
+ Q.55                    AT
+        Consider two processors and          executing the same instruction set. Assume that under identical
+
+
+
+                            E
+        conditions, for the same input, a program running on      takes 25% less time but incurs 20% more
+        CPI (clock cycles per instruction) as compared to the program running on . If the clock frequency
+        of is 1GHz, then the clock frequency of (in GHz) is _________.
+
+
+
+
+            1
+S0                             END OF THE QUESTION PAPER
+
+
+C
+CS                                                                                                          14/14
+                                GATE 2014
+      Answer Keys for CS ‐ Computer Science and Information Technology
+                      SESSION ‐ 1                                SESSION ‐ 1
+Section Q. No.                            Section Q. No.
+                  Key / Range     Marks                     Key / Range Marks
+ GA        1           B           1        CS      24            C          1
+ GA        2            C          1        CS      25            A          1
+ GA        3            C          1        CS      26         28 to 30      2
+ GA        4        96 to 96       1        CS      27     1100 to 1300      2
+ GA        5           D           1        CS      28          5 to 5       2
+ GA        6            C          2        CS      29            D          2
+ GA        7           B           2        CS      30            A          2
+ GA        8       850 to 850      2        CS      31            B          2
+ GA        9        48 to 48       2        CS      32        7.2 to 7.2     2
+ GA       10         6 to 6        2        CS      33          7 to 7       2
+ CS        1           D           1        CS      34            D          2
+ CS        2      0.24 to 0.27     1        CS      35            C          2
+ CS        3           B           1        CS      36            B          2
+ CS        4         1 to 1        1        CS      37         12 to 12      2
+ CS        5         0 to 0        1        CS      38            D          2
+ CS        6            C          1        CS      39     147.1 to 148.1    2
+ CS        7           A           1        CS      40            A          2
+ CS        8         5 to 5        1        CS      41            A          2
+ CS        9     16383 to 16383    1        CS      42             C         2
+ CS       10           D           1        CS      43          4 to 4       2
+ CS       11            C          1        CS      44            A          2
+ CS       12         1 to 1        1        CS      45            A          2
+ CS       13            C          1        CS      46         ‐2 to ‐2      2
+ CS       14            C          1        CS      47            A          2
+ CS       15            C          1        CS      48        10 to 10       2
+ CS       16           A           1        CS      49      88.9 to 89.1     2
+ CS       17           D           1        CS      50        16 to 16       2
+ CS       18           B           1        CS      51       506 to 506      2
+ CS       19         3 to 3        1        CS      52            C          2
+ CS       20           D           1        CS      53            B          2
+ CS       21           B           1        CS      54            B          2
+ CS       22           D           1        CS      55        1.6 to 1.6     2
+ CS       23           D           1
+SESSION - 2
+               GATE 2014: General Instructions during Examination
+
+   1. Total duration of the GATE examination is 180 minutes.
+   2. The clock will be set at the server. The countdown timer at the top right corner of
+      screen will display the remaining time available for you to complete the examination.
+      When the timer reaches zero, the examination will end by itself. You need not
+      terminate the examination or submit your paper.
+   3. Any useful data required for your paper can be viewed by clicking on the Useful
+      Common Data button that appears on the screen.
+   4. Use the scribble pad provided to you for any rough work. Submit the scribble pad at
+      the end of the examination.
+   5. You are allowed to use a non-programmable type calculator, however, sharing of
+      calculators is not allowed.
+   6. The Question Palette displayed on the right side of screen will show the status of
+      each question using one of the following symbols:
+
+
+
+
+The Marked for Review status for a question simply indicates that you would like to look at
+that question again. If a question is answered, but marked for review, then the answer will
+be considered for evaluation unless the status is modified by the candidate.
+
+Navigating to a Question :
+
+   7. To answer a question, do the following:
+         a. Click on the question number in the Question Palette to go to that question
+            directly.
+         b. Select an answer for a multiple choice type question by clicking on the bubble
+            placed before the 4 choices, namely A, B, C and D. Use the virtual numeric
+            keypad to enter a number as answer for a numerical type question.
+         c. Click on Save & Next to save your answer for the current question and then go
+            to the next question.
+         d. Click on Mark for Review & Next to save your answer for the current question
+            and also mark it for review, and then go to the next question.
+Caution: Note that your answer for the current question will not be saved, if you navigate
+to another question directly by clicking on a question number without saving the answer to
+the previous question.
+
+You can view all the questions by clicking on the Question Paper button. This feature is
+provided, so that if you want you can just see the entire question paper at a glance.
+
+Answering a Question :
+
+   8. Procedure for answering a multiple choice (MCQ) type question:
+         a. Choose one answer from the 4 options (A,B,C,D) given below the question,
+            click on the bubble placed before the chosen option.
+         b. To deselect your chosen answer, click on the bubble of the chosen option again
+            or click on the Clear Response button.
+         c. To change your chosen answer, click on the bubble of another option.
+         d. To save your answer, you MUST click on the Save & Next button.
+
+   9. Procedure for answering a numerical answer type question:
+         a. To enter a number as your answer, use the virtual numerical keypad.
+         b. A fraction (e.g. -0.3 or -.3) can be entered as an answer with or without '0'
+             before the decimal point. As many as four decimal points, e.g. 12.5435 or
+             0.003 or -932.6711 or 12.82 can be entered.
+         c. To clear your answer, click on the Clear Response button.
+         d. To save your answer, you MUST click on the Save & Next button
+   10. To mark a question for review, click on the Mark for Review & Next button. If an
+      answer is selected (for MCQ) or entered (for numerical answer type) for a question
+      that is Marked for Review, that answer will be considered in the evaluation unless
+      the status is modified by the candidate.
+
+   11. To change your answer to a question that has already been answered, first select
+      that question for answering and then follow the procedure for answering that type of
+      question.
+   12. Note that ONLY Questions for which answers are saved or marked for review after
+      answering will be considered for evaluation.
+
+
+      Choosing a Section :
+
+   13. Sections in this question paper are displayed on the top bar of the screen. Questions
+      in a Section can be viewed by clicking on the name of that Section. The Section you
+      are currently viewing will be highlighted.
+   14. A checkbox is displayed for every optional Section, if any, in the Question Paper. To
+      select the optional Section for answering, click on the checkbox for that Section.
+   15. If the checkbox for an optional Section is not selected, the Save & Next button and
+      the Mark for Review & Next button will NOT be enabled for that Section. You will
+      only be able to see questions in this Section, but you will not be able to answer
+      questions in the Section.
+   16. After clicking the Save & Next button for the last question in a Section, you will
+      automatically be taken to the first question of the next Section in sequence.
+   17. You can move the mouse cursor over the name of a Section to view the answering
+      status for that Section.
+
+
+Changing the Optional Section :
+
+   18. After answering the chosen optional Section, partially or completely, you can change
+      the optional Section by selecting the checkbox for a new Section that you want to
+      attempt. A warning message will appear along with a table showing the number of
+      questions answered in each of the previously chosen optional Sections and a
+      checkbox against each of these Sections. Click on a checkbox against a Section that
+      you want to reset and then click on the RESET button. Note that RESETTING a Section
+      will DELETE all the answers for questions in that Section. Hence, if you think that you
+      may want to select this Section again later, you will have to note down your answers
+      for questions in that Section. If you do not want to reset the Section and want to
+      continue answering the previously chosen optional Section, then click on the BACK
+      button.
+
+   19. If you deselect the checkbox for an optional Section in the top bar, the following
+      warning message will appear: "Deselecting the checkbox will DELETE all the answers
+      for questions in this Section. Do you want to deselect this Section?” If you want to
+      deselect, click on the RESET button. If you do not want to deselect, click on the BACK
+      button.
+
+   20. You can shuffle between different Sections or change the optional Sections any
+      number of times.
+                                       GATE 2014 Examination
+                        CS: Computer Science & Information Technology
+Duration: 180 minutes                                                                        Maximum Marks: 100
+
+Read the following instructions carefully.
+
+    1. To login, enter your Registration Number and password provided to you. Kindly go through the various
+       symbols used in the test and understand their meaning before you start the examination.
+    2. Once you login and after the start of the examination, you can view all the questions in the question
+       paper, by clicking on the View All Questions button in the screen.
+    3. This question paper consists of 2 sections, General Aptitude (GA) for 15 marks and the subject
+       specific GATE paper for 85 marks. Both these sections are compulsory.
+       The GA section consists of 10 questions. Question numbers 1 to 5 are of 1-mark each, while question
+       numbers 6 to 10 are of 2-mark each.
+       The subject specific GATE paper section consists of 55 questions, out of which question numbers 1 to
+       25 are of 1-mark each, while question numbers 26 to 55 are of 2-mark each.
+    4. Depending upon the GATE paper, there may be useful common data that may be required for
+       answering the questions. If the paper has such useful data, the same can be viewed by clicking on the
+       Useful Common Data button that appears at the top, right hand side of the screen.
+    5. The computer allotted to you at the examination center runs specialized software that permits only one
+        answer to be selected for multiple-choice questions using a mouse and to enter a suitable number for
+        the numerical answer type questions using the virtual keyboard and mouse.
+    6. Your answers shall be updated and saved on a server periodically and also at the end of the
+        examination. The examination will stop automatically at the end of 180 minutes.
+    7. In each paper a candidate can answer a total of 65 questions carrying 100 marks.
+    8. The question paper may consist of questions of multiple choice type (MCQ) and numerical answer
+        type.
+    9. Multiple choice type questions will have four choices against A, B, C, D, out of which only ONE is the
+        correct answer. The candidate has to choose the correct answer by clicking on the bubble (⃝) placed
+        before the choice.
+    10. For numerical answer type questions, each question will have a numerical answer and there will not be
+        any choices. For these questions, the answer should be enteredby using the virtual keyboard that
+        appears on the monitor and the mouse.
+    11. All questions that are not attempted will result in zero marks. However, wrong answers for multiple
+        choice type questions (MCQ) will result in NEGATIVE marks. For all MCQ questions a wrong
+        answer will result in deduction of⅓ marks for a 1-mark question and ⅔ marks for a 2-mark question.
+    12. There is NO NEGATIVE MARKING for questions of NUMERICAL ANSWER TYPE.
+    13. Non-programmable type Calculator is allowed. Charts, graph sheets, and mathematical tables are NOT
+        allowed in the Examination Hall. You must use the Scribble pad provided to you at the examination
+        centre for all your rough work. The Scribble Pad has to be returned at the end of the examination.
+
+    Declaration by the candidate:
+
+    “I have read and understood all the above instructions. I have also read and understood clearly the
+    instructions given on the admit card and shall follow the same. I also understand that in case I am found to
+    violate any of these instructions, my candidature is liable to be cancelled. I also confirm that at the start of
+    the examination all the computer hardware allotted to me are in proper working condition”.
+GATE 2014            SET- 8                                                        General Aptitude -GA
+
+Q. 1 – Q. 5 carry one mark each.
+Q.1    Choose the most appropriate phrase from the options given below to complete the following
+       sentence.
+
+       India is a post-colonial country because
+      (A) it was a former British colony
+      (B) Indian Information Technology professionals have colonized the world
+      (C) India does not follow any colonial practices
+      (D) India has helped other countries gain freedom
+
+Q.2    Who ___________ was coming to see us this evening?
+
+
+
+
+Q.3
+       (A) you said
+       (C) did you say that
+
+       Match the columns.
+       Column 1
+                                                              20
+                                                        (B) did you say
+                                                        (D) had you said
+
+
+                                                  Column 2
+                                                                14
+       1) eradicate
+       2) distort
+       3) saturate
+       4) utilize
+                                                  P) misrepresent
+
+                                                                   )
+                                                  Q) soak completely
+                                                  R) use
+                                                  S) destroy utterly
+
+      (A) 1:S, 2:P, 3:Q, 4:R
+      (C) 1:Q, 2:R, 3:S, 4:P                        E   (B) 1:P, 2:Q, 3:R, 4:S
+                                                        (D) 1:S, 2:P, 3:R, 4:Q
+
+Q.4
+
+                        (G
+       What is the average of all multiples of 10 from 2 to 198?
+      (A) 90                   (B) 100                  (C) 110                  (D) 120
+
+Q.5
+                          AT
+       The value of �12 + �12 + √12 + ⋯ is
+
+      (A) 3.464                (B) 3.932                (C) 4.000                (D) 4.444
+
+
+
+               8
+Q. 6 – Q. 10 carry two marks each.
+
+Q.6
+     A0The old city of Koenigsberg, which had a German majority population before World War 2, is now
+       called Kaliningrad. After the events of the war, Kaliningrad is now a Russian territory and has a
+       predominantly Russian population. It is bordered by the Baltic Sea on the north and the countries of
+       Poland to the south and west and Lithuania to the east respectively. Which of the statements below
+
+G      can be inferred from this passage?
+      (A) Kaliningrad was historically Russian in its ethnic make up
+      (B) Kaliningrad is a part of Russia despite it not being contiguous with the rest of Russia
+      (C) Koenigsberg was renamed Kaliningrad, as that was its original Russian name
+      (D) Poland and Lithuania are on the route from Kaliningrad to the rest of Russia
+
+
+
+
+GA                                                                                                        1/2
+GATE 2014              SET- 8                                                            General Aptitude -GA
+Q.7    The number of people diagnosed with dengue fever (contracted from the bite of a mosquito) in
+       north India is twice the number diagnosed last year. Municipal authorities have concluded that
+       measures to control the mosquito population have failed in this region.
+
+       Which one of the following statements, if true, does not contradict this conclusion?
+       (A) A high proportion of the affected population has returned from neighbouring countries where
+           dengue is prevalent
+       (B) More cases of dengue are now reported because of an increase in the Municipal Office’s
+           administrative efficiency
+       (C) Many more cases of dengue are being diagnosed this year since the introduction of a new and
+           effective diagnostic test
+       (D) The number of people with malarial fever (also contracted from mosquito bites) has increased
+           this year
+
+Q.8
+                                                                 20
+       If x is real and |𝑥𝑥 2 − 2𝑥𝑥 + 3| = 11, then possible values of | − 𝑥𝑥 3 + 𝑥𝑥 2 − 𝑥𝑥| include
+       (A) 2, 4                  (B) 2, 14
+
+                                                                   14
+                                                           (C) 4, 52                 (D) 14, 52
+
+
+
+
+                                                                      )
+Q.9    The ratio of male to female students in a college for five years is plotted in the following line graph.
+       If the number of female students doubled in 2009, by what percent did the number of male students
+       increase in 2009?
+
+
+
+
+                                                      E
+                           (G
+                             AT
+                  8
+Q.10
+     A0At what time between 6 𝑎𝑎. 𝑚𝑚. and 7 𝑎𝑎. 𝑚𝑚. will the minute hand and hour hand of a clock make an
+       angle closest to 60°?
+
+
+G      (A) 6: 22 𝑎𝑎. 𝑚𝑚.
+       (C) 6: 38 𝑎𝑎. 𝑚𝑚.
+                                                           (B) 6: 27 𝑎𝑎. 𝑚𝑚.
+                                                           (D) 6: 45 𝑎𝑎. 𝑚𝑚.
+
+
+                              END OF THE QUESTION PAPER
+
+
+
+
+GA                                                                                                            2/2
+GATE 2014                                         SET-2                           COMPUTER – CS
+
+Q. 1 – Q. 25 carry one mark each.
+
+
+ Q.1   The security system at an IT office is composed of 10 computers of which exactly four are
+       working. To check whether the system is functional, the officials inspect four of the computers
+       picked at random (without replacement). The system is deemed functional if at least three of the
+       four computers inspected are working. Let the probability that the system is deemed functional be
+       denoted by . Then 100 = _____________.
+
+
+
+
+ Q.2   Each of the nine words in the sentence ”The quick brown fox jumps over the lazy    )
+       _____________. (The answer should be rounded to one decimal place.)
+                                                                           14
+       dog” is written on a separate piece of paper. These nine pieces of paper are kept in a box. One of
+       the pieces is drawn at random from the box. The expected length of the word drawn is
+
+
+
+
+ Q.3
+                                                                 20
+       The maximum number of edges in a bipartite graph on 12 vertices is
+       __________________________.
+
+
+                                         AT
+ Q.4   If the matrix    is such that
+                                            E        2
+                                                  = −4 1
+                                                     7
+                                                                 9 5
+
+
+
+
+ Q.5
+                         (G
+       then the determinant of     is equal to ______.
+
+       A non-zero polynomial ( ) of degree 3 has roots at        = 1,   = 2 and   = 3. Which one of the
+       following must be TRUE?
+
+
+     S0(A) (0) (4) < 0
+
+
+       2
+       (B) (0) (4) > 0
+       (C) (0) +       (4) > 0
+
+
+C      (D) (0) +       (4) < 0
+
+
+
+
+ Q.6   The dual of a Boolean function ( , , … , , +, ∙ , ′ ), written as             , is the same expression
+       as that of F with + and ⋅ swapped. F is said to be self-dual if =           . The number of self-dual
+       functions with n Boolean variables is
+       (A) 2                     (B) 2                   (C) 2                    (D) 2
+
+
+
+
+CS                                                                                                         1/15
+GATE 2014                                        SET-2                          COMPUTER – CS
+
+
+ Q.7    Let = 2 . A circuit is built by giving the output of an        -bit binary counter as input to an
+         -to-2 bit decoder. This circuit is equivalent to a
+
+        (A)   -bit binary up counter.
+        (B)   -bit binary down counter.
+        (C)   -bit ring counter.
+        (D)   -bit Johnson counter.
+
+ Q.8    Consider the equation (123)5 = (x8)y with x and y as unknown. The number of possible solutions is
+        _____ .                                                                      )
+ Q.9
+                                                                         14
+        A 4-way set-associative cache memory unit with a capacity of 16 KB is built using a block size of 8
+
+        bits for the TAG field is _____
+                                                             20
+        words. The word length is 32 bits. The size of the physical address space is 4 GB. The number of
+
+
+
+
+ Q.10
+                                        AT
+        Consider the function func shown below:
+
+        int func(int num) {
+        int count = 0;
+            while (num) {
+               count++;
+                                           E
+        }
+            }
+               num>>= 1;
+
+        return (count);  (G
+        The value returned by func(435)is __________.
+
+
+
+
+ Q.11
+     S02Suppose n and p are unsigned int variables in a C program. We wish to set p to nC3.
+        If n is large, which one of the following statements is most likely to set p correctly?
+
+C       (A)
+        (B)
+                p = n * (n-1) * (n-2) / 6;
+                p = n * (n-1) / 2 * (n-2) / 3;
+        (C)     p = n * (n-1) / 3 * (n-2) / 2;
+        (D)     p = n * (n-1) * (n-2) / 6.0;
+
+
+
+
+CS                                                                                                       2/15
+GATE 2014                                              SET-2                            COMPUTER – CS
+ Q.12   A priority queue is implemented as a Max-Heap. Initially, it has 5 elements. The level-order
+        traversal of the heap is: 10, 8, 5, 3, 2. Two new elements 1 and 7 are inserted into the heap in that
+        order. The level-order traversal of the heap after the insertion of the elements is:
+        (A) 10, 8, 7, 3, 2, 1, 5                             (B) 10, 8, 7, 2, 3, 1, 5
+        (C) 10, 8, 7, 1, 2, 3, 5                             (D) 10, 8, 7, 5, 3, 2, 1
+
+
+
+
+ Q.13   Which one of the following correctly determines the solution of the recurrence relation with
+        T(1) = 1?
+                             ( )=2        + log
+
+        (A) Θ( )                    (B) Θ( log )             (C) Θ(     )                    )
+                                                                                        (D) Θ(log )
+
+
+
+
+ Q.14
+                                                                                 14
+        Consider the tree arcs of a BFS traversal from a source node W in an unweighted, connected,
+
+
+
+        (A)
+                                                                     20
+        undirected graph. The tree T formed by the tree arcs is a data structure for computing
+
+
+                 the shortest path between every pair of vertices.
+        (B)      the shortest path from W to every vertex in the graph.
+        (C)
+        (D)                               AT
+                 the shortest paths from W to only those nodes that are leaves of T.
+                 the longest path in the graph.
+
+
+
+ Q.15   If L1 = {       |   ≥ 0} and L2= {
+                                             E
+                                             |    ≥ 0}, consider
+
+
+        (II) L1⋅L2 = {
+                              (G
+        (I) L1⋅L2 is a regular language
+                           | ≥ 0}
+
+        Which one of the following is CORRECT?
+
+
+
+
+     S02
+        (A) Only (I)
+        (C) Both (I) and (II)
+                                                             (B) Only (II)
+                                                             (D) Neither (I) nor (II)
+
+
+
+
+CQ.16   Let    ≤     denotes that language A is mapping reducible (also known as many-to-one reducible)
+        to language B. Which one of the following is FALSE?
+        (A) If      ≤        and B is recursive then A is recursive.
+        (B) If      ≤        and A is undecidable then B is undecidable.
+        (C) If      ≤        and B is recursively enumerable then A is recursively enumerable.
+        (D) If      ≤        and B is not recursively enumerable then A is not recursively enumerable.
+
+
+
+
+CS                                                                                                         3/15
+GATE 2014                                           SET-2                            COMPUTER – CS
+ Q.17   Consider the grammar defined by the following production rules, with two operators ∗ and +
+                                                        ⟶ ∗
+                                                      ⟶ | ∗
+                                                      ⟶ + |
+                                                          ⟶
+                                                      ⟶
+        Which one of the following is TRUE?
+
+        (A) + is left associative, while ∗ is right associative
+        (B) + is right associative, while ∗ is left associative
+        (C) Both + and ∗ are right associative
+        (D) Both + and ∗ are left associative
+                                                                                        )
+ Q.18   Which one of the following is NOT performed during compilation?
+                                                                             14
+        (A)
+        (C)
+              Dynamic memory allocation
+              Symbol table management
+                                                           (B)
+                                                           (D)
+                                                                  20
+                                                                  Type checking
+                                                                  Inline expansion
+
+
+
+
+ Q.19
+                                       AT
+        Which one of the following is TRUE?
+
+
+        are implemented efficiently.
+                                          E
+        (A) The requirements document also describes how the requirements that are listed in the document
+
+
+        (B) Consistency and completeness of functional requirements are always achieved in practice.
+
+
+                          (G
+        (C) Prototyping is a method of requirements validation.
+        (D) Requirements review is carried out to find the errors in system design.
+
+
+
+ Q.20
+
+     S02
+        A FAT (file allocation table) based file system is being used and the total overhead of each entry in
+        the FAT is 4 bytes in size. Given a 100 x 106 bytes disk on which the file system is stored and data
+        block size is 103 bytes, the maximum size of a file that can be stored on this disk in units of 106
+        bytes is ____________.
+
+
+
+
+CQ.21   The maximum number of superkeys for the relation schema R(E,F,G,H) with E as the key is
+        _____.
+
+
+
+
+CS                                                                                                          4/15
+GATE 2014                                        SET-2                          COMPUTER – CS
+ Q.22   Given an instance of the STUDENTS relation as shown below:
+
+                       StudentID         StudentName         StudentEmail       StudentAge       CPI
+                       2345              Shankar             shankar@math             X          9.4
+                       1287              Swati               swati@ee                 19         9.5
+                       7853              Shankar             shankar@cse              19         9.4
+                       9876              Swati               swati@mech               18         9.3
+                       8765              Ganesh              ganesh@civil             19         8.7
+
+        For (StudentName, StudentAge) to be a key for this instance, the value X should NOT be
+        equal to _______________.
+
+
+
+ Q.23                                                                              )
+        Which one of the following is TRUE about the interior gateway routing protocols – Routing
+        Information Protocol (RIP) and Open Shortest Path First (OSPF)?
+
+                                                                         14
+        (A) RIP uses distance vector routing and OSPF uses link state routing
+        (B) OSPF uses distance vector routing and RIP uses link state routing
+        (C) Both RIP and OSPF use link state routing
+        (D) Both RIP and OSPF use distance vector routing    20
+ Q.24
+
+
+                                     AT
+        Which one of the following socket API functions converts an unconnected active TCP socket into a
+        passive socket?
+        (A) connect
+        (B) bind
+        (C) listen
+        (D) accept
+                                        E
+ Q.25
+                         (G
+        In the diagram shown below, L1 is an Ethernet LAN and L2 is a Token-Ring LAN. An IP packet
+        originates from sender S and traverses to R, as shown. The links within each ISP and across the
+        two ISPs, are all point-to-point optical links. The initial value of the TTL field is 32. The
+
+
+     S02
+        maximum possible value of the TTL field when R receives the datagram is ____________.
+
+
+
+
+C
+
+CS                                                                                                     5/15
+GATE 2014                                          SET-2                          COMPUTER – CS
+
+
+
+
+Q. 26 – Q. 55 carry two marks each.
+
+ Q.26   Consider the store and forward packet switched network given below. Assume that the bandwidth
+        of each link is 106 bytes / sec. A user on host A sends a file of size 103 bytes to host B through
+        routers R1 and R2 in three different ways. In the first case a single packet containing the complete
+        file is transmitted from A to B. In the second case, the file is split into 10 equal parts, and these
+        packets are transmitted from A to B. In the third case, the file is split into 20 equal parts and these
+        packets are sent from A to B. Each packet contains 100 bytes of header information along with the
+        user data. Consider only transmission time and ignore processing, queuing and propagation delays.
+                                                                                          )
+        Also assume that there are no errors during transmission. Let T1, T2 and T3 be the times taken to
+        transmit the file in the first, second and third case respectively. Which one of the following is
+        CORRECT?
+
+                A                       R1                      R2
+                                                                            14            B
+
+        (A) T1 < T2 < T3
+        (B) T1 > T2 > T3
+        (C) T2 = T3, T3 < T1
+                                                               20
+        (D) T1 = T3, T3 > T2
+
+                                      AT
+ Q.27                                    E
+        An IP machine Q has a path to another IP machine H via three IP routers R1, R2, and R3.
+
+        Q—R1—R2—R3—H
+
+                         (G
+        H acts as an HTTP server, and Q connects to H via HTTP and downloads a file. Session layer
+        encryption is used, with DES as the shared key encryption protocol. Consider the following four
+        pieces of information:
+
+
+
+     S02
+        [I1] The URL of the file downloaded by Q
+        [I2] The TCP port numbers at Q and H
+        [I3] The IP addresses of Q and H
+        [I4] The link layer addresses of Q and H
+
+        Which of I1, I2, I3, and I4 can an intruder learn through sniffing at R2 alone?
+
+C       (A) Only I1 and I2
+        (B) Only I1
+        (C) Only I2 and I3
+        (D) Only I3 and I4
+
+
+
+
+CS                                                                                                           6/15
+GATE 2014                                           SET-2                       COMPUTER – CS
+ Q.28   A graphical HTML browser resident at a network client machine Q accesses a static HTML
+        webpage from a HTTP server S. The static HTML page has exactly one static embedded image
+        which is also at S. Assuming no caching, which one of the following is correct about the HTML
+        webpage loading (including the embedded image)?
+            (A) Q needs to send at least 2 HTTP requests to S, each necessarily in a separate TCP
+                connection to server S
+            (B) Q needs to send at least 2 HTTP requests to S, but a single TCP connection to server S is
+                sufficient
+            (C) A single HTTP request from Q to S is sufficient, and a single TCP connection between Q
+                and S is necessary for this
+                                                                                      )
+            (D) A single HTTP request from Q to S is sufficient, and this is possible without any TCP
+                connection between Q and S
+                                                                            14
+ Q.29                                                             20
+        Consider the following schedule S of transactions T1, T2, T3, T4:
+
+                              T1               T2                      T3           T4
+                                          Reads(X)
+
+
+                                       AT                       Writes(X)
+                                                                Commit
+                       Writes(X)
+                       Commit
+                                          E
+                                          Writes(Y)
+                                          Reads(Z)
+
+                          (G              Commit
+
+                                                                             Reads(X)
+                                                                             Reads(Y)
+                                                                             Commit
+
+
+     S02   Which one of the following statements is CORRECT?
+
+        (A) S is conflict-serializable but not recoverable
+
+
+C       (B) S is not conflict-serializable but is recoverable
+        (C) S is both conflict-serializable and recoverable
+        (D) S is neither conflict-serializable nor is it recoverable
+
+
+
+
+CS                                                                                                          7/15
+GATE 2014                                         SET-2                        COMPUTER – CS
+ Q.30   Consider a join (relation algebra) between relations r(R)and s(S) using the nested loop method.
+        There are 3 buffers each of size equal to disk block size, out of which one buffer is reserved for
+        intermediate results. Assuming size(r(R))<size(s(S)), the join will have fewer number of
+        disk block accesses if
+        (A) relation r(R) is in the outer loop.
+        (B) relation s(S) is in the outer loop.
+        (C) join selection factor between r(R) and s(S) is more than 0.5.
+        (D) join selection factor between r(R) and s(S) is less than 0.5.
+
+
+
+ Q.31   Consider the procedure below for the Producer-Consumer problem which uses semaphores:
+                                                                                     )
+         semaphore n = 0;
+         semaphore s = 1;
+         void producer()
+         {
+              while(true)
+                                                          void consumer()
+                                                          {
+                                                               while(true)
+                                                                            14
+              {
+                produce();
+                semWait(s);
+                addToBuffer();
+                                                             20{
+                                                                 semWait(s);
+                                                                 semWait(n);
+                                                                 removeFromBuffer();
+                semSignal(s);                                    semSignal(s);
+
+
+         }
+              }
+                semSignal(n);
+
+                                      AT                  }
+                                                               }
+                                                                 consume();
+
+
+
+
+        (A)
+                                         E
+        Which one of the following is TRUE?
+
+              The producer will be able to add an item to the buffer, but the consumer can never
+
+        (B)
+        (C)
+              consume it.
+                         (G
+              The consumer will remove no more than one item from the buffer.
+               Deadlock occurs if the consumer succeeds in acquiring semaphore s when the buffer is
+              empty.
+
+
+     S02
+        (D)   The starting value for the semaphore n must be 1 and not 0 for deadlock-free operation.
+
+
+
+
+C
+
+CS                                                                                                      8/15
+GATE 2014                                        SET-2                           COMPUTER – CS
+ Q.32   Three processes A, B and C each execute a loop of 100 iterations. In each iteration of the loop, a
+        process performs a single computation that requires tc CPU milliseconds and then initiates a single
+        I/O operation that lasts for tio milliseconds. It is assumed that the computer where the processes
+        execute has sufficient number of I/O devices and the OS of the computer assigns different I/O
+        devices to each process. Also, the scheduling overhead of the OS is negligible. The processes have
+        the following characteristics:
+
+                         Process id     tc               tio
+                                A       100 ms           500 ms
+                                B       350 ms          500 ms
+                                C       200 ms           500 ms
+
+        The processes A, B, and C are started at times 0, 5 and 10 milliseconds respectively, in a pure time
+        sharing system (round robin scheduling) that uses a time slice of 50 milliseconds. The time in
+                                                                                      )
+        milliseconds at which process C would complete its first I/O operation is ___________.
+
+
+                                                                           14
+ Q.33                                                         20
+        A computer has twenty physical page frames which contain pages numbered 101 through 120.
+        Now a program accesses the pages numbered 1, 2, …, 100 in that order, and repeats the access
+        sequence THRICE. Which one of the following page replacement policies experiences the same
+        number of page faults as the optimal page replacement policy for this program?
+        (A) Least-recently-used
+        (C) Last-in-first-out         AT                (B) First-in-first-out
+                                                        (D) Most-recently-used
+
+
+                                         E
+ Q.34
+
+                          (G
+        For a C program accessing X[i][j][k], the following intermediate code is generated by a
+        compiler. Assume that the size of an integer is 32 bits and the size of a character is 8 bits.
+
+        t0 = i ∗ 1024
+        t1 = j ∗ 32
+
+
+     S02
+        t2 = k ∗ 4
+        t3 = t1 + t0
+        t4 = t3 + t2
+        t5 = X[t4]
+
+        Which one of the following statements about the source code for the C program is CORRECT?
+
+
+C       (A)
+        (B)
+              X is declared as “int X[32][32][8]”.
+              X is declared as “int X[4][1024][32]”.
+        (C)   X is declared as “char X[4][32][8]”.
+        (D)   X is declared as “char X[32][16][2]”.
+
+
+
+
+CS                                                                                                        9/15
+GATE 2014                                          SET-2                        COMPUTER – CS
+ Q.35   Let <         > be the encoding of a Turing machine as a string over    = {0, 1}. Let
+          ={<         > |                ℎ   ℎ                         ℎ 2014 }. Then, is
+
+        (A) decidable and recursively enumerable
+        (B) undecidable but recursively enumerable
+        (C) undecidable and not recursively enumerable
+        (D) decidable but not recursively enumerable
+
+
+
+
+                                                                                     )
+ Q.36   Let
+            = {
+                = { ∈ {0,1}∗ |
+                  ∈ {0,1}
+        following is TRUE?
+                          ∗ |                                            14
+                                   has at least as many occurrences of (110)’s as (011)’s}. Let
+                              has at least as many occurrences of (000)’s as (111)’s}. Which one of the
+
+
+
+        ( )
+        (B)
+               is regular but not
+               is regular but not
+        (C) Both      and     are regular
+                                                             20
+        (D) Neither     nor
+
+                                      AT
+                                are regular
+
+
+
+
+ Q.37   Consider two strings = ”
+                                         E
+                                         ” and = ”        ”. Let be the length of the longest common
+        subsequence (not necessarily contiguous) between and and let be the number of such longest
+        common subsequences between and . Then + 10 = ___.
+
+                            (G
+ Q.38
+     S02
+        Suppose P, Q, R, S, T are sorted sequences having lengths 20, 24, 30, 35, 50 respectively. They are
+        to be merged into a single sequence by merging together two sequences at a time. The number of
+        comparisons that will be needed in the worst case by the optimal algorithm for doing this is ____.
+
+
+
+C
+
+CS                                                                                                      10/15
+GATE 2014                                        SET-2                         COMPUTER – CS
+ Q.39   Consider the expression tree shown. Each leaf represents a numerical value, which can either be 0
+        or 1. Over all possible choices of the values at the leaves, the maximum possible value of the
+        expression represented by the tree is ___.
+
+
+                                                              +
+
+
+
+
+                                       −                                           +
+
+
+
+
+                           +                      −                     −
+                                                                                    )         +
+
+                                                                        14
+                  0/1            0/1       0/1        0/1
+
+                                                              20  0/1        0/1       0/1           0/1
+
+
+
+
+                                       AT
+ Q.40   Consider the following function   E
+        }
+                         (G
+        double f(double x){
+           if( abs(x*x – 3) < 0.01) return x;
+           else return f(x/2 + 1.5/x);
+
+
+        Give a value q (to 2 decimals) such that f(q) will return q:_____.
+
+
+     S02
+ Q.41   Suppose a stack implementation supports an instruction REVERSE, which reverses the order of
+        elements on the stack, in addition to the PUSH and POP instructions. Which one of the following
+
+C       statements is TRUE with respect to this modified stack?
+        (A) A queue cannot be implemented using this stack.
+        (B) A queue can be implemented where ENQUEUE takes a single instruction and DEQUEUE takes
+        a sequence of two instructions.
+        (C) A queue can be implemented where ENQUEUE takes a sequence of three instructions and
+            DEQUEUE takes a single instruction.
+        (D) A queue can be implemented where both ENQUEUE and DEQUEUE take a single instruction
+        each.
+
+
+CS                                                                                                    11/15
+GATE 2014                                          SET-2                           COMPUTER – CS
+
+ Q.42   Consider the C function given below.
+
+        int f(int j)
+        {
+          static int i = 50;
+          int k;
+          if (i == j)
+             {
+               printf(“something”);
+               k = f(i);
+               return 0;
+             }
+          else return 0;                                                                 )
+        }
+
+        Which one of the following is TRUE?                                  14
+        (A)
+        (B)
+        (C)
+              The function returns 0 for all values of j.
+                                                                 20
+              The function prints the string something for all values of j.
+              The function returns 0 when j = 50.
+        (D)   The function will exhaust the runtime stack or run into an infinite loop when j = 50.
+
+
+                                      AT
+ Q.43
+
+                                         E
+        In designing a computer’s cache system, the cache block (or cache line) size is an important
+        parameter. Which one of the following statements is correct in this context?
+        (A) A smaller block size implies better spatial locality
+
+
+
+                         (G
+        (B) A smaller block size implies a smaller cache tag and hence lower cache tag overhead
+        (C) A smaller block size implies a larger cache tag and hence lower cache hit time
+        (D) A smaller block size incurs a lower cache miss penalty
+
+
+
+
+ Q.44
+     S02If the associativity of a processor cache is doubled while keeping the capacity and block size
+        unchanged, which one of the following is guaranteed to be NOT affected?
+        (A) Width of tag comparator                         (B) Width of set index decoder
+
+
+CQ.45
+        (C) Width of way selection multiplexor              (D) Width of processor to main memory data bus
+
+        The value of a float type variable is represented using the single-precision 32-bit floating point
+        format of IEEE-754 standard that uses 1 bit for sign, 8 bits for biased exponent and 23 bits for
+        mantissa. A float type variable X is assigned the decimal value of −14.25. The representation of X
+        in hexadecimal notation is
+
+        (A) C1640000H           (B) 416C0000H               (C) 41640000H          (D) C16C0000H
+
+
+
+
+CS                                                                                                           12/15
+GATE 2014                                           SET-2                       COMPUTER – CS
+ Q.46   In the Newton-Raphson method, an initial guess of        = 2 is made and the sequence      ,   ,   …
+        is obtained for the function
+                                           0.75 – 2 – 2 + 4 = 0
+        Consider the statements
+            (I)         = 0.
+            (II)     The method converges to a solution in a finite number of iterations.
+
+
+        Which of the following is TRUE?
+
+        (A) Only I                 (B) Only II              (C) Both I and II   (D) Neither I nor II
+
+
+                                                                                      )
+ Q.47   The product of the non-zero eigenvalues of the matrix
+
+                                                    1
+                                                    0
+                                                        0
+                                                        1
+                                                             0
+                                                             1
+                                                                 0
+                                                                 1
+                                                                     1
+                                                                     0
+                                                                                14
+        is ______.
+                                                    0
+                                                    0
+                                                    1
+                                                        1
+                                                        1
+                                                        0
+                                                             1
+                                                             1
+                                                             0
+                                                                 20
+                                                                 1
+                                                                 1
+                                                                 0
+                                                                     0
+                                                                     0
+                                                                     1
+
+
+
+
+ Q.48                                   AT
+        The probability that a given positive integer lying between 1 and 100 (both inclusive) is NOT
+
+
+
+
+ Q.49
+        divisible by 2, 3 or 5 is ______ .
+
+                                           E
+        The number of distinct positive integral factors of 2014 is _________________________
+
+
+
+
+ Q.50
+        ___________
+                         (G
+        Consider the following relation on subsets of the set of integers between 1 and 2014. For two
+        distinct subsets and of we say < if the minimum element in the symmetric difference of
+
+     S02
+        the two sets is in .
+
+        Consider the following two statements:
+
+         1: There is a subset of     that is larger than every other subset.
+         2: There is a subset of     that is smaller than every other subset.
+
+C       Which one of the following is CORRECT?
+
+
+        (A) Both 1 and 2 are true
+        (B) 1 is true and 2 is false
+        (C) 2 is true and 1 is false
+        (D) Neither   1 nor 2 is true
+
+
+
+
+CS                                                                                                         13/15
+GATE 2014                                        SET-2                          COMPUTER – CS
+
+
+ Q.51   A cycle on   vertices is isomorphic to its complement. The value of   is _____.
+
+
+
+
+ Q.52   The number of distinct minimum spanning trees for the weighted graph below is _____
+
+
+
+
+                                                                                     )
+                                                                         14
+                                                             20
+                                     AT
+ Q.53
+
+                                        E
+        Which one of the following Boolean expressions is NOT a tautology?
+
+
+        (A) (( ⟶ ) ∧ ( ⟶ )) ⟶ ( ⟶ )
+        (B) ( ⟷ ) ⟶ (∽
+        (C) ( ∧
+        (D)   ⟶( ⟶ )
+                        (G
+                     ∧ )⟶( ∨ )
+                                ⟶ ( ∧ ))
+
+
+
+
+     S02
+ Q.54   SQL allows duplicate tuples in relations, and correspondingly defines the multiplicity of tuples in
+        the result of joins. Which one of the following queries always gives the same answer as the nested
+C       query shown below:
+
+                select * from R where a in (select S.a from S)
+
+
+        (A) select R.* from R, S where R.a=S.a
+        (B) select distinct R.* from R,S where R.a=S.a
+        (C) select R.* from R,(select distinct a from S) as S1 where
+                R.a=S1.a
+        (D) select R.* from R,S where R.a=S.a and is unique R
+
+
+CS                                                                                                      14/15
+GATE 2014                                         SET-2                           COMPUTER – CS
+
+
+
+
+ Q.55   Consider a main memory system that consists of 8 memory modules attached to the system bus,
+        which is one word wide. When a write request is made, the bus is occupied for 100 nanoseconds
+        (ns) by the data, address, and control signals. During the same 100 ns, and for 500 ns thereafter, the
+        addressed memory module executes one cycle accepting and storing the data. The (internal)
+        operation of different memory modules may overlap in time, but only one request can be on the bus
+        at any time. The maximum number of stores (of one word each) that can be initiated in 1
+        millisecond is ____________
+
+                                                                                        )
+                                                                           14
+                              END OF THE QUESTION PAPER        20
+                                     AT
+                                        E
+                         (G
+     S02
+C
+
+CS                                                                                                         15/15
+                                GATE 2014
+      Answer Keys for CS ‐ Computer Science and Information Technology
+                      SESSION ‐ 2                             SESSION ‐ 2
+Section Q. No.                         Section Q. No.
+                  Key / Range Marks                       Key / Range     Marks
+ GA        1           A          1      CS      24             C          1
+ GA        2           B          1      CS      25         26 to 26       1
+ GA        3           A          1      CS      26            D           2
+ GA        4           B          1      CS      27             C          2
+ GA        5           C          1      CS      28            B           2
+ GA        6           B          2      CS      29             C          2
+ GA        7           D          2      CS      30            A           2
+ GA        8           D          2      CS      31             C          2
+ GA        9       140 to 140     2      CS      32      1000 to 1000      2
+ GA       10           A          2      CS      33            D           2
+ CS        1     11.85 to 11.95   1      CS      34            A           2
+ CS        2       3.8 to 3.9     1      CS      35            B           2
+ CS        3        36 to 36      1      CS      36            A           2
+ CS        4         0 to 0       1      CS      37         34 to 34       2
+ CS        5           A          1      CS      38        358 to 358      2
+ CS        6           D          1      CS      39          6 to 6        2
+ CS        7           C          1      CS      40       1.72 to 1.74     2
+ CS        8         3 to 3       1      CS      41             C          2
+ CS        9        20 to 20      1      CS      42            D           2
+ CS       10         9 to 9       1      CS      43            D           2
+ CS       11           B          1      CS      44            D           2
+ CS       12           A          1      CS      45            A           2
+ CS       13           A          1      CS      46            A           2
+ CS       14           B          1      CS      47          6 to 6        2
+ CS       15           A          1      CS      48      0.259 to 0.261    2
+ CS       16           D          1      CS      49          8 to 8        2
+ CS       17           B          1      CS      50            A           2
+ CS       18           A          1      CS      51          5 to 5        2
+ CS       19           C          1      CS      52          6 to 6        2
+ CS       20     99.55 to 99.65   1      CS      53            B           2
+ CS       21         8 to 8       1      CS      54             C          2
+ CS       22        19 to 19      1      CS      55     10000 to 10000     2
+ CS       23           A          1
+SESSION - 3
+               GATE 2014: General Instructions during Examination
+
+   1. Total duration of the GATE examination is 180 minutes.
+   2. The clock will be set at the server. The countdown timer at the top right corner of
+      screen will display the remaining time available for you to complete the examination.
+      When the timer reaches zero, the examination will end by itself. You need not
+      terminate the examination or submit your paper.
+   3. Any useful data required for your paper can be viewed by clicking on the Useful
+      Common Data button that appears on the screen.
+   4. Use the scribble pad provided to you for any rough work. Submit the scribble pad at
+      the end of the examination.
+   5. You are allowed to use a non-programmable type calculator, however, sharing of
+      calculators is not allowed.
+   6. The Question Palette displayed on the right side of screen will show the status of
+      each question using one of the following symbols:
+
+
+
+
+The Marked for Review status for a question simply indicates that you would like to look at
+that question again. If a question is answered, but marked for review, then the answer will
+be considered for evaluation unless the status is modified by the candidate.
+
+Navigating to a Question :
+
+   7. To answer a question, do the following:
+         a. Click on the question number in the Question Palette to go to that question
+            directly.
+         b. Select an answer for a multiple choice type question by clicking on the bubble
+            placed before the 4 choices, namely A, B, C and D. Use the virtual numeric
+            keypad to enter a number as answer for a numerical type question.
+         c. Click on Save & Next to save your answer for the current question and then go
+            to the next question.
+         d. Click on Mark for Review & Next to save your answer for the current question
+            and also mark it for review, and then go to the next question.
+Caution: Note that your answer for the current question will not be saved, if you navigate
+to another question directly by clicking on a question number without saving the answer to
+the previous question.
+
+You can view all the questions by clicking on the Question Paper button. This feature is
+provided, so that if you want you can just see the entire question paper at a glance.
+
+Answering a Question :
+
+   8. Procedure for answering a multiple choice (MCQ) type question:
+         a. Choose one answer from the 4 options (A,B,C,D) given below the question,
+            click on the bubble placed before the chosen option.
+         b. To deselect your chosen answer, click on the bubble of the chosen option again
+            or click on the Clear Response button.
+         c. To change your chosen answer, click on the bubble of another option.
+         d. To save your answer, you MUST click on the Save & Next button.
+
+   9. Procedure for answering a numerical answer type question:
+         a. To enter a number as your answer, use the virtual numerical keypad.
+         b. A fraction (e.g. -0.3 or -.3) can be entered as an answer with or without '0'
+             before the decimal point. As many as four decimal points, e.g. 12.5435 or
+             0.003 or -932.6711 or 12.82 can be entered.
+         c. To clear your answer, click on the Clear Response button.
+         d. To save your answer, you MUST click on the Save & Next button
+   10. To mark a question for review, click on the Mark for Review & Next button. If an
+      answer is selected (for MCQ) or entered (for numerical answer type) for a question
+      that is Marked for Review, that answer will be considered in the evaluation unless
+      the status is modified by the candidate.
+
+   11. To change your answer to a question that has already been answered, first select
+      that question for answering and then follow the procedure for answering that type of
+      question.
+   12. Note that ONLY Questions for which answers are saved or marked for review after
+      answering will be considered for evaluation.
+
+
+      Choosing a Section :
+
+   13. Sections in this question paper are displayed on the top bar of the screen. Questions
+      in a Section can be viewed by clicking on the name of that Section. The Section you
+      are currently viewing will be highlighted.
+   14. A checkbox is displayed for every optional Section, if any, in the Question Paper. To
+      select the optional Section for answering, click on the checkbox for that Section.
+   15. If the checkbox for an optional Section is not selected, the Save & Next button and
+      the Mark for Review & Next button will NOT be enabled for that Section. You will
+      only be able to see questions in this Section, but you will not be able to answer
+      questions in the Section.
+   16. After clicking the Save & Next button for the last question in a Section, you will
+      automatically be taken to the first question of the next Section in sequence.
+   17. You can move the mouse cursor over the name of a Section to view the answering
+      status for that Section.
+
+
+Changing the Optional Section :
+
+   18. After answering the chosen optional Section, partially or completely, you can change
+      the optional Section by selecting the checkbox for a new Section that you want to
+      attempt. A warning message will appear along with a table showing the number of
+      questions answered in each of the previously chosen optional Sections and a
+      checkbox against each of these Sections. Click on a checkbox against a Section that
+      you want to reset and then click on the RESET button. Note that RESETTING a Section
+      will DELETE all the answers for questions in that Section. Hence, if you think that you
+      may want to select this Section again later, you will have to note down your answers
+      for questions in that Section. If you do not want to reset the Section and want to
+      continue answering the previously chosen optional Section, then click on the BACK
+      button.
+
+   19. If you deselect the checkbox for an optional Section in the top bar, the following
+      warning message will appear: "Deselecting the checkbox will DELETE all the answers
+      for questions in this Section. Do you want to deselect this Section?” If you want to
+      deselect, click on the RESET button. If you do not want to deselect, click on the BACK
+      button.
+
+   20. You can shuffle between different Sections or change the optional Sections any
+      number of times.
+                                       GATE 2014 Examination
+                        CS: Computer Science & Information Technology
+Duration: 180 minutes                                                                        Maximum Marks: 100
+
+Read the following instructions carefully.
+
+    1. To login, enter your Registration Number and password provided to you. Kindly go through the various
+       symbols used in the test and understand their meaning before you start the examination.
+    2. Once you login and after the start of the examination, you can view all the questions in the question
+       paper, by clicking on the View All Questions button in the screen.
+    3. This question paper consists of 2 sections, General Aptitude (GA) for 15 marks and the subject
+       specific GATE paper for 85 marks. Both these sections are compulsory.
+       The GA section consists of 10 questions. Question numbers 1 to 5 are of 1-mark each, while question
+       numbers 6 to 10 are of 2-mark each.
+       The subject specific GATE paper section consists of 55 questions, out of which question numbers 1 to
+       25 are of 1-mark each, while question numbers 26 to 55 are of 2-mark each.
+    4. Depending upon the GATE paper, there may be useful common data that may be required for
+       answering the questions. If the paper has such useful data, the same can be viewed by clicking on the
+       Useful Common Data button that appears at the top, right hand side of the screen.
+    5. The computer allotted to you at the examination center runs specialized software that permits only one
+        answer to be selected for multiple-choice questions using a mouse and to enter a suitable number for
+        the numerical answer type questions using the virtual keyboard and mouse.
+    6. Your answers shall be updated and saved on a server periodically and also at the end of the
+        examination. The examination will stop automatically at the end of 180 minutes.
+    7. In each paper a candidate can answer a total of 65 questions carrying 100 marks.
+    8. The question paper may consist of questions of multiple choice type (MCQ) and numerical answer
+        type.
+    9. Multiple choice type questions will have four choices against A, B, C, D, out of which only ONE is the
+        correct answer. The candidate has to choose the correct answer by clicking on the bubble (⃝) placed
+        before the choice.
+    10. For numerical answer type questions, each question will have a numerical answer and there will not be
+        any choices. For these questions, the answer should be enteredby using the virtual keyboard that
+        appears on the monitor and the mouse.
+    11. All questions that are not attempted will result in zero marks. However, wrong answers for multiple
+        choice type questions (MCQ) will result in NEGATIVE marks. For all MCQ questions a wrong
+        answer will result in deduction of⅓ marks for a 1-mark question and ⅔ marks for a 2-mark question.
+    12. There is NO NEGATIVE MARKING for questions of NUMERICAL ANSWER TYPE.
+    13. Non-programmable type Calculator is allowed. Charts, graph sheets, and mathematical tables are NOT
+        allowed in the Examination Hall. You must use the Scribble pad provided to you at the examination
+        centre for all your rough work. The Scribble Pad has to be returned at the end of the examination.
+
+    Declaration by the candidate:
+
+    “I have read and understood all the above instructions. I have also read and understood clearly the
+    instructions given on the admit card and shall follow the same. I also understand that in case I am found to
+    violate any of these instructions, my candidature is liable to be cancelled. I also confirm that at the start of
+    the examination all the computer hardware allotted to me are in proper working condition”.
+GATE 2014            SET- 9                                                         General Aptitude -GA
+
+Q. 1 – Q. 5 carry one mark each.
+Q.1    While trying to collect an envelope from under the table, Mr. X fell down and
+                 I                                  II                 III
+       was losing consciousness.
+                IV
+       Which one of the above underlined parts of the sentence is NOT appropriate?
+      (A) I                    (B) II                  (C) III                 (D) IV
+
+Q.2    If she _______________ how to calibrate the instrument, she _______________ done the
+       experiment.
+      (A) knows, will have                             (B) knew, had
+
+
+Q.3
+      (C) had known, could have
+
+                                                             20
+                                                       (D) should have known, would have
+
+       Choose the word that is opposite in meaning to the word “coherent”.
+      (A) sticky               (B) well-connected
+                                                               14
+                                                       (C) rambling            (D) friendly
+
+Q.4    Which number does not belong in the series below?
+       2, 5, 10, 17, 26, 37, 50, 64
+      (A) 17                   (B) 37                  (C) 64
+                                                                  )            (D) 26
+
+Q.5    The table below has question-wise data on the performance of students in an examination. The
+                                                    E
+       marks for each question are also listed. There is no negative or partial marking in the examination.
+
+
+
+
+                        (G  Q No.
+                               1
+                                        Marks
+                                          2
+                                                 Answered
+                                                 Correctly
+                                                    21
+                                                                 Answered
+                                                                 Wrongly
+                                                                    17
+                                                                               Not
+                                                                            Attempted
+                                                                                6
+
+
+
+
+      (A) 1.34
+                          AT   2
+                               3
+                                          3
+                                          2
+                                                    15
+                                                    23
+                                                                    27
+                                                                    18
+                                                                                2
+                                                                                3
+       What is the average of the marks obtained by the class in the examination?
+                               (B) 1.74                (C) 3.02                (D) 3.91
+
+
+               9
+Q. 6 – Q. 10 carry two marks each.
+
+Q.6
+     A0A dance programme is scheduled for 10.00 a.m. Some students are participating in the programme
+       and they need to come an hour earlier than the start of the event. These students should be
+       accompanied by a parent. Other students and parents should come in time for the programme. The
+       instruction you think that is appropriate for this is
+
+G      (A) Students should come at 9.00 a.m. and parents should come at 10.00 a.m.
+       (B) Participating students should come at 9.00 a.m. accompanied by a parent, and other parents
+           and students should come by 10.00 a.m.
+       (C) Students who are not participating should come by 10.00 a.m. and they should not bring their
+           parents. Participating students should come at 9.00 a.m.
+       (D) Participating students should come before 9.00 a.m. Parents who accompany them should
+           come at 9.00 a.m. All others should come at 10.00 a.m.
+
+
+
+
+GA                                                                                                        1/2
+GATE 2014              SET- 9                                                        General Aptitude -GA
+                                      th
+Q.7    By the beginning of the 20 century, several hypotheses were being proposed, suggesting a
+       paradigm shift in our understanding of the universe. However, the clinching evidence was provided
+       by experimental measurements of the position of a star which was directly behind our sun.
+
+       Which of the following inference(s) may be drawn from the above passage?
+
+             (i) Our understanding of the universe changes based on the positions of stars
+             (ii) Paradigm shifts usually occur at the beginning of centuries
+             (iii) Stars are important objects in the universe
+             (iv) Experimental evidence was important in confirming this paradigm shift
+
+       (A) (i), (ii) and (iv)   (B) (iii) only           (C) (i) and (iv)         (D) (iv) only
+
+Q.8
+
+
+                                                               20
+       The Gross Domestic Product (GDP) in Rupees grew at 7% during 2012-2013. For international
+       comparison, the GDP is compared in US Dollars (USD) after conversion based on the market
+       exchange rate. During the period 2012-2013 the exchange rate for the USD increased from
+
+
+                                                                 14
+       Rs. 50/ USD to Rs. 60/ USD. India’s GDP in USD during the period 2012-2013
+
+
+
+
+                                                                    )
+       (A) increased by 5 %                              (B) decreased by 13%
+       (C) decreased by 20%                              (D) decreased by 11%
+
+Q.9    The ratio of male to female students in a college for five years is plotted in the following line graph.
+       If the number of female students in 2011 and 2012 is equal, what is the ratio of male students in
+       2012 to male students in 2011?
+                                                    E
+                           (G
+                             AT
+                 9
+     A0
+G
+Q.10
+       (A) 1:1                  (B) 2:1                  (C) 1.5:1                (D) 2.5:1
+
+       Consider the equation: (7526)8 − (Y)8 = (4364)8 , where (X)N stands for X to the base N. Find Y.
+       (A) 1634                 (B) 1737                 (C) 3142                 (D) 3162
+
+
+
+                                END OF THE QUESTION PAPER
+
+
+
+
+GA                                                                                                            2/2
+GATE 2014                                           SET-3                              COMPUTER – CS
+
+Q. 1 – Q. 25 carry one mark each.
+
+ Q.1   Consider the following statements:
+
+            P: Good mobile phones are not cheap
+            Q: Cheap mobile phones are not good
+
+            L: P implies Q
+            M: Q implies P
+            N: P is equivalent to Q
+
+       Which one of the following about L, M, and N is CORRECT?
+                                                                                          )
+       (A) Only L is TRUE.
+       (B) Only M is TRUE.
+       (C) Only N is TRUE.
+                                                                              14
+ Q.2
+       (D) L, M and N are TRUE.
+
+       Let and
+       TRUE?
+                        be finite sets and :   →
+                                                                 20
+                                                    be a function. Which one of the following statements is
+
+       (A) For any subsets
+       (B) For any subsets
+                                 and
+                                 and
+                                       AT
+                                        of , | ( ∪ )| = | ( )| + | ( )|
+                                       of , ( ∩ ) = ( ) ∩ ( )
+
+
+
+
+ Q.3
+       (C) For any subsets
+       (D) For any subsets
+                                 and
+                                 and
+                                          E
+                                       of , | ( ∩ )| = min {| ( )|, | ( )|}
+                                       of ,        ( ∩ )=        ( )∩       ( )
+
+       Let be a group with 15 elements. Let be a subgroup of . It is known that                  and that the
+
+                           (G
+       size of is at least 4. The size of is __________.
+                                                                                             ≠
+
+
+
+
+ Q.4
+     S0Which one of the following statements is TRUE about every
+       eigenvalues?
+
+
+       3
+                                                                                   ×     matrix with only real
+
+
+
+       (A) If the trace of the matrix is positive and the determinant of the matrix is negative, at least one
+            of its eigenvalues is negative.
+
+C      (B) If the trace of the matrix is positive, all its eigenvalues are positive.
+       (C) If the determinant of the matrix is positive, all its eigenvalues are positive.
+       (D) If the product of the trace and determinant of the matrix is positive, all its eigenvalues are
+            positive.
+
+
+
+
+CS                                                                                                              1/14
+GATE 2014                                           SET-3                               COMPUTER – CS
+ Q.5   If V1 and V2 are 4-dimensional subspaces of a 6-dimensional vector space V, then the smallest
+       possible dimension of V1 ∩ V2 is ______.
+
+
+
+
+ Q.6   If       | sin |        =    , then the value of   is equal to ______ .
+
+
+ Q.7   Consider the following minterm expression for F:
+
+                                         ( , , , )=         0, 2, 5, 7, 8, 10, 13, 15
+
+                                                                                              )
+       The minterms 2, 7, 8 and 13 are ‘do not care’ terms. The minimal sum-of-products form for F is
+
+
+       (A)
+       (B)
+                ̅+
+                ̅+
+                                                                               14
+ Q.8
+       (C)
+       (D)
+                 ̅+
+                 ̅+
+                          ̅+
+                          +
+                                    +
+                                    +       ̅                    20
+       Consider the following combinational function block involving four Boolean variables x, y, a,
+       b where x, a, b are inputs and y is the output.
+
+       f (x, y, a, b)
+                                        AT
+       {
+
+
+       }
+             if (x is 1) y = a;
+             else y = b;
+                                           E
+       (A) Full adder     (G
+       Which one of the following digital logic blocks is the most suitable for implementing this function?
+                                   (B) Priority encoder    (C) Multiplexor              (D) Flip-flop
+
+
+ Q.9   Consider the following processors (ns stands for nanoseconds). Assume that the pipeline registers
+
+
+     S0have zero latency.
+
+       P1: Four-stage pipeline with stage latencies 1 ns, 2 ns, 2 ns, 1 ns.
+
+       3
+       P2: Four-stage pipeline with stage latencies 1 ns, 1.5 ns, 1.5 ns, 1.5 ns.
+       P3: Five-stage pipeline with stage latencies 0.5 ns, 1 ns, 1 ns, 0.6 ns, 1 ns.
+       P4: Five-stage pipeline with stage latencies 0.5 ns, 0.5 ns, 1 ns, 1 ns, 1.1 ns.
+
+C      Which processor has the highest peak clock frequency?
+       (A) P1                      (B) P2                  (C) P3                       (D) P4
+
+
+
+
+CS                                                                                                       2/14
+GATE 2014                                          SET-3                            COMPUTER – CS
+ Q.10   Let A be a square matrix of size     × . Consider the following pseudocode. What is the expected
+        output?
+
+                            C = 100;
+                            for i = 1 to n do
+                              for j = 1 to n do
+                                 {
+                                   Temp = A[i][j] + C;
+                                   A[i][j]= A[j][i];
+                                   A[j][i] = Temp – C;
+                               }
+                            for i = 1 to n do
+                              for j = 1 to n do
+                                   output (A[i][j]);
+                                                                                         )
+        (A) The matrix A itself
+        (B) Transpose of the matrix A
+                                                                            14
+        (C) Adding 100 to the upper diagonal elements and subtracting 100 from lower diagonal elements
+             of A
+        (D) None of the above
+                                                               20
+ Q.11
+
+                                      AT
+        The minimum number of arithmetic operations required to evaluate
+         ( )=
+        ______.
+                 +4   + 6 + 5 for a given value of
+                                                                            the polynomial
+                                                      , using only one temporary variable is
+
+
+
+
+ Q.12
+                                         E
+        Consider the following rooted tree with the vertex labeled P as the root:
+
+
+                         (G
+     S03
+C
+        The order in which the nodes are visited during an in-order traversal of the tree is
+
+        (A) SQPTRWUV
+        (B) SQPTUWRV
+        (C) SQPTWUVR
+        (D) SQPTRUWV
+
+
+CS                                                                                                    3/14
+GATE 2014                                        SET-3                           COMPUTER – CS
+
+
+
+ Q.13 Suppose depth first search is executed on the graph below starting at some unknown vertex.
+        Assume that a recursive call to visit a vertex is made only after first checking that the vertex
+        has not been visited earlier. Then the maximum possible recursion depth (including the
+        initial call) is _________.
+
+
+
+
+                                                                                      )
+ Q.14
+                                                                            14
+        You have an array of n elements. Suppose you implement quicksort by always choosing the central
+
+
+        (A) (                   (B) ( log )
+                                                                 20
+        element of the array as the pivot. Then the tightest upper bound for the worst case performance is
+                    )                                     (C) Θ( log )          (D)   (   )
+
+
+ Q.15   The length of the shortest string NOT in the language (over Σ = { , }) of the following regular
+        expression is ______________.
+                                     AT             ∗ ∗(        )∗ ∗
+
+
+                                        E
+ Q.16
+
+                            (G
+        Let Σ be a finite non-empty alphabet and let 2∑
+        following is TRUE?
+
+                        ∗
+        (A) Both 2∑ and Σ* are countable
+                                                            ∗
+                                                                 be the power set of Σ*. Which one of the
+
+
+                                                                   ∗
+                                                          (B) 2∑ is countable and Σ* is uncountable
+
+
+
+
+ Q.17
+     S03
+                ∗
+        (C) 2∑ is uncountable and Σ* is countable
+                                                                       ∗
+                                                          (D) Both 2∑ and Σ* are uncountable
+
+
+
+        One of the purposes of using intermediate code in compilers is to
+        (A) make parsing and semantic analysis simpler.
+        (B) improve error recovery and error reporting.
+C       (C) increase the chances of reusing the machine-independent code optimizer in other compilers.
+        (D) improve the register allocation.
+
+
+
+
+CS                                                                                                       4/14
+GATE 2014                                              SET-3                          COMPUTER – CS
+ Q.18   Which of the following statements are CORRECT?
+
+        1) Static allocation of all data areas by a compiler makes it impossible to implement recursion.
+        2) Automatic garbage collection is essential to implement recursion.
+        3) Dynamic allocation of activation records is essential to implement recursion.
+        4) Both heap and stack are essential to implement recursion.
+
+        (A) 1 and 2 only            (B) 2 and 3 only          (C) 3 and 4 only        (D) 1 and 3 only
+
+
+ Q.19   In the context of modular software design, which one of the following combinations is desirable?
+
+        (A) High cohesion and high coupling
+        (B) High cohesion and low coupling
+                                                                                           )
+        (C) Low cohesion and high coupling
+        (D) Low cohesion and low coupling
+                                                                                 14
+ Q.20
+                                                                    20
+        A system uses 3 page frames for storing process pages in main memory. It uses the Least Recently
+        Used (LRU) page replacement policy. Assume that all the page frames are initially empty. What is
+        the total number of page faults that will occur while processing the page reference string given
+        below?
+                                          4, 7, 6, 1, 7, 6, 1, 2, 7, 2
+
+
+                                           AT
+ Q.21
+                                              E
+        What is the optimized version of the relation algebra expression ( ( ( ( )))), where
+          1, 2 are sets of attributes in with 1 ⊂ 2 and 1, 2 are Boolean expressions based on the
+        attributes in ?
+        (A)
+        (B)
+        (C)
+                 ( (
+                ( (
+                ( (
+                       ⋀
+
+                       ⋁
+                           (G
+                           ) ( ))
+
+                           ) ( ))
+
+                       ⋀   ) ( ))
+
+
+
+
+ Q.22
+     S03
+        (D)      ( (   ⋁   ) ( ))
+
+
+
+
+        A prime attribute of a relation scheme         is an attribute that appears
+
+
+
+C       (A)
+        (B)
+        (C)
+              in all candidate keys of
+              in some candidate key of
+              in a foreign key of      .
+                                           .
+                                               .
+
+
+        (D)   only in the primary key of           .
+
+
+
+
+CS                                                                                                         5/14
+GATE 2014                                          SET-3                         COMPUTER – CS
+ Q.23   In the following pairs of OSI protocol layer/sub-layer and its functionality, the INCORRECT pair
+        is
+
+        (A) Network layer and Routing
+        (B) Data Link Layer and Bit synchronization
+        (C) Transport layer and End-to-end process communication
+        (D) Medium Access Control sub-layer and Channel sharing
+
+
+
+ Q.24    A bit-stuffing based framing protocol uses an 8-bit delimiter pattern of 01111110. If the output
+        bit-string after stuffing is 01111100101, then the input bit-string is
+                                                                                      )
+        (A)
+        (B)
+        (C)
+                  0111110100
+                  0111110101
+                  0111111101
+                                                                          14
+ Q.25
+        (D)       0111111111
+                                                              20
+        Host A (on TCP/IP v4 network A) sends an IP datagram D to host B (also on TCP/IP v4 network
+        B). Assume that no error occurred during the transmission of D. When D reaches B, which of the
+        following IP header field(s) may be different from that of the original datagram D?
+                (i) TTL
+                                     AT
+                                  (ii) Checksum         (iii) Fragment Offset
+
+        (A) (i) only
+        (B) (i) and (ii) only
+        (C) (ii) and (iii) only
+                                        E
+                           (G
+        (D) (i), (ii) and (iii)
+
+
+
+
+ Q.26
+     S0
+Q. 26 – Q. 55 carry two marks each.
+
+
+
+       3An IP router implementing Classless Inter-domain Routing (CIDR) receives a packet with address
+        131.23.151.76. The router’s routing table has the following entries:
+
+                                                           Output Interface
+                                          Prefix
+C                                     131.16.0.0/ 12
+                                      131.28.0.0/ 14
+                                      131.19.0.0/ 16
+                                                              Identifier
+                                                                  3
+                                                                  5
+                                                                  2
+                                      131.22.0.0/ 15              1
+
+        The identifier of the output interface on which this packet will be forwarded is ______.
+
+
+
+
+CS                                                                                                       6/14
+GATE 2014                                            SET-3                     COMPUTER – CS
+
+ Q.27   Every host in an IPv4 network has a 1-second resolution real-time clock with battery backup. Each
+        host needs to generate up to 1000 unique identifiers per second. Assume that each host has a
+        globally unique IPv4 address. Design a 50-bit globally unique ID for this purpose. After what
+        period (in seconds) will the identifiers generated by a host wrap around?
+
+
+
+ Q.28   An IP router with a Maximum Transmission Unit (MTU) of 1500 bytes has received an IP packet
+        of size 4404 bytes with an IP header of length 20 bytes. The values of the relevant fields in the
+        header of the third IP fragment generated by the router for this packet are
+
+        (A) MF bit: 0, Datagram Length: 1444; Offset: 370
+        (B) MF bit: 1, Datagram Length: 1424; Offset: 185                           )
+ Q.29
+        (C) MF bit: 1, Datagram Length: 1500; Offset: 370
+        (D) MF bit: 0, Datagram Length: 1424; Offset: 2960              14
+        Consider the transactions T1, T2, and T3 and the schedules S1 and S2 given below.
+
+        T1: r1(X); r1(Z); w1(X); w1(Z)
+        T2: r2(Y); r2(Z); w2(Z)
+        T3: r3(Y); r3(X); w3(Y)
+                                                               20
+                                      AT
+        S1: r1(X); r3(Y); r3(X); r2(Y); r2(Z); w3(Y); w2(Z); r1(Z); w1(X); w1(Z)
+        S2: r1(X); r3(Y); r2(Y); r3(X); r1(Z); r2(Z); w3(Y); w1(X); w2(Z); w1(Z)
+
+
+
+        (A)
+                                         E
+        Which one of the following statements about the schedules is TRUE?
+
+
+        (B)
+                 Only S1 is conflict-serializable.
+                Only S2 is conflict-serializable.
+        (C)
+        (D)
+                         (G
+                Both S1 and S2 are conflict-serializable.
+                 Neither S1 nor S2 is conflict-serializable.
+
+ Q.30   Consider the relational schema given below, where eId of the relation dependent is a foreign
+
+
+     S03
+        key referring to empId of the relation employee. Assume that every employee has at least one
+        associated dependent in the dependent relation.
+
+        employee (empId, empName, empAge)
+        dependent(depId, eId, depName, depAge)
+
+
+C       Consider the following relational algebra query:
+
+        ∏empId (employee)-∏empId (employee⋈(empId = eID)∧(empAge ≤ depAge) dependent)
+
+        The above query evaluates to the set of empIds of employees whose age is greater than that of
+        (A)    some dependent.
+        (B)    all dependents.
+        (C)    some of his/her dependents.
+        (D)    all of his/her dependents.
+
+
+
+CS                                                                                                      7/14
+GATE 2014                                        SET-3                          COMPUTER – CS
+
+ Q.31 A system contains three programs and each requires three tape units for its operation. The
+      minimum number of tape units which the system must have such that deadlocks never arise
+      is _________.
+
+
+ Q.32   An operating system uses shortest remaining time first scheduling algorithm for pre-emptive
+        scheduling of processes. Consider the following set of processes with their arrival times and CPU
+        burst times (in milliseconds):
+
+                                    Process     Arrival Time    Burst Time
+                                      P1              0             12
+                                      P2              2              4
+                                      P3              3              6
+                                                                                       )
+                                      P4              8              5
+                                                                         14
+        The average waiting time (in milliseconds) of the processes is _________.
+
+
+
+ Q.33
+                                                              20
+        Consider a paging hardware with a TLB. Assume that the entire page table and all the pages are in
+        the physical memory. It takes 10 milliseconds to search the TLB and 80 milliseconds to access the
+        physical memory. If the TLB hit ratio is 0.6, the effective memory access time (in milliseconds) is
+        _________.
+
+                                     AT
+ Q.34
+
+                                        E
+        Consider the basic block given below.
+
+        a = b + c
+        c = a + d
+        d = b + c
+        e = d - b
+        a = e + b       (G
+        The minimum number of nodes and edges present in the DAG representation of the above basic
+        block respectively are
+
+
+     S03
+        (A) 6 and 6            (B) 8 and 10            (C) 9 and 12            (D) 4 and 4
+
+
+ Q.35   Which one of the following problems is undecidable?
+        (A) Deciding if a given context-free grammar is ambiguous.
+C       (B) Deciding if a given string is generated by a given context-free grammar.
+        (C) Deciding if the language generated by a given context-free grammar is empty.
+        (D) Deciding if the language generated by a given context-free grammar is finite.
+
+
+
+
+CS                                                                                                       8/14
+GATE 2014                                           SET-3                         COMPUTER – CS
+ Q.36   Consider the following languages over the alphabet Σ = {0,1, }:
+
+           = {0 1 | ≥ 0}
+           ={      | ∈ {0,1}∗ }
+           ={     | ∈ {0,1}∗ }
+
+        Here,    is the reverse of the string    . Which of these languages are deterministic Context-free
+        languages?
+        (A)    None of the languages
+        (B)    Only
+        (C)    Only      and
+        (D)    All the three languages
+                                                                                        )
+ Q.37
+                                                                            14
+        Suppose you want to move from 0 to 100 on the number line. In each step, you either
+        move right by a unit distance or you take a shortcut. A shortcut is simply a pre-specified
+        pair of integers , with < . Given a shortcut , if you are at position on the number
+        line, you may directly move to . Suppose ( ) denotes the smallest number of steps
+                                                                20
+        needed to move from to 100. Suppose further that there is at most 1 shortcut involving
+        any number, and in particular from 9 there is a shortcut to 15. Let y and z be such that
+           (9) = 1 + min( ( ), ( )). Then the value of the product       is _____.
+
+
+
+                                         AT
+ Q.38
+                                            E
+        Consider the decision problem 2CNFSAT defined as follows:
+
+           {    |     is a satis iable propositional formula in CNF with at most two literals per clause }
+
+        For example,
+                           (G
+                           = (    ˅
+
+        The decision problem 2CNFSAT is
+                                       )⋀(   ˅   )⋀(    ˅   ) is a Boolean formula and it is in 2CNFSAT.
+
+
+
+
+     S03
+        (A) NP-Complete.
+        (B) solvable in polynomial time by reduction to directed graph reachability.
+        (C) solvable in constant time since any input instance is satisfiable.
+        (D) NP-hard, but not NP-complete.
+
+
+
+CQ.39   Suppose we have a balanced binary search tree holding numbers. We are given two
+        numbers and
+        Suppose there are
+                          and wish to sum up all the numbers in that lie between   and .
+                             such numbers in . If the tightest upper bound on the time to
+        compute the sum is ( log       +    log ), the value of + 10 + 100 + 1000 is
+        ____.
+
+
+
+
+CS                                                                                                           9/14
+GATE 2014                                           SET-3                            COMPUTER – CS
+ Q.40   Consider a hash table with 100 slots. Collisions are resolved using chaining. Assuming simple
+        uniform hashing, what is the probability that the first 3 slots are unfilled after the first 3 insertions?
+        (A) (97 × 97 × 97)/100                             (B) (99 × 98 × 97)/100
+        (C) (97 × 96 × 95)/100                             (D) (97 × 96 × 95)/(3! × 100 )
+
+
+ Q.41   Consider the pseudocode given below. The function DoSomething() takes as argument a
+        pointer to the root of an arbitrary tree represented by the leftMostChild-rightSibling representation.
+        Each node of the tree is of type treeNode.
+
+        typedef struct treeNode* treeptr;
+
+        struct treeNode
+        {                                                                                  )
+        };
+               treeptr leftMostChild, rightSibling;
+
+
+        int DoSomething (treeptr tree)
+                                                                              14
+        {
+           int value=0;
+           if (tree != NULL) {
+             if (tree->leftMostChild == NULL)
+                  value = 1;
+                                                                 20
+             else
+
+
+           }                           AT
+                  value = DoSomething(tree->leftMostChild);
+             value = value + DoSomething(tree->rightSibling);
+
+
+        }
+           return(value);
+
+                                          E
+        When the pointer to the root of a tree is passed as the argument to DoSomething, the value
+
+
+                          (G
+        returned by the function corresponds to the
+
+        (A) number of internal nodes in the tree.
+        (B) height of the tree.
+
+
+
+     S03
+        (C) number of nodes without a right sibling in the tree.
+        (D) number of leaf nodes in the tree.
+
+
+
+
+C
+
+CS                                                                                                             10/14
+GATE 2014                                          SET-3                          COMPUTER – CS
+ Q.42   Consider the C function given below. Assume that the array listA contains n (> 0) elements,
+        sorted in ascending order.
+
+        int ProcessArray(int *listA, int x, int n)
+        {
+          int i, j, k;
+          i = 0;
+          j = n-1;
+          do {
+                k = (i+j)/2;
+                if (x <= listA[k])
+                    j = k-1;
+                if (listA[k] <= x)
+                    i = k+1;
+               }while (i <= j);                                                         )
+            if (listA[k] == x)
+
+            else
+                 return(k);
+
+                 return -1;
+                                                                            14
+        }
+                                                               20
+        Which one of the following statements about the function ProcessArray is CORRECT?
+
+
+        (A) It will run into an infinite loop when x is not in listA.
+
+
+                                      AT
+        (B) It is an implementation of binary search.
+        (C) It will always find the maximum element in listA.
+
+
+
+ Q.43
+                                         E
+        (D) It will return −1 even when x is present in listA.
+
+        An instruction pipeline has five stages, namely, instruction fetch (IF), instruction decode and
+
+                         (G
+        register fetch (ID/RF), instruction execution (EX), memory access (MEM), and register writeback
+        (WB) with stage latencies 1 ns, 2.2 ns, 2 ns, 1 ns, and 0.75 ns, respectively (ns stands for
+        nanoseconds). To gain in terms of frequency, the designers have decided to split the ID/RF stage
+        into three stages (ID, RF1, RF2) each of latency 2.2/3 ns. Also, the EX stage is split into two stages
+        (EX1, EX2) each of latency 1 ns. The new design has a total of eight pipeline stages. A program
+
+
+     S03
+        has 20% branch instructions which execute in the EX stage and produce the next instruction pointer
+        at the end of the EX stage in the old design and at the end of the EX2 stage in the new design. The
+        IF stage stalls after fetching a branch instruction until the next instruction pointer is computed. All
+        instructions other than the branch instruction have an average CPI of one in both the designs. The
+        execution times of this program on the old and the new design are P and Q nanoseconds,
+        respectively. The value of P/Q is __________.
+
+
+CQ.44   The memory access time is 1 nanosecond for a read operation with a hit in cache, 5 nanoseconds
+        for a read operation with a miss in cache, 2 nanoseconds for a write operation with a hit in cache
+        and 10 nanoseconds for a write operation with a miss in cache. Execution of a sequence of
+        instructions involves 100 instruction fetch operations, 60 memory operand read operations and 40
+        memory operand write operations. The cache hit-ratio is 0.9. The average memory access time (in
+        nanoseconds) in executing the sequence of instructions is __________.
+
+
+
+
+CS                                                                                                          11/14
+GATE 2014                                          SET-3                         COMPUTER – CS
+ Q.45
+
+
+
+
+                                                                                         )
+                                                                             14
+        The above synchronous sequential circuit built using JK flip-flops is initialized with
+              = 000. The state sequence for this circuit for the next 3 clock cycles is
+
+        (A) 001, 010, 011
+        (B) 111, 110, 101
+        (C) 100, 110, 111
+                                                               20
+        (D) 100, 011, 001
+
+ Q.46
+                                      AT
+        With respect to the numerical evaluation of the definite integral,   =           , where   and   are
+
+
+            I)                           E
+        given, which of the following statements is/are TRUE?
+
+
+
+            II)
+                     The value of obtained using the trapezoidal rule is always greater than or equal to the
+                     exact value of the definite integral.
+                     The value of obtained using the Simpson’s rule is always equal to the exact value of
+
+        (A) I only       (G
+                     the definite integral.
+                                (B) II only             (C) Both I and II        (D) Neither I nor II
+
+
+ Q.47
+
+     S03
+        The value of the integral given below is
+
+
+                                                         cos
+
+
+        (A) −2                  (B)                     (C) −                    (D) 2
+
+CQ.48   Let be a sample space and two mutually exclusive events and be such that         ∪ = . If
+         (∙) denotes the probability of the event, the maximum value of ( ) ( ) is __________.
+
+
+
+
+CS                                                                                                       12/14
+GATE 2014                                    SET-3                      COMPUTER – CS
+ Q.49 Consider the set of all functions : {0,1, … ,2014} → {0,1, … ,2014} such that () = ,
+      for all 0 ≤ ≤ 2014. Consider the following statements:
+
+             . For each such function it must be the case that for every , ( ) = .
+             . For each such function it must be the case that for some , ( ) = .
+             . Each such function must be onto.
+
+        Which one of the following is CORRECT?
+
+        (A)      ,       and     are true
+        (B) Only           and       are true
+        (C) Only           and       are true                                                       )
+        (D) Only           is true
+                                                                                         14
+ Q.50
+                                                                             20
+        There are two elements , in a group ( ,∗) such that every element in the group can be
+        written as a product of some number of x's and 's in some order. It is known that
+
+                                         ∗
+
+                                                AT
+                                                =       ∗    =   ∗   ∗   ∗   =   ∗   ∗
+
+        where is the identity element. The maximum number of elements in such a group is
+                                                                                         ∗    =
+
+
+        __________.
+
+                                                   E
+ Q.51   If
+        (A)
+               is a forest with
+                     /
+                               (G     vertices and
+                                        (B)         /
+                                                            connected components, how many edges does
+                                                                      (C)    −                (D)   −
+                                                                                                         have?
+                                                                                                         +1
+
+
+
+ Q.52S03
+        Let denote the minimum degree of a vertex in a graph. For all planar graphs on
+          ≥ 3, which one of the following is TRUE?
+
+        (A)     In any planar embedding, the number of faces is at least             +2
+                                                                                                          vertices with
+
+
+
+
+C       (B)
+
+        (C)
+                In any planar embedding, the number of faces is less than
+
+                There is a planar embedding in which the number of faces is less than
+                                                                                         +2
+
+                                                                                                    +2
+
+
+        (D)     There is a planar embedding in which the number of faces is at most
+
+
+
+
+CS                                                                                                                  13/14
+GATE 2014                                        SET-3                           COMPUTER – CS
+ Q.53   The CORRECT formula for the sentence, “not all rainy days are cold” is
+        (A) ∀d (Rainy(d) ∧∼Cold(d))
+        (B) ∀d (∼Rainy(d) → Cold(d))
+        (C) ∃d (∼Rainy(d) → Cold(d))
+        (D) ∃d (Rainy(d) ∧∼Cold(d))
+
+
+
+ Q.54   Consider the following relational schema:
+
+        employee(empId,empName,empDept)
+        customer(custId,custName,salesRepId,rating)
+                                                                                     )
+        SELECT empName
+                                                                        14
+        salesRepId is a foreign key referring to empId of the employee relation. Assume that each
+        employee makes a sale to at least one customer. What does the following query return?
+
+
+        FROM employee E
+        WHERE NOT EXISTS (SELECT custId
+                          FROM customer C
+                          WHERE C.salesRepId = E.empId
+                          AND C.rating <> ’GOOD’);
+                                                             20
+        (A)
+        (B)                          AT
+              Names of all the employees with at least one of their customers having a ‘GOOD’ rating.
+              Names of all the employees with at most one of their customers having a ‘GOOD’ rating.
+        (C)
+        (D)                             E
+              Names of all the employees with none of their customers having a ‘GOOD’ rating.
+              Names of all the employees with all their customers having a ‘GOOD’ rating.
+
+ Q.55
+                         (G
+        Let ⊕ denote the Exclusive OR (XOR) operation. Let ‘1’ and ‘0’ denote the binary constants.
+        Consider the following Boolean expression for F over two variables P and Q:
+
+                                ( , ) = (1⨁ )⨁( ⨁ ) ⨁ (( ⨁ )⨁( ⨁0))
+
+
+
+     S03
+        The equivalent expression for F is
+
+        (A)   +                (B)    +                (C)   ⨁                (D)    ⨁
+
+
+
+
+C                             END OF THE QUESTION PAPER
+
+
+
+
+CS                                                                                                      14/14
+                           GATE 2014
+ Answer Keys for CS ‐ Computer Science and Information Technology
+                     SESSION ‐ 3                           SESSION ‐ 3
+Section Q. No.                       Section Q. No.
+                 Key / Range Marks                    Key / Range Marks
+ GA       1           D          1     CS      24           B          1
+ GA       2            C         1     CS      25           D          1
+ GA       3            C         1     CS      26         1 to 1       2
+ GA       4            C         1     CS      27      256 to 256      2
+ GA       5            C         1     CS      28           A          2
+ GA       6           B          2     CS      29           A          2
+ GA       7           D          2     CS      30           D          2
+ GA       8           D          2     CS      31         7 to 7       2
+ GA       9            C         2     CS      32       5.5 to 5.5     2
+ GA       10           C         2     CS      33      122 to 122      2
+ CS       1           D          1     CS      34           A          2
+ CS       2           D          1     CS      35           A          2
+ CS       3         5 to 5       1     CS      36            C         2
+ CS       4           A          1     CS      37      150 to 150      2
+ CS       5         2 to 2       1     CS      38           B          2
+ CS       6         4 to 4       1     CS      39      110 to 110      2
+ CS       7           B          1     CS      40           A          2
+ CS       8            C         1     CS      41           D          2
+ CS       9            C         1     CS      42           B          2
+ CS       10          A          1     CS      43     1.50 to 1.60     2
+ CS       11        7 to 7       1     CS      44     1.68 to 1.68     2
+ CS       12          A          1     CS      45            C         2
+ CS       13       19 to 19      1     CS      46            C         2
+ CS       14          A          1     CS      47           A          2
+ CS       15        3 to 3       1     CS      48     0.25 to 0.25     2
+ CS       16           C         1     CS      49           B          2
+ CS       17           C         1     CS      50         4 to 4       2
+ CS       18          D          1     CS      51            C         2
+ CS       19          B          1     CS      52           A          2
+ CS       20        6 to 6       1     CS      53           D          2
+ CS       21          A          1     CS      54           D          2
+ CS       22          B          1     CS      55           D          2
+ CS       23          B          1
+

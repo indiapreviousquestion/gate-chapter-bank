@@ -1,0 +1,386 @@
+MA
+MA : MATHEMATICS
+Duration : Three Hours Maximum Marks :100
+Read the following instructions carefully.
+This question paper contains 16 printed pages including pages for rough work. Please check all pages and
+report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified locations
+on the right half of the Optical Response Sheet (ORS).
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All questions in this paper are of objective type.
+Questions must be answered on Optical Response Sheet (ORS) by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number on the left hand side of the ORS. Each
+question has only one correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+There are a total of 60 questions carrying 100 marks. Questions 1 through 20 are 1-mark questions,
+questions 21 through 60 are 2-mark questions.
+Questions 51 through 56 (3 pairs) are common data questions and question pairs (57, 58) and (59, 60) are
+linked answer questions. The answer to the second question of the above 2 pairs depends on the answer
+to the first question of the pair. If the first question in the linked pair is wrongly answered or is
+un-attempted, then the answer to the second question in the pair will not be evaluated.
+Un-attempted questions will carry zero marks.
+Wrong answers will carry NEGATIVE marks. For Q.1 to Q.20, % mark will be deducted for each wrong
+answer. For Q. 21 to Q. 56, % mark will be deducted for each wrong answer. The question pairs
+(Q.57, Q.58), and (Q.59, Q.60) are questions with linked answers. There will be negative marks only for
+wrong answer to the first question of the linked answer question pair i.e. for Q.57 and Q.59, % mark will
+be deducted for each wrong answer. There is no negative marking for Q.58 and Q.60.
+10.
+Calculator (without data connectivity) is allowed in the examination hall.
+11.
+Charts, graph sheets or tables are NOT allowed in the examination hall.
+12.
+Rough work can be done on the question paper itself. Additionally, blank pages are given at the end of
+the question paper for rough work.
+MA
+1/16Notations and Symbols used
+X\Y {xe X:x¢Y}
+Z The set of all integers
+Q The set of all rational numbers
+R The set of all real numbers
+Cc The set of complex numbers
+R° { @,--+-.%,) 14,€ R for 1 <isn}
+f The vector space of all sequences {x, } in C such that }\|x,| <0
+6 The vector space of all sequences {x,} in C such that x, #0 for at most
+a finitely many values of n
+||-| The p-norm for 1< p<co
+Pp
+A The transpose of the matrix A
+U(a,b) Uniform distribution on the interval (a,b)
+iE pyects Mel k th divided difference of f at Xpeses Xj
+n n!
+r r! (n-r)!
+E(X) Expectation of the random variable X
+MA 2162009 MA
+Q. 1- Q. 20 carry one mark each.
+Q.1 The dimension of the vector space V = { A= i) en ay ec, a= - aj} over the field R is
+rn?
+(A) n? (B) n?-1 (C) n’=n @) >
+0.023
+Q.2 _ The minimal polynomial associated with the matrix | 1 0 2] is
+52 aes ll
+(A) P-x? -2x-3 (B) x —x* +2x-3
+(C) x -x?-3x-3 (D) x° -x? +3x-3
+Q.3 For the function f(z) =sin : , the point z=0 is
+cos(1/z)
+(A) a removable singularity (B) a pole
+(C) an essential singularity (D) a non-isolated singularity
+15
+= ve 4 ae fide _
+Q.4 Let f= Qe for ze C. If C:|z-i]=2 then < 2-8
+(A) 27i(1+15i) (B) 27i(1—-15i) (C) 4zi(1+15i) (D) 227i
+1
+Q.5 For what values of @ and f, the quadrature formula f f (x)dx=a f (-1)+ f(B) is exact for all
+-1
+polynomials of degree < 1?
+(A) @=1,B =1 (B) @=-1,B=1 (C) a=1,B =-1 (D) a@=-1,B =-1
+Q.6 Let f :[0,4] — R be a three times continuously differentiable function. Then the value of
+f[1,2,3,4] is
+at £® for some & € (0,4) (B) £® for some & € (0,4)
+oq Lo “6 for some & € (0,4) p) £ £@ for some & € (0,4)
+MA
+3/162009
+Which one of the following is TRUE ?
+Q.7
+(A) Every linear programming problem has a feasible solution.
+(B) If a linear programming problem has an optimal solution then it is unique.
+(C) The union of two convex sets is necessarily convex.
+D) Extreme points of the disk x? + y’ <1 are the points on the circle x’ + y? =1.
+Ps
+Q.8
+The dual of the linear programming problem:
+Minimize c'x subjectto Ax>b and x>0 is
+(A) Maximize b’ w subject to A’w2e¢ and w>0
+(B) Maximize b’w subjectto A’ w<e and w>0
+(C) Maximize b’ w subject to A’ w<c and wis unrestricted
+(D) Maximize b’w subjectto A’ w>c and w is unrestricted
+The resolvent kernel for the integral equation u(x)= F(x) + J ef) u(t)dt is
+log2
+(A) cos(x—t) (B) | (c) i> (D) e2(!-*)
+Consider the metrics 4u.a)-{flro-sofar| and d,, (f.8)= sup |/()— g(t) on the space
+Q.10
+X =C[a,b] of all real valued continuous functions on [a,b]. Then which of the following is
+TRUE ?
+(A) Both (X,d,) and (X,d,,) are complete.
+(B) (X,d,) is complete but (X,d,,) is NOT complete.
+(C) (X,d,,) is complete but (X,d,) is NOT complete.
+(D) Both (X,d,) and (X,d,,) are NOT complete.
+A function / :R > R need NOT be Lebesgue measurable if
+Q.11
+(A) f is monotone
+(B) {x € R: f(x) = @} is measurable for each a c Q
+(C) {x € R: f(x) = @} is measurable for each @c R
+(D) For each open set G in R, f~'(G) is measurable
+MAQ.12 Let {e,}” be an orthonormal sequence in a Hilbert space H and let x (#0)€H. Then
+nIn=l
+(A) lim (x, e,) does not exist
+neo
+(B) lim(x,e,) =|
+(C) lim (x,e,) =1
+(D) lim(x,e,) =0
+Q.13 The subspace Q x [0, 1] of R? (with the usual topology) is
+(A) dense in R? (B) connected
+(C) separable (D) compact
+Q.14 Z, [x]/(x° +x? +1) is
+(A) a field having 8 elements (B) a field having 9 elements
+(C) an infinite field (D) NOT a field
+Q.15 The number of elements of a principal ideal domain can be
+(A) 15 (B) 25 (C) 35 (D) 36
+Q.16 Let F, G and H be pairwise independent events such that P(F)=P(G)=P(H) =; and
+(FONGNA)= ;. Then the probability that at least one event among F', G and H occurs is
+11 7 5 3
+A 5 85 On O)7
+A) — B) — Cc) — D) —
+MA 5/16ca ua
+Q.17 Let X be arandom variable such that E(X*) =E(X)=1. Then E(X'™) =
+(A) 0 (B) 1 cz (D) 2° +1
+Q.18 For which of the following distributions, the weak law of large numbers does NOT hold ?
+(A) Normal (B) Gamma (C) Beta (D) Cauchy
+Q.19 If D= ‘3 then the value of (x") is
+; dx (xD +1)
+(A) log x (py 28% (©) 282 (py 18%
+i * x
+Q.20 The equation (a xy’ + ycos x) dx+(x’y? + B sin x) dy=0 is exact for
+3 3
+(A) a=5,8 (B) B 5
+A) a= Po =1 B) a= t =—
+2 2
+OQa=7 B (D) B 3
+C)a=-, B=1 D) a=1, B=—
+Q. 21 to Q. 60 carry two marks each.
+Qapul
+1 0 0
+A= 13 0
+2
+0 142 atsiN3
+2
+then the trace of A'™ is
+(A) 0 (B) 1 (C) 2 (D) 3
+Q.22 Which of the following matrices is NOT diagonalizable ?
+rt @/{) ° ©? 7 o>?
+1 2 3 2 Pe 01
+MA 6/162009 MA
+1 -l 0
+Q.23 Let V be the column space of the matrix A=|1 2 |. Then the orthogonal projection of | 1 | on
+1 -l 0
+V is
+0 0 1 1
+(A)| 1 (B)| 0 (C)} 1 ()} 0
+Q.1 0 1
+Q.24 Let = a,(z+1)" be the Laurent series expansion of f(z) = sn( 4). Then a_, =
+= z
+-1.,
+(A) 1 (B) 0 (C) cos(1) (D) F hens
+Q.25 Let u(x, y) be the real part of an entire function f(z) =u(x, y)+iv(x, y) for z=x+iyeC. If
+C is the —T oriented boundary of a rectangular region R in R?, then
+{ [e-F4)-
+Cc
+(A) 1 (B) 0 (C) 2x (D)
+Q.26 Let :[0,1] >R be three times continuously differentiable. Suppose that the iterates defined by
+Xnut = 9(%,), 220 converge to the fixed point € of @. If the order of convergence is three then
+(A) 9) =0, (€)=0 (B) 9(€) #0, 9(E)=0
+(© 96) =0, 9(€) #0 ) 9(€) #0, (€) #0
+z
+Q.27 Let f :[0,2]— R be a twice continuously differentiable function. If f f (x)dx=2f (1), then the
+0
+error in the approximation is
+(A) f os for some & € (0,2) () os for some & € (0,2)
+of re for some & € (0,2) p) £ re for some & € (0,2)
+MA 762009
+Q.28 Fora fixed t€ R , consider the linear programming problem:
+Maximize z=3x+4y
+subjectto x+y <100
+x+3ySt
+and x20, y20
+The maximum value of z is 400 for t=
+(A) 50 (B) 100 (C) 200 (D) 300
+Q.29 The minimum value of z= 2x, — x, + x, —5x, + 22x; subject to
+%,— 2x, +x, =6
+Xy +x, -4x, =3
+x, +3x,+2x, =10
+x; oh at OP eee |
+is
+(A) 28 (B) 19 (C) 10 (D) 9
+Q.30 Using the Hungarian method, the optimal value of the assignment problem whose cost matrix is given
+by
+5 pe} 14 8
+10 25 1 23
+35 16 15 12
+16 23 i iL
+is
+(A) 29 (B) 52 (C) 26 (D) 44
+Q.31 Which of the following sequence { A Ks of functions does NOT converge uniformly on [0,1] ?
+(A) =< (B) f,(x)=(-x)"
+x +nx sin(nx +n)
+(©) f, = Oy. =>—_——___—
+Q.32 Let E={(x,y)€ R?:0<x<y}. Then [f ye"? dedy=
+E
+1 3
+(A) 4 (B) 2
+A) = 'B) —
+4 3
+(C) 3 (D) 4
+Cys ey
+MA ~e2009 MA
+Q.33 Let f,=+>. Jab (i (l-x)"* for xe[0,1], n=1, 2,.... If lim f,(x)= f(x) for
+N kd neo
+x€ [0,1], then the maximum value of f(x) on [0,1] is
+1 1 1
+B) = oC — Dp) =
+(A) 1 ®)> OO; socaaer
+Q.34 Let f: (cans lI-Il,) — C be a non-zero continuous linear functional. The number of Hahn-Banach
+extensions of f to(/, ||-||,) is
+(A) one (B) two
+(C) three (D) infinite
+QV35e ees (A ‘ lI-IL) > (A, lI-{l) is the identity map, then
+(A) both J and J! are continuous
+(B) I is continuous but J~' is NOT continuous
+(CT ~ is continuous but J is NOT continuous
+(D) neither J nor J™ is continuous
+Q.36 Consider the topology t= {G CR : R\G is compact in (R, t,)} U { ¢, R} on R, where 1, is the usual
+topology on R and @ is the empty set. Then (R, 7) is
+(A) a connected Hausdorff space
+(B) connected but NOT Hausdorff
+(C) Hausdorff but NOT connected
+(D) neither connected nor Hausdorff
+Q.37 Let
+T, ={GCR: Gis finite or R \ G is finite}
+and
+Tt = {G CR: Gis countable or R \ G is countable}.
+Then
+(A) neither T, nor T, is a topology on R
+(B) T, is a topology on R but T, is NOT a topology on R
+(C) T, is a topology on R but T, is NOT a topology on R
+(D) both 7, and T, are topologies on R
+MA 9/16Which one of the following ideals of the ring Z [i] of Gaussian integers is NOT maximal ?
+Q.38
+(A) (1+i) (B) (1-i) (© (2+) () (3+)
+If Z(G) denotes the centre of a group G , then the order of the quotient group G/Z(G) cannot be
+Q.39
+(A) 4 (B) 6 (© 15 (D) 25
+Let Aut(G) denote the group of automorphisms of a group G. Which one of the following is NOT a
+Q.40
+cyclic group ?
+(A) Aut (24) (B) Aut (Z6) (C) Aut (Zg) (D) Aut (Zio)
+Let X be a non-negative integer valued random variable with E(X*)=3 and E(X)=1. Then
+Q.41
+¥ i P(X 2i)=
+isl
+(A) 1 (B) 2 (C) 3 (D) 4
+Let X be a random variable with probability density function f € { fy, fi}, where
+Q.42
+3x’, if0<x<1
+2xt OL x1
+fy(oe= and f\(x)=
+0, otherwise
+0, otherwise
+For testing the null hypothesis H,: f = f, against the alternative hypothesis H,: f = f, at level of
+significance @ = 0.19 , the power of the most powerful test is
+(A) 0.729 (B) 0.271 (C) 0.615 (D) 0.385
+Let X and Y be independent and identically distributed U(0,1) random variables. Then
+Q.43
+ry {x a }
+2
+2
+1 1 1 2
+(A) D (B) 4 ( 5 (D) 3
+Ay B) — Cy= D) =
+Let X and Y be Banach spaces and let T : X—Y bea linear map. Consider the statements:
+Q.44
+P: If x, —>x in X then Tx, >Tx in Y.
+Q: If x, xin X and Tx, > yin Y then Tx= y.
+Then
+(A) P implies Q and Q implies P
+(B) P implies Q but Q does not imply P
+(C) Q implies P but P does not imply 0
+(D) neither P implies Q nor Q implies PMA
+If y(x) =x is a solution of the differential equation y [3+] - y) =0, 0<x<oce, then its
+” 2 1 ,
+Q.45
+x- s
+general solution is
+(A) (a+Be**)x — (B) (a+ Be* )x (C) ax+ Be* (D) (ae* + B)x
+Let P,(x) be the Legendre polynomial of degree n such that P (1) =1, n=1,2,.... If
+Q.46
+En ‘
+ipxaom ro) dx =20,
+Al J=1
+then n=
+(A) 2 (B) 3 (C) 4 (D) 5
+d Renn : dz dz 2 2 7
+Q.47
+The integral surface satisfying the equation ee +y° and passing through the curve
+x
+x=l-t, y=l+t, z=1+?’ is
+1). oy lin 2\
+(A) zaxyt5(x = ) (B) zaxy+o(x -y )
+1 2 i! 2
+(C) z=xy+2(x?-y?) (D) z= toe (x -y 2)
+For the diffusion problem u,, =u,(0<x<2,t>0), u(0,t)=0, u(z,t)=0 and u(x,0) =3sin 2x,
+Q.48
+the solution is given by
+(A) 3e~ sin 2x (B) 3e™ sin2x (C) 3e™ sin 2x (D) 3e™ sin2x
+A simple pendulum, consisting of a bob of mass m connected with a string of length a, is oscillating in
+Q.49
+a vertical plane. If the string is making an angle @ with the vertical, then the expression for the
+Lagrangian is given as
+(A) ma? Ge sin fF} (B) amgasin'($|
+P ma 2g
+(C) ma? E - 28 sin? G ) (D)> Ger cos@ )
+The extremal of the functional I ytx? eo * Nae y(0)=0, y(1)=0 is
+Q.50
+(A) 4(x? — x) (B) 3(x? —x) (C) 2(x? — x) (D) x? -x
+MA
+11/162009 MA
+Common Data Questions
+Common Data for Questions 51 and 52:
+Let T ; R° > R? be the linear transformation defined by
+T (X1%p1%) = (%, +3x, +24, 3x, +42, +45, 24, +25 —x,).
+Q.51 The dimension of the range space of T? is
+(A) 0 (B) 1 (C) 2 (D) 3
+Q.52 The dimension of the null space of T? is
+(A) 0 (B) 1 (C) 2 (D) 3
+Common Data for Questions 53 and 54:
+Let y,(x)=1+x and y, (x) = e* be two solutions of y"(x) + P(x) y’(x) + Q(x) y(x) =0.
+Q.53 P(x)=
+(A) 1+x (B) -1-x © = (py 2
+Q.54 The set of initial conditions for which the above differential equation has NO solution is
+(A) y(0)=2, yO) =1 (B) y()=0, y“()=1
+(C) yd) =1, yd) =0 (D) y(2)=1, y'(2)=2
+Common Data for Questions 55 and 56:
+Let X and Y be random variables having the joint probability density function
+: camel if < O0<y<l
+e , if -0o<x<00, y
+0, otherwise
+Q.55 The variance of the random variable X is
+1 1 7 5
+Aa ®)7 OB O) >
+A) = B) — (0) D) —
+Q.56 The covariance between the random variables X and Y is
+1 1 1 1
+( 3 ¢ air ( 1G ( DP
+A) = B) — C) = D) —
+MA s 12/162009 MA
+Linked Answer Questions
+Statement for Linked Answer Questions 57 and 58 :
+e
+Consider the function f(z) = 2
+f z(z’ +1)
+Q.57 _ The residue of f at the isolated singular point in the upper half plane {z = x + iy C: y>0} is
+=4 -] 4
+a B) a ai ;
+2e (B) P= (C) 3 (D)
+Q.58 The Cauchy Principal Value of the integral j sinx dx '
+2 x(x? +1)
+(A) -27(1+ 2e") (B) m(1-e") (C) 27(1+e) (D) -2(1+e")
+Statement for Linked Answer Questions 59 and 60:
+Let f (x, y) = key — Py — xy? for (x, y) € R?, where k is a real constant. The directional derivative of f at the
+point (1,2) in the direction of the unit vector w= sh =i ) » 38
+v2" V2) ° Va"
+Q.59 The value of k is
+(A) 2 (B) 4 (C)1 (D) -2
+Q.60 The value of f ata local minimum in the rectangular region R = {ox y)€ R?: |x| <3 ly| < 3| is
+-7
+(A) -2 (B) -3 (C) ry (D) 0
+END OF THE QUESTION PAPER
+MA 13/16

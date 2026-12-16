@@ -1,0 +1,1015 @@
+               GATE 2014: General Instructions during Examination
+
+   1. Total duration of the GATE examination is 180 minutes.
+   2. The clock will be set at the server. The countdown timer at the top right corner of
+      screen will display the remaining time available for you to complete the examination.
+      When the timer reaches zero, the examination will end by itself. You need not
+      terminate the examination or submit your paper.
+   3. Any useful data required for your paper can be viewed by clicking on the Useful
+      Common Data button that appears on the screen.
+   4. Use the scribble pad provided to you for any rough work. Submit the scribble pad at
+      the end of the examination.
+   5. You are allowed to use a non-programmable type calculator, however, sharing of
+      calculators is not allowed.
+   6. The Question Palette displayed on the right side of screen will show the status of
+      each question using one of the following symbols:
+
+
+
+
+The Marked for Review status for a question simply indicates that you would like to look at
+that question again. If a question is answered, but marked for review, then the answer will
+be considered for evaluation unless the status is modified by the candidate.
+
+Navigating to a Question :
+
+   7. To answer a question, do the following:
+         a. Click on the question number in the Question Palette to go to that question
+            directly.
+         b. Select an answer for a multiple choice type question by clicking on the bubble
+            placed before the 4 choices, namely A, B, C and D. Use the virtual numeric
+            keypad to enter a number as answer for a numerical type question.
+         c. Click on Save & Next to save your answer for the current question and then go
+            to the next question.
+         d. Click on Mark for Review & Next to save your answer for the current question
+            and also mark it for review, and then go to the next question.
+Caution: Note that your answer for the current question will not be saved, if you navigate
+to another question directly by clicking on a question number without saving the answer to
+the previous question.
+
+You can view all the questions by clicking on the Question Paper button. This feature is
+provided, so that if you want you can just see the entire question paper at a glance.
+
+Answering a Question :
+
+   8. Procedure for answering a multiple choice (MCQ) type question:
+         a. Choose one answer from the 4 options (A,B,C,D) given below the question,
+            click on the bubble placed before the chosen option.
+         b. To deselect your chosen answer, click on the bubble of the chosen option again
+            or click on the Clear Response button.
+         c. To change your chosen answer, click on the bubble of another option.
+         d. To save your answer, you MUST click on the Save & Next button.
+
+   9. Procedure for answering a numerical answer type question:
+         a. To enter a number as your answer, use the virtual numerical keypad.
+         b. A fraction (e.g. -0.3 or -.3) can be entered as an answer with or without '0'
+             before the decimal point. As many as four decimal points, e.g. 12.5435 or
+             0.003 or -932.6711 or 12.82 can be entered.
+         c. To clear your answer, click on the Clear Response button.
+         d. To save your answer, you MUST click on the Save & Next button
+   10. To mark a question for review, click on the Mark for Review & Next button. If an
+      answer is selected (for MCQ) or entered (for numerical answer type) for a question
+      that is Marked for Review, that answer will be considered in the evaluation unless
+      the status is modified by the candidate.
+
+   11. To change your answer to a question that has already been answered, first select
+      that question for answering and then follow the procedure for answering that type of
+      question.
+   12. Note that ONLY Questions for which answers are saved or marked for review after
+      answering will be considered for evaluation.
+
+
+      Choosing a Section :
+
+   13. Sections in this question paper are displayed on the top bar of the screen. Questions
+      in a Section can be viewed by clicking on the name of that Section. The Section you
+      are currently viewing will be highlighted.
+   14. A checkbox is displayed for every optional Section, if any, in the Question Paper. To
+      select the optional Section for answering, click on the checkbox for that Section.
+   15. If the checkbox for an optional Section is not selected, the Save & Next button and
+      the Mark for Review & Next button will NOT be enabled for that Section. You will
+      only be able to see questions in this Section, but you will not be able to answer
+      questions in the Section.
+   16. After clicking the Save & Next button for the last question in a Section, you will
+      automatically be taken to the first question of the next Section in sequence.
+   17. You can move the mouse cursor over the name of a Section to view the answering
+      status for that Section.
+
+
+Changing the Optional Section :
+
+   18. After answering the chosen optional Section, partially or completely, you can change
+      the optional Section by selecting the checkbox for a new Section that you want to
+      attempt. A warning message will appear along with a table showing the number of
+      questions answered in each of the previously chosen optional Sections and a
+      checkbox against each of these Sections. Click on a checkbox against a Section that
+      you want to reset and then click on the RESET button. Note that RESETTING a Section
+      will DELETE all the answers for questions in that Section. Hence, if you think that you
+      may want to select this Section again later, you will have to note down your answers
+      for questions in that Section. If you do not want to reset the Section and want to
+      continue answering the previously chosen optional Section, then click on the BACK
+      button.
+
+   19. If you deselect the checkbox for an optional Section in the top bar, the following
+      warning message will appear: "Deselecting the checkbox will DELETE all the answers
+      for questions in this Section. Do you want to deselect this Section?” If you want to
+      deselect, click on the RESET button. If you do not want to deselect, click on the BACK
+      button.
+
+   20. You can shuffle between different Sections or change the optional Sections any
+      number of times.
+                                       GATE 2014 Examination
+                                        MN: Mining Engineering
+Duration: 180 minutes                                                                        Maximum Marks: 100
+
+Read the following instructions carefully.
+
+    1. To login, enter your Registration Number and password provided to you. Kindly go through the various
+       symbols used in the test and understand their meaning before you start the examination.
+    2. Once you login and after the start of the examination, you can view all the questions in the question
+       paper, by clicking on the View All Questions button in the screen.
+    3. This question paper consists of 2 sections, General Aptitude (GA) for 15 marks and the subject
+       specific GATE paper for 85 marks. Both these sections are compulsory.
+       The GA section consists of 10 questions. Question numbers 1 to 5 are of 1-mark each, while question
+       numbers 6 to 10 are of 2-mark each.
+       The subject specific GATE paper section consists of 55 questions, out of which question numbers 1 to
+       25 are of 1-mark each, while question numbers 26 to 55 are of 2-mark each.
+    4. Depending upon the GATE paper, there may be useful common data that may be required for
+       answering the questions. If the paper has such useful data, the same can be viewed by clicking on the
+       Useful Common Data button that appears at the top, right hand side of the screen.
+    5. The computer allotted to you at the examination center runs specialized software that permits only one
+        answer to be selected for multiple-choice questions using a mouse and to enter a suitable number for
+        the numerical answer type questions using the virtual keyboard and mouse.
+    6. Your answers shall be updated and saved on a server periodically and also at the end of the
+        examination. The examination will stop automatically at the end of 180 minutes.
+    7. In each paper a candidate can answer a total of 65 questions carrying 100 marks.
+    8. The question paper may consist of questions of multiple choice type (MCQ) and numerical answer
+        type.
+    9. Multiple choice type questions will have four choices against A, B, C, D, out of which only ONE is the
+        correct answer. The candidate has to choose the correct answer by clicking on the bubble (⃝) placed
+        before the choice.
+    10. For numerical answer type questions, each question will have a numerical answer and there will not be
+        any choices. For these questions, the answer should be enteredby using the virtual keyboard that
+        appears on the monitor and the mouse.
+    11. All questions that are not attempted will result in zero marks. However, wrong answers for multiple
+        choice type questions (MCQ) will result in NEGATIVE marks. For all MCQ questions a wrong
+        answer will result in deduction of⅓ marks for a 1-mark question and ⅔ marks for a 2-mark question.
+    12. There is NO NEGATIVE MARKING for questions of NUMERICAL ANSWER TYPE.
+    13. Non-programmable type Calculator is allowed. Charts, graph sheets, and mathematical tables are NOT
+        allowed in the Examination Hall. You must use the Scribble pad provided to you at the examination
+        centre for all your rough work. The Scribble Pad has to be returned at the end of the examination.
+
+    Declaration by the candidate:
+
+    “I have read and understood all the above instructions. I have also read and understood clearly the
+    instructions given on the admit card and shall follow the same. I also understand that in case I am found to
+    violate any of these instructions, my candidature is liable to be cancelled. I also confirm that at the start of
+    the examination all the computer hardware allotted to me are in proper working condition”.
+GATE 2014             SET- 2                                                        General Aptitude -GA
+
+Q. 1 – Q. 5 carry one mark each.
+Q.1    Choose the most appropriate word from the options given below to complete the following
+       sentence.
+
+       A person suffering from Alzheimer’s disease                 short-term memory loss.
+      (A) experienced                                  (B) has experienced
+      (C) is experiencing                              (D) experiences
+
+Q.2    Choose the most appropriate word from the options given below to complete the following
+       sentence.
+
+       ____________ is the key to their happiness; they are satisfied with what they have.
+
+
+
+Q.3
+      (A) Contentment          (B) Ambition
+                                                             20
+                                                       (C) Perseverance
+
+
+
+                                                               14
+                                                                                 (D) Hunger
+
+       Which of the following options is the closest in meaning to the sentence below?
+
+       “As a woman, I have no country.”
+      (A) Women have no country.
+      (B) Women are not citizens of any country.
+      (C) Women’s solidarity knows no national boundaries.
+      (D) Women of all countries have equal legal rights.
+                                                                  )
+Q.4                                                E
+       In any given year, the probability of an earthquake greater than Magnitude 6 occurring in the
+       Garhwal Himalayas is 0.04. The average time between successive occurrences of such earthquakes
+       is ____ years.
+
+                        (G
+Q.5
+
+                          AT
+       The population of a new city is 5 million and is growing at 20% annually. How many years would
+       it take to double at this growth rate?
+      (A) 3-4 years            (B) 4-5 years           (C) 5-6 years             (D) 6-7 years
+
+
+
+
+Q.6
+            02
+Q. 6 – Q. 10 carry two marks each.
+
+
+       In a group of four children, Som is younger to Riaz. Shiv is elder to Ansu. Ansu is youngest in the
+       group. Which of the following statements is/are required to find the eldest child in the group?
+     A Statements
+               1. Shiv is younger to Riaz.
+
+G              2. Shiv is elder to Som.
+      (A) Statement 1by itself determines the eldest child.
+      (B) Statement 2 by itself determines the eldest child.
+      (C) Statements 1 and 2 are both required to determine the eldest child.
+      (D) Statements 1 and 2 are not sufficient to determine the eldest child.
+
+
+
+
+GA                                                                                                           1/2
+GATE 2014             SET- 2                                                        General Aptitude -GA
+Q.7    Moving into a world of big data will require us to change our thinking about the merits of
+       exactitude. To apply the conventional mindset of measurement to the digital, connected world of
+       the twenty-first century is to miss a crucial point. As mentioned earlier, the obsession with
+       exactness is an artefact of the information-deprived analog era. When data was sparse, every data
+       point was critical, and thus great care was taken to avoid letting any point bias the analysis.
+       From “BIG DATA” Viktor Mayer-Schonberger and Kenneth Cukier
+
+       The main point of the paragraph is:
+       (A) The twenty-first century is a digital world
+       (B) Big data is obsessed with exactness
+       (C) Exactitude is not critical in dealing with big data
+       (D) Sparse data leads to a bias in the analysis
+
+Q.8
+
+
+                                                                 20
+       The total exports and revenues from the exports of a country are given in the two pie charts below.
+       The pie chart for exports shows the quantity of each item as a percentage of the total quantity of
+       exports. The pie chart for the revenues shows the percentage of the total revenue generated through
+
+
+                                                                   14
+       export of each item. The total quantity of exports of all the items is 5 lakh tonnes and the total
+       revenues are 250 crore rupees. What is the ratio of the revenue generated through export of Item 1
+       per kilogram to the revenue generated through export of Item 4 per kilogram?
+
+
+                           Exports                                    )          Revenues
+
+                      Item 6
+                       16%
+                                 Item 1
+                                  11%
+                                                     E                    Item 6
+                                                                           19%
+                                                                                         Item 1
+                                                                                          12%
+
+
+
+
+                           (G
+                  Item 5                  Item 2
+                   12%                     20%                                                    Item 2
+                                                                        Item 5                     20%
+                                                                         20%
+
+                       Item 4
+                        22%
+                             AT      Item 3
+                                      19%
+                                                                           Item 4
+                                                                             6%
+                                                                                         Item 3
+                                                                                          23%
+
+
+
+
+Q.9
+       (A) 1:2
+               02               (B) 2:1                  (C) 1:4                 (D) 4:1
+
+
+       X is 1 km northeast of Y. Y is 1 km southeast of Z. W is 1 km west of Z. P is 1 km south of W. Q is
+       1 km east of P. What is the distance between X and Q in km?
+
+     A (A) 1                    (B) √2                   (C) √3                  (D) 2
+
+       10% of the population in a town is HIV+. A new diagnostic kit for HIV detection is available; this
+G
+Q.10
+       kit correctly identifies HIV+ individuals 95% of the time, and HIV− individuals 89% of the time. A
+       particular patient is tested using this kit and is found to be positive. The probability that the
+       individual is actually positive is _______
+
+
+
+                                END OF THE QUESTION PAPER
+
+
+
+
+GA                                                                                                         2/2
+GATE 2014                                                                                                MINING – MN
+
+
+Q. 1 – Q. 25 carry one mark each.
+ Q.1        A block of weight 100 kN rests on a floor as shown in the figure. The coefficient of static friction
+            between the block and the floor is 0.5. A force of 45 kN is applied horizontally on the block. The
+            static frictional force in kN is
+
+                                                   100 kN         Coefficient of static friction = 0.5
+                                     45 kN
+
+
+
+
+        (A) 22.5                    (B) 50.0                      (C) 55.0                         (D) 100.0
+
+ Q.2        A spring of constant stiffness k is stretched from point A to point B (displacement u in the figure)
+            by a force F. The potential energy of the spring is expressed by
+
+
+                                                              k         A
+                                                                            u
+                                                                                B    F
+                                                                                      14)
+        (A)
+                1 2
+                2
+                  ku − Fu
+                                                                    20
+                                                                  (B)
+                                                                         1 2
+                                                                         2
+                                                                           ku + Fu
+
+        (C) ku − F                                                (D) ku + F
+
+ Q.3                                               E
+            If σ s is the induced stress and σ i is the insitu stress at a point below ground, the ‘stress
+
+
+
+        (A)
+                  σs             AT
+            concentration’ at that point is
+
+
+                  σi
+                                    (B)
+                                             σi
+                                             σs
+                                                                  (C)
+                                                                        σi
+                                                                        σs
+                                                                                                   (D)
+                                                                                                         σs
+                                                                                                         σi
+
+ Q.4
+
+
+
+
+ Q.5
+                    (G
+            The components of state of stress at a point in x−y plane are given as σ xx = 5 MPa, σ yy = 10 MPa
+            and τ xy = −2 MPa. The sum of the principal stresses acting on the x−y plane in MPa is _______
+
+
+            The angle 50 15′ 25′′ is expressed in hours, minutes, and seconds as
+
+
+
+ Q.6
+       N(A) 1ℎ 20𝑚𝑚𝑚𝑚𝑚𝑚 1.67𝑠𝑠      (B) 1ℎ 20𝑚𝑚𝑚𝑚𝑚𝑚 16.00𝑠𝑠       (C) 0ℎ 21𝑚𝑚𝑚𝑚𝑚𝑚 1.67𝑠𝑠           (D) 0ℎ 21𝑚𝑚𝑚𝑚𝑚𝑚 16.00𝑠𝑠
+
+            A circular curve has a radius of 200 m and deflection angle of 650. The length of the curve in m is
+
+MQ.7
+        (A) 221                     (B) 227                       (C) 235                          (D) 262
+
+            The weight strength of ANFO of specific gravity 0.8 is 912 kcal/kg. The weight strength of an
+            emulsion explosive of specific gravity 1.2 is 850 kcal/kg. Bulk strength of the emulsion explosive
+            relative to ANFO in percentage is ________________
+
+
+
+
+MN                                                                                                                           1/8
+GATE 2014                                                                                   MINING – MN
+
+
+
+ Q.8        In a cut-and-fill stope, the main purpose of back filling is to
+        (A) reduce ore dilution
+
+        (B) prevent high stress concentrations in far field domain
+
+        (C) prevent displacement due to dilation of fractured wall rock
+
+        (D) improve ore rehandling
+
+ Q.9        Bypass valve in a compressed oxygen type self-contained breathing apparatus is meant to
+        (A) release accumulated nitrogen in the breathing bag
+        (B) release excess pressure in the breathing bag
+
+
+        (D) flush out the apparatus with oxygen on opening the cylinder valve
+                                                                               14
+        (C) supply oxygen directly to wearer in case pressure reducing valve does not function
+
+
+                                                                                 )
+ Q.10       Given S is the setting load and Y is the yield load of a hydraulic prop, the correct relationship is
+
+
+
+ Q.11
+        (A) S < Y                    (B) S > Y
+
+
+            Solution of the differential equation
+                                                    dy
+                                                    dx
+                                                                20
+                                                               (C) S = Y               (D) S = Y2
+
+
+                                                       = ky follows exponential decay (where k is a constant) for
+
+            x ∈ [ 0, ∞ ] if
+
+        (A) k > 0                    (B) k < 0      E         (C) k = 0               (D) k = e
+
+ Q.12
+
+
+ Q.13
+                                   AT
+            The value of k for which the vectors a = 2i - 3 j and b = k i + 4 j are orthogonal to each other is ___
+
+
+            Which one of the following is the most likely mode of slope failure for waste dump
+        (A) Circular                                           (B) Wedge
+
+
+
+
+ Q.14
+        (C) Plane
+                        (G                                     (D) Toppling
+
+
+            The occurrence of head in a single toss of an unbiased coin is given by a random variable X. The
+            variance of X is _______________
+
+ Q.15  N    The divergence of the vector v = ( x + y )(− yi + xj) is
+
+        (A) y − x                    (B) x − y
+
+MQ.16
+            The lim
+                 x →0
+                        x
+                        x
+                            is
+                                                               (C) x 2 − y 2           (D) y 2 − x 2
+
+
+
+
+        (A) −1                       (B) 0                     (C) 1                   (D) non-existent
+
+ Q.17       For Indian coal mines, the ‘maximum allowable concentration’ of respirable dust containing 7.5%
+            free silica in mg/m3 is
+        (A) 2.0                      (B) 2.2                   (C) 2.5                 (D) 2.7
+
+
+
+
+MN                                                                                                                    2/8
+GATE 2014                                                                                     MINING – MN
+
+ Q.18       Given 𝑘𝑘 is the thermal conductivity, 𝜌𝜌 is density and 𝑐𝑐 is specific heat of a rock sample, the thermal
+            diffusivity of the rock sample is
+                𝑘𝑘𝑘𝑘                     𝜌𝜌𝜌𝜌                         𝑘𝑘𝑘𝑘                     𝑘𝑘
+        (A) 𝑐𝑐                       (B) 𝑘𝑘                     (C) 𝜌𝜌                   (D) 𝜌𝜌𝜌𝜌
+
+ Q.19       Cyclone, bag filter and scrubber can be used for control of
+        (A) water pollution                                     (B) air pollution
+
+        (C) soil pollution                                      (D) noise pollution
+
+ Q.20       A mine waste dump of pH 5.2 can be neutralized by adding
+        (A) urea                                                (B) calcium carbonate
+
+
+
+ Q.21
+        (C) sulphuric acid
+                                                                                 14
+                                                                (D) sodium chloride
+
+
+
+                                                                                   )
+            A flat coal seam of thickness (t) 3 m is excavated and broken roof rock has completely filled the
+            space created due to extraction as shown in the figure. If the bulking factor of roof rock is 1.2, the
+            caving height (H) in m is ______________
+
+                                                H
+
+                                                 t
+                                                                 20
+                                                               void
+                                                              space
+
+
+
+ Q.22
+                                                     E
+            A piece of coal sample weighs 10 kg in air and 2 kg when immersed in water. The specific gravity
+
+
+
+ Q.23                             AT
+            of the coal sample is ___________
+
+            In a borehole log of 1.2 m in length, recovery of rock cores in cm is given below
+
+                                                20, 8, 15, 8, 8, 4, 3, 9, 10, 1, 5, 10
+
+
+
+        (A) 29.2       (G
+            The RQD in percentage is
+                                     (B) 31.8                   (C) 45.8                 (D) 50.0
+
+
+ Q.24       An underground coal mine panel produces 520 tonnes per day deploying 220, 200 and 192 persons
+
+     N      in three shifts. As per CMR 1957, the minimum quantity of air in m3/min to be delivered at the last
+            ventilation connection of the panel is ____________
+
+
+MQ.25       In a PERT network, the activities on the critical path are a, b and c. The standard deviations of the
+            durations of these activities are 2, 2 and 1 respectively. The variance of the project duration is
+        (A) 3                        (B) 5                      (C) 9                    (D) 12
+
+
+
+
+MN                                                                                                                  3/8
+GATE 2014                                                                                         MINING – MN
+
+Q. 26 – Q. 55 carry two marks each.
+ Q.26       A particle P is in equilibrium as shown in the figure. The magnitude in kN and the orientation θ in
+            degrees of the force F respectively are
+                                                                   y
+                                                                            F
+
+                                                               p
+                                                                       θ        x
+                                                      150 kN
+                                                                   30 o
+                                                                            200 kN
+
+
+
+        (A) 52.1, 16.1              (B) 221.2, 23.2                (C) 102.3, 53.4            (D) 180.3, 73.9
+
+ Q.27
+                                                                                        14
+            A distributed load of 4 kN/m acts on a beam of 6 m length supported by a hinge and a roller as
+            shown in the figure. The distance in m of the point of zero shear in the beam from the point A is __
+                                                                                4 kN/m
+                                                                                          )
+                                                 A
+
+                                                                   20
+                                                                   6m
+                                                                                    B
+
+
+
+
+ Q.28       A dry rock sample of diameter 50 mm and length 100 mm weighs 300 g. After saturating in brine
+
+            percentage is __________              E
+            solution of specific gravity 1.05, its weight increased to 330 g. The porosity of the rock sample in
+
+
+
+ Q.29
+                                  AT
+            A joint plane of length L and dip δ intersects the toe of a slope as shown in the figure. The weight
+            of the shaded block is W. Uniform water pressure P acts normal to the joint plane. If the cohesion
+            and angle of internal friction of the joint surface are c and φ respectively, then the expression for
+            ‘safety factor’ of the shaded block is
+
+
+                    (G                               L
+                                                               W
+                                                                                Joint plane
+     N                                                δ                P
+
+M       (A)
+                Lc + (W sin δ − LP ) tan φ
+                        W cos δ
+                                                                   (B)
+                                                                           Lc + (W cos δ + LP ) tan φ
+                                                                                   W sin δ
+
+
+                Lc + (W cos δ − LP ) tan φ                                 Lc + (W sin δ + LP ) tan φ
+        (C)                                                        (D)
+                        W sin δ                                                    W cos δ
+
+
+
+
+MN                                                                                                                 4/8
+GATE 2014                                                                                       MINING – MN
+
+ Q.30       The lengths and standard errors of three sections AB, BC, and CD of a straight line AD are given
+            below
+
+                    AB = 125.85±0.021 m; BC= 205.72±0.029 m; CD=246.21±0.025 m
+
+            The standard error in total length AD in m is
+        (A) ±0.0436                    (B) ±0.0350               (C) ±0.0250                (D) ±0.0019
+
+ Q.31       The bearing of side AB of a regular hexagon ABCDEF is 𝑆𝑆 500 10′ 𝐸𝐸 . If the station C is easterly
+            from the station B, the whole circle bearing of the side BC is
+        (A) 650 15′ 25′′               (B) 690 50′ 25′′          (C) 690 15′ 25′′           (D) 690 50′ 0"
+
+ Q.32       In a room-and-pillar stope, bench blasting is conducted using ANFO having density of 800 kg/m3.
+
+
+
+
+        (A) 2.0, 2.6
+                                                                                14
+            The specific gravity of rock is 2.5, hole diameter is 100 mm and spacing to burden ratio is 1.3. The
+            charge length of each blast hole is 80% of the hole length. For a desired powder factor of 0.48
+
+
+                                                                                  )
+            kg/tonne, the spacing and burden of the blast pattern in m respectively are
+                                       (B) 2.3, 1.8              (C) 5.2, 4.0               (D) 1.3, 1.0
+
+ Q.33       Match the following for ore handling operations in an underground metal mine
+
+                    Arrangement
+
+                    (P) Drawpoint
+                                                                  20
+                                                          Description
+
+                                                          (I) arrangement that prevents oversized rock to pass
+
+                    (Q) Ore pass                          (II) a system of vertical or near vertical openings for
+                                                      E        transferring ore from a stope to a single delivery point
+
+                    (R) Grizzly
+
+                                   AT
+                    (S) Finger raise
+
+        (A) P-IV, Q-III, R-II, S-I
+                                                          (III) a place where ore can be loaded and removed
+
+                                                          (IV) a vertical or inclined opening used for transferring ore
+
+                                                                 (B) P-III, Q-IV, R-I, S-II
+
+
+
+ Q.34
+                    (G
+        (C) P-II, Q-IV, R-I, S-III                               (D) P-III, Q-I, R-II, S-IV
+
+            The following characteristic curves (P, Q, R, S) pertain to rotary drilling in rock.
+             y                         y                     y                          y
+
+     N
+M                        P
+            Title of the curve
+            I:
+                                   x
+
+
+                     Torque versus RPM
+                                               Q
+                                                            x
+                                                                   R
+                                                                                    x
+                                                                                                S            x
+
+
+
+            II:      Rate of penetration versus uniaxial compressive strength of rock
+            III:     Rate of penetration versus weight on bit
+            IV:      Specific energy versus weight on bit
+
+            Match the curves with their titles
+        (A) P-III, Q-IV, R-II, S-I                               (B) P-II, Q-IV, R-I, S-III
+
+        (C) P-IV, Q-III, R-II, S-I                               (D) P-I, Q-III, R-II, S-IV
+MN                                                                                                                        5/8
+GATE 2014                                                                                        MINING – MN
+
+
+
+ Q.35       The height H of a drawpoint in a sublevel caving stope is 3.0 m. If the angle of repose (𝜑𝜑) of
+            broken ore is 350, the digging depth y of the loader as shown in the figure in m is _______
+
+
+                                                                     Ore        Waste
+                                                                                rock
+
+
+
+                                                                            ϕ
+                                                                    450 −
+                                                                            2
+                                                 H
+                                                                4
+                                                       ϕ
+                                                        y
+
+
+ Q.36
+                                                                                14
+            For an explosives company, the probability of producing a defective detonator is 0.02. The
+
+
+                                                                                  )
+            probability that a lot of 50 detonators produced by the company contains at most 2 defective
+            detonators is __________
+
+ Q.37       The area enclosed by the curves y = x 2 and y = x 3 for x ∈ [ 0, ∞ ] is
+
+
+
+
+ Q.38
+        (A) 1/12                     (B) 1/6                    20
+                                                               (C) 1/2
+
+
+            The value of a, for which the function below is continuous at x = 1 is
+                                                                                         (D) 1
+
+
+
+
+                                                      E    2 x + ax 2 , x ≤ 1
+                                                  f ( x) = 
+                                                            4 x + 3, x > 1
+
+
+
+ Q.39
+        (A) -5
+
+                                   AT(B) 0                     (C) 5                     (D) 10
+
+            The sum of the infinite series a + ar + ar 2 + ar 3 +  + ar n −1 +  for r < 1 is
+
+        (A) a (1 + r )               (B) a (1 − r )            (C)
+                                                                       a
+                                                                                         (D)
+                                                                                                  a
+
+
+
+ Q.40
+                    (G                                                1+ r                       1− r
+
+            A centrifugal pump has a discharge rate of 2000 L of water per min against a total head of 200 m. If
+            the pump efficiency is 75%, the input power to the pump in kW is
+        (A) 87.20                    (B) 49.05                 (C) 13.33                 (D) 7.50
+
+ Q.41N      A dragline is required to remove 3,00,000 m3 of rock per month on the bank volume basis.
+            Consider the following data for the dragline operation.
+
+M                  Effective working hours per month = 450
+                   Bucket fill factor = 0.8
+                   Cycle time = 65 s
+                   Swell factor of the rock = 1.25
+            The minimum bucket capacity of the dragline in m3 is
+        (A) 7.70                     (B) 9.63                  (C) 12.04                 (D) 18.80
+
+
+
+
+MN                                                                                                             6/8
+GATE 2014                                                                                      MINING – MN
+
+ Q.42       A direct rope haulage pulls 8 tubs loaded with coal through an incline of length 500 m having an
+            inclination of 1 in 6. Consider the following additional data.
+
+                    Capacity of tub = 1.0 tonne
+                    Tare weight of tub = 500 kg
+                    Hauling speed = 9 km per hour
+                    Coefficient of friction between wheel and rail = 1/60
+                    Coefficient of friction between rope and drum = 1/10
+                    Mass of rope per meter = 1.5 kg
+
+            The minimum power required to haul the tubs in kW is
+        (A) 345.50                  (B) 348.60                 (C) 350.10               (D) 365.50
+
+ Q.43       A coal mine receives two bids for purchase of a new dragline. The first bid quotes Rs. 150 crore as
+
+
+            first and second bids in crore of rupees is __________
+                                                                              14
+            a price to be paid in full on delivery. The second bid quotes Rs. 180 crore as a price payable at the
+            end of the third year after delivery. If the discount rate is 12%, the difference in NPV between the
+
+
+                                                                                )
+ Q.44       Match the following in the context of underground mine environment
+
+                       Instrument
+                    P. Haldane apparatus
+                    Q. Godbert-Greenwald apparatus
+                                                               20Measuring parameter
+                                                                I.
+                                                                  II.
+                                                                         Humidity
+                                                                         Air velocity
+                    R. Hygrometer
+                    S. Anemometer                 E               III.   Mine air composition
+                                                                  IV. Ignition point temperature
+
+
+        (A) P-II, Q-I, R-III, S-IV
+
+        (C) P-IV, Q-II, R-III, S-I
+                                  AT                           (B) P-III, Q-IV, R-I, S-II
+
+                                                               (D) P-I, Q-III, R-IV, S-II
+
+ Q.45
+
+
+
+
+ Q.46
+                    (G
+            A mine airway having cross-section of 2.2 m × 2.2 m and length 500 m contains a bend. Given that
+            the airway friction factor is 0.01 Ns2m−4, shock loss factor for the bend is 0.07 and density of air is
+            1.2 kg/m3, the equivalent length of the airway in m is __________
+
+            In order to estimate the NVP in a mine, measurements are made at the main fan as shown below.
+
+     N      Fan speed (RPM)
+                   800
+                                     Fan drift pressure (Pa)
+                                             655
+                                                                         Fan quantity (m3/s)
+                                                                                82.2
+
+
+MQ.47
+                   950
+
+            The NVP in Pa is ____________
+                                             730                                85.5
+
+
+
+
+            The resistances of two splits A and B are 0.35 Ns2m−8 and 0.05 Ns2m−8 respectively. The combined
+            resistance of the shafts and trunk airways is 0.4 Ns2m−8. A booster fan is planned to be installed in
+            split A to increase the quantity flowing through it. Assuming that the surface fan continues to
+            operate at a constant pressure of 1000 Pa, the critical pressure of the booster fan in Pa is _______
+
+
+
+
+MN                                                                                                                    7/8
+GATE 2014                                                                                  MINING – MN
+
+ Q.48       A pitot tube is inserted in a ventilation duct with the nose facing the air flow. A vertical U-tube
+            manometer filled with alcohol (specific gravity 0.8) has been used for pressure measurements such
+            that 10.2 mm is read as the total pressure and 8.8 mm as the static pressure. Given the density of air
+            to be 1.2 kg/m3, the air velocity at the nose of the pitot tube in m/s is ____________
+
+ Q.49
+
+                                                    S
+
+                                               3m
+
+
+                                                A                               B
+
+                                                               4m
+                                                                              14)
+            An illumination source S shown in the figure emits light equally in all directions. At a point A on
+            the floor, the illuminance is 5.0 lux. The illuminance at point B on the floor in lux is ________
+
+ Q.50       Two machines A and B while operating simultaneously produce a sound pressure level of 85 dBA
+
+
+
+        (A) 70.0
+                                                              20
+            at a point. When the machine A stops, the sound pressure level at that point reduces to 80 dBA. The
+            sound pressure level at the same point due to machine A operating alone in dBA is
+                                    (B) 75.0                  (C) 80.0                (D) 83.3
+
+ Q.51       A waste water effluent has BOD5 of 80 mg/L and the reaction rate constant is 0.16 per day. The
+            ultimate BOD in mg/L is
+        (A) 85                      (B) 100
+                                                    E         (C) 120                 (D) 145
+
+ Q.52
+                                  AT
+            A series of tri-axial compression tests conducted on sandstone samples reveal the following
+            relationship between major and minor principal stresses
+
+                                           𝜎𝜎1 = 50 + 3𝜎𝜎3    [stresses are in MPa]
+
+
+
+
+ Q.53
+                    (G
+            The cohesion in MPa and angle of internal friction in degrees of sandstone respectively are
+        (A) 14.43, 30.0             (B) 14.43, 60.0           (C) 0.21,73.9           (D) 0.21,16.1
+
+            Six detonators each having resistance of 1.5 ohm are connected in parallel. A 15 V exploder is
+            connected to the detonators by two single-core cables of resistance 3 ohm each. The current in the
+
+     N      circuit in Ampere is __________
+
+
+            The failure and the repair rates of a shovel are 0.06 hr−1 and 0.04 hr−1 respectively. The availability
+
+MQ.54
+
+
+
+ Q.55
+            of the shovel in percentage is ____________
+
+            The individual reliability values of four sub-systems are given in the figure below. The reliability of
+            the system is _________
+
+                                                        0.6   0.6
+                                                        A      B
+
+
+                                                        C      D
+                                                        0.5   0.5
+
+
+
+
+                                  END OF THE QUESTION PAPER
+MN                                                                                                                8/8
+                                GATE 2014
+                  Answer Keys for MN ‐ Mining Engineering
+Section Q. No.   Key / Range Marks     Section Q. No.    Key / Range     Marks
+  GA       1          D       1          MN      24     1320 to 1320      1
+  GA       2          A       1          MN      25            C          1
+  GA       3           C      1          MN      26            D          2
+  GA       4       25 to 25   1          MN      27       3.4 to 3.5      2
+  GA       5          A       1          MN      28     14.25 to 14.65    2
+  GA       6          A       2          MN      29            C          2
+  GA       7           C      2          MN      30            A          2
+  GA       8          D       2          MN      31            D          2
+  GA       9           C      2          MN      32            B          2
+  GA      10     0.48 to 0.49 2          MN      33            B          2
+  MN       1          B       1          MN      34            C          2
+  MN       2          A       1          MN      35      2.70 to 2.75     2
+  MN       3          D       1          MN      36      0.90 to 0.94     2
+  MN       4       15 to 15   1          MN      37            A          2
+  MN       5           C      1          MN      38            C          2
+  MN       6          B       1          MN      39            D          2
+  MN       7      135 to 142  1          MN      40            A          2
+  MN       8           C      1          MN      41            D          2
+  MN       9           C      1          MN      42            C          2
+  MN      10          A       1          MN      43     21.80 to 21.95    2
+  MN      11          B       1          MN      44            B          2
+  MN      12        6 to 6    1          MN      45       502 to 503      2
+  MN      13          A       1          MN      46       258 to 263      2
+  MN      14     0.25 to 0.25 1          MN      47       874 to 876      2
+  MN      15          B       1          MN      48      4.20 to 4.35     2
+  MN      16          D       1          MN      49        1.0 to 1.2     2
+  MN      17          A       1          MN      50            D          2
+  MN      18          D       1          MN      51            D          2
+  MN      19          B       1          MN      52            A          2
+  MN      20          B       1          MN      53        2.2 to 2.4     2
+  MN      21       30 to 30   1          MN      54        40 to 40       2
+  MN      22     1.25 to 1.25 1          MN      55      0.50 to 0.55     2
+  MN      23           C      1
+

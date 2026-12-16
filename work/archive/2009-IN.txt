@@ -1,0 +1,447 @@
+IN
+IN : INSTRUMENTATION ENGINEERING
+Duration : Three Hours Maximum Marks : 100
+Read the following instructions carefully.
+This question paper contains 16 printed pages including pages for rough work. Please check all pages and
+report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified locations
+on the right half of the Optical Response Sheet (ORS)
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All questions in this paper are of objective type.
+Questions must be answered on Optical Response Sheet (ORS) by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number on the left hand side of the ORS. Each
+question has only one correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+There are a total of 60 questions carrying 100 marks. Questions 1 through 20 are 1-mark questions,
+questions 21 through 60 are 2-mark questions.
+Questions 51 through 56 (3 pairs) are common data questions and question pairs (57, 58) and (59, 60) are
+linked answer questions. The answer to the second question of the above 2 pairs depends on the answer
+to the first question of the pair. If the first question in the linked pair is wrongly answered or is
+un-attempted, then the answer to the second question in the pair will not be evaluated.
+Un-attempted questions will carry zero marks.
+Wrong answers will carry NEGATIVE marks, For Q.1 to Q.20, 4% mark will be deducted for each wrong
+answer. For Q. 21 to Q. 56, % mark will be deducted for each wrong answer. The question pairs
+(Q.57, Q.58), and (Q.59, Q.60) are questions with linked answers. There will be negative marks only for
+wrong answer to the first question of the linked answer question pair i.e. for Q.57 and Q.59, % mark will
+be deducted for each wrong answer. There is no negative marking for Q.58 and Q.60.
+10.
+Calculator (without data connectivity) is allowed in the examination hall.
+1.
+Charts, graph sheets or tables are NOT allowed in the examination hall.
+12.
+Rough work can be done on the question paper itself. Additionally, blank pages are given at the end of
+the question paper for rough work.
+1/162009
+Q. 1 - Q. 20 carry one mark each.
+Q.1 Ifz=x + jy, where x and y are real, the value of le’ is
+(A) 1 (B) Ne ty (C) & (D) e
+Q.2 The value of f S02 de, where the contour of integration is a simple closed curve around the origin,
+is
+(A) 0 (B) 2zj (C) » (D) 1/(2z/)
+Q.3 Let P # 0 be a 3x3 real matrix. There exist linearly independent vectors x and y such that
+Px = 0 and Py = 0. The dimension of the range space of P is
+(A) 0 (B) 1 (C) 2 (D) 3
+*
+Q.4 A sphere of unit radius is centered at the origin. The unit normal at a point (x, y, Z) on the surface of the
+sphere is the vector
+(A) (52) B) (oe Cees ee eee
+3°33 33 V3 V2" 2" 2
+Q.5 An LVDT is supplied with a sinusoidal voltage of amplitude 5 V and frequency 1 kHz. The output is
+connected to an ac voltmeter. The reading of the voltmeter is 1 V for a displacement of 1 mm from the
+null position. When the displacement is 1 mm in the opposite direction from the null position, the
+reading of the voltmeter is
+(A) -1V (B) -0.2V (C) 1V (D) SV
+Q.6 The circuit shown in the figure is
+(A) an all-pass filter (B) a bandpass filter
+(C) a highpass filter (D) a lowpass filter
+IN 216Q.7 The diodes in the circuit shown are ideal. A voltage of 0 V represents :
++5 V
+logic 0 and +5 V represents logic 1. The logic function Z realized by the 4
+circuit for logic inputs X and Y is x K Z
+rom
+AyZ=X +yY (B) Z=X Y (C) Z=X+Y () Z=XY
+Q.8 The minimal sum-of-products expression for the logic PQ 00 O1 11 10
+function f represented by the given Karnaugh map is RS
+00 |} 0;1/0)0
+01 Oo;1;)1)]1
+11 1}/1/;1]0
+10 |0);0/;1)0
+(A) OS+PRS+PQR+PRS+POQOR
+(B) OS+PRS+POR+PRS+POR
+(©) PRS+PQR+PRS+POR
+(D) PRS+PQR+PRS+POR
+Q.9 In the figure shown, the initial state of Q is 0. The output is 4) ar
+observed after the application of each clock pulse. The output
+sequence at Q is
+(A)0000... (B) 1010... (©) 11 Bl... (D) 1000...
+Q.10 The binary representation of the decimal number 1.375 is
+(A) 1.111 (B) 1.010
+(C) 1.011 (D) 1.001
+IN 3/162009 IN
+|
+Q.11 Consider a system consisting of a microprocessor, memory, and peripheral devices connected by a
+common bus. During DMA data transfer, the microprocessor
+(A) only reads from the bus
+(B) only writes to the bus
+(C) both reads from and writes to the bus
+(D) neither reads from nor writes to the bus
+Q.12 The fundamental period of x(t) = 2sin 27 t + 3sin 37 t , with ¢ expressed in seconds, is
+(A) 1s (B) 0.67 (C) 2s (D) 3s
+Q.13 A linear time-invariant causal system has a frequency response given in polar form as
+1 v 6 ,
+Z-—tan™ @. For input x(t) =sint, the output is
+v1+@?
+(A) a cost (B) z cos(t — _ (C) 5 sint (D) 5 sin(t — =
+Q.14 A 50% duty cycle square wave with zero mean is used as a baseband signal in an ideal frequency
+modulator with a sinusoidal carrier of frequency @. The modulated signal is given as an input to an
+ideal phase demodulator (a circuit that produces an output proportional to the difference in phase of the
+modulated signal from that of the carrier). The output of the circuit is
+(A) a square wave
+(B) a train of impulses with alternating signs
+(C) a triangular wave
+(D) a sinusoidal wave
+Q.15 The figure shows a_ periodic 2. _ —<$£ <<
+waveform to be displayed on a oe ee —_ |
+CRO. A trigger setting which 15 ee a. ar
+ensures a stationary display is
+(A) level: 0.2 V, slope: — ve (B) level: 0.5 V, slope: — ve
+(C) level: — 0.2 V, slope: + ve (D) level: 1.8 V, slope: — ve
+IN 4/162009 IN
+Q.16 The input impedance of a CRO is equivalent to a 1 MQ resistance in parallel with a 45 pF capacitance.
+It is used with a compensated 10-to-1 attenuation probe. The effective input capacitance at the probe tip
+is
+(A) 4.5 pF (B) 5 pF
+(C) 45 pF (D) 450 pF
+Q.17 A galvanometer with internal resistance 100 Q and full-scale current 1 mA is used to realize a dc
+voltmeter with a full scale range of 1 V. The full scale range of this voltmeter can be extended to 10 V
+by connecting an external resistance of value
+(A) 9kQ (B) 9.9kQ
+(C) 10 kQ (D) 11kQ
+Q.18 A plant with a transfer function TES is controlled by a PI controller with K, =1 and K, 20 ina
+5(S
+unity feedback configuration. The lowest value of K, that ensures zero steady state error for a step
+change in the reference input is
+(A) 0 (B) 1/3
+(C) 1/2 (D) 1
+Q.19 A mass spectrometer is to be used to resolve peaks corresponding to CO* and N2*. The atomic masses
+are °C = 12.0000, '°O = 15.9949, and '‘N = 14.0031 amu. The resolving power of the mass
+spectrometer should be at least
+(A) 250 (B) 350
+(C) 2500 (D) 3500
+Q.20 Assuming complete dissociation, the pH of a1 mM solution of H2SO, is closest to
+(A) 3 (B) 2.7
+(C) 2.4 (D) 2.1
+IN 5/162009
+Q. 21 to Q. 60 carry two marks each.
+The eigenvalues of a (2 x 2) matrix X are -2 and —3. The eigenvalues of the matrix (X + 1 (X + 51)
+Q.21
+are
+(A) -3,-4 (B) -1,-2 (C) -1,-3 (@) -2,-4
+001 1
+The matrix P=|1 0 0) rotates a vector about the axis | 1| by an angle of
+Q.22
+QO 1
+(A) 30° (B) 60° (C) 90° (D) 120°
+A screening test is carried out to detect a certain disease. It is found that 12% of the positive reports and
+Q.23
+15% of the negative reports are incorrect. Assuming that the probability of a person getting a positive
+report is 0.01, the probability that a person tested gets an incorrect report is
+(A) 0.0027 (B) 0.0173 (C) 0.1497 (D) 0.2100
+One of the roots of the equation x =j, where j is the positive square root of -1, is
+Q.24
+, ABconal afte oh 30" 4
+(A) J 1) ee Cc) —-j— D) -—-j—
+(B) a 45 (©) 7 49 (D) } J5
+dx 4-
+The differential equation 7. with x(0) = 0, and the constant T > 0, is to be numerically
+Q.25
+v
+integrated using the forward Euler method with a constant integration time step 7. The maximum value
+of T such that the numerical solution of x converges is
+(A) 7/4 (B) t/2 (C) t (D) 2t
+A quantity x is calculated by using the formula
+Q.26
+x=(p-q)r,
+The measured values are p = 9, g = 6, r=0.5.
+Assume that the measurement errors in p, q and r are independent. The absolute maximum error in the
+measurement of each of the three quantities is €. The absolute maximum error in the calculated value of
+xis
+(A) € (B) 2€ (C) 3€ (D) 16€The response of a first order measurement system to a unit step input is 1— e°*' , where tis in seconds.
+Q.27
+A ramp of 0.1 units per second is given as the input to this system. The error in the measured value
+after transients have died down is
+(A) 0.02 units (B) 0.1 units (C) 0.2 units (D) 1 unit
+20 R
+The source network S is connected S74 L
+Q.28
+to the load network L as shown by) = + +
+dashed lines.
+ashed lines 10V 3V
+The power transferred from S to L i
+would be maximum when R, is 1 aia
+Source Network $ Load Network L
+(A) 0Q (B) 0.62 (C) 0.8Q (D) 22
+A stroboscopic system is used for measuring the speed of a rotating shaft. The shaft has one target mark
+Q.29
+on it. The maximum strobe rate at which synchronism is achieved is r; flashes per minute. The next
+lower flash rate at which synchronism is achieved is r; flashes per minute. The speed of the shaft in
+rpm is
+(a) 22 (B) 2 ©) ur) (D) n
+nV nr,
+hint Ath Rat, nth
+The figure shows the cross-sectional diagram of - —]
+Q.30
+an orifice flow meter with an orifice radius R. = ‘ 2R |
+— b c
+Point ‘a’ is 30R upstream while points ‘b’ and ‘c’ SS -— FE
+are 0.8R and 30R downstream from the orifice phi
+respectively. The pressures at points a, b and c are
+P,, P, and P, respectively. Then
+(A) P.> Py> Pa (B) Pp>P-> Pa,
+(CC) Fo Py> P. (D) P,> P.> Py
+7/16
+INx
+2009
+Q.31 The values of the material constant 6 for thermistors P and Q are 4000 K and 3000 K, respectively. The
+resistance of each thermistor at 298 K is 2 kQ. At 373 K the ratio of the resistance of thermistor P to
+that of thermistor Q will be closest to
+(A) 1.33 (B) 1.00
+(C) 0.75 (D) 0.50
+Q.32 Four strain gauges are fixed on a cylindrical shaft to measure torque, as shown in the figure.
+1 2
+2b wR UAC TT
+x.
+~~
+oe 4
+3 ied Y
+: . 4 3
+A correct way to place these gauges in the bridge is
+(A) P-1, Q-2, R-3, S-4 (B) P-1, Q-3, R-2, S-4
+(C) P-3, Q-1, R-2, S-4 (D) P-2, Q-1, R-3, S-4
+Q.33 In the circuit shown, the Zener diode has ideal 10kQ
+characteristics and a breakdown voltage of 3.2 V. The Wk
+output voltage V, for an input voltage V; = +1 V is closest
+V4
+to
+10kQ
+Vi 1kQ Ho
+fe i
+(A) -10V (B) -6.6 V
+(C) -SV (D) -3.2V
+Q.34 The input resistance of the circuit shown in the figure, 2R
+assuming an ideal op amp, is WV
+i R 3R
+on
+Vi
+LH.
+Vo
+(A) R/3 (B) 2R/3
+(C) R (D) 4R/3
+IN2009 IN
+Q.35 In the circuit shown in the figure, the switch S has been in Position | for a long time. It is then moved
+to Position 2. Assume the Zener diodes to be ideal. The time delay between the switch moving to
+Position 2 and the transition in the output voltage V, is
+Position 1 li
+Position 2 Vo
+SV
+Zener diode
+5V
+Zener diode
+(A) 5.00 ms (B) 8.75 ms (C) 10.00 ms (D) 13.75 ms
+Q.36 pal Q Qo 4] F Q Qa 4 ; Q | Q
+CLOCK ———P CLK CLK CLK
+lo, ro} oe Ore [4x roy
+The figure above shows a 3-bit ripple counter, with Q2 as the MSB. The flip-flops are rising-edge
+triggered. The counting direction is
+(A) always down
+(B) always up
+(C) up or down depending on the initial state of Qo only
+(D) up or down depending on the initial states of Q2 , Q,; and Qo
+Q.37 An 8-bit ADC, with 2’s complement output, has a nominal input range of -2 V to +2 V.
+It generates a digital code of 00H for an analog input in the range —7.8125 mV to +7.8125 mV.
+An input of -1.5 V will produce a digital output of
+(A) 90H (B) 96H (C) 9BH (D) AOH
+Q.38 The following is an assembly language program for 8085 microprocessors :
+Address Instruction Code Mnemonic
+1000H 3E 06 MVI_ A, 06H
+1002H C6 70 ADI 70H
+1004H 32 07 10 STA  1007H
+1007H AF XRA A
+1008H 76 HLT
+When this program halts, the accumulator contains
+(A) 00H (B) 06H (C) 70H (D) 76H
+9/16For input x(t), an ideal impulse sampling system produces the output
+Q.39
+y(t)= ¥xkT)5 (t—kT) where 5(#) is the Dirac delta function.
+k=-<o
+The system is
+(A) nonlinear and time invariant
+(B) nonlinear and time varying
+(C) linear and time invariant
+(D) linear and time varying
+The root mean squared value of x(t) =3 + 2 sin(t) cos(2r)
+Q.40
+(A) V3 (B) V8 (©) V0 (D) vil
+Q.41 An analog signal is sampled at 9 kHz. The sequence so obtained is filtered by an FIR filter with transfer
+function H[z]=1—z~. One of the analog frequencies for which the magnitude response of the filter
+is zero is
+(A) 0.75 kHz (B) 1 kHz (C) 1.5 kHz (D) 2 kHz
+Q.42 The transfer function H(z) of a fourth-order linear phase FIR system is given by
+H(z) =(1+2z"' +3z7) G(z).
+Then G(z) is
+% -2 1 =" 1 =2 1 ag -2 2
+(AS 2z Satz @)1+>2 +32 (©) 5+2z +z (D) 14+2z+3z
+Q.43 The dc potentiometer shown in the figure has a if
+working current of 10 mA with switch S open. 3V
+Let R, +R, =100Q. The galvanometer G gee
+can only detect currents greater than 10 pA.
+The maximum percentage error in the
+measurement of the unknown emf E, as
+calculated from the slider position shown is
+closest to — |} )—_ww—
+E, R, R
+(A) 0.3 (B) 0.5 (C) 0.6 (D) 1.0
+IN 10/162009 IN
+Q.44 A filter is represented by the signal flow graph X(s) 1 1
+shown in the figure. Its input is x(t) and output is b
+y(t). The transfer function of the filter is Us
+~k =
+¥(
+()o— i
+(A) pol (B) f )
+—(l+ks 1+ks
+s+k stk
+—(1—ks) (1—ks)
+: st+k stk
+2) ea (D)
+Q.45 A unity feedback control loop with an open loop transfer function of the form iyea) has a gain
+S(s+a
+crossover frequency of 1 rad/s and a phase margin of 60°. If an element having a transfer function
+s-3
+is inserted into the loop, the phase margin will become
+s+V3
+(A) 0° (B) 30° (C) 45° (D) 60°
+A linear time-invariant single-input single-output system has a state space model given by
+Q.46
+Sores
+dt
+y=Hx
+me 3 4 H bo]
+Oia) jal 0
+here F = ; G=| >) H=(l-0}.
+Here x is the state vector, u is the input, and y is the output.
+The damping ratio of the system is
+(A) 0.25 (B) 0.5 (C) 1 (D) 2
+Q.47
+A unity feedback system has the transfer function
+K(s+b)
+s?(s+20)
+The value of b for which the loci of all the three roots of the closed loop characteristic equation meet at
+a single point is
+10 20 30 40
+“A> (B) 9 (C) 9 (D) 9
+A) -— B) = Cc) — D) —2009 IN
+Q.48 A standard three-lead frontal plane ECG is taken of a person with a normal heart. The peak amplitude
+of the R-wave is
+(A) greatest in lead I
+(B) greatest in lead II
+(C) greatest in lead IIT
+(D) equal in all the leads
+Q.49 The operating voltage of an X-ray tube is changed from 40 kV to 50 kV. The resulting change in the
+shortest wavelength generated is
+(A) +20 % (B) -20 % (C) +25 % (D) -36 %
+Q.50 Ina pulsed ultrasound imaging system, a single 5 MHz crystal is used both as source and as detector.
+Bursts of at least 20 cycles are needed for acceptable image quality. The velocity of sound in the tissue
+being imaged is 1500 m/s. The minimum distance of the objects to be imaged should be
+(A) 12mm (B) 6mm (C) 3mm (D) 1mm
+Common Data Questions
+Common Data for Questions 51 and 52 :
+The figure shows a sample-and-hold circuit using
+a MOSFET as a switch. The threshold voltage of
+the MOSFET is +2 V. It has zero leakage current
+i L
+in the off state. Assume that the capacitor is ideal. 12 V
+iC
+| Vsub | 1nF
+Q.51 The input voltage Vv; ranges from —5 V to +5 V. Appropriate values of V,,» , of V, during sampling, and
+of V, during hold are, respectively,
+(A) +12 V,2+7 V, ands-3 V (B) -12 V, 2 +3 V, and $-7 V
+(C) +12 V, 2 +3 V, and $-7 V (D) -12 V,2+7 V, and <$-3 V
+Q.52 The circuit is used at a sampling rate of 1 kHz, with an A/D converter having a conversion time of
+200 is. The op amp has an input bias current of 10 nA. The maximum hold error is
+(A) 1 mV (B) 2mV (C) SmV (D) 10 mV2009
+Common Data for Questions 53 and 54:
++12 V
+The circuit shown in the figure uses three identical transistors with
+Vee = 0.7 V and B= 100.
+Given R; = R2 = R3 = 1 kQ, kT/q, = 25 mV. The collector current
+of transistor Q; is 2 mA.
+-12V
+Q.53 The bias voltage Vz at the base of the transistor Q; is approximately
+(A) -9.3V (B) -10.0V (C) -10.3 V (D) -11.0V
+Q.54 The small-signal voltage gain of the circuit is
+(A) -20 (B) -40 ae
+(C) 20 (D) 40 f
+Common Data for Questions 55 and 56 : y
+Cia eestow
+C2
+The figure shows an arrangement for measuring EE EIR] Top view
+small angular displacements in a vertical plane. A
+non-conducting tube of length 2/ and rectangular cross +l a
+section (width w, height d) is bent along an arc of a circle "“—~=>=> — |
+with radius R >>d, centered at P. Four electrode plates of ; y 7 =, d
+length / and width w are placed to form two curved x 7 : Side vi
+parallel plate capacitors C; and C2 with a negligible gap \. Front view CON ee
+between them. The tube contains water with an air bubble
+of rectangular cross section (width w, height d) and
+length //4. The capacitors are connected in a bridge circuit
+as shown in the figure, where the bridge has ac excitation
+y;. Angular displacement A@ occurs about the point P.
+Q.55 The range of angular displacement (in radians) this system can measure is
+(A) =e to +. (B) wut to ae
+8R 8R 4R 4R
+(C) wie to en (D) = to “
+4R 4R { R R
+IN
+13/16IN
+¥o/¥;
+Q.56
+The sensitivity
+is
+7]
+(A) inversely proportional to R and /
+(B) inversely proportional to R and directly proportional to /
+(C) directly proportional to R and /
+(D) directly proportional to R and inversely proportional to /
+Linked Answer Questions
+Statement for Linked Answer Questions 57 and 58 :
+A disturbance input d(t)is injected into G(s) jd(1)
+the unity feedback control loop shown in
+the figure. Take the reference input r(t) to
+be a unit step. get 1 +
+Q.57
+If the disturbance is measurable, its effect on the output can be minimized significantly using a
+feedforward controller G; , (s). To eliminate the component of the output due to d() = sin ¢,
+G;r(i@) | »=1 should be
+ees @ 2% (©) V2 Zn @) 422-4
+J2 4 V2
+Q.58
+Let Gy;(s) be a PD controller. If d(t) = sin 2t, the amplitude of the frequency component of y(r) due to
+d(t) is
+w 2 w {2 © {2 o -2
+5 9 17 20
+NYS ees (ope atl D) hla
+Statement for Linked Answer Questions 59 and 60 :
+A Michelson interferometer illuminated with a source of central wavelength Ap and spectral width AA is
+adjusted for equal path difference for the beams returning from the two mirrors. When one of the mirrors is
+moved by a distance of 0.1 mm from this position, 300 fringes move past the field of view. When the mirror is
+moved further, the fringes completely disappear when the mirror is approximately 4 cm from the initial
+position.
+Q.59
+The central wavelength of the source is
+(A) 540 nm (B) 632.8 nm (C) 667 nm (D) 720 nm
+Q.60 The spectral width of the source AA is approximately
+(A) 0.0056 nm (B) 0.0100 nm (C) 0.0500 nm (D) 0.1000 nm
+END OF THE QUESTION PAPER
+IN 1

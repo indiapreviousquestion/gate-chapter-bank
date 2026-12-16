@@ -1,0 +1,988 @@
+GATE 2018                                                              General Aptitude (GA) Set-6
+
+Q. 1 – Q. 5 carry one mark each.
+ Q.1   “Since you have gone off the ________, the _________ sand is likely to damage the car.”
+
+       The words that best fill the blanks in the above sentence are
+
+       (A) course, coarse                             (B) course, course
+       (C) coarse, course                             (D) coarse, coarse
+
+
+ Q.2   “A common misconception among writers is that sentence structure mirrors thought; the
+       more _________ the structure, the more complicated the ideas.”
+
+       The word that best fills the blank in the above sentence is
+
+       (A) detailed          (B) simple               (C) clear            (D) convoluted
+
+
+ Q.3   The three roots of the equation 𝑓(𝑥) = 0 are 𝑥 = {−2, 0, 3}. What are the three values of 𝑥
+       for which 𝑓(𝑥 − 3) = 0?
+
+       (A) −5, −3, 0                                  (B) −2, 0, 3
+       (C) 0, 6, 8                                    (D) 1, 3, 6
+
+
+ Q.4                                         (𝑘+2)2
+       For what values of 𝑘 given below is            an integer?
+                                              𝑘−3
+
+
+       (A) 4, 8, 18                                   (B) 4, 10, 16
+       (C) 4, 8, 28                                   (D) 8, 26, 28
+
+
+ Q.5   Functions 𝐹(𝑎, 𝑏) and 𝐺(𝑎, 𝑏) are defined as follows:
+       𝐹(𝑎, 𝑏) = (𝑎 − 𝑏)2 and 𝐺(𝑎, 𝑏) = |𝑎 − 𝑏|, where |𝑥| represents the absolute value of 𝑥.
+       What would be the value of 𝐺(𝐹(1, 3), 𝐺(1, 3))?
+
+       (A) 2                 (B) 4                    (C) 6                (D) 36
+
+
+Q. 6 – Q. 10 carry two marks each.
+
+ Q.6   An e-mail password must contain three characters. The password has to contain one
+       numeral from 0 to 9, one upper case and one lower case character from the English
+       alphabet. How many distinct passwords are possible?
+
+       (A) 6,760             (B) 13,520               (C) 40,560           (D) 1,05,456
+
+
+
+
+GA                                                                                               1/2
+GATE 2018                                                  General Aptitude (GA) Set-6
+ Q.7 In a certain code, AMCF is written as EQGJ and NKUF is written as ROYJ. How will
+     DHLP be written in that code?
+
+      (A) RSTN              (B) TLPH               (C) HLPT             (D) XSVR
+
+
+Q.8    A class of twelve children has two more boys than girls. A group of three children are
+       randomly picked from this class to accompany the teacher on a field trip. What is the
+       probability that the group accompanying the teacher contains more girls than boys?
+
+      (A) 0                       325                    525                  5
+                            (B)                    (C)                  (D)
+                                  864                    864                  12
+
+
+Q.9    A designer uses marbles of four different colours for his designs. The cost of each marble
+       is the same, irrespective of the colour. The table below shows the percentage of marbles of
+       each colour used in the current design. The cost of each marble increased by 25%.
+       Therefore, the designer decided to reduce equal numbers of marbles of each colour to keep
+       the total cost unchanged. What is the percentage of blue marbles in the new design?
+
+                                    Blue   Black    Red        Yellow
+                                    40%    25%      20%        15%
+
+
+
+      (A) 35.75             (B) 40.25              (C) 43.75            (D) 46.25
+
+
+Q.10 P, Q, R and S crossed a lake in a boat that can hold a maximum of two persons, with only
+     one set of oars. The following additional facts are available.
+       (i) The boat held two persons on each of the three forward trips across the lake and one
+             person on each of the two return trips.
+      (ii) P is unable to row when someone else is in the boat.
+     (iii) Q is unable to row with anyone else except R.
+     (iv) Each person rowed for at least one trip.
+      (v)    Only one person can row during a trip.
+
+       Who rowed twice?
+
+      (A) P                 (B) Q                  (C) R                (D) S
+
+
+                           END OF THE QUESTION PAPER
+
+
+
+
+GA                                                                                               2/2
+GATE 2018                                                                           ELECTRICAL ENGINEERING
+
+
+Q. 1 – Q. 25 carry one mark each.
+ Q.1        A single-phase 100 kVA, 1000 V / 100 V, 50 Hz transformer has a voltage drop of 5%
+            across its series impedance at full load. Of this, 3% is due to resistance. The percentage
+            regulation of the transformer at full load with 0.8 lagging power factor is
+        (A) 4.8                   (B) 6.8                   (C) 8.8                   (D) 10.8
+
+
+ Q.2        In a salient pole synchronous motor, the developed reluctance torque attains the maximum
+            value when the load angle in electrical degrees is
+        (A) 0                     (B) 45                    (C) 60                    (D) 90
+
+
+ Q.3        A single phase fully controlled rectifier is supplying a load with an anti-parallel diode as
+            shown in the figure. All switches and diodes are ideal. Which one of the following is true
+            for instantaneous load voltage and current?
+
+
+                                                                      io
+                                                                           L
+                                                                           O   vo
+                                                                           A
+                                                                           D
+
+
+
+
+        (A) vo  0 & io  0                                 (B) vo  0 & io  0
+        (C) vo  0 & io  0                                 (D) vo  0 & io  0
+
+
+ Q.4        Four power semiconductor devices are shown in the figure along with their relevant
+            terminals. The device(s) that can carry dc current continuously in the direction shown when
+            gated appropriately is (are)
+
+
+                          A                 MT1              A                        D
+                                                                      G
+                     G    K         G               G        K
+                                            MT2                                      S
+                           I            I               I                       I
+                     Thyristor          Triac           GTO                    MOSFET
+
+
+               (A) Triac only
+               (B) Triac and MOSFET
+               (C) Triac and GTO
+               (D) Thyristor and Triac
+
+
+EE                                                                                                           1/15
+GATE 2018                                                                         ELECTRICAL ENGINEERING
+
+
+
+ Q.5        Two wattmeter method is used for measurement of power in a balanced three-phase load
+            supplied from a balanced three-phase system. If one of the wattmeters reads half of the
+            other (both positive), then the power factor of the load is
+        (A) 0.532                    (B) 0.632            (C) 0.707                 (D) 0.866
+
+
+ Q.6        Consider a lossy transmission line with V1 and V2 as the sending and receiving end
+            voltages, respectively. Z and X are the series impedance and reactance of the line,
+            respectively. The steady-state stability limit for the transmission line will be
+                                V1 V2                                     V1 V2
+        (A) greater than                                  (B) less than
+                                 X                                          X
+                        V1 V2                                             V1 V2
+        (C) equal to                                      (D) equal to
+                          X                                                Z
+
+
+ Q.7        The graph of a network has 8 nodes and 5 independent loops. The number of branches of
+            the graph is
+        (A) 11                       (B) 12               (C) 13                    (D) 14
+
+ Q.8        In the figure, the voltages are 𝑣1 (𝑡) = 100cos⁡(𝜔𝑡), 𝑣2 (𝑡) = 100cos⁡(𝜔𝑡 + 𝜋/18) and
+            𝑣3 (𝑡) = 100cos⁡(𝜔𝑡 + 𝜋/36). The circuit is in sinusoidal steady state, and 𝑅 << 𝜔𝐿. 𝑃1 ,
+            𝑃2 and 𝑃3 are the average power outputs. Which one of the following statements is true?
+                                             R    L                   L              R
+
+
+                                        P1                       P2                             P3
+                                 +                         +                                +
+                       v1 (t)                    v2 (t)                            v3 (t)
+                                 -                         -                                -
+
+
+        (A)⁡𝑃1 = 𝑃2 = 𝑃3 = 0                              (B)⁡𝑃1 < 0, 𝑃2 > 0, 𝑃3 > 0
+        (C)⁡𝑃1 < 0, 𝑃2 > 0, 𝑃3 < 0                        (D)⁡𝑃1 > 0, 𝑃2 < 0, 𝑃3 > 0
+
+
+
+
+EE                                                                                                         2/15
+GATE 2018                                                                     ELECTRICAL ENGINEERING
+
+ Q.9        Match the transfer functions of the second-order systems with the nature of the systems
+            given below.
+
+             Transfer functions                           Nature of system
+
+                     15
+            P:                                            I: Overdamped
+                 s  5s  15
+                  2
+
+
+
+                      25
+            Q:                                           II: Critically damped
+                 s  10s  25
+                  2
+
+
+
+                      35
+            R:                                          III: Underdamped
+                 s  18s  35
+                  2
+
+
+
+
+        (A) P-I, Q-II, R-III
+        (B) P-II, Q-I, R-III
+        (C) P-III, Q-II, R-I
+        (D) P-III, Q-I, R-II
+
+ Q.10 A positive charge of 1 nC is placed at (0, 0, 0.2) where all dimensions are in metres.
+      Consider the x - y plane to be a conducting ground plane. Take 0  8.85 1012 F/m. The
+      z component of the E field at (0, 0, 0.1) is closest to
+        (A) 899.18 V/m            (B) 899.18 V/m       (C) 999.09 V/m           (D) 999.09 V/m
+
+ Q.11 Let f be a real-valued function of a real variable defined as f ( x)  x 2 for x  0 , and
+       f ( x )   x 2 for x  0 . Which one of the following statements is true?
+        (A) f ( x) is discontinuous at x  0 .
+        (B) f ( x) is continuous but not differentiable at x  0 .
+        (C) f ( x) is differentiable but its first derivative is not continuous at x  0 .
+        (D) f ( x) is differentiable but its first derivative is not differentiable at x  0 .
+
+
+ Q.12 The value of the directional derivative of the function 𝛷(𝑥, 𝑦, 𝑧) = 𝑥𝑦 2 + 𝑦𝑧 2 + 𝑧𝑥 2 at the
+      point (2, -1, 1) in the direction of the vector 𝐩 = 𝐢 + 2𝐣 + 2𝐤 is
+        (A) 1                     (B) 0.95              (C) 0.93                 (D) 0.9
+
+
+ Q.13 The value of the integral ∮ 𝑧+1 𝑑𝑧 in counter clockwise direction around a circle 𝐶 of
+                                  𝐶 𝑧 2 −4
+      radius 1 with center at the point 𝑧 = −2 is
+                 𝜋𝑖               (B) 2𝜋𝑖                       𝜋𝑖               (D) −2𝜋𝑖
+        (A) 2                                           (C) − 2
+
+
+
+
+EE                                                                                                     3/15
+GATE 2018                                                              ELECTRICAL ENGINEERING
+
+ Q.14 In the logic circuit shown in the figure, Y is given by
+                                  A
+                                  B
+                                                                         Y
+                                  C
+                                  D
+
+        (A) Y = ABCD                                  (B) Y = (A + B)(C + D)
+        (C) Y = A + B + C + D                         (D) Y = AB + CD
+
+
+ Q.15 The op-amp shown in the figure is ideal. The input impedance 𝑣𝑖𝑛 is given by
+                                                                   𝑖   𝑖𝑛
+
+
+
+                                                                Z
+                                           iin
+                                                         +
+                                                                            vo
+                            vin                           -
+
+                                                 R2             R1
+
+
+
+              𝑅                       𝑅               (C) 𝑍                         𝑅
+        (A) 𝑍 𝑅1              (B) −𝑍 𝑅2                                               1
+                                                                            (D) −𝑍 𝑅 +𝑅
+               2                       1                                            1   2
+
+
+
+
+ Q.16 A continuous-time input signal x(t) is an eigenfunction of an LTI system, if the output is
+        (A) k x(t) , where k is an eigenvalue
+        (B) k ejt x(t) , where k is an eigenvalue and ejt is a complex exponential signal
+        (C) x(t) ejt , where ejt is a complex exponential signal
+        (D) k H() , where k is an eigenvalue and H() is a frequency response of the system
+
+
+ Q.17 Consider a non-singular 2×2 square matrix A . If trace (A)  4 and trace ( A 2 )  5 , the
+      determinant of the matrix A is _________(up to 1 decimal place).
+
+
+
+ Q.18 Let f be a real-valued function of a real variable defined as f ( x)  x  [ x] , where [ x]
+                                                                       1.25
+      denotes the largest integer less than or equal to x. The value of  f ( x) dx is _______ (up
+                                                                       0.25
+      to 2 decimal places).
+
+
+
+EE                                                                                                 4/15
+GATE 2018                                                                  ELECTRICAL ENGINEERING
+
+
+
+ Q.19                                                                      V               
+            In the two-port network shown, the h 11 parameter  where, h11 = 1 , when V2 =0  in ohms
+                                                                           I1              
+            is _____________ (up to 2 decimal places).
+
+                                                                2I1
+
+
+
+                                                    1          1
+                                         +                                 +
+                                                      I1
+                                         V1                1             V2
+
+
+                                                                          
+
+
+
+ Q.20 The series impedance matrix of a short three-phase transmission line in phase coordinates
+          𝑍𝑠 𝑍𝑚 𝑍𝑚
+      is [𝑍𝑚 𝑍𝑠 𝑍𝑚 ]. If the positive sequence impedance is (1 + 𝑗⁡10)⁡Ω, and the zero
+          𝑍𝑚 𝑍𝑚 𝑍𝑠
+      sequence is (4 + ⁡𝑗⁡31)⁡Ω, then the imaginary part of 𝑍𝑚 (in Ω) is ______(up to 2 decimal
+      places).
+
+ Q.21 The positive, negative and zero sequence impedances of a 125 MVA, three-phase, 15.5 kV,
+      star-grounded, 50 Hz generator are 𝑗0.1 pu,⁡𝑗0.05 pu and 𝑗0.01 pu respectively on the
+      machine rating base. The machine is unloaded and working at the rated terminal voltage. If
+      the grounding impedance of the generator is 𝑗0.01 pu, then the magnitude of fault current
+      for a b-phase to ground fault (in kA) is __________ (up to 2 decimal places).
+
+ Q.22 A 1000 × 1000 bus admittance matrix for an electric power system has 8000 non-zero
+      elements. The minimum number of branches (transmission lines and transformers) in this
+      system are _____ (up to 2 decimal places).
+
+ Q.23 The waveform of the current drawn by a semi-converter from a sinusoidal AC voltage
+      source is shown in the figure. If I0 = 20 A, the rms value of fundamental component of the
+      current is ___________A (up to 2 decimal places).
+
+             voltage and
+               current                 Vm sin(ωt)
+
+                                  I0
+                        0                        I0
+                            30°                                                   ωt
+                                       180°
+
+                                          210°
+
+EE                                                                                                      5/15
+GATE 2018                                                                   ELECTRICAL ENGINEERING
+
+
+
+ Q.24 A separately excited dc motor has an armature resistance 𝑅𝑎 = 0.05⁡Ω. The field excitation
+      is kept constant. At an armature voltage of 100 V, the motor produces a torque of 500 Nm
+      at zero speed. Neglecting all mechanical losses, the no-load speed of the motor (in radian/s)
+      for an armature voltage of 150 V is _____ (up to 2 decimal places).
+
+ Q.25 Consider a unity feedback system with forward transfer function given by
+
+                                                                 1
+                                                G( s) 
+                                                          (s  1)( s  2)
+
+            The steady-state error in the output of the system for a unit-step input is _________(up to 2
+            decimal places).
+
+
+
+
+EE                                                                                                     6/15
+GATE 2018                                                                               ELECTRICAL ENGINEERING
+
+
+
+
+Q. 26 – Q. 55 carry two marks each.
+
+
+ Q.26 A transformer with toroidal core of permeability  is shown in the figure. Assuming
+      uniform flux density across the circular core cross-section of radius r R , and neglecting
+      any leakage flux, the best estimate for the mean radius R is
+
+
+                                                                           r                iS  0 +
+                                       iP  I sin t
+                            +
+                                                                            R                       vS
+                                                  NP                                        NS
+                                  vP  V cos t
+
+                            -
+                                                                                                    -
+
+
+
+              Vr 2 N P2                   Ir 2 N P N S          Vr 2 N P2                   Ir 2 N P2
+        (A)                          (B)                      (C)                         (D)
+                    I                             V                     2I                           2V
+
+
+
+
+ Q.27 A 0-1 Ampere moving iron ammeter has an internal resistance of 50 mΩ and inductance of
+      0.1 mH. A shunt coil is connected to extend its range to 0-10 Ampere for all operating
+      frequencies. The time constant in milliseconds and resistance in mΩ of the shunt coil
+      respectively are
+        (A) 2, 5.55                  (B) 2, 1                 (C) 2.18, 0.55              (D) 11.1, 2
+
+
+ Q.28 The positive, negative and zero sequence impedances of a three phase generator are 𝑍1 , 𝑍2
+      and 𝑍0 respectively. For a line-to-line fault with fault impedance 𝑍𝑓 ,⁡the fault current
+      is⁡𝐼𝑓1 = 𝑘𝐼𝑓 , where 𝐼𝑓 is the fault current with zero fault impedance. The relation between
+      𝑍𝑓 and 𝑘 is
+                    (𝑍1 +𝑍2 )(1−𝑘)                                         (𝑍1 +𝑍2 )(1+𝑘)
+        (A) Zf =⁡                                             (B) Zf = ⁡
+                            𝑘                                                     𝑘
+
+                     (𝑍1 +𝑍2 )𝑘                                            (𝑍1 +𝑍2 )𝑘
+        (C) Zf = ⁡                                            (D) Zf = ⁡
+                        1−𝑘                                                     1+𝑘
+
+
+
+
+EE                                                                                                               7/15
+GATE 2018                                                                                   ELECTRICAL ENGINEERING
+
+ Q.29 Consider the two bus power system network with given loads as shown in the figure. All
+      the values shown in the figure are in per unit. The reactive power supplied by generator G1
+      and G2 are QG1 and QG2 respectively. The per unit values of QG1, QG2, and line reactive
+      power loss (Qloss) respectively are
+                                         1.0                                   1.00
+                                                               j0.1
+                              G1                                                            G2
+                                                               Qloss
+                            20+jQG1                                                         15+jQG2
+
+                                           15+j5                            20+j10
+
+        (A) 5. 00, 12.68, 2.68                                  (B) 6.34, 10.00, 1.34
+        (C) 6.34, 11.34, 2.68                                   (D) 5.00, 11.34, 1.34
+
+
+
+ Q.30 The per-unit power output of a salient-pole generator which is connected to an infinite bus,
+      is given by the expression, 𝑃 = 1.4 sin 𝛿 + 0.15 sin 2𝛿, where 𝛿 is the load angle. Newton-
+      Raphson method is used to calculate the value of 𝛿 for 𝑃 = ⁡0.8 pu. If the initial guess is
+      30°, then its value (in degree) at the end of the first iteration is
+        (A) 15°                  (B) 28.48°                     (C) 28.74°                      (D) 31.20°
+
+
+
+
+ Q.31 A DC voltage source is connected to a series L-C circuit by turning on the switch S at time
+      t  0 as shown in the figure. Assume i(0)  0, v(0)  0 . Which one of the following
+      circular loci represents the plot of i(t ) versus v(t ) ?
+
+
+                                                   S            i(t )
+                                                   t 0        L=1H
+
+                                                                                    +
+                                               5V                      C=1F             v(t )
+                                                                                    -
+
+
+
+        (A)                      (B)                            (C)                             (D)
+              i(t )              i(t )                                 i(t )                               i(t )
+                        v(t )
+              (0, 5)                                                   (0, 5)
+                                          (5, 0)
+                                                       v(t )                                          ( 5, 0)     v(t )
+                                                                                    v(t )
+
+
+
+EE                                                                                                                         8/15
+GATE 2018                                                                              ELECTRICAL ENGINEERING
+
+ Q.32 The equivalent impedance Zeq for the infinite ladder circuit shown in the figure is
+                                    j9                j9
+
+
+
+
+                                                    j5                     j5
+                                   Z eq                                             . . .
+                                                   j 1                   j 1 
+
+
+
+
+        (A) j12 Ω                  (B) –j12 Ω                    (C) j13 Ω                   (D) 13 Ω
+
+
+ Q.33 Consider a system governed by the following equations
+
+                                                   dx1(t )
+                                                                x2 (t )  x1(t )
+                                                     dt
+                                                   dx2 (t )
+                                                                x1(t )  x2 (t )
+                                                     dt
+
+            The initial conditions are such that                 x1(0)  x2 (0)   . Let        x1 f  lim x1(t ) and
+                                                                                                        t 
+            x2 f  lim x2 (t ) . Which one of the following is true?
+                   t 
+
+        (A) x1 f  x2 f          (B) x2 f  x1 f             (C) x1 f  x2 f           (D) x1 f  x2 f  
+
+ Q.34 The number of roots of the polynomial, 𝑠 7 + ⁡ 𝑠 6 + 7𝑠 5 + 14𝑠 4 + 31𝑠 3 + 73𝑠 2 + 25𝑠 +
+      200,⁡in the open left half of the complex plane is
+        (A) 3                      (B) 4                         (C) 5                       (D) 6
+
+ Q.35                                                     𝑧2
+            If 𝐶⁡is a circle |𝑧| = 4 and f (z) =
+                                                   (𝑧 2 −3𝑧+2)2
+                                                                    ⁡, then  f ( z )dz is
+                                                                              C
+
+        (A) 1                      (B) 0                         (C) -1                      (D) -2
+
+
+
+
+EE                                                                                                                  9/15
+GATE 2018                                                                                    ELECTRICAL ENGINEERING
+
+ Q.36 Which one of the following statements is true about the digital circuit shown in the figure
+
+
+
+
+                                       D       Q                  D       Q                  D       Q      fOUT
+                                        C                          C                          C
+
+                      fIN
+          (A) It can be used for dividing the input frequency by 3.
+          (B) It can be used for dividing the input frequency by 5.
+          (C) It can be used for dividing the input frequency by 7.
+          (D) It cannot be reliably used as a frequency divider due to disjoint internal cycles.
+
+
+ Q.37 Digital input signals 𝐴, 𝐵, 𝐶 with 𝐴 as the MSB and 𝐶 as the LSB are used to realize the
+      Boolean function 𝐹 = 𝑚0 + 𝑚2 + 𝑚3 + 𝑚5 + 𝑚7 , where⁡𝑚𝑖 ⁡denotes⁡the⁡𝑖 𝑡ℎ ⁡minterm. In
+      addition, 𝐹 has a don’t care for 𝑚1 . The simplified expression for 𝐹 is given by
+          (A) 𝐴̅𝐶̅ + 𝐵̅ 𝐶 + 𝐴𝐶                                      (B)⁡𝐴̅ + 𝐶
+          (C) 𝐶̅ + 𝐴                                                (D) 𝐴̅𝐶 + 𝐵𝐶 + 𝐴𝐶̅
+
+
+ Q.38 Consider the two continuous-time signals defined below:
+
+                                              t , 1  t  1                       1  t ,  1  t  1
+                                   x1 (t )                  ,           x2 (t )  
+                                              0, otherwise                         0 ,     otherwise
+
+            These signals are sampled with a sampling period of T = 0.25 seconds to obtain discrete-
+            time signals x1[ n ] and x2 [n] , respectively. Which one of the following statements is true?
+
+          (A) The energy of x1[ n ] is greater than the energy of x2 [n] .
+          (B) The energy of x2 [n] is greater than the energy of x1[ n ] .
+          (C) x1[ n ] and x2 [n] have equal energies.
+          (D) Neither x1[ n ] nor x2 [n] is a finite-energy signal.
+
+
+ Q.39 The signal energy of the continuous-time signal
+      x(t ) = [( t - 1) u(t - 1)] - [( t - 2) u(t - 2)] - [( t - 3) u(t - 3)] + [( t - 4) u(t - 4)] is
+          (A) 11/3                     (B) 7/3                      (C) 1/3                       (D) 5/3
+
+
+
+
+EE                                                                                                                    10/15
+GATE 2018                                                                 ELECTRICAL ENGINEERING
+
+ Q.40 The          Fourier transform of a continuous-time signal x(t ) is given by
+                          1
+            X ( )               ,      , where j  1 and  denotes frequency. Then the
+                     10  j 
+                                2
+
+            value of   ln x(t )   at t =1 is ___________ (up to 1 decimal place). ( ln denotes the
+            logarithm to base e )
+
+
+
+ Q.41 In the circuit shown in the figure, the bipolar junction transistor (BJT) has a current gain
+      𝛽 = 100. The base-emitter voltage drop is a constant, 𝑉𝐵𝐸 = 0.7⁡𝑉. The value of the
+      Thevenin equivalent resistance 𝑅𝑇ℎ (in Ω) as shown in the figure is ______ (up to 2
+      decimal places).
+
+
+                                                                             a
+                                         10 
+                                    +
+                                             10 k
+                            15 V                   +          1 k                 RTh
+                                    -
+                                            10.7 V
+                                                   -
+                                                                             b
+
+
+ Q.42 As shown in the figure, 𝐶 is the arc from the point (3,0) to the point (0,3) on the circle 𝑥 2 +
+      𝑦 2 = 9. The value of the integral ∫𝐶 (𝑦 2 + 2𝑦𝑥)𝑑𝑥 + (2𝑥𝑦 + 𝑥 2 )𝑑𝑦 is _____ (up to 2
+      decimal places).
+
+                                                     y
+
+                                             (0,3)
+                                                          C
+
+
+
+
+                                                                      x
+                                                              (3,0)
+
+
+
+
+ Q.43 Let f ( x)  3x3  7 x 2  5 x  6 . The maximum value of f ( x) over the interval [0, 2] is
+      _______ (up to 1 decimal place).
+
+
+
+
+EE                                                                                                   11/15
+GATE 2018                                                                     ELECTRICAL ENGINEERING
+
+ Q.44                 1 0 1
+                               
+            Let A  1 2 0 and B  A3  A2  4 A  5I , where I is the 3  3 identity matrix. The
+                               
+                     0 0 2 
+            determinant of B is ________ (up to 1 decimal place).
+
+
+ Q.45 The capacitance of an air-filled parallel-plate capacitor is 60 pF. When a dielectric slab
+      whose thickness is half the distance between the plates, is placed on one of the plates
+      covering it entirely, the capacitance becomes 86 pF. Neglecting the fringing effects, the
+      relative permittivity of the dielectric is _____________ (up to 2 decimal places).
+
+ Q.46 The unit step response y(t) of a unity feedback system with open loop transfer function
+                               K
+      G( s ) H ( s )                      is shown in the figure. The value of K is _______ (up to 2
+                       ( s  1) 2 ( s  2)
+      decimal places).
+
+                          1.4
+               y(t)
+                          1.2
+
+                           1
+
+                          0.8
+                   y(t)
+                          0.6
+
+                          0.4
+
+                          0.2
+
+                           0
+                            0   2    4       6    8      10      12      14      16      18     20
+                                                      Time (sec)                              t (sec)
+
+ Q.47 A three-phase load is connected to a three-phase balanced supply as shown in the figure. If
+      Van  1000 V, Vbn  100  120 V and Vcn  100  240 V (angles are considered
+      positive in the anti-clockwise direction), the value of R for zero current in the neutral wire
+      is ___________Ω (up to 2 decimal places).
+                                    a
+
+                                                                    R
+                                         n
+
+                                         c                              j10
+                                                             -j10
+
+                                         b
+
+
+
+
+EE                                                                                                      12/15
+GATE 2018                                                                ELECTRICAL ENGINEERING
+
+ Q.48 The voltage across the circuit in the figure, and the current through it, are given by the
+      following expressions:
+
+            𝑣(𝑡) = 5 − 10 cos(𝜔𝑡 + 60°)⁡V
+            𝑖(𝑡) = 5 + 𝑋 cos(𝜔𝑡) A
+
+            where 𝜔 = 100⁡𝜋⁡radian/s. If the average power delivered to the circuit is zero, then the
+            value of 𝑋 (in Ampere) is _____ (up to 2 decimal places).
+                                                       i(t)
+                                                   +
+                                                         Electrical
+                                                  v(t)    Circuit
+                                                   -
+
+
+
+ Q.49 A phase controlled single phase rectifier, supplied by an AC source, feeds power to an
+      R-L-E load as shown in the figure. The rectifier output voltage has an average value given
+                     𝑉𝑚
+            by Vo=        (3 + cos ), where⁡𝑉𝑚 = 80𝜋 volts and 𝛼 is the firing angle. If the power
+                     2𝜋
+            delivered to the lossless battery is 1600 W, 𝛼 in degree is________ (up to 2 decimal
+            places).
+
+                                                                  +
+
+                                                                        2Ω
+
+                                                                VO
+                                   Vm sin(ωt)                           10 mH
+
+                                                                      + 80 V
+                                                                        Battery
+                                                                      -
+                                                                  -
+
+
+
+
+EE                                                                                                13/15
+GATE 2018                                                                 ELECTRICAL ENGINEERING
+
+ Q.50 The figure shows two buck converters connected in parallel. The common input dc voltage
+      for the converters has a value of 100 V. The converters have inductors of identical value.
+      The load resistance is 1 . The capacitor voltage has negligible ripple. Both converters
+      operate in the continuous conduction mode. The switching frequency is 1 kHz, and the
+      switch control signals are as shown. The circuit operates in the steady state. Assuming that
+      the converters share the load equally, the average value of 𝑖𝑆1 , the current of switch S1 (in
+      Ampere), is _____ (up to 2 decimal places).
+                        iS1
+
+                    +          S1         L
+            100 V                              C         1
+                    -                                                 Switch control signals
+                                                         S1
+                                                                                                    t
+                               S2         L
+                                                         S2
+                                                                                                    t
+                                                              0       0.5 ms        1 ms
+
+
+ Q.51 A 3-phase 900 kVA, 3 kV / 3 kV (∆/Y), 50 Hz transformer has primary (high voltage
+      side) resistance per phase of 0.3 Ω and secondary (low voltage side) resistance per phase of
+      0.02 Ω. Iron loss of the transformer is 10 kW. The full load % efficiency of the transformer
+      operated at unity power factor is _______ (up to 2 decimal places).
+
+
+
+ Q.52 A 200 V DC series motor, when operating from rated voltage while driving a certain load,
+      draws 10 A current and runs at 1000 r.p.m. The total series resistance is 1 Ω. The magnetic
+      circuit is assumed to be linear. At the same supply voltage, the load torque is increased by
+      44%. The speed of the motor in r.p.m. (rounded to the nearest integer) is ________ .
+
+ Q.53 A dc to dc converter shown in the figure is charging a battery bank, B2 whose voltage is
+      constant at 150 V. B1 is another battery bank whose voltage is constant at 50 V. The value
+      of the inductor, L is 5 mH and the ideal switch, S is operated with a switching frequency of
+      5 kHz with a duty ratio of 0.4. Once the circuit has attained steady state and assuming the
+      diode D to be ideal, the power transferred from B1 to B2 (in Watt) is ___________ (up to 2
+      decimal places).
+                                     iL       L = 5 mH            D
+
+                                    +                                      +
+                                                     S
+                        50 V
+                                    _ B1                               B2 _          150 V
+
+
+
+
+EE                                                                                                 14/15
+GATE 2018                                                                     ELECTRICAL ENGINEERING
+
+ Q.54 The equivalent circuit of a single phase induction motor is shown in the figure, where the
+      parameters are R1  R2'  X l1  X l' 2=12  , X M = 240  and s is the slip. At no-load, the
+      motor speed can be approximated to be the synchronous speed. The no-load lagging power
+      factor of the motor is___________ (up to 3 decimal places).
+                                           R1      jX l1
+
+                                                                  ,
+                                                                R2
+                                                          XM    2s
+                                                   j
+                                                           2          ,
+                                                                 X
+                                                                j l2
+                                                                  2
+
+                                  V0                                    ,
+                                                                  R2
+                                                          XM    2(2  s)
+                                                      j
+                                                           2          ,
+                                                                 X
+                                                                j l2
+                                                                  2
+
+
+
+
+ Q.55 The voltage 𝑣(𝑡) across the terminals a and b as shown in the figure, is a sinusoidal voltage
+      having a frequency 𝜔 = 100 radian/s. When the inductor current 𝑖(𝑡) is in phase with the
+      voltage 𝑣(𝑡), the magnitude of the impedance Z (in Ω) seen between the terminals a and b
+      is ________ (up to 2 decimal places).
+                                           i(t)
+                                 v(t) + a
+                                                  L
+                                   Z                              100 
+                                                  100 F
+                                       -
+                                           b
+
+                               END OF THE QUESTION PAPER
+
+
+
+
+EE                                                                                                     15/15
+Q.No.   Type   Section   Key/Range      Marks
+
+ 1      MCQ      GA           A           1
+
+ 2      MCQ      GA           D           1
+
+ 3      MCQ      GA           D           1
+
+ 4      MCQ      GA           C           1
+
+ 5      MCQ      GA           A           1
+
+ 6      MCQ      GA           C           2
+
+ 7      MCQ      GA           C           2
+
+ 8      MCQ      GA      Marks to All     2
+
+ 9      MCQ      GA           C           2
+
+ 10     MCQ      GA           C           2
+
+ 1      MCQ      EE           A           1
+
+ 2      MCQ      EE           B           1
+
+ 3      MCQ      EE           C           1
+
+ 4      MCQ      EE           B           1
+
+ 5      MCQ      EE           D           1
+
+ 6      MCQ      EE           B           1
+
+ 7      MCQ      EE           B           1
+
+ 8      MCQ      EE           C           1
+
+ 9      MCQ      EE           C           1
+
+ 10     MCQ      EE           D           1
+
+ 11     MCQ      EE           D           1
+
+ 12     MCQ      EE           A           1
+
+ 13     MCQ      EE           A           1
+Q.No.   Type   Section     Key/Range        Marks
+
+ 14     MCQ      EE             D             1
+
+ 15     MCQ      EE             B             1
+
+ 16     MCQ      EE             A             1
+
+ 17     NAT      EE         5.5 to 5.5        1
+
+ 18     NAT      EE        0.49 to 0.51       1
+
+ 19     NAT      EE        0.45 to 0.55       1
+
+ 20     NAT      EE         7.0 to 7.0        1
+
+ 21     NAT      EE        73.0 to 74.0       1
+
+ 22     NAT      EE      3500.0 to 3500.0     1
+
+ 23     NAT      EE       16.90 to 17.70      1
+
+ 24     NAT      EE       600.0 to 600.0      1
+
+ 25     NAT      EE        0.65 to 0.69       1
+
+ 26     MCQ      EE             D             2
+
+ 27     MCQ      EE             A             2
+
+ 28     MCQ      EE             A             2
+
+ 29     MCQ      EE             C             2
+
+ 30     MCQ      EE             C             2
+
+ 31     MCQ      EE             B             2
+
+ 32     MCQ      EE             A             2
+
+ 33     MCQ      EE             C             2
+
+ 34     MCQ      EE             A             2
+
+ 35     MCQ      EE             B             2
+
+ 36     MCQ      EE             B             2
+Q.No.   Type   Section    Key/Range       Marks
+
+ 37     MCQ      EE            B            2
+
+ 38     MCQ      EE            A            2
+
+ 39     MCQ      EE            D            2
+
+ 40     NAT      EE       9.5 to 10.5       2
+
+ 41     NAT      EE       89.0 to 91.5      2
+
+ 42     NAT      EE        0.0 to 0.0       2
+
+ 43     NAT      EE       11.5 to 12.5      2
+
+ 44     NAT      EE        0.9 to 1.1       2
+
+ 45     NAT      EE       2.50 to 2.55      2
+
+ 46     NAT      EE        8.0 to 8.0       2
+
+ 47     NAT      EE       5.70 to 5.85      2
+
+ 48     NAT      EE       10.0 to 10.0      2
+
+ 49     NAT      EE       90.0 to 90.0      2
+
+ 50     NAT      EE      11.50 to 13.50     2
+
+ 51     NAT      EE      97.20 to 97.55     2
+
+ 52     NAT      EE       823 to 827        2
+
+ 53     NAT      EE       12.0 to 12.0      2
+
+ 54     NAT      EE      0.104 to 0.112     2
+
+ 55     NAT      EE       50.0 to 50.0      2
+

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GATE Chapter Bank</title>
+<meta name="description" content="GATE previous-year questions organised chapter by chapter for every paper. Pick a paper, open a chapter, filter by year and read each question on the page.">
+<link rel="stylesheet" href="style.css">
+<header><a class="brand" href="#">GATE <b>/</b> Chapter Bank</a><nav><a href="#">All papers</a><a href="#PI">PI collection</a></nav></header>
+<main>
+ <section id="home">
+  <div class="hero"><div><h1>Previous questions,<br><em>chapter by chapter.</em></h1><p>Choose a GATE paper and study one chapter across exam years.</p></div><div class="art" aria-hidden="true"><i></i><i></i><i></i></div></div>
+  <h2>Choose a paper</h2>
+  <label class="find">Find a paper <input id="paper-search" type="search" placeholder="e.g. ME or Civil"></label>
+  <div id="papers" class="grid"><p>Loading papers…</p></div>
+  <p class="note">Chapters follow the GATE 2027 syllabus. For the main papers (ME, CE, CS, EC, EE, IN, CH) questions are sorted using the syllabus and key topic phrases; for the other papers sorting is automatic and less complete. Questions the sorter is unsure about are kept under “Awaiting chapter review”. Papers from 2007–2011, 2019 and 2021 were read from scanned copies, so a few of their questions may be missing or have rough edges. The PI paper uses a hand-checked collection.</p>
+ </section>
+ <section id="paper" hidden>
+  <a class="back" href="#">← All papers</a>
+  <h2 id="paper-title"></h2>
+  <p id="paper-meta" class="meta"></p>
+  <label class="find">Find a chapter <input id="chapter-search" type="search" placeholder="e.g. Thermodynamics"></label>
+  <div id="chapters" class="grid"></div>
+ </section>
+ <section id="reader" hidden>
+  <a class="back" id="reader-back" href="#">← Chapters</a>
+  <h2 id="reader-title"></h2>
+  <p id="reader-note" class="note" hidden>These questions could not be matched to a chapter automatically. They are shown here so nothing is lost; use them as mixed practice or help sort them.</p>
+  <div class="tools"><label>Exam year <select id="year"></select></label><span id="reader-count" class="meta"></span></div>
+  <div id="items"></div>
+  <button id="more" type="button" hidden>Show more questions</button>
+ </section>
+</main>
+<footer>Independent GATE study library · Question images are taken from the official GATE question papers · <a href="https://gate2027.iitm.ac.in/download">Official papers and answer keys</a></footer>
+<script src="app.js"></script>
+</html>

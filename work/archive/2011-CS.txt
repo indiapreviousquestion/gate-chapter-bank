@@ -1,0 +1,619 @@
+2011 Question Booklet Code—> A
+CS : COMPUTER SCIENCE & INFORMATION TECHNOLOGY
+Duration: Three Hours Maximum Marks: 100
+Read the following instructions carefully.
+Do not open the seal of the Question Booklet until you are asked to do so by the invigilator.
+ir
+Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal.
+2.
+If you find that the Question Booklet Code printed at the right hand top corner of this page does not
+match with the Booklet Code on the ORS, exchange the booklet immediately with a new sealed
+Question Booklet.
+Write your registration number, your name and name of the examination centre at the specified
+locations on the right half of the ORS. Also, using HB pencil, darken the appropriate bubble under
+each digit of your registration number and the letters corresponding to your test paper code (CS).
+Write your name and registration number in the space provided at the bottom of this page.
+This Booklet contains 20 pages including blank pages for rough work. After opening the seal at the
+specified time, please check all pages and report discrepancy, if any.
+There are a total of 65 questions carrying 100 marks. All these questions are of objective type.
+Questions must be answered on the left hand side of the ORS by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number. For each question darken the
+bubble of the correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+Questions Q.1 — Q.25 carry 1-mark each, and questions Q.26 — Q.55 carry 2-marks each.
+Questions Q.48 — Q.51 (2 pairs) are common data questions and question pairs (Q.52, Q.53) and
+(Q.54, Q.55) are linked answer questions. The answer to the second question of the linked answer
+questions depends on the answer to the first question of the pair. If the first question in the linked pair
+is wrongly answered or is unattempted, then the answer to the second question in the pair will not be
+evaluated.
+Questions Q.56 — Q.65 belong to General Aptitude (GA). Questions Q.56 — Q.60 carry 1-mark each,
+and questions Q.61 — Q.65 carry 2-marks each. The GA questions begin on a fresh page starting from
+page 16.
+Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.
+10.
+For Q.1 — Q.25 and Q.56 — Q.60, %4 mark will be deducted for each wrong answer. For Q.26 — Q.51
+and Q.61 — Q.65, % mark will be deducted for each wrong answer. The question pairs (Q.52, Q.53),
+and (Q.54, Q.55) are questions with linked answers. There will be negative marks only for wrong
+answer to the first question of the linked answer question pair, i.e. for Q.52 and Q.54, % mark will be
+deducted for each wrong answer. There is no negative marking for Q.53 and Q.55.
+Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall.
+11.
+Rough work can be done on the question paper itself. Additionally, blank pages are provided at the
+12.
+end of the question paper for rough work.
+Name
+Registration Number | CS
+1/20
+CS-A2011
+cS
+Q. 1 - Q. 25 carry one mark each.
+Q.1
+In a compiler, keywords of a language are recognized during
+(A) parsing of the program (B) the code generation
+(C) the lexical analysis of the program (D) dataflow analysis
+A layer-4 firewall (a device that can look at all protocol headers up to the transport layer) CANNOT
+Q.2
+(A) block entire HTTP traffic during 9:00PM and 5:00AM
+(B) block all ICMP traffic
+(C) stop incoming traffic from a specific IP address but allow outgoing traffic to the same IP
+address
+(D) block TCP traffic from a specific user on a multi-user system during 9:00PM and 5:00AM
+Q.3
+If two fair coins are flipped and at least one of the outcomes is known to be a head, what is the
+probability that both outcomes are heads?
+(A) 1/3 (B) 1/4 (C) 1/2 (D) 2/3
+Q.4
+Consider different activities related to email.
+ml: Send an email from a mail client to a mail server
+m2: Download an email from mailbox server to a mail client
+m3: Checking email in a web browser
+Which is the application level protocol used in each activity?
+(A)ml: HTTP m2:SMTP-~ m3: POP
+(B) ml: SMTP m2: FIP m3: HTTP
+(C)ml: SMTP m2: POP m3: HTTP
+(D) ml: POP m2: SMTP m3: IMAP
+A company needs to develop a strategy for software product development for which it has a choice
+Q.5
+of two programming languages L1 and L2. The number of lines of code (LOC) developed using L2
+is estimated to be twice the LOC developed with L1. The product will have to be maintained for
+five years. Various parameters for the company are given in the table below.
+Parameter Language L1 | Language L2
+Man years needed for development | _LOC/10000 | _LOC/10000
+Development Cost per man year = 10,00,000 = 7,50,000
+Maintenance time 5 years 5 years
+Cost of maintenance per year = 1,00,000 F 50,000
+Total cost of the project includes cost of development and maintenance. What is the LOC for L1 for
+which the cost of the project using L1 is equal to the cost of the project using L2?
+(A) 4000 (B) 5000 (C) 4333 (D) 4667
+Q.6
+Let the time taken to switch between user and kernel modes of execution be tf; while the time taken
+to switch between two processes be t,. Which of the following is TRUE?
+(A) t) >t
+(B) t) = t
+(C)ti<t
+(D) nothing can be said about the relation between rf, and f,
+CS-A
+2/20CS
+2011
+A company needs to develop digital signal processing software for one of its newest inventions. The
+Q.7
+software is expected to have 40000 lines of code. The company needs to determine the effort in
+person-months needed to develop this software using the basic COCOMO model. The multiplicative
+factor for this model is given as 2.8 for the software development on embedded systems, while the
+exponentiation factor is given as 1.20. What is the estimated effort in person -months?
+(A) 234.25 (B) 932.50 (C) 287.80 (D) 122.40
+Which of the following pairs have DIFFERENT expressive power?
+Q.8
+(A) Deterministic finite automata (DFA) and Non-deterministic finite automata (NFA)
+(B) Deterministic push down automata (DPDA) and Non-deterministic push down automata
+(NPDA)
+(C) Deterministic single-tape Turing machine and Non-deterministic single-tape Turing machine
+(D) Single-tape Turing machine and multi-tape Turing machine
+HTML (HyperText Markup Language) has language elements which permit certain actions other
+Q.9
+than describing the structure of the web document. Which one of the following actions is NOT
+supported by pure HTML (without any server or client side scripting) pages?
+(A) Embed web objects from different sites into the same page
+(B) Refresh the page automatically after a specified interval
+(C) Automatically redirect to another page upon download
+(D) Display the client time as part of the page
+Which one of the following is NOT desired in a good Software Requirement Specifications (SRS)
+Q.10
+document?
+(A) Functional Requirements (B) Non-Functional Requirements
+(C) Goals of Implementation (D) Algorithms for Software Implementation
+A computer handles several interrupt sources of which the following are relevant for this question.
+Qui
+¢ Interrupt from CPU temperature sensor (raises interrupt if CPU temperature is too high)
+e Interrupt from Mouse (raises interrupt if the mouse is moved or a button is pressed)
+e Interrupt from Keyboard (raises interrupt when a key is pressed or released)
+¢ Interrupt from Hard Disk (raises interrupt when a disk read is completed)
+Which one of these will be handled at the HIGHEST priority?
+(A) Interrupt from Hard Disk (B) Interrupt from Mouse
+(C) Interrupt from Keyboard (D) Interrupt from CPU temperature sensor
+3/20
+CS-A2011
+cS
+Q.12
+Consider a relational table with a single record for each registered student with the following
+attributes.
+1. Registration_Num: Unique registration number of each registered student
+. UID: Unique identity number, unique at the national level for each citizen
+3. BankAccount_Num: Unique account number at the bank. A student can have multiple
+accounts or joint accounts. This attribute stores the primary account number.
+4. Name: Name of the student
+5. Hostel_Room: Room number of the hostel
+Which of the following options is INCORRECT?
+(A) BankAccount_Num is a candidate key
+(B) Registration_Num can be a primary key
+(C) UID is a candidate key if all students are from the same country
+(D) If S is a superkey such that S(UID is NULL then S UUID is also a superkey
+Q.13
+Which one of the following circuits is NOT equivalent to a 2-input XNOR (exclusive NOR) gate?
+(A) (B)
+(©) (D)
+=> Dap
+Q.14
+The simplified SOP (Sum of Product) form of the Boolean expression
+(P+O+R).(P+O+R).(P+O+R) is
+(A) (P.0+R) (B) (P+OR)
+(© (P.O+R) () (P.0+R)
+Q.15
+The minimum number of D flip-flops needed to design a mod-258 counter is
+(A)9 (B) 8 (C) 512 (D) 258
+Q.16
+A thread is usually defined as a “light weight process” because an operating system (OS) maintains
+smaller data structures for a thread than for a process. In relation to this, which of the following is
+TRUE?
+(A) On per-thread basis, the OS maintains only CPU register state
+(B) The OS does not maintain a separate stack for each thread
+(C) On per-thread basis, the OS does not maintain virtual memory state
+(D) On per-thread basis, the OS maintains only scheduling and accounting information
+CS-A
+4/202011 cs
+Q.17 K4 and Q3 are graphs with the following structures.
+K4 Q3
+Which one of the following statements is TRUE in relation to these graphs?
+(A) K4 is planar while Q3 is not (B) Both K4 and Q3 are planar
+(C) Q3 is planar while K3 is not (D) Neither K4 nor Q3 is planar
+Q.18 If the difference between the expectation of the square of a random variable (z [x *) and the
+square of the expectation of the random variable (E[X ly is denoted by R , then
+(A)R=0 (B)R <0 (C)R20 (D)R>0
+Q.19 The lexical analysis for a modern computer language such as Java needs the power of which one of
+the following machine models in a necessary and sufficient sense?
+(A) Finite state automata
+(B) Deterministic pushdown automata
+(C) Non-deterministic pushdown automata
+(D) Turing machine
+Q.20 Let the page fault service time be 10 ms in a computer with average memory access time being
+20 ns. If one page fault is generated for every 10° memory accesses, what is the effective access
+time for the memory?
+(A) 21 ns (B) 30 ns (C) 23 ns (D) 35 ns
+Q.21 Consider a hypothetical processor with an instruction of type LW R1, 20(R2), which during
+execution reads a 32-bit word from memory and stores it in a 32-bit register R1. The effective
+address of the memory location is obtained by the addition of a constant 20 and the contents of
+register R2. Which of the following best reflects the addressing mode implemented by this
+instruction for the operand in memory?
+(A) Immediate Addressing (B) Register Addressing
+(C) Register Indirect Scaled Addressing (D) Base Indexed Addressing
+Q.22 What does the following fragment of C program print?
+Char c[] = “GATE2011”;
+char *p = c;
+printf (“ts”, p + p[3] - pl1]);
+(A) GATE2011 (B) E2011 (C) 2011 (D) 011
+CS-A 5/202011 cs
+Q.23 A max-heap is a heap where the value of each parent is greater than or equal to the value of its
+children. Which of the following is a max-heap?
+(A) (B)
+Q.24 Let P bea regular language and Q be a context-free language such that Q C P. (For example, let
+P be the language represented by the regular expression P'q'and Q be {p"q" |ne N}). Then
+which of the following is ALWAYS regular?
+(A) PNO@ (B) P-Q (C) X*-P (D) X'-O
+Q.25 An algorithm to find the length of the longest monotonically increasing sequence of numbers in an
+array A[O:n—1] is given below.
+Let L, denote the length of the longest monotonically increasing sequence starting at index iin
+the array.
+Initialize L, , =1.
+For all i such thatO<i<n—2
+L {i if Ali] <A[i+1]
+‘ 1 Otherwise
+Finally the length of the longest monotonically increasing sequence is Max (Ly; Lyees L,) .
+Which of the following statements is TRUE?
+(A) The aigorithm uses dynamic programming paradigm
+(B) The algorithm has a linear complexity and uses branch and bound paradigm
+(C) The algorithm has a non-linear polynomial complexity and uses branch and bound paradigm
+(D) The algorithm uses divide and conquer paradigm.
+CS-A 6/20cs
+2011
+Q. 26 to Q. 55 carry two marks each.
+Consider the languages L1, L2 and L3 as given below.
+Q.26
+Li={0'1"| p, gE N},
+L2={071"| p, qe Nand p=q} and
+L3={0°190' | p,q, r¢ Nand p=q=r}. Which of the following statements is NOT TRUE?
+(A) Push Down Automata (PDA) can be used to recognize LI and L2
+(B) LI is a regular language
+(C) All the three languages are context free
+(D) Turing machines can be used to recognize all the languages
+Consider two binary operators ‘t’ and ‘|’ with the precedence of operator | being lower than that
+Q.27
+of the operator 7. Operator ¢ is right associative while operator | is left associative. Which one of
+the following represents the parse tree for expression (7|37413]2)?
+(A) (B)
+(C) (D)
+7/20
+CS-A2011
+cs
+Q.28
+On a non-pipelined sequential processor, a program segment, which is a part of the interrupt service
+routine, is given to transfer 500 bytes from an I/O device to memory.
+Initialize the address register
+Initialize the count to 500
+LOOP: Load a byte from device
+Store in memory at address given by address register
+Increment the address register
+Decrement the count
+If count != 0 go to LOOP
+Assume that each statement in this program is equivalent to a machine instruction which takes one
+clock cycle to execute if it is a non-load/store instruction. The load-store instructions take two clock
+cycles to execute.
+The designer of the system also has an alternate approach of using the DMA controller to
+implement the same transfer. The DMA controller requires 20 clock cycles for initialization and
+other overheads. Each DMA transfer cycle takes two clock cycles to transfer one byte of data from
+the device to the memory.
+What is the approximate speedup when the DMA controller based design is used in place of the
+interrupt driven program based input-output?
+(A) 3.4 (B) 4.4 (C)5.1 (D) 6.7
+Q.29
+We are given a set of distinct elements and an unlabeled binary tree with n nodes. In how many
+ways can we populate the tree with the given set so that it becomes a binary search tree?
+(A)0 (B)1 (C) n! ©) aC,
+Q.30
+Which one of the following options is CORRECT given three positive integers x, y and z, anda
+predicate
+POX) = A(x =D A Wy (A(x = y*2) => (y=x)V(y =D)
+(A) P(x) being true means that xis a prime number
+(B) P(x) being true means that x is a number other than 1
+(C) P(x)is always true irrespective of the value of x
+(D) P(x) being true means that x has exactly two factors other than 1 and x
+m2 Ba
+ee a) . . oe cos x+isin x
+Q.31
+Given i =V—1, what will be the evaluation of the definite integral J ———_ dx?
+. 9 COS x—isin x
+(A) 0 (B)2 (C) -i (D) i
+CS-A
+8/20ies)
+2011
+Q.32 Consider a database table T containing two columns X and Y each of type integer. After the
+creation of the table, one record (X=1, Y=1) is inserted in the table.
+Let MX and MY denote the respective maximum values of X and Y among all records in the table
+at any point in time. Using MX and MY, new records are inserted in the table 128 times with X and
+Y values being MX+1, 2*MY+1 respectively. It may be noted that each time after the insertion,
+values of MX and MY change.
+What will be the output of the following SQL query after the steps mentioned above are carried
+out?
+SELECT Y FROM T WHERE X=7;
+(A) 127 (B) 255 (C) 129 (DB) 257
+Q.33 Consider a finite sequence of random values X = [X,,%,---%, |. Let 4, be the mean and o,, be
+the standard deviation of X. Let another finite sequence Y of equal length be derived from this
+as y, = a* x, +b, where a and b are positive constants. Let 4, be the mean and 0, be the standard
+deviation of this sequence. Which one of the following statements is INCORRECT?
+(A) Index position of mode of X in X is the same as the index position of mode of Y in Y.
+(B) Index position of median of X in X is the same as the index position of median of Y in Y.
+(C) W, =a", +b
+(D) 0, =ao, + b
+Q.34 A deck of 5 cards (each carrying a distinct number from 1 to 5) is shuffled thoroughly. Two cards
+are then removed one at a time from the deck. What is the probability that the two cards are
+selected with the number on the first card being one higher than the number on the second card?
+(A) 1/5 (B) 4/25 (C) 1/4 (D) 2/5
+Q.35 Consider the following table of arrival time and burst time for three processes PO, P1 and P2.
+Process | Arrival time | Burst Time
+PO 0 ms 9 ms
+Pl 1 ms 4 ms
+P2 2 ms 9 ms
+The pre-emptive shortest job first scheduling algorithm is used. Scheduling is carried out only at
+arrival or completion of processes. What is the average waiting time for the three processes?
+(A) 5.0 ms (B) 4.33 ms (C) 6.33 ms (D) 7.33 ms
+CS-A 9/202011
+cs
+Q.36
+Consider evaluating the following expression tree on a machine with load-store architecture in
+which memory can be accessed only through load and store instructions. The variables a,b,c, d
+and e are initially stored in memory. The binary operators used in this expression tree can be
+evaluated by the machine only when the operands are in registers. The instructions produce result
+only in a register. If no intermediate results can be stored in memory, what is the minimum number
+of registers needed to evaluate this expression?
+(A) 2 (B)9 (C)5 (D) 3
+Q.37
+Which of the given options provides the increasing order of asymptotic complexity of functions
+I fy f and f,?
+f,(n) = 2" fy) =n? f;(n) =n log, n fi, (n) = ne"
+A fof fol B) fohohihs
+OQ) fifo fiohs O) fifo foh
+Q.38
+Four matrices M,, M,, M, and M,, of dimensions pxq, qxr, rXs and sxt respectively
+can be multiplied in several ways with different number of total scalar multiplications. For example
+when multiplied as ((M,xM,)x(M,XM,)), the total number of scalar multiplications is
+pqr+rst+ prt. When multiplied as ((M,xM 2)xM,)xM,), the total number of scalar
+multiplications is pqr + prs+ pst.
+If p=10, g=100, r= 20, s =5, and ¢ = 80, then the minimum number of scalar multiplications
+needed is
+(A) 248000 (B) 44000 (C) 19000 (D) 25000
+Q.39
+Consider a relational table r with sufficient number of records, having attributes A,, A,, ..., A, and
+let 1 <p <n. Two queries QI and Q2 are given below.
+Qh: Hy, (o, -.(”)) where c is a constant
+ee p P
+Q.2 Hyg, (Onca,ce (”)) where c; and c2 are constants
+The database can be configured to do ordered indexing on A, or hashing on A, . Which of the
+following statements is TRUE?
+(A) Ordered indexing will always outperform hashing for both queries
+(B) Hashing will always outperform ordered indexing for both queries
+(C) Hashing will outperform ordered indexing on Q1, but not on Q2
+(D) Hashing will outperform ordered indexing on Q2, but not on QI
+CS-A
+10/20cs
+2011
+Q.40 Consider the matrix as given below.
+12 3
+04 7
+00 3
+Which one of the following options provides the CORRECT values of the eigenvalues of the
+matrix?
+(A) 1, 4,3 (B) 3, 7,3 (C) 7, 3,2 (D) 1, 2,3
+Q.41 Consider an instruction pipeline with four stages (S1, S2, S3 and S4) each with combinational
+circuit only. The pipeline registers are required between each stage and at the end of the last stage.
+Delays for the stages and for the pipeline registers are as given in the figure.
+Q @ @ oO
+= = = =
+> > > >
+& 5 cc) &
+o o oa oO
+Stage oa Stage a Stage a Stage Qa
+$1 s “$2 SEN 83 = 5 s4 s
+Delay ==) 2 =— Delay —_ 2 1-V|_ Delay 2 —_ Delay —_ 2 =)
+5ns f£ 6ns & tins Fa 8ns e
+7 2 g 7
+9 ‘o o o
+a. 2 2. 2
+a a oO a
+What is the approximate speed up of the pipeline in steady state under ideal conditions when
+compared to the corresponding non-pipeline implementation?
+(A) 4.0 (B) 2.5 (C) Ll (D) 3.0
+Q.42 Definition of a language L with alphabet {a} is given as following.
+ioe {a”™ |k >0, and n is a positive integer constant}
+What is the minimum number of states needed in a DFA to recognize L?
+(A) k+1 (B) n+1 (C) 2"! (D) 2‘!
+Q.43 An 8KB direct-mapped write-back cache is organized as multiple blocks, each of size 32-bytes. The
+processor generates 32-bit addresses. The cache controller maintains the tag information for each
+cache block comprising of the following.
+1 Valid bit
+1 Modified bit
+As many bits as the minimum needed to identify the memory block mapped in the cache.
+What is the total size of memory needed at the cache controller to store meta-data (tags) for the
+cache?
+(A) 4864 bits (B) 6144 bits (C) 6656 bits (D) 5376 bits
+Q.44 An application loads 100 libraries at startup. Loading each library requires exactly one disk access.
+The seek time of the disk to a random location is given as 10 ms. Rotational speed of disk is
+6000 rpm. If all 100 libraries are loaded from random locations on the disk, how long does it take to
+load all libraries? (The time to transfer data from the disk block once the head has been positioned
+at the start of the block may be neglected.)
+(A) 0.50 s (B) 1.50 s (C) 1.25 s (D) 1.00 s
+11/20
+CS-A2011 CS
+Q.45 A deterministic finite automaton (DFA) D with alphabet >) = {a,b} is given below.
+Which of the following finite state machines is a valid minimal DFA which accepts the same
+language as D?
+(A) (B)
+(C) (D)
+Q.46 Database table by name Loan_Records is given below.
+Borrower Bank_Manager | Loan_Amount
+Ramesh Sunderajan 10000.00
+Suresh Ramgopal 5000.00
+Mahesh Sunderajan 7000.00
+What is the output of the following SQL query?
+SELECT count(*)
+FROM (
+(SELECT Borrower, Bank_Manager FROM Loan_Records) AS S
+NATURAL JOIN
+(SELECT Bank_Manager, Loan_Amount FROM Loan_Records) AS T
+)
+(A) 3 (B)9 (C)5 (D) 6
+CS-A 12/20cs
+2011
+The following is the comment written for a C function.
+Q.47
+/* This function computes’ the roots of a quadratic equation
+a.x*2 + b.x + ¢ = 0. The function stores two real roots
+in *rootl and *root2 and returns the status of validity
+of roots. It handles four different kinds of cases.
+(i) When coefficient a is zero irrespective of discriminant
+(ii) When discriminant is positive
+(iii) When discriminant is zero
+(iv) When discriminant is negative.
+Only in case (ii) and (iii), the stored roots are valid.
+Otherwise 0 is stored in the roots. The function returns
+0 when the roots are valid and -1 otherwise.
+The function also ensures rootl >= root2.
+int get_QuadRoots(float a, float b, float c,
+float *root1l, float *root2);
+*/
+A software test engineer is assigned the job of doing black box testing. He comes up with the
+following test cases, many of which are redundant.
+Test | Input Set Expected Output Set
+Case | a b c | rootl | root2 | Return Value
+Tl | 0.0 0.0 | 7.0 0.0 0.0 -l
+T2 | 0.0 1.0] 3.0 0.0 0.0 -l
+T3 | 1.0 2.0| 1.0] -1.0} -1.0 0
+T4 | 4.0} -12.0} 9.0 1.5 1.5 0
+TS | 1.0| -2.0 | -3.0 3.0| -1.0 0
+T6 | 1.0 1.0] 40 0.0 0.0 -1
+Which one of the following options provide the set of non-redundant tests using equivalence class
+partitioning approach from input perspective for black box testing?
+(A) T1, T2, T3, T6 (B) T1, T3, T4, TS
+(C) T2, T4, TS, T6 (D) T2, T3, T4, TS
+13/20
+CS-A2011
+cS
+Common Data Questions
+Common Data for Questions 48 and 49:
+Consider the following recursive C function that takes two arguments.
+unsigned int foo(unsigned int n, unsigned int r) {
+if (n>0) return ((n%r) + foo(n/r, r));
+else return 0;
+}
+Q.48
+What is the return value of the function £oo when it is called as foo (345, 10)?
+(A) 345 (B) 12 (C)5 (D) 3
+Q.49
+What is the return value of the function £00 when it is called as £00 (513, 2)?
+(A) 9 (B) 8 (C)5 (D) 2
+Common Data for Questions 50 and 51:
+Consider the following circuit involving three D-type flip-flops used in a certain type of counter
+configuration.
+—_————— nr
+D @Q P
+>
+clock a
+DQ Q
+clock] a
+mn
+Q.50 _ If at some instance prior to the occurrence of the clock edge, P, Q and R have a value 0, 1 and 0
+respectively, what shall be the value of POR after the clock edge?
+(A) 000 (B) 001 (C) 010 (D) 011
+Q.51 If all the flip-flops were reset to 0 at power on, what is the total number of distinct outputs (states)
+represented by POR generated by the counter?
+(A) 3 (B)4 (C)5 (D) 6
+CS-A
+14/202011 cs
+Linked Answer Questions
+Statement for Linked Answer Questions 52 and 53:
+Consider a network with five nodes, N1 to N5, as shown below.
+The network uses a Distance Vector Routing protocol. Once the routes have stabilized, the distance vectors
+at different nodes are as following.
+NI: (0, 1,7, 8,4)
+N2: (1, 0, 6, 7, 3)
+N32: (7, 6, 0, 2, 6)
+N4: (8, 7, 2, 0, 4)
+N5: (4, 3, 6, 4, 0)
+Each distance vector is the distance of the best known path at that instance to nodes, N1 to NS, where the
+distance to itself is 0. Also, all links are symmetric and the cost is identical in both directions. In each
+round, all nodes exchange their distance vectors with their respective neighbors. Then all nodes update
+their distance vectors. In between two rounds, any change in cost of a link will cause the two incident
+nodes to change only that entry in their distance vectors.
+Q.52 The cost of link N2-N3 reduces to 2 (in both directions). After the next round of updates, what will
+be the new distance vector at node, N3?
+(A) (3, 2, 0, 2, 5) (B) (3, 2, 0, 2, 6) (C) (7, 2, 0, 2, 5) (D) (7, 2, 0, 2, 6)
+Q.53 After the update in the previous question, the link N1-N2 goes down. N2 will reflect this change
+immediately in its distance vector as cost, 0. After the NEXT ROUND of update, what will be the
+cost to N1 in the distance vector of N3?
+(A) 3 (B) 9 (C) 10 (D)
+Statement for Linked Answer Questions 54 and 55:
+An undirected graph G(V,E) contains n(n>2) nodes named v,,V,,...,¥,. Two nodes v,,v; are
+connected if and only if 0 <| i-j | <2. Each edge (v,,v,) is assigned a weight i + j. A sample graph with
+n= 4 is shown below.
+Q.54 What will be the cost of the minimum spanning tree (MST) of such a graph with n nodes?
+(A) b(n? -5n) (B) nr? -ntl (©) 6n-11 (D) 2n+1
+Q.55 The length of the path from v, to v, in the MST of previous question with n = 10 is
+(A) 11 (B) 25 (C) 31 (D) 41
+CS-A 15/202011
+cS
+General Aptitude (GA) Questions
+Q. 56 - Q. 60 carry one mark each.
+Q.56
+Which of the following options is the closest in the meaning to the word below:
+Inexplicable
+(A) Incomprehensible
+(B) Indelible
+(C) Inextricable
+(D) Infallible
+Q.57
+If Log (P) = (1/2)Log (Q) = (1/3) Log (R), then which of the following options is TRUE?
+(A) P?= Q°R? (B) Q’=PR (C) Q’=R’P @) R=P°?
+Q.58
+Choose the most appropriate word(s) from the options given below to complete the following
+sentence.
+I contemplated Singapore for my vacation but decided against it.
+(A) to visit
+(B) having to visit
+(C) visiting
+(D) for a visit
+Q.59
+Choose the most appropriate word from the options given below to complete the following
+sentence.
+If you are trying to make a strong impression on your audience, you cannot do so by being
+understated, tentative or
+(A) hyperbolic
+(B) restrained
+(C) argumentative
+(D) indifferent
+Q.60
+Choose the word from the options given below that is most nearly opposite in meaning to the given
+word:
+Amalgamate
+(A) merge
+(B) split
+(C) collect
+(D) separate
+Q. 61 to Q. 65 carry two marks each.
+Q.61
+Few school curricula include a unit on how to deal with bereavement and grief, and yet all
+students at some point in their lives suffer from losses through death and parting.
+Based on the above passage which topic would not be included in a unit on bereavement?
+(A) how to write a letter of condolence
+(B) what emotional stages are passed through in the healing process
+(C) what the leading causes of death are
+(D) how to give support to a grieving friend
+CS-A
+16/20cs
+2011
+P, Q, R and S are four types of dangerous microbes recently found in a human habitat. The area of
+Q.62
+each circle with its diameter printed in brackets represents the growth of a single microbe surviving
+human immunity system within 24 hours of entering the body. The danger to human beings varies
+proportionately with the toxicity, potency and growth attributed to a microbe shown in the figure
+below:
+(milligrams of microbe required to destroy
+1000
+S
+\ P (50 mm
+half of the body mass in kilograms)
+800
+: an
+7
+YS)
+Toxicity
+Q (40 mm)
+400 +
+») R (30 mm) an (20 mm)
+C)
+200
+WY
+0
+0.2 0.4 0.6 0.8 1
+Potency
+(Probability that microbe will overcome human immunity system)
+A pharmaceutical company is contemplating the development of a vaccine against the most
+dangerous microbe. Which microbe should the company target in its first attempt?
+(A)P (B)Q (C)R (D)S
+The variable cost (V) of manufacturing a product varies according to the equation V= 4q, where q
+Q.63
+is the quantity produced. The fixed cost (F) of production of same product reduces with q according
+to the equation F = 100/q. How many units should be produced to minimize the total cost (V+F)?
+(A)5 (B)4 (C)7 (D) 6
+A transporter receives the same number of orders each day. Currently, he has some pending orders
+Q.64
+(backlog) to be shipped. If he usés 7 trucks, then at the end of the 4th day he can clear all the
+orders. Alternatively, if he uses only 3 trucks, then all the orders are cleared at the end of the 10th
+day. What is the minimum number of trucks required so that there will be no pending order at the
+end of the Sth day?
+(A) 4 (B)5 (C) 6 (D) 7
+A container originally contains 10 litres of pure spirit. From this container | litre of spirit is
+Q.65
+replaced with 1 litre of water. Subsequently, 1 litre of the mixture is again replaced with | litre of’
+water and this process is repeated one more time. How much spirit is now left in the container?
+(A) 7.58 litres (B) 7.84 litres (C) 7 litres (D) 7.29 litres
+END OF THE QUESTION PAPER
+17/20
+CS-A

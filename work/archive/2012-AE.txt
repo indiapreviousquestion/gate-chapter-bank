@@ -1,0 +1,539 @@
+                               GATE 2012 Online Examination
+                              AE : AEROSPACE ENGINEERING
+Duration: Three Hours                                                                    Maximum Marks: 100
+
+Read the following instructions carefully.
+
+    1. The computer allotted to you at the examination center runs a specialized software that permits only
+       one answer to be selected for multiple choice questions using a mouse. Your answers shall be updated
+       and saved on a server periodically and at the end of the examination.
+    2. To login, enter your Registration Number and password provided in the envelope. Go through the
+       symbols used in the test and understand the meaning before you start the examination. You can view
+       all questions by clicking on the View All Questions button in the screen after the start of the
+       examination.
+    3. To answer a question, select the question using the selection panel on the screen and choose the
+       correct answer by clicking on the radio button next to the answer. To change the answer, just click on
+       another option. If you wish to leave a previously answered question unanswered, click on the button
+       next to the selected option.
+
+    4. The examination will automatically stop at the end of 3 hours.
+    5. There are a total of 65 questions carrying 100 marks. Except questions Q.26 – Q.30, all the other
+       questions are of multiple choice type with only one correct answer. Questions Q.26 - Q.30 require a
+       numerical answer, and a number should be entered using the virtual keyboard on the monitor.
+    6. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks
+       questions include two pairs of common data questions and two pairs of linked answer questions. The
+       answer to the second question of the linked answer questions depends on the answer to the first
+       question of the pair. If the first question in the linked pair is wrongly answered or is unattempted, then
+       the answer to the second question in the pair will not be evaluated.
+    7. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks.
+       Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each.
+
+    8. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.
+       There is no negative marking for questions of numerical answer type, i.e., for Q.26 – Q.30. For all 1
+       mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks questions, ⅔ mark
+       will be deducted for each wrong answer. However, in the case of the linked answer question pair,
+       there will be negative marks only for wrong answer to the first question and no negative marks for
+       wrong answer to the second question.
+    9. Calculator is allowed. Charts, graph sheets or tables are NOT allowed in the examination hall. Do the
+       rough work in the Scribble Pad provided.
+   10. You must sign this sheet and leave it with the invigilators at the end of the examination.
+________________________________________________________________________________________
+
+DECLARATION: I hereby declare that I have read and followed all the instructions given in this sheet.
+             Registration Number        AE
+             Name
+
+             Signature
+
+
+             Verified that the above entries are correct.
+                                  Invigilator’s signature:
+2012                                                                                   AEROSPACE ENGINEERING – AE
+
+
+
+
+Q. 1 – Q. 25 carry one mark each.
+ Q.1    The constraint A2 = A on any square matrix A is satisfied for
+        (A) the identity matrix only.                                 (B) the null matrix only.
+        (C) both the identity matrix and the null matrix.             (D) no square matrix A.
+
+ Q.2                                                        d 2 y dy
+        The general solution of the differential equation        + − 2 y = 0 is
+                                                            dt 2 dt
+        (A) Ae − t + Be 2t        (B) Ae −2t + Be − t       (C) Ae −2t + Bet            (D) Aet + Be 2t
+
+ Q.3    An aircraft in trimmed condition has zero pitching moment at
+        (A) its aerodynamic centre.                         (B) its centre of gravity.
+        (C) 25% of its mean aerodynamic chord.              (D) 50% of its wing root chord.
+
+ Q.4    In an aircraft, constant roll rate can be produced using ailerons by applying
+        (A) a step input.                                   (B) a ramp input.
+        (C) a sinusoidal input.                             (D) an impulse input.
+
+ Q.5    For a symmetric airfoil, the lift coefficient for zero degree angle of attack is
+        (A) – 1.0                 (B) 0.0                   (C) 0.5                     (D) 1.0
+
+ Q.6    The critical Mach number of an airfoil is attained when
+        (A) the freestream Mach number is sonic.
+        (B) the freestream Mach number is supersonic.
+        (C) the Mach number somewhere on the airfoil is unity.
+        (D) the Mach number everywhere on the airfoil is supersonic.
+
+ Q.7    The shadowgraph flow visualization technique depends on
+        (A) the variation of the value of density in the flow.
+        (B) the first derivative of density with respect to spatial coordinate.
+        (C) the second derivative of density with respect to spatial coordinate.
+        (D) the third derivative of density with respect to spatial coordinate.
+
+ Q.8    The Hohmann ellipse used as earth-Mars transfer orbit has
+        (A) apogee at earth and perigee at Mars.            (B) both apogee and perigee at earth.
+        (C) apogee at Mars and perigee at earth.            (D) both apogee and perigee at Mars.
+
+ Q.9    The governing equation for the static transverse deflection of a beam under an uniformly distributed
+        load, according to Euler-Bernoulli (engineering) beam theory, is a
+        (A) 2nd order linear homogenous partial differential equation.
+        (B) 4th order linear non-homogenous ordinary differential equation.
+        (C) 2nd order linear non-homogenous ordinary differential equation.
+        (D) 4th order nonlinear homogenous ordinary differential equation.
+
+ Q.10   The Poisson’s ratio,ν of most aircraft grade metallic alloys has values in the range:
+        (A) −1 ≤ ν ≤ 0            (B) 0 ≤ ν ≤ 0.2           (C) 0.2 ≤ ν ≤ 0.4           (D) 0.4 ≤ ν ≤ 0.5
+
+
+
+
+AE                                                                                                            2/12
+2012                                                                                AEROSPACE ENGINEERING – AE
+
+
+
+ Q.11   The value of k for which the system of equations x + 2 y + kz = 1;      2 x + ky + 8 z = 3 has no
+        solution is
+        (A) 0                    (B) 2                      (C) 4                     (D) 8
+
+ Q.12                                                                                 d 2x
+        If u (t ) is a unit step function, the solution of the differential equation m 2 + kx = u (t ) in
+                                                                                      dt
+        Laplace domain is
+                   1                      1                           s                          1
+        (A)                      (B)                        (C)                       (D)
+              s (ms 2 + k )             ms + k
+                                           2
+                                                                  ms + k
+                                                                      2
+                                                                                             s (ms 2 + k )
+                                                                                                2
+
+
+
+ Q.13                                                       dy
+        The general solution of the differential equation      − 2 y = 0 is
+                                                            dx
+
+        (A) y − x + C = 0         (B) y − x + C = 0         (C)     y − x +C = 0          (D)       y − x+C = 0
+
+ Q.14   During the ground roll manoeuvre of an aircraft, the force(s) acting on it parallel to the direction of
+        motion
+        (A) is thrust alone.                            (B) is drag alone.
+        (C) are both thrust and drag.                   (D) are thrust, drag and a part of both weight and lift.
+
+ Q.15   An aircraft in a steady climb suddenly experiences a 10% drop in thrust. After a new equilibrium is
+        reached at the same speed, the new rate of climb is
+        (A) lower by exactly 10%.                           (B) lower by more than 10%.
+        (C) lower by less than 10%.                         (D) an unpredictable quantity.
+
+ Q.16   In an aircraft, the dive manoeuvre can be initiated by
+        (A) reducing the engine thrust alone.               (B) reducing the angle of attack alone.
+        (C) generating a nose down pitch rate.              (D) increasing the engine thrust alone.
+
+ Q.17   In an aircraft, elevator control effectiveness determines
+        (A) turn radius.
+        (B) rate of climb.
+        (C) forward-most location of the centre of gravity.
+        (D) aft-most location of the centre of gravity.
+
+ Q.18   The Mach angle for a flow at Mach 2.0 is
+        (A) 30o                  (B) 45o                    (C) 60o                 (D) 90o
+
+ Q.19   For a wing of aspect ratio AR, having an elliptical lift distribution, the induced drag coefficient is
+        (where CL is the lift coefficient)
+               CL                        CL2                       CL                       CL2
+        (A)                      (B)                        (C)                     (D)
+              π AR                      π AR                      2π AR                   π AR 2
+
+ Q.20   Bernoulli’s equation is valid under steady state
+        (A) only along a streamline in inviscid flow, and between any two points in potential flow.
+        (B) between any two points in both inviscid flow and potential flow.
+        (C) between any two points in inviscid flow, and only along a streamline in potential flow.
+        (D) only along a streamline in both inviscid flow and potential flow.
+
+AE                                                                                                                3/12
+2012                                                                                 AEROSPACE ENGINEERING – AE
+
+
+
+ Q.21   The ratio of flight speed to the exhaust velocity for maximum propulsion efficiency is
+        (A) 0.0                   (B) 0.5                  (C) 1.0                  (D) 2.0
+
+ Q.22   The ideal static pressure coefficient of a diffuser with an area ratio of 2.0 is
+        (A) 0.25                  (B) 0.50                 (C) 0.75                 (D) 1.0
+
+ Q.23   A rocket is to be launched from the bottom of a very deep crater on Mars for earth return. The
+        specific impulse of the rocket, measured in seconds, is to be normalized by the acceleration due to
+        gravity at
+        (A) the bottom of the crater on Mars.              (B) Mars standard “sea level”.
+        (C) earth’s standard sea level.                    (D) the same depth of the crater on earth.
+
+ Q.24   In a semi-monocoque construction of an aircraft wing, the skin and spar webs are the primary
+        carriers of
+        (A) shear stresses due to an aerodynamic moment component alone.
+        (B) normal (bending) stresses due to aerodynamic forces.
+        (C) shear stresses due to aerodynamic forces alone.
+        (D) shear stresses due to aerodynamic forces and a moment component.
+
+ Q.25   The logarithmic decrement measured for a viscously damped single degree of freedom system is
+        0.125. The value of the damping factor in % is closest to
+        (A) 0.5                   (B) 1.0                  (C) 1.5                  (D) 2.0
+
+
+Q. 26 to Q. 55 carry two marks each.
+Questions Q.26 to Q.30 are numerical answer type. The answer to each of these questions is
+either a positive whole number, or a positive real number with maximum of 2 decimal places.
+                          1
+
+                          ∫ x dx computed using trapezoidal rule with n = 4 intervals is ____.
+                              3
+ Q.26   The integration
+                          0
+
+
+
+
+ Q.27   An aircraft has a steady rate of climb of 300 m/s at sea level and 150 m/s at 2500 m altitude. The
+        time taken (in sec) for this aircraft to climb from 500 m altitude to 3000 m altitude is ____.
+
+ Q.28   An airfoil generates a lift of 80 N when operating in a freestream flow of 60 m/s. If the ambient
+        pressure and temperature are 100 kPa and 290 K respectively (specific gas constant is 287 J/kg-K),
+        the circulation on the airfoil in m2/s is ____.
+
+ Q.29   A rocket motor has combustion chamber temperature of 2600 K and the products have molecular
+        weight of 25 g/mol and ratio of specific heats 1.2. The universal gas constant is 8314 J/kg-mole-K.
+        The value of theoretical c* (in m/s) is ____.
+
+
+                                                                                               {1 0.5}
+ Q.30                                                                                                   T
+        The mode shapes of an un-damped two degrees of freedom system are                                   and
+
+        {1 − 0.675} . The corresponding natural frequencies are 0.45 Hz and 1.2471 Hz. The maximum
+                      T
+
+
+        amplitude (in mm) of vibration of the first degree of freedom due to an initial displacement of
+        {2 1} (in mm) and zero initial velocities is ____.
+                  T
+
+
+
+
+AE                                                                                                            4/12
+2012                                                                                  AEROSPACE ENGINEERING – AE
+
+
+
+
+Questions Q.31 to Q.55 are multiple choice type.
+
+                                                      1
+ Q.31   The nth derivative of the function y =           is
+                                                     x+3
+             (−1) n n !              (−1) n +1 n !                (−1) n (n + 1)!         (−1) n n !
+        (A)                      (B)                          (C)                     (D)
+            ( x + 3) n +1            ( x + 3) n +1                  ( x + 3) n            ( x + 3) n
+
+ Q.32   The volume of a solid generated by rotating the region between semi-circle y = 1 − 1 − x 2 and
+        straight line y = 1, about x axis, is
+                    4                         1                          3                  3 2
+        (A) π 2 − π              (B) 4π 2 − π                 (C) π 2 − π             (D)     π −π
+                    3                         3                          4                  4
+
+                                        ⎡ 2 7 10 ⎤
+                                        ⎢        ⎥
+        One eigenvalue of the matrix A = 5 2 25 is – 9.33. One of the other eigenvalues is
+ Q.33                                   ⎢        ⎥
+                                        ⎢⎣1 6 5 ⎥⎦
+
+        (A) 18.33                (B) −18.33                   (C) 18.33−9.33i         (D) 18.33+9.33i
+
+ Q.34   If an aircraft takes off with 10% less fuel in comparison to its standard configuration, its range is
+        (A) lower by exactly 10%.                             (B) lower by more than 10%.
+        (C) lower by less than 10%.                           (D) an unpredictable quantity.
+
+ Q.35   An aircraft has an approach speed of 144 kmph with a descent angle of 6.6o. If the aircraft load
+        factor is 1.2 and constant deceleration at touch down is 0.25g (g = 9.81 m/s2), its total landing
+        distance approximately over a 15 m high obstacle is
+        (A) 1830 m.              (B) 1380 m.                  (C) 830 m.              (D) 380 m.
+
+ Q.36   An aircraft is trimmed straight and level at true air speed (TAS) of 100 m/s at standard sea level
+        (SSL). Further, pull of 5 N holds the speed at 90 m/s without re-trimming at SSL (air density = 1.22
+        kg/m3). To fly at 3000 m altitude (air density = 0.91 kg/m3) and 120 m/s TAS without re-trimming,
+        the aircraft needs
+        (A) 1.95 N upward force.                              (B) 1.95 N downward force.
+        (C) 1.85 N upward force.                              (D) 1.75 N downward force.
+
+ Q.37   An oblique shock wave with a wave angle β is generated from a wedge angle of θ. The ratio of the
+        Mach number downstream of the shock to its normal component is
+        (A) sin(β–θ)             (B) cos(β–θ)                 (C) sin(θ–β)            (D) cos(θ–β)
+
+ Q.38   In a closed-circuit supersonic wind tunnel, the convergent-divergent (C-D) nozzle and test section
+        are followed by a C-D diffuser to swallow the starting shock. Here, we should have the
+        (A) diffuser throat larger than the nozzle throat and the shock located just at the diffuser throat.
+        (B) diffuser throat larger than the nozzle throat and the shock located downstream of the diffuser
+        throat.
+        (C) diffuser throat of the same size as the nozzle throat and the shock located just at the diffuser
+        throat.
+        (D) diffuser throat of the same size as the nozzle throat and the shock located downstream of the
+        diffuser throat.
+
+AE                                                                                                              5/12
+2012                                                                                 AEROSPACE ENGINEERING – AE
+
+ Q.39   A vortex flowmeter works on the principle that the Strouhal number of 0.2 is a constant over a wide
+        range of flow rates. If the bluff-body diameter in the flowmeter is 20 mm and the piezo-electric
+        transducer registers the vortex shedding frequency to be 10 Hz, then the velocity of the flow would
+        be measured as
+        (A) 0.1 m/s              (B) 1 m/s                (C) 10 m/s                (D) 100 m/s
+
+ Q.40   The stagnation temperatures at the inlet and exit of a combustion chamber are 600 K and 1200 K,
+        respectively. If the heating value of the fuel is 44 MJ/kg and specific heat at constant pressure for
+        air and hot gases are 1.005 kJ/kg.K and 1.147 kJ/kg.K respectively, the fuel-to-air ratio is
+        (A) 0.0018               (B) 0.018                (C) 0.18                  (D) 1.18
+
+ Q.41   A solid propellant of density 1800 kg/m3 has a burning rate law r = 6.65 x 10-3p0.45 mm/s, where p
+        is pressure in Pascals. It is used in a rocket motor with a tubular grain with an initial burning area
+        of 0.314 m2. The characteristic velocity is 1450 m/s. What should be the nozzle throat diameter to
+        achieve an equilibrium chamber pressure of 50 bar at the end of the ignition transient?
+        (A) 35 mm                (B) 38 mm                (C) 41 mm                 (D) 45 mm
+
+ Q.42   A bipropellant liquid rocket motor operates at a chamber pressure of 40 bar with a nozzle throat
+        diameter of 50 mm. The characteristic velocity is 1540 m/s. If the fuel-oxidizer ratio of the
+        propellant is 1.8, and the fuel density is 900 kg/m3, what should be the minimum fuel tank volume
+        for a burn time of 8 minutes
+        (A) 1.65 m3              (B) 1.75 m3              (C) 1.85 m3               (D) 1.95 m3
+
+ Q.43   The propellant in a single stage sounding rocket occupies 60% of its initial mass. If all of it is
+        expended instantaneously at an equivalent exhaust velocity of 3000 m/s, what would be the altitude
+        attained by the payload when launched vertically?
+        [Neglect drag and assume acceleration due to gravity to be constant at 9.81 m/s2.]
+        (A) 315 km               (B) 335 km               (C) 365 km                (D) 385 km
+
+ Q.44   The Airy stress function, φ = α x 2 + β xy + γ y 2 for a thin square panel of size l × l automatically
+        satisfies compatibility. If the panel is subjected to uniform tensile stress, σ o on all four edges, the
+        traction boundary conditions are satisfied by
+        (A) α = σ o / 2; β = 0; γ = σ o / 2.              (B) α = σ o ; β = 0; γ = σ o .
+        (C) α = 0; β = σ o / 4; γ = 0.                    (D) α = 0; β = σ o / 2; γ = 0.
+
+ Q.45   The boundary condition of a rod under longitudinal vibration is changed from fixed-fixed to fixed-
+        free. The fundamental natural frequency of the rod is now k times the original frequency, where k is
+
+              1                                                 1
+        (A)                      (B) 2                    (C)                       (D)    2
+              2                                                  2
+
+ Q.46   A spring-mass system is viscously damped with a viscous damping constant c. The energy
+        dissipated per cycle when the system is undergoing a harmonic vibration X Cosωd t is given by
+
+        (A) π cωd X 2            (B) πωd X 2              (C) π cωd X               (D) π cωd2 X
+
+ Q.47   Buckling of the fuselage skin can be delayed by
+        (A) increasing internal pressure.
+        (B) placing stiffeners farther apart.
+        (C) reducing skin thickness.
+        (D) placing stiffeners farther and decreasing internal pressure.
+
+AE                                                                                                            6/12
+2012                                                                               AEROSPACE ENGINEERING – AE
+
+Common Data Questions
+ Common Data for Questions 48 and 49:
+ A wing and tail are geometrically similar, while tail area is one-third of the wing area and distance between
+ two aerodynamic centres is equal to wing semi-span (b/2). In addition, following data is applicable:
+ ∈α = 0.3, CL = 1.0, CLα = 0.08 / deg., c = 2.5m, b = 30m, CM ac = 0, ηt = 1. The symbols have their usual
+ aerodynamic interpretation.
+ Q.48   The maximum distance that the centre of gravity can be behind aerodynamic centre without
+        destabilizing the wing-tail combination is
+        (A) 0.4 m                (B) 1.4 m                (C) 2.4 m                (D) 3.4 m
+
+ Q.49    The angle of incidence of tail to trim the wing-tail combination for a 5% static margin is
+        (A) −1.4o                (B) −0.4o                (C) 0.4o                 (D) 1.4o
+
+ Common Data for Questions 50 and 51:
+ A thin long circular pipe of 10 mm diameter has porous walls and spins at 60 rpm about its own axis. Fluid
+ is pumped out of the pipe such that it emerges radially relative to the pipe surface at a velocity of 1 m/s.
+ [Neglect the effect of gravity.]
+ Q.50   What is the radial component of the fluid’s velocity at a radial location 0.5 m from the pipe axis?
+        (A) 0.01 m/s             (B) 0.1 m/s              (C) 1 m/s                (D) 10 m/s
+
+ Q.51    What is the tangential component of the fluid’s velocity at the same radial location as above?
+        (A) 0.01 m/s             (B) 0.03 m/s             (C) 0.10 m/s             (D) 0.31 m/s
+Linked Answer Questions
+ Statement for Linked Answer Questions 52 and 53:
+ Air at a stagnation temperature of 15oC and stagnation pressure 100 kPa enters an axial compressor with an
+ absolute velocity of 120 m/s. Inlet guide vanes direct this absolute velocity to the rotor inlet at an angle of
+ 18o to the axial direction. The rotor turning angle is 27o and the mean blade speed is 200 m/s. The axial
+ velocity is assumed constant through the stage.
+ Q.52   The blade angle at the inlet of the rotor is
+
+        (A) 25.5o                (B) 38.5o                (C) 48.5o                (D) 59.5o
+
+ Q.53    If the mass flow rate is 1 kg/s, the power required to drive the compressor is
+        (A) 50.5 kW              (B) 40.5 kW              (C) 30.5 kW              (D) 20.5 kW
+
+ Statement for Linked Answer Questions 54 and 55:
+ A thin-walled spherical vessel (1 m inner diameter and 10 mm wall thickness) is made of a material with
+ σ Y = 500 MPa in both tension and compression.
+ Q.54   The internal pressure pY at yield, based on the von Mises yield criterion, if the vessel is floating in
+        space, is approximately
+        (A) 500 MPa             (B) 250 MPa             (C) 100 MPa             (D) 20 MPa
+
+ Q.55    If the vessel is evacuated (internal pressure = 0) and subjected to external pressure, yielding
+         according to the von Mises yield criterion (assuming elastic stability until yield)
+        (A) occurs at about half the pressure pY .        (B) occurs at about double the pressure pY .
+        (C) occurs at about the same pressure pY .        (D) never occurs.
+
+
+AE                                                                                                            7/12
+2012                                                                            GENERAL APTITUDE - GA_AN_Online
+
+
+General Aptitude (GA) Questions
+
+Q. 56 – Q. 60 carry one mark each.
+ Q.56    Choose the most appropriate alternative from the options given below to complete the following
+         sentence:
+
+         I ___ to have bought a diamond ring.
+        (A) have a liking                                   (B) should have liked
+        (C) would like                                      (D) may like
+
+ Q.57    Choose the most appropriate alternative from the options given below to complete the following
+         sentence:
+
+         Food prices ___ again this month.
+        (A) have raised                                     (B) have been raising
+        (C) have been rising                                (D) have arose
+
+ Q.58    Choose the most appropriate alternative from the options given below to complete the following
+         sentence:
+
+         The administrators went on to implement yet another unreasonable measure, arguing that
+         the measures were already ___ and one more would hardly make a difference.
+        (A) reflective            (B) utopian               (C) luxuriant             (D) unpopular
+
+ Q.59    Choose the most appropriate alternative from the options given below to complete the following
+         sentence:
+
+         To those of us who had always thought him timid, his ___ came as a surprise.
+
+        (A) intrepidity           (B) inevitability         (C) inability             (D) inertness
+
+ Q.60    The arithmetic mean of five different natural numbers is 12. The largest possible value among the
+         numbers is
+        (A) 12                    (B) 40                    (C) 50                    (D) 60
+
+
+
+Q. 61 - Q. 65 carry two marks each.
+ Q.61    Two policemen, A and B, fire once each at the same time at an escaping convict. The probability
+         that A hits the convict is three times the probability that B hits the convict. If the probability of the
+         convict not getting injured is 0.5, the probability that B hits the convict is
+        (A) 0.14                  (B) 0.22                  (C) 0.33                  (D) 0.40
+
+
+
+
+GA_AN_Online                                                                                                         1/2
+2012                                                                           GENERAL APTITUDE - GA_AN_Online
+
+ Q.62    The total runs scored by four cricketers P, Q, R, and S in years 2009 and 2010 are given in the
+         following table:
+                                     Player                      2009        2010
+                                     P                            802        1008
+                                     Q                            765         912
+                                     R                            429         619
+                                     S                            501         701
+
+         The player with the lowest percentage increase in total runs is
+        (A) P                     (B) Q                    (C) R                     (D) S
+
+ Q.63    If a prime number on division by 4 gives a remainder of 1, then that number can be expressed as
+        (A) sum of squares of two natural numbers
+        (B) sum of cubes of two natural numbers
+        (C) sum of square roots of two natural numbers
+        (D) sum of cube roots of two natural numbers
+
+ Q.64    Two points (4, p) and (0, q) lie on a straight line having a slope of 3/4. The value of (p – q) is
+        (A) -3                    (B) 0                    (C) 3                     (D) 4
+
+ Q.65    In the early nineteenth century, theories of social evolution were inspired less by Biology than
+         by the conviction of social scientists that there was a growing improvement in social
+         institutions. Progress was taken for granted and social scientists attempted to discover its
+         laws and phases.
+
+         Which one of the following inferences may be drawn with the greatest accuracy from the above
+         passage?
+
+         Social scientists
+        (A) did not question that progress was a fact.
+        (B) did not approve of Biology.
+        (C) framed the laws of progress.
+        (D) emphasized Biology over Social Sciences.
+
+
+
+                                END OF THE QUESTION PAPER
+
+
+
+
+GA_AN_Online                                                                                                  2/2
+                        GATE 2012 ‐ Answer Key ‐ Paper : AE
+
+Paper   Question no. Key                       Paper   Question no. Key
+ AE          1       C                          AE         36       B
+ AE          2       C                          AE         37       A
+ AE          3       B                          AE         38       B
+ AE          4       D                          AE         39       B
+ AE          5       B                          AE         40       B
+ AE          6       C                          AE         41       B
+ AE          7       C                          AE         42       B
+ AE          8       C                          AE         43       D
+ AE          9       B                          AE         44       A
+ AE         10       C                          AE         45       A
+ AE         11       C                          AE         46       A
+ AE         12       A                          AE         47       A
+ AE         13       D                          AE         48       B
+ AE         14       D                          AE         49       A
+ AE         15       B                          AE         50       A
+ AE         16       C                          AE         51       Marks to All
+ AE         17       C                          AE         52       Marks to All
+ AE         18       A                          AE         53       Marks to All
+ AE         19       B                          AE         54       D
+ AE         20       A                          AE         55       C
+ AE         21       C                          AE         56       C
+ AE         22       Marks to All               AE         57       C
+ AE         23       C                          AE         58       D
+ AE         24       D                          AE         59       A
+ AE         25       D                          AE         60       C
+ AE         26       0.26 to 0.27               AE         61       A
+ AE         27       13 to 14                   AE         62       B
+ AE         28       1.1 to 1.2                 AE         63       A
+ AE         29       1430 to 1440               AE         64       C
+ AE         30       2                          AE         65       A
+ AE         31       A
+ AE         32       A
+ AE         33       A
+ AE         34       B
+ AE         35       Marks to All
+

@@ -1,0 +1,828 @@
+2007
+IN: Instrumentation Engineering
+Duration : Three Hours Maximum Marks :150
+Read the following instructions carefully.
+. This question paper contains 85 objective type questions. Q.1 to Q.20 carry one mark
+each and Q.21 to Q.85 carry two marks each.
+Attempt all the questions.
+Questions must be answered on Objective Response Sheet (ORS) by darkening the
+appropriate bubble (marked A, B, C, D) using HB pencil against the question number on
+the left hand side of the ORS. Each question has only one correct answer. In case you
+wish to change an answer, erase the old answer completely.
+Wrong answers will carry NEGATIVE marks. In Q.1 to Q.20, 0.25 mark will be
+deducted for each wrong answer. In Q.21 to Q.76, Q.78, Q.80, Q.82 and in Q.84, 0.5
+mark will be deducted for each wrong answer. However, there is no negative marking in
+Q.77 , Q.79, Q.81, Q.83 and in Q.85. More than one answer bubbled against a question
+will be taken as an incorrect response. Unattempted questions will not carry any marks.
+Write your registration number, your name and name of the examination centre at the
+specified locations on the right half of the ORS.
+Using HB pencil, darken the appropriate bubble under each digit of your registration
+number and the letters corresponding to your paper code.
+Calculator is allowed in the examination hall.
+Charts, graph sheets or tables are NOT allowed in the examination hall.
+Rough work can be done on the question paper itself. Additionally blank pages are given
+at the end of the question paper for rough work.
+This question paper contains 32 printed pages including pages for rough work. Please
+check all pages and report, if there is any discrepancy.
+$/121 Food/06-IN-1A IN 1/32Q. 1-Q. 20 carry one mark each.
+Q.1
+Let A be an nxn real matrix such that A? =J and y be an n-dimensional vector.
+Then the linear system of equations Ax = y has
+(A) no solution
+(B) a unique solution
+(C) more than one but finitely many independent solutions
+(D) infinitely many independent solutions
+Q.2
+Let j =J-1. Then one value of jris
+(A) Vi (B)-1 (©) 2/2 (D) e*?
+Q.3
+In full sunlight, a solar cell has a short circuit current of 75 mA and a current of
+70 mA for a terminal voltage of 0.6 V with a given load. The Thevenin resistance of
+the solar cell is
+(A)8Q (B) 8.6 Q (C) 120 Q (D) 240 Q
+Q.4
+The DC voltage gain = in the following circuit is given by
+i
+R; Ro
+a + -
+V; veo AV Vo
+R R
+(A ee B Mula
+deen ee wen
+R
+Cc —t_ +
+OARLR R, (D) 4,
+Q.5
+Match the essential amplifier characteristics with the sensing applications given
+below:
+Amplifier Characteristics nsi lication:
+P. Charge amplifier with very low bias L. Strain gauge in unipolar DC
+current and high input impedance Wheatstone bridge
+Q. Voltage amplifier with low bias M. Glass electrode pH sensor
+current and very high input impedance
+R. Voltage amplifier with very high N. Piezoelectric sensor for
+CMRR measurement of static force
+(A) P-L, Q-M, R-N (B) P-M, Q-N, R-L
+(C) P-N, Q-L, R-M (D) P-N, Q-M, R-L
+IN 2/32
+$/121 Food/06-IN-1BQ.6
+The figure below shows various configurations of bonding a strain gauge to a
+cantilever subjected to a bending force F.
+F
+Strain gauge Cantilever
+Top views of possible configurations
+OF OF OF
+@®) @Q@ ®)
+Which configuration gives the maximum change in resistance for this force?
+(A)P
+(B)Q
+(C)R
+(D) All have equal change in resistance
+Q.7
+When light falls on the photodiode shown in the following circuit, the reverse
+saturation current of the photodiode changes from 100 pA to 200 pA.
+10kQ
+* oe
+Assuming the op-amp to be ideal, the output voltage, V,,,,, of the circuit
+(A) does not change
+(B) changes from 1 V to 2 V
+(C) changes from 2 V to 1 V
+(D) changes from -1 V to -2 V
+IN 3/32Q.8
+A 555 astable multivibrator circuit is shown in the figure below:
+SV
+Vec reset
+10kQ
+discharge
+out }—e
+trigger
+Vo
+threshold
+ground
++
+If Rg is shorted, the waveform at Vo is
+(A)
+(B)
+Ve
+2/3 Veo
+2/3 Vee
+1/3 Veo
+3 Veg¢p—_—_—_____
+0 >t
+te) >t
+(C)
+(D)
+Ve
+Ve
+be
+i) eh tae
+2/3 Veo
+1/3 Vec+
+113 Veco
+oU—________ t
+Q.9
+A Clark oxygen sensor is a
+(A) potentiometric sensor
+(B) amperometric sensor
+(C) conductometric sensor
+(D) magnetostrictive sensor
+Q.10
+A logic circuit implements the boolean function F =¥-Y +X-¥-Z. It is found that
+the input combination X=Y=1 can never occur. Taking this into account, a
+simplified expression for F is given by
+(A) X+¥-Z (B) X+Z
+(C) X+¥ @) Y+xX-Z
+IN 4/32Q.1
+A CMOS implementation of a logic gate is shown in the following figure:
+SV
+-d| pMos :
+ff mos
+The boolean logic function realized by the circuit is
+(A) AND (B) NAND (C) NOR (D) OR
+Let x(t) be a continuous-time, real-valued signal band-limited to F Hz. The Nyquist
+Q.12
+sampling rate, in Hz, for y(t) = x(0.5t) + x(t)—x(2t) is
+(A) F (B) 2F (C) 4F (D) 8F
+Q.13
+Consider the periodic signal x(t) = (1+0.5cos40zt)cos200zt, where t is in seconds.
+Its fundamental frequency, in Hz, is
+(A) 20 (B) 40 (C) 100 (D) 200
+Q.14
+A dynamometer type wattmeter with a single scale marked for the smallest power
+range, has two current ranges, namely, 0-5 A and 0-10 A as well as two voltage
+ranges, namely, 0-150 V and 0-300 V. To carry out a load test on a 230 V/ 115 A
+IkVA, single phase transformer, the wattmeter is used on the high voltage side. The
+voltage and current ranges are chosen for maximum utilization of the scale. The
+multiplying factor to be used in this case is
+(A) 0.5 (B) 1.0 (C) 2.0 (D) 4.0
+IN 5/32Consider the AC bridge shown in the figure below, with 4, L and C having positive
+Q.15
+finite values.
+R R
+Cc
+Asin ot * = Vo
+R
+R
+Then
+(A) Yo=0if o£ =—_ (B) M=0ifL=C
+oC
+(C) Mo=0if R= — (D) Vocannot be made zero
+av LC
+Q.16
+A feedback control system with high gain K, is shown in the figure below:
+R(s) + K | G(s) C(s) ,
+H(s) <—
+Then the closed loop transfer function is
+(A) sensitive to perturbations in G(s) and H(s)
+(B) sensitive to perturbations in G(s) but not to perturbations in 1’ (s)
+(C) sensitive to perturbations in H(s) but not to perturbations in G(s)
+(D) insensitive to perturbations in G(s) and H(s)
+Q.17
+Consider the following standard state-space description of a linear time-invariant
+single input single output system:x = Ax+Bu, y=Cx+Du. Which one of the
+following statements about the transfer function CANNOT be true if D +0?
+(A) The system is unstable (B) The system is strictly proper
+(C) The system is low pass (D) The system is of type zero
+IN 6/32Q.18
+During intravascular measurement of arterial blood pressure, catheters may be
+introduced in different configurations, as shown in the figures below:
+ie Q R
+<—B8 <—F Soa
+<—o <— 9 <— 9
+r= <—iy fl <—_r ~ =<
+Catheter | Catheter Catheter |
+N
+Opening Opening Opening
+The static pressure will be measured correctly in the configuration(s)
+(A) P and Q but notinR = (B) R only (C) Qonly (D) P and R but not inQ
+Q.19
+In N2-washout estimation of lung volume using spirometry, the lung volumes at the
+beginning and the end of the washout are the same. Let 7, V, and F denote
+temperature, volume and molar fraction (of N2) respectively; subscripts S and L
+denote the spirometer and the lung; and ¢; and f2 the beginning time and the end time
+of the experiment, respectively. Then
+(A) V, fi) feral (W(t) (B) V, fi) fie
+Ts Fi (q)- Fy (ta) Ts F(t) — Fy (tz)
+(C) Vp = Fy (4) VL () (D) Vz =Ts5 Fs (tz V5 (t)
+Q.20
+The dispersion in an X-ray diffractometer, “ , is given by the expression
+2d cos0 ®) 2dsind pe al en Re,
+B ,
+Q. 21 to Q. 75 carry two marks each.
+The polynomial p(x) = x°+x+42 has
+(A) all real roots (B) 3 real and 2 complex roots
+(C) | real and 4 complex roots (D) all complex roots
+Let A=[a;;], Isi,j sn, with n23 anda; ;=i.j. Then the rank of A is
+Q.22
+(A) 0 (B) 1 (C) n-1 (D) n
+IN 7/32Q.23
+sinx
+For real x, the maximum value of
+is
+e
+(A) 1 (B) e (C) ev? (D)
+Consider the function f(x) = IxP, where x is real. Then the function f(x) at x=0 is
+Q.24
+(A) continuous but not differentiable
+(B) once differentiable but not twice
+(C) twice differentiable but not thrice
+(D) thrice differentiable
+oO 2 2
+Q.25
+The value of the integral f° Pea e” dx dy is
+(A) Vx /2 (B) Vz (C) x (D) 2/4
+Q.26
+For the function “= of a complex variable z, the point z = 0 is
+z
+(A) a pole of order 3 (B) a pole of order 2
+(C) a pole of order 1 (D) not a singularity
+Assume that the duration in minutes of a telephone conversation follows the
+Q.27
+exponential distribution f(x) =< e*’*, x20. The probability that the conversation
+—x/5
+will exceed five minutes is
+(a) + (B) 1-+ Oy (p) 1-4
+e e e ée
+The boundary-value problem y"+Ay=0, (0)=)(z)=0 will have non-zero
+Q.28
+solutions if and only if the values of A are
+(A) 0,+1,+2,--- (B) 1, 2, 3, -
+(C) 1, 4,9, ++ (D) 1, 9, 25, ---
+Identify the Newton-Raphson iteration scheme for finding the square root of 2.
+Q.29
+(A) Xn41 = if» 2) (B) Xp41 = if» -2)
+1 2 1 2
+2
+(C) Xn = oa (D) Xn = 2+ Xn
+IN 8/32Q.30 Consider the linear circuit with an ideal op-amp shown in the figure below.
+‘1 2
+i! 2'
+Vi Pan Vo
+WW :
+The Z-parameters of the two port feedback network are Z;; = Z22 = 11 kQ and
+Z12 = Z2; = 1 kQ. The gain of the amplifier is
+(A) +110 (B) +11 (C) -l (D) -120
+Q.31 Consider a non-ideal voltage source whose output voltage is measured by a non-ideal
+voltmeter as shown below.
+fe Sree made Ri oa tc a i, Se ei
+| “ oe a |
+WWW |
+Non-ideal; : ; ;
+Ideal | | ‘ \ ;
+Voltage | $ \ \ Ideal ; Non-ideal
+1 Vs Voltage \ Rm | Voltmet
+souiee | - Source : \ 5 E Voltmeter | ° er
+| | !
+4 | |
+| i} oa | |
+Losses Sse af No re ed |
+Let V, be the difference between V, and the measured voltage.
+Foes fi
+Then — is a function of
+s
+(A) 2, only (B) R, only
+R
+o> (D) Rn — Rs
+m
+Q.32 Two sensors have measurement errors that are Gaussian distributed with zero means
+and variances 0)? and o nt respectively. The two sensor measurements x, and x2 are
+combined to form the weighted average x = ax, +(l-@)x7,0<@ <1. Assuming that
+the measurement errors of the two sensors are uncorrelated, the weighting factor a
+that yields the smallest error variance of x is
+2 2
+as, es, oo (0) 0.5
+C-
+oi +02 oy +02 +7
+IN 9/32
+$/121 Food/06-IN-ZAQ.33
+Two square waves of equal period 7, but with a time delay t are applied to a digital
+circuit whose truth table is shown in the following figure.
+|
+1
+[—lololy
+mlol-lols
+Outp
+—-lolo/—
+|
+T T+T/2 t
+The high and the low levels of the output of the digital circuit are 5 V and 0 V,
+respectively. Which one of the following figures shows the correct variation of the
+average value of the output voltage as a function of t for0 <7 <(T/2)?
+(A) (B)
+Vay, f Vaya
+5V SV
+T° T2
+(C) (D)
+Var Vaya
+sv
+25°Vi |
+7/2 t Ti2 t
+Q.34
+In the circuit shown in the following figure, the current through the 12 resistor is
+L=1H
+TOON
+V=1V k=193| I
+7=(Scos2t) A
++ = 0.25F
+(A) (1+5 cos 21) A (B) (5 + cos 21) A
+(C) (1-5 cos 21) A (D)6A
+IN 10/32
+$/121 Food/06-IN-2BIn the circuit shown in the following figure, the switch is kept closed for a long time
+Q.35
+and then opened at f=0.
+10H
+AWW
+30V >
+8
+te)
+“T
+The values of the current i just before opening the switch (¢=07) and just after
+opening the switch (t = 0° ) are, respectively
+(A) SA and 1A (B) 7 Aand >A (C)1 Aand 2A (D)1 Aand1A
+Q.36
+Consider the coupled circuit shown below.
+A Mi2 B
+ele sje
+l4 3 L2
+A' ‘ B'
+At angular frequency «, this circuit can be represented by the equivalent T-network,
+shown below.
+21 22
+A — {— B
+23
+A' ‘ B'
+Indicate the correct set of expressions for the impedances of the T-network.
+(A) (B) (C) (D)
+Z,)=jOQ-Mi2) 24=joh+M 2) 2,=joh Z, = jo(L, -Mj2)
+Z, = j@(In-Mj2) 22 =jo(l,+Mj2) Zz = joly Z2 = jo(lz-M)2)
+Z3 = j@M2 Z3 = joM) Z3=-joM,, 23 = JOC, +14 + Mj)
+IN 11/32Q.37 _ A FET source follower is shown in the figure below:
++15 V
+1 uF
+Vie
+Vo
+1MQ 1.5kQ
+The nature of feedback in this circuit is
+(A) positive current
+(B) negative current
+(C) positive voltage
+(D) negative voltage
+Q.38 In the circuit shown below, Vg: = 0.7 V.
+The # of the transistor and Vor are, respectively
+(A) 19 and 2.8 V (B) 19 and 4.7 V (C) 38 and 2.8 V
+(D) 38 and 4.7 V
+IN 12/32A well of cross-sectional area a,, is connected to an inclined tube of cross-sectional
+Q.39
+area a, to form a differential pressure gauge as shown in the figure below. When
+P| = Py the common liquid level is denoted by A. When p; > 2, the liquid level in
+the well is depressed to B, and the level in the tube rises by / along its length such that
+the difference in the tube and well levels is hg .
+The angle of inclination 6 of the tube with the horizontal is
+casi !| 1] (B) sin ie. |
+; Apert
+| ha a u ay
+(C) sin-!| 4-2 () sin7!| 4a - Se
+pinay Protas
+The accompanying figure shows a VERTICAL venturimeter ,
+Q.40
+with upward water flow. When the measured static pressure
+difference, p, — p, between the inlet and the throat is 30 kPa,
+the flow rate is found to be 50 litres per second. Assume that |
+the coefficient of discharge remains the same.
+When p, — p2 = 20 kPa, the flow rate, in litres per second, is | socien
+| Vea t-0
+|
+i
+(A) 33.3 (B) 39.3 (C) 40.8 (D) 54.2
+A thermometer with time constant 7, initially at the ambient temperature, is used to
+Q.41
+measure the temperature of a liquid in a bath. The excess temperature of the
+thermometer and the liquid over the ambient are (¢) and 6;(t) , respectively, where ¢
+denotes the time. If @,(¢)=t, where k is a constant, the steady state error, defined as
+lim [0(1) - 6,()), is
+i-o
+(A) ~ (B) 0 (C) -k (D) -kr
+IN. 13/32In a laminar flow experiment, Fluid A is pumped through a straight tube and the
+Q.42
+volumetric flow rate and pressure drop per unit length are recorded. In a second
+straight tube having twice the internal diameter of the first one, Fluid B records the
+same pressure drop per unit length at the same volumetric flow rate. Assuming fully
+developed flow conditions in the tubes, the ratio of the dynamic viscosity of Fluid B
+to that of Fluid A is
+(A) 16 (B) 32 (C) 64 (D) 128
+Q.43
+A thermistor has a resistance of 10 kQ at 25°C and 1 kQ at 100°C. The range of
+operation is 0°C — 150°C. The excitation voltage is 5 V and a series resistor of 1 kQ
+is connected to the thermistor.
+1kQ
+SV Thermistor
+The power dissipated in the thermistor at 150°C is
+(A) 4.0 mW (B) 4.7 mW (C) 5.4mW (D) 6.1 mW
+Q.44
+A measurement system for the rotational speed of a motor is shown in the figure
+below. The system consists of an opaque disk attached to the motor shaft with a hole
+as shown. A light source and a photodetector are placed on two sides of the disk so
+that whenever the hole crosses the light path, the photodetector receives light through
+the hole. The photodetector circuit is also shown below. Assume sufficient light
+intensity and TTL logic levels for the inverter.
+MOTOR
+The output of the photodetector is a
+(A) triangular wave
+(B) square wave with 50% duty cycle
+(C) rectangular wave with duty cycle close to unity
+(D) rectangular wave with duty cycle close to zero
+A pH electrode, being used at 25°C, has a source resistance of 10'°Q. The electrode
+Q.45
+obeys the Nernst equation perfectly. The electronic voltmeter, with which the
+potential is being measured, has an input impedance of 10''Q and a gain of 100. If
+the pH of the analyte changes from 6.5 to 7.8, the change in voltage observed on the
+voltmeter is
+(A) less than 6.8 V (B) between 6.8 V and 7.19 V
+(C) between 7.2 V and 7.49 V (D) greater than 7.49 V
+IN 14/32The figure shows a single op-amp differential amplifier circuit.
+Q.46
+100k
+5002 10ka
+a
+1omv 1+ "599
+Vo
++
+et 10k.
+20mv
+100kQ
+Which one of the following statements about the output is correct?
+(A) V, <95mV (B) 95 mV<V, <98mV
+(C) 98 mV<V, $101 mV (D) V, >101mV
+The three transistors in the circuit shown below are identical, with Vgg= 0.7 V and
+Q.47
+B = 100.
+10V
+ZV
+1kQ
+1kQ V.
+The voltage V, is
+(A)0.2V (B)2V (C) 74V (D) 10V
+The input signal shown in the figure below is fed to a Schmitt trigger. The signal has
+Q.48
+a square wave amplitude of 6 V p-p. It is corrupted by an additive high frequency
+noise of amplitude 8 V p-p.
+Vi °
+TV Th } Noise Square Wave
+wl UL?"
+UA fn a | | 6Vv re
+aver
+BV bvewaneck: |
+Which one of the following is an appropriate choice for the upper and lower trip
+points of the Schmitt trigger to recover a square wave of the same frequency from the
+corrupted input signal V;?
+(A) 8.0 V (B) +2.0V (C) +0.5 V (D) 0 V
+IN 15/32Q.49 Consider the circuit shown below.
+330pF
+tf
+22kQ 22kQ
+-—e lp
+330pF ee
+a 10K =
+Ika =
+The correct frequency response of the circuit is :
+(A) (B)
+\VolVil & \VolVil *
+4dB 0dB
+Fel cera -3dB
+20d B/decade 40dB/decade
+21.9kHz f 21.9kHz ip
+(C) (D)
+\VoIVil ~ \WolVil %
+4dB 4dB
+1dB 1dB
+40dB/decade 20dB/decade
+21.9kKHz % 21.9kHz f
+Q.50 Let ¥ = ¥\X, andY = ¥,¥, be unsigned 2-bit numbers. The function F =1 if ¥ > Y and
+F =Ootherwise. The minimized sum of products expression for F is
+(A) %-%+X-K+X,-Xy-%
+(B) X,-¥+¥-%+X,-X,
+(C) XX, +% XX 4+ FH -X,
+(D) Xt XN H+X-X-N
+IN. 16/32Q.51
+A MUX circuit shown in the figure below implements a logic function Fe.
+zi
+MUX out }— Fy
+Zo
+5
+x4
+MUX out
+ae Fo
+X40
+| s
+Y
+The correct expression for F, is
+(A) (X®Y)@Z (By (XYOVY)OZ (C) (X@Y)@Z_  (D) (X@Y)+Z
+Q.52
+A sequential circuit is shown in the figure below. Let the state of the circuit be
+encoded as 0, Og. The notation X — Y implies that state Y is reachable from state ¥
+in a finite number of clock transitions.
+Q on Qal
+Q Q Q Q
+CLK Th CLK TA
+CLK
+Identify the INCORRECT statement,
+(A) 01400 (B) 11> 01 (C) 01> 11 (D) 0110
+Q.53
+A snapshot of the address, data and control buses of an 8085 microprocessor
+executing a program is given below:
+Address 2020H
+Data 24H
+10/M Logic High
+RD Logic High
+WR Logic Low
+The assembly language instruction being executed is
+(A) IN 24H (B)IN 20H (C) OUT 24H (D) OUT 20H
+IN 17/32Q.54 The circuit shown in the figure below works as a 2-bit analog to digital converter for
+0<Vi_ <3 V.
+3NV
+0.5kQ
+S x
+1.0kQ
+bs X, | Digital %
+ie Circuit
+1.0kQ Wy
+> Xx,
+oan :
+Vin
+The MSB of the output ¥, expressed as a boolean function of the inputs X),X>,X3
+is given by
+(A) X; (B) X2 (C) X3 (D) X) + X2
+Q.55 8-bit signed integers in 2’s complement form are read into the accumulator of an 8085
+microprocessor from an I/O port using the following assembly language program
+segment with symbolic addresses.
+BEGIN: IN PORT
+RAL
+JNC BEGIN
+RAR
+END: HLT
+This program
+(A) halts upon reading a negative number
+(B) halts upon reading a positive number
+(C) halts upon reading a zero
+(D) never halts
+IN 18/32Q.56 In the circuit shown in the figure, the input signal is v,(t)=5+3cos wt.
+The steady-state output is expressed as v,(¢)=P+Qcos(wt—¢). If @CR=2, the
+values of P and Qare
+(A) P=Oand Q=6/5 (B) P=Oand Q=3/V5
+(C) P=Sand O=6/J5 (D) P=Sand Q=3
+Q.57 The signals x(t) and h(t) shown in the figures are convolved to yield y(t).
+“oe Gas P i—< me
+Which one of the following figures represents the output y(t?
+(A) (B)
+IN 19/32i 1,n20
+Consider the discrete-time signal xo)=(4] u(n), where u(n) = ‘ . Define
+Q.58
+a 0,n<0
+ao
+the signal y(n)as y(n) = x(-n), -2 <n<o. Then > y(n) equals
+n=-0
+2 2 3
+(A) “3 (B) 3 © 3 (D) 3
+Let the signal x(f) have the Fourier transform X(@). Consider the signal
+Q.59
+= 2 [xtt-ta)] where fg is an arbitrary delay. The magnitude of the Fourier
+transform of y() is given by the expression
+(A) |xX(o)}o @)|X(@).@ ©) a |x(a) (D) |o|..X (@)].2°7%4
+In the circuit shown below the switch (S) is closed whenever the input voltage (Vin) is
+Q.60
+positive and open otherwise.
+FR
+ae) Gone AALS
+0.5R
+R ees
+6 : * Vout
+Vin
+The circuit is a :
+(A) low pass filter (B) level shifter
+(C) modulator (D) precision rectifier
+The linear sweep for the time base in an oscilloscope has deviation from its nominal
+Q.61
+waveform. The nominal (dashed line) and actual (solid line) sweep waveforms are
+shown in the following figure.
+Nominal
+Sweep
+start
+time
+\ + ik ~
+a et
+time —> Aes
+nT
+A 5V p-p sine wave with a frequency of 1 kHz will be measured on the oscilloscope
+as a sine wave with
+(A) 4.45 V p-p and | kHz frequency (B) 5 V p-p and 1 kHz frequency
+(C) 5 V p-p and 1.1 kHz frequency (D) 5 V p-p and 1.15 kHz frequency
+IN 20/32Q.62
+The pulse width 7 of an asynchronous pulse is measured by a counter with an edge-
+triggered clock of known frequency f. as shown in the figure below:
+Enable
+Latch T —
+—)_ARRAAAR.
+Clock Counte Clock
+Enable
+The pulse, whose width is to be measured, is applied to the Enable pin of the counter.
+The counter counts while the Enable is high and is held reset to zero otherwise. The
+counter output is latched by the negative edge of the Enable signal. The measured
+pulse width is taken to be N times the clock period, where N is the count reached at
+the end of a count cycle.
+Assuming no overflow, the measurement error will be limited to x% of T if
+100 100 200 200
+i tees Lik ears (C) ghee: (D) tery
+Q.63
+The figure shows a potentiometer of total resistance Rr with a sliding contact.
+The resistance between the points P and Q of the potentiometer at the position of the
+contact shown is Rc and the voltage ratio y at this point is 0.5. If the ratio Ry. =I,
+s Rr
+the ration is
+Rr
+(A) 135 (B) mas (©) -14+-V5 () 1445
+IN 21/32Consider the triangular wave generator shown below.
+Q.64
+C pF
+— RkQ
+Input ~*WW\-*
+ei 1kQ Output
+Assume that the op-amps are ideal and have +12 V power supply. If the input is a
++5 V 50 Hz square wave of duty cycle 50%, the condition that results in a triangular
+wave of peak to peak amplitude 5 V and frequency 50 Hz at the output is
+Da Bi -
+(A) RC=1 sata (C) Cc S (D) 3 5
+Two signals of peak-to-peak voltages 5 V and 2 V are being fed to Channel | and
+Q.65
+Channel 2, respectively, of an oscilloscope with a single time base. The vertical
+sensitivity of both channels is 1 V/division. The two sine waves haye identical
+frequency and phase. The trigger is on manual mode and triggers at a level of +1.25
+V on Channel 1, as shown in the figure below:
+Trace for Channel 1
+|
+=
+i
+“Ss
+Sl
+Which of the following figures correctly depicts the trace seen in Channel 2?
+Lt
+(P) (Q) (R) (S)
+(A) P (B)Q (C) R (D) §
+A chamber is heated with a heater of maximum power rating of 1000 W. The process
+Q.66
+transfer relationship between the steady-state heater power and chamber temperature
+is assumed to be linear with a slope of 2 Watts / °C. The heater power is the sum of
+the output of a proportional controller having a proportional band of 200% and a
+constant offset of 500 W. The temperature achieved for a set point of 300°C is
+(A) 260°C (B) 60°C (C) 275°C (D) 150°C
+IN 22/32Q.67
+A cascade control system with proportional controllers is shown below.
+Ris) +
+1 1 cs)
+(s+1)(2s+1) (s+1) >
+Theoretically, the largest values of the gains K, and K, that can be set without
+causing instability of the closed loop system are
+(A) 10 and 100 (B) 100 and 10 (C) 10 and 10 (D) © and
+Q.68
+The ECG of a patient is being recorded using the three standard frontal plane leads. If
+the cardiac vector is oriented at an angle of 45 degrees to Lead and has a magnitude
+of 3 mV, the voltages seen on Leads I, II and III are
+(A) 1.50, 2.27, and 0.77 mV (B) 2.12, 0.77, and 2.89 mV
+(C) 2.12, 3.15, and 1.03 mV (D) 2.12, 2.89, and 0.77 mV
+Q.69
+Light of intensity Ip is equally divided and passed through 2 cuvettes P; and P2
+containing an analyte at concentrations c and 0.5c, respectively. The corresponding
+path lengths in P; and P2 are 4 cm and 1 cm. The cross sectional areas are 1 cm? and
+3cm’, respectively. The ratio of the absorbances in P, and P> is
+(A) 1.5 (B) 8/3 (C) 3 (D) 8
+Q.70
+The H-D curves of two X-ray films, F; and F2, are shown below.
+*
+F,
+| F,
+>
+Log (Exposure)
+The curves show that, for the same change in exposure, F; has
+(A) higher contrast than F2 but the same fog level
+(B) lower contrast than F> but the same fog level
+(C) higher contrast and higher fog level than F)
+(D) lower contrast than F> but higher fog level
+IN 23/32Common Data Questions
+Common Data for Questions 71,72,73:
+Consider the op-amp circuit shown in the figure below.
+20kQ
+Vy) 100kQ
+= er ee
+R]
+V. MW .
+2 VW Pom Vo
+R2
+If V;= 0.2 V, V2= 0.6 V and V,=-7 V, and the op-amp is ideal, the value of R; is
+Q.71
+(A) 5 kQ (B) 10kQ (C) 15kQ (D) 20kQ
+Let VY, =V, =V,sin2aftand R; = 20 kQ. The op-amp has a slew rate of 0.5 V/ps
+Q.72
+with its other parameters being ideal. The values of V,and f for which the amplifier
+output will have no distortion are, respectively
+(A) 0.1 V and 300 kHz (B) 0.5 V and 300 kHz
+(C) 0.1 V and 30 kHz (D) 0.5 V and 30 kHz
+Let V; = V2 = 0 and R; = 20 kQ. Assume that the op-amp is ideal except for a non-
+Q.73
+zero input bias current. What is the value of R2 for the output voltage of the op-amp to
+be zero?
+(A) 2.2 kQ (B) 9.1 kQ (C) 20kQ (D) 100 kQ
+Common Data for Questions 74, 75:
+The following figure represents a proportional control scheme of a first order system with
+transportation lag.
+Ris) + ‘ es cls)
+2 st] id
+The angular frequency in radians/s at which the loop phase lag becomes 180° is
+Q.74
+(A) 0.408 (B) 0.818 (C) 1.56 (D) 2.03
+The steady state error for a unit step input when the gain K, =1 is
+Q.75
+1 1
+(A) ri (B) 2 (C) 1 (D)2
+IN 24/32Linked Answer Questions: Q.76 to Q.85 carry two marks each.
+Statement for Linked Answer Questions 76 & 77:
+Blood flow through a straight segment of an artery is measured using a Doppler flowmeter.
+The probe is oriented at an angle of 45 degrees to the longitudinal axis of the artery. It is
+known that Doppler shift is proportional to the velocity of the blood in the direction of
+propagation of sound from the probe and the frequency generated from the probe. The
+velocity of sound in blood is 1500 m/s and the maximum blood flow velocity to be measured
+is 110 cm/s.
+Q.76 Signal processing limitations constrain the maximum Doppler shift to be less than 3
+kHz. The maximum source frequency (probe output), to the nearest MHz, should be
+(A) 2 MHz (B) 3 MHz (C) 5 MHz (D) 10 MHz
+Q.77 In Q.76, if the piezoelectric crystal of the probe is made of quartz (Young’s modulus,
+Y = 80 x 10° N.m?, p= 2.65 x 10° kg.m*), the maximum thickness of the crystal
+required to resonate at the frequency determined above, to the nearest mm, is
+(A) | mm (B) 2mm (C) 3mm (D) 4mm
+Statement for Linked Answer Questions 78 & 79:
+Consider the circuit shown in the following figure.
+x
+Y
+x;
+D, Ol Li o. Dp, QW
+| a)
+Q.78 The correct input-output relationship between Y and (X,,X,) is
+(A) Y=X +X} (B) Y=X,X, (C) Y=X,®X, (Dp) Y=X,®X,
+Q.79 The D flip-flops are initialized to QQ) 0; = 000. After 1 clock cycle, QQ, Q, is
+equal to
+(A) 011 (B) 010 (C) 100 (D) 101
+IN 25/32Statement for Linked Answer Questions 80 & 81:
+The numerical aperture of a step index fiber in air (refractive index = 1) is 0.39. The diameter
+of the core is 200 pum.
+The angle of acceptance when the fiber is used in water (refractive index = 1.33) is
+Q.80
+closest to
+(A) 15° (B) 16° (C) 17° (D) 18°
+Two experiments are conducted in which light is launched into the fiber from a
+Q.81
+uniformly distributed planar source kept 5 mm away from the tip. In the first
+experiment (E;) both the source and the fiber are in air. In the second experiment (E2)
+both the source and the fiber are in water. Neglecting absorption in the medium
+between the source and the tip, the ratio of the amount of light coupled into the fiber
+in E; to the amount of light coupled into the fiber in E2 is closest to
+(A) 0.5 (B) 1.0 (C) 1.4 (D) 1.9
+Statement for Linked Answer Questions 82 & 83:
+A push-pull capacitive displacement transducer is interfaced to a differential amplifier and an
+ADC as shown in the figure below.
+Analog
+reference
+Ideal diff. input
+amp
+10V> = A/D Digital
+Re Analog Converter data
+input
+Note that the bridge supply and the analog reference input for the ADC are derived from the
+same 10 V DC source.
+The change in capacitance for full scale displacement is + 5% for the capacitors. The
+Q.82
+gain of the differential amplifier for utilization of the full range of the ADC ( which is
++10V)is
+(A) 10 (B) 20 (C) 30 (D) 40
+If the supply voltage to the bridge decreases by 5%, the sensitivity of the
+Q.83
+measurement system
+(A) decreases by 5% (B) does not change
+(C) increases by 5% (D) increases by 200%
+IN 26/32Statement for Linked Answer Questions 84 & 85:
+A transfer function with unity DC gain has three poles at -1, -2, and -3 and no finite zeros. A
+plant
+with this transfer function is connected with a proportional controller of
+gain K in the forward path, in a unity feedback configuration.
+Q.84
+The transfer function is
+(A) —_—_ se (B) ee an
+(s-1)(s —2)(s —3) (s +1)(s +2)(s +3)
+s 6
+(C)
+Cc) ———————. (D
+) (s-—1)(s —2)(s —3)
+(s + 1)(s + 2)(s +3)
+Q.85
+If the root locus plot of the closed loop system passes through the points + ji , the
+maximum value of K for stability of the unity feedback closed loop system is
+(A) Vil (B) 6 (C) 10 (D) 6VI1
+END OF THE QUESTION PAPER
+IN 27/32

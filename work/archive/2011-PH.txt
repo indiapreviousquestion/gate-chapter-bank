@@ -1,0 +1,553 @@
+2011 PH
+PH : PHYSICS
+Duration: Three Hours Maximum Marks: 100
+Read the following instructions carefully.
+1. Write your name and registration number in the space provided at the bottom of this page.
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal.
+3. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator.
+4. Write your registration number, your name and name of the examination centre at the specified
+locations on the right half of the ORS. Also, using HB pencil, darken the appropriate bubble under
+each digit of your registration number and the letters corresponding to your test paper code (PH).
+5. This Question Booklet contains 20 pages including blank pages for rough work. After opening the
+seal at the specified time, please check all pages and report discrepancy, if any.
+6. There are a total of 65 questions carrying 100 marks. All these questions are of objective type.
+Questions must be answered on the left hand side of the ORS by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number. For each question darken the
+bubble of the correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+7. Questions Q.1 - Q.25 carry I-mark each, and questions Q.26 — Q.55 carry 2-marks each.
+8. Questions Q.48 — Q.51 (2 pairs) are common data questions and question pairs (Q.52, Q.53) and
+(Q.54, Q.55) are linked answer questions. The answer to the second question of the linked answer
+questions depends on the answer to the first question of the pair. If the first question in the linked pair
+is wrongly answered or is unattempted, then the answer to the second question in the pair will not be
+evaluated.
+9. Questions Q.56 — Q.65 belong to General Aptitude (GA). Questions Q.56 — Q.60 carry 1-mark each,
+and questions Q.61 — Q.65 carry 2-marks each. The GA questions begin on a fresh page starting from
+page 13.
+10. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.
+For Q.1 - Q.25 and Q.56 — Q.60, % mark will be deducted for each wrong answer. For Q.26 — Q.51
+and Q.61 — Q.65, % mark will be deducted for each wrong answer. The question pairs (Q.52, Q.53),
+and (Q.54, Q.55) are questions with linked answers. There will be negative marks only for wrong
+answer to the first question of the linked answer question pair, i.e. for Q.52 and Q.54, % mark will be
+deducted for each wrong answer. There-is no negative marking for Q.53 and Q.55.
+11. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall.
+12. Rough work can be done on the question paper itself. Additionally, blank pages are provided at the
+end of the question paper for rough work.
+Name
+Registration Number | PH
+PH 1/202011
+PH
+Some Useful Constants
+Speed of light in free space c=3x10° m/s
+Boltzmann constant ky =1.38x10 J/K
+Planck’s constant h=h/2 =1.05x10™ Js
+Electron charge e€=1.6x10 °C
+Permittivity of free space &)=8.8510° C?/Nm2
+Permeability of free space My = 420x107 N/A?
+NOTE : In numerical problems, the option closest to the correct answer will be given credit.
+Q. 1- Q. 25 carry one mark each.
+Q.1 Two matrices A and B are said to be similar if B= PAP for some invertible matrix P. Which of
+the following statements is NOT TRUE? :
+(A) Det A = Det B (B) Trace of A = Trace of B
+(C) A and B have the same eigenvectors (D) A and B have the same eigenvalues
+Q.2 Ifa force F is derivable froma otential function V(r), where r is the distance from the origin
+P 8
+of the coordinate system, it follows that
+(A) VxF =0 (B) V-F =0 (Cc) VV =0 (D) V’V =0
+Q.3 The quantum mechanical operator for the momentum of a particle moving in one dimension is
+given by
+ad ad 9 hr a?
+(A) ih— (B) -ih— (C) ih— D) - a
+dx dx ot ?) 2m dx?
+Q.4 A Carnot cycle operates on a working substance between two reservoirs at temperatures 7, and T,,
+with 7; > 7,. During each cycle, an amount of heat Q, is extracted from the reservoir at T, and an
+amount Q, is delivered to the reservoir at T,. Which of the following statements is INCORRECT?
+(A) work done in one cycle is Q, —Q,
+@) 2%
+Tf,
+(C) entropy of the hotter reservoir decreases
+(D) entropy of the universe (consisting of the working substance and the two reservoirs) increases
+5 Ina first order phase transition, at the transition tem erature, specific heat of the system
+Pp
+(A) diverges and its entropy remains the same
+(B) diverges and its entropy has finite discontinuity
+(C) remains unchanged and its entropy has finite discontinuity
+(D) has finite discontinuity and its entropy diverges
+PH 2/20PH
+2011
+The semi-empirical mass formula for the binding energy of nucleus contains a surface correction
+Q.6
+term. This term depends on the mass number A of the nucleus as
+The population inversion in a two level laser material CANNOT be achieved by optical pumping
+Q.7
+because
+(A) the rate of upward transitions is equal to the rate of downward transitions
+(B) the upward transitions are forbidden but downward transitions are allowed
+(C) the upward transitions are allowed but downward transitions are forbidden
+(D) the spontaneous decay rate of the higher level is very low
+The temperature ( 7’ ) dependence of magnetic susceptibility () of a ferromagnetic substance with
+Q.8
+a Curie temperature (T.) is given by
+(A) a for T <T, (B) c , forT >T.
+T-T, “T.
+Cc Cc
+(Cc) ——, forT >T, (D) ——., _ forall temperatures
+T+T. T+T.
+where C is constant.
+The order of magnitude of the energy gap of a typical superconductor is
+Q.9
+(A) | MeV (B) 1 KeV (C) LeV (D) 1 meV
+Which of the following statements is CORRECT for a common emitter amplifier circuit?
+Q.10
+(A) The output is taken from the emitter
+(B) There is 180° phase shift between input and output voltages
+(C) There is no phase shift between input and output voltages
+(D) Both p-n junctions are forward biased
+A 3x3 matrix has elements such that its trace is 11 and its determinant is 36. The eigenvalues of
+Q.11
+the matrix are all known to be positive integers. The largest eigenvalue of the matrix is
+(A) 18 (B) 12 (C) 9 (D) 6
+A heavy symmetrical top is rotating about its own axis of symmetry (the z-axis). If 7,,/, and 1,
+Q.12
+are the principal moments of inertia along x, y and z axes respectively, then
+AL=h:ht#h BWhalsh4l © 4=bsh4h O 144i,
+3/20
+PH2011
+PH
+Q.13 An electron with energy E is incident from left on a potential barrier, given by
+V(x)=0 forx<0
+=V, forx>0
+as shown in the figure.
+V(x)
+yp
+-—— > E
+7 >
+x
+For E<V,, the space part of the wavefunction for x >0 is of the form
+a —a i -1
+(A) e@ (B) e &* (C) e@* (D) e /O*
+where @ is areal positive quantity.
+Q.14 If LL, and L, are respectively the x, y and z components of angular momentum operator L ,
+the commutator [LLy. L,| is equal to
+(A) in +B) (B) 2iAL, (©) in(L,-E5) () 0
+Q.15 The normalized ground state wavefunction of a hydrogen atom is given by
+1 2 ra
+r)=—— e""", where a is the Bohr radius and _r is the distance of the electron from the
+nucleus, located at the origin. The expectation value (5) is
+1
+r
+87 4a 4 2
+(A) = (B) > (C) => D) =>
+a a a a
+Q.16 Two charges q and 2q are placed along the x-axis in front of a grounded, infinite conducting plane,
+as shown in the figure. They are located respectively at a distance of 0.5 m and 1.5 m from the
+plane. The force acting on the charge q is
+K- 0.5 m 4 2q. x
+15m
+] 2 1 l@¢
+(ay 174 (B) 27° © 9 wo ——o
+4né, 2 4n€, 47€, 4n€, 2
+PH 4/20PH
+2014
+A uniform surface current is flowing in the positive y-direction over an infinite sheet lying in x-y
+Q.17
+plane. The direction of the magnetic field is
+(A) along i for z>0 and along -i for z<0
+(B) along k for z>0 and along -k for z<0
+(C) along -? for z>0 and along i for z<O
+(D) along -k for z>0 and along k for z<O0
+A magnetic dipole of dipole moment m is placed in a non-uniform magnetic field B. If the
+Q.18
+position vector of the dipole is 7 , the torque acting on the dipole about the origin is
+(A) #x(nxB) (B) #xV(m-B)
+(C) mxB (D) mx B+Fx Vim: B)
+Which of the following expressions for a vector potential A DOES NOT represent a uniform
+Q.19
+magnetic field of magnitude B, along the z-direction?
+(A) A=(0,B,x,0) (B) A=(-B,y,0,0)
+c@ 4-(22 220) @ a= [- 2, Ae, 0)
+q-{ Box Boy p) A=(— Bod, Box
+A neutron passing through a detector is detected because of
+Q.20
+(A) the ionization it produces
+(B) the scintillation light it produces
+(C) the electron - hole pairs it produces
+(D) the secondary particles produced in a nuclear reaction in the detector medium
+An atom with one outer electron having orbital angular momentum / is placed in a weak magnetic
+Q.21
+field. The number of energy levels into which the higher total angular momentum state splits, is
+(A) 214+ 2 (B) 21+ 1
+(C) 21 (D) 21-1
+For a multi-electron atom, J, L and S specify the one-electron orbital angular momentum, total
+Q.22
+orbital angular momentum and total spin angular momentum, respectively. The selection rules for
+electric dipole transition between the two electronic energy levels, specified by /, L and S are
+(A) AL = 0, +1; AS = 0; Al = 0, +1 (B) AL = 0, +1; AS = 0; Al= +1
++1; Al=0, +1 - (D) AL =0, #1; AS = +1; Al=+1
+For a three-dimensional crystal having N primitive unit cells with a basis of p atoms, the number of
+Q.23
+optical branches is
+(A) 3 (B)3p (C) 3p-3 (D) 3N—3p
+5/20
+PH2011
+PH
+For an intrinsic semiconductor, m, and m, are respectively the effective masses of electrons and
+Q.24
+holes near the corresponding band edges. At a finite temperature, the position of the Fermi level
+(A) depends on mn. but not on m,
+(B) depends on m, but not on m.
+(C) depends on both m, and m,
+(D) depends neither on m, nor on m,
+Q.25
+In the following circuit, the voltage across and the current through the 2 kQ resistance are
+500 Q 1ke
+VAVAVAVAY, A AAA,
+lt 20V 10V
+—- 30V TN 7. 2kQ
+(A) 20 V, 10 mA (B) 20 V, 5 mA (C) 10 V, 10 mA (D) 10 V,5mA
+Q. 26 to Q. 55 carry two marks each.
+Q.26
+The unit vector normal to the surface x? + y?-z=1 atthe point P(i,1,1) is
+i+j-k M+ jk i+2]-k W+2j7-k
+(A) —==— (B) —=— (Cc) —=— (D) ——-—
+WB V6 V6 3
+Q.27
+Consider a cylinder of height h and radius a, closed at both ends, centered at the origin. Let
+F=ix+ jv +kz be the position vector and ft a unit vector normal to the surface. The surface
+integral fr ids over the closed surface of the cylinder is
+Ss
+Zz
+nN
+fo)
+y
+xX
+(A) 22a? (ath) (B) 3za*h
+(C) 2xa°h (D) zero
+PH
+6/20PH
+2011
+The solutions to the differential equation
+Q.28
+dy__ x
+dx ysl
+are a family of
+(A) circles with different radii
+(B) circles with different centres
+(C) straight lines with different slopes
+(D) straight lines with different intercepts on the y-axis
+A particle is moving under the action of a generalized potential
+Q.29
+._ U+q)
+V(q.g=—
+q
+The magnitude of the generalized force is
+21+ 4 21-4 2 7
+(a) 2E® (p) 202 © = w) £
+q q q
+Two bodies of mass m and 2m are connected by a spring of spring constant k. The frequency of the
+Q.30
+normal mode is
+(A) V3k/2m (B) Vk /m (C) ¥2k/3m (D) V¥k/2m
+Let (p,g) and (P,Q) be two pairs of canonical variables. The transformation
+Q.31
+Q=¢4" cos(Bp)
+P=q° sin(fp)
+is canonical for
+(A) @=2, B=1/2 (B) a=2, B=2 (C) a=l1, B=l1 (D) a@=1/2, B=2
+Two particles, each of rest mass m collide head-on and stick together. Before collision, the speed of
+Q.32
+each mass was 0.6 times the speed of light in free space. The mass of the final entity is
+(A) 5m/4 (B) 2m (C) 5m/2 (D) 25m/8
+The normalized eigenstates of a particle in a one-dimensional potential well
+Q.33
+0 ifO0<xsa
+V(x) = .
+co otherwise
+are given by
+y, (x)= 2 sin (= , where n =1,2,3,---
+a a
+The particle is subjected to a perturbation
+Vi(x)=Vy cos( =) for o<x<4
+i)
+a
+=0 otherwise
+The shift in the ground state energy due to the perturbation, in the first order perturbation theory, is
+2V, V, V. 2V,
+A) — B) — Cc) -— Dp) -22
+ae Ba On-z (D) a
+7/20
+PH2011
+PH
+If the isothermal compressibility of a solid is k, =10°" (Pa)", the pressure required to increase
+Q.34
+its density by 1% is approximately
+(A) 10* Pa (B) 10° Pa (C) 10° Pa (D) 10° Pa
+Q.35
+A system of N non-interacting and distinguishable particles of spin 1 is in thermodynamic
+equilibrium. The entropy of the system is
+(A) 2k, InN (B) 3k, InN (C) Nk, In2 (D) Nk, In3
+A system has two energy levels with energies € and 2€. The lower level is 4-fold degenerate
+Q.36
+while the upper level is doubly degenerate. If there are N non-interacting classical particles in the
+system, which is in thermodynamic equilibrium at a temperature T, the fraction of particles in the
+upper level is
+1 1
+OO Type er Ty Detar
+1 1
+(C)
+QerloT 4 Aerelher (D) JetlheT _— AyrelkaT
+A spherical conductor of radius a is placed in a uniform electric field E = Ek . The potential at a
+Q.37
+point P(r,@) for r >a, is given by
+ot”
+g(r, @) =constant — E,rcos 0 + cos
+r
+where r is the distance of P from the centre O of the sphere and @ is the angle OP makes with the
+Z-axis.
+P
+Tr
+Av\
+mm
+The charge density on the sphere at @ = 30° is
+(A) 3V3e,E, /2 (B) 36,£,/2 (C) V3eE, /2 (D) &E,/2
+According to the single particle nuclear shell model, the spin-parity of the ground state of q O is
+Q.38
+17 37 3° 5*
+(A) 2 (B) 7 (C) 3 (D) 3
+PH
+8/20PH
+2011
+In the f-decay of neutron n—> p+e +V,, the anti-neutrino 7, escapes detection. Its existence is
+Q.39
+inferred from the measurement of
+(A) energy distribution of electrons
+(B) angular distribution of electrons
+(C) helicity distribution of electrons
+(D) forward-backward asymmetry of electrons
+The isospin and the strangeness of Q” baryon are
+Q.40
+(A) 1-3 (B) 0,-3 (C) 1,3 (D) 0,3
+The lifetime of an atomic state is 1 nanosecond. The natural line width of the spectral line in the
+Q.41
+emission spectrum of this state is of the order of
+(A) 107° eV (B) 10° eV
+(C) 10% eV (D) 10“ eV
+The degeneracy of an excited state of nitrogen atom having electronic configuration 1s°2s*2p°3d' is
+Q.42
+(A) 6 (B) 10 (C) 15 (D) 150
+The far infrared rotational absorption spectrum of a diatomic molecule shows equidistant lines with
+Q.43
+spacing 20 cm™'. The position of the first Stokes line in the rotational Raman spectrum of this
+molecule is
+(A) 20 cm! (B) 40 cm™ (C) 60cm" (D) 120 cm™
+A metal with body centered cubic (bec) structure shows the first (i.e. smallest angle) diffraction
+Q.44
+peak at a Bragg angle of 0 = 30°. The wavelength of X-ray used is 2.1 A. The volume of the
+PRIMITIVE unit cell of the metal is
+(A) 26.2 (AY (B) 13.1 (AY (C) 9.3 (AY (D) 4.6 (A)
+In the following circuit, Trl and Tr2 are identical transistors having Vgp = 0.7 V. The current
+Q.45
+passing through the transistor Tr2 is
+.5V 1002 Ty?
+7 CZ
+Tri
+(A) 57mA (B) 50 mA (C) 48 mA (D) 43 mA
+9/20
+PH2011 PH
+Q.46 The following Boolean expression
+Y=AeBeCeD+AeBeCeD+AeBeCeoD+AeBeCoDt+AeBeCeDiAcheCeD
+can be simplified to
+(A) A*eBeC+AeD (B) Ae BeC+AeD
+(C) AeBeC+AeD (D) A*BeC+AeD
+Q.47 Consider the following circuit.
+1kQ 4kQ
+AAA nl AY fhe
+Vin ——|— Vout
+9 -10V 2
+Which of the following correctly represents the output Vo, corresponding to the input Vin?
+(A) (B)
++5Vj +5Vj
+42V. +2V
+Vin
+-2V
+-5V
++10V
+Vout Vout :
+. : time
+-10V -0v | -i-e.
+(D)
+: time
+-h---
+PH 10/202011 PH
+Common Data Questions
+Common Data for Questions 48 and 49:
+: . zsinz .
+Consider a function f(z) = G-ayp of a complex variable z.
+(-
+a
+Q.48 Which of the following statements is TRUE for the function f(z)?
+(A) f(z) is analytic everywhere in the complex plane
+(B) f(z) hasa zeroat z=
+(C) f(z) has a pole of order 2 at z=
+(D) f (z)has a simple pole at z= 7
+Q.49 Consider a counterclockwise circular contour |z| =1 about the origin. The integral $ Ff) dz over
+this contour is
+(A) -i7 (B) zero (C) ia (D) 2i7z
+Common Data for Questions 50 and 51:
+The tight binding energy dispersion (E-k) relation for electrons in a one-dimensional array of atoms having
+Jattice constant a and total length L is
+E=E,-fB-2ycos(ka),
+where E,, and y are constants and k is the wave-vector.
+Q.50 The density of states of electrons (including spin degeneracy) in the band is given by
+(4) —+— (sy) —__
+myasin(ka) 2ayasin(ka)
+(C) _ Ff (D) Fb
+2myacos(ka) myacos(ka)
+Q.51 The effective mass of electrons in the band is given by
+ii hr
+) > (B) >.
+ya’ cos(ka) 2ya‘ cos(ka)
+rr nr
+C) ———~ O) ——~
+ya’ sin(ka) 2ya° sin(ka)
+PH 11/202011
+PH
+Linked Answer Questions
+Statement for Linked Answer Questions 52 and 53:
+In a one-dimensional harmonic oscillator, PP, and @, are respectively the ground, first and the second
+excited states. These three states are normalized and are orthogonal to one another.
+y, and y, are two states defined by
+WY = % ~ 29, + 39,
+Yi =P-Pt+ag,
+where @ is a constant.
+Q.52 The value of @for which y, is orthogonal to y, is
+(A) 2 (B) 1
+(C)
+-1 (D) -2
+Q.53 For the value of a determined in Q. 52, the expectation value of energy of the oscillator in the state
+W, is
+(A) ha (B) 3i@/2
+sha (D) 9ha@/2
+(C)
+Statement for Linked Answer Questions 54 and 55:
+A plane electromagnetic wave has the magnetic field given by
+B(x, y, z,t) = By sin [os D5 + alk
+where & is the wave number and 7,j and k are the Cartesian unit vectors in x, y and z directions,
+respectively.
+Q.54 The electric field E(x, y, Z,f) corresponding to the above wave is given by
+ke @-j)
+(A) cB, sin [« +y) I + ao
+cB, sin [os Net or| a
+(B)
+(C) cB, sin Joss ye + onli
+cB, sin [ov nogtarl)
+(D)
+v2
+Q.55 The average Poynting vector is given by
+cBy (ij)
+_£Bi Gj)
+(A) —>
+(B)
+2u, V2
+2u, V2
+cy £Bo @ +I)
+_£By +H)
+©)
+(D)
+2y, V2
+2, V2
+PH
+12/20PH
+2011
+General Aptitude (GA) Questions
+Q. 56 — Q. 60 carry one mark each.
+Choose the most appropriate word from the options given below to complete the following
+Q.56
+sentence.
+If you are trying to make a strong impression on your audience, you cannot do so by being
+understated, tentative or .
+(A) hyperbolic
+(B) restrained
+(C) argumentative
+(D) indifferent
+Choose the most appropriate word(s) from the options given below to complete the following
+Q.57
+sentence.
+I contemplated Singapore for my vacation but decided against it.
+(A) to visit
+(B) having to visit
+(C) visiting
+(D) for a visit
+If Log (P) = (1/2)Log (Q) = (1/3) Log (R), then which of the following options is TRUE?
+Q.58
+(A) P?= QR? (B) Q’= PR (C) V=RP (D) R=P°Q’
+Which of the following options is the closest in the meaning to the word below:
+Q.59
+Inexplicable
+(A) Incomprehensible
+(B) Indelible
+(C) Inextricable
+(D) Infallible
+Choose the word from the options given below that is most nearly opposite in meaning to the given
+Q.60
+word:
+Amalgamate
+(A) merge
+(B) split
+(C) collect
+(D) separate
+Q. 61 to Q. 65 carry two marks each.
+A transporter receives the same number of orders each day. Currently, he has some pending orders
+Q.61
+(backlog) to be shipped. If he uses 7 trucks, then at the end of the 4th day he can clear all the
+orders. Alternatively, if he uses only 3 trucks, then all the orders are cleared at the end of the LOth
+day. What is the minimum number of trucks required so that there will be no pending order at the
+end of the 5th day?
+(A) 4 (B) 5 (C) 6 (D) 7
+The variable cost (V) of manufacturing a product varies according to the equation V= 4q, where q
+Q.62
+is the quantity produced. The fixed cost (F) of production of same product reduces with q according
+to the equation F = 100/g. How many. units should be produced to minimize the total cost (V+F)}?
+(A)5 (B) 4 (C)7 (D) 6
+13/20
+PH2011
+PH
+Q.63 P,Q, R and S are four types of dangerous microbes recently found in a human habitat. The area of
+each circle with its diameter printed in brackets represents the growth of a single microbe surviving
+human immunity system within 24 hours of entering the body. The danger to human beings varies
+proportionately with the toxicity, potency and growth attributed to a microbe shown in the figure
+below:
+(milligrams of microbe required to destroy
+1000
+half of the body mass in kilograms)
+oo | (_ \ P (50mm
+a
+600 a,
+Toxicity
+Q (40 mm)
+400
+C) R (30 mm) a (20 mm)
+200 C7
+0
+0.2 0.4 0.6 0.8 1
+Potency
+(Probability that microbe will overcome human immunity system)
+A pharmaceutical company is contemplating the development of a vaccine against the most
+dangerous microbe. Which microbe should the company target in its first attempt?
+(A)P (B) Q (C)R (D)S
+Q.64
+Few school curricula include a unit on how to deal with bereavement and grief, and yet all
+students at some point in their lives suffer from losses through death and parting.
+Based on the above passage which topic would not be included in a unit on bereavement?
+(A) how to write a letter of condolence
+(B) what emotional stages are passed through in the healing process
+(C) what the leading causes of death are
+(D) how to give support to a grieving friend
+Q.65
+A container originally contains 10 litres of pure spirit. From this container 1 litre of spirit is
+replaced with 1 litre of water. Subsequently, | litre of the mixture is again replaced with | litre of
+water and this process is repeated one more time. How much spirit is now left in the container?
+(A) 7.58 litres (B) 7.84 litres (C) 7 litres (D) 7.29 litres
+END OF THE QUESTION PAPER
+PH
+14/20

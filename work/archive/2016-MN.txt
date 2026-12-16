@@ -1,0 +1,843 @@
+          GATE 2016                                                                        General Aptitude - GA Set-2
+
+
+Q. 1 – Q. 5 carry one mark each.
+Q.1    The volume of a sphere of diameter 1 unit is ________ than the volume of a cube of side 1 unit.
+      (A) least                  (B) less                (C) lesser                (D) low
+
+
+Q.2    The unruly crowd demanded that the accused be _____________ without trial.
+      (A) hanged                 (B) hanging             (C) hankering             (D) hung
+
+
+Q.3    Choose the statement(s) where the underlined word is used correctly:
+
+           (i)      A prone is a dried plum.
+           (ii)     He was lying prone on the floor.
+           (iii)    People who eat a lot of fat are prone to heart disease.
+
+      (A) (i) and (iii) only     (B) (iii) only          (C) (i) and (ii) only     (D) (ii) and (iii) only
+
+
+Q.4    Fact: If it rains, then the field is wet.
+
+       Read the following statements:
+         (i)  It rains
+        (ii)  The field is not wet
+       (iii)  The field is wet
+       (iv)   It did not rain
+
+       Which one of the options given below is NOT logically possible, based on the given fact?
+      (A) If (iii), then (iv).                           (B) If (i), then (iii).
+
+      (C) If (i), then (ii).                             (D) If (ii), then (iv).
+
+
+Q.5    A window is made up of a square portion and an equilateral triangle portion above it. The base of
+       the triangular portion coincides with the upper side of the square. If the perimeter of the window is
+       6 m, the area of the window in m2 is ___________.
+
+      (A) 1.43                   (B) 2.06                (C) 2.68                  (D) 2.88
+
+
+
+
+                                                                                                                  1/3
+         GATE 2016                                                                         General Aptitude - GA Set-2
+
+Q. 6 – Q. 10 carry two marks each.
+Q.6   Students taking an exam are divided into two groups, P and Q such that each group has the same
+      number of students. The performance of each of the students in a test was evaluated out of 200
+      marks. It was observed that the mean of group P was 105, while that of group Q was 85. The
+      standard deviation of group P was 25, while that of group Q was 5. Assuming that the marks were
+      distributed on a normal distribution, which of the following statements will have the highest
+      probability of being TRUE?
+      (A) No student in group Q scored less marks than any student in group P.
+
+      (B) No student in group P scored less marks than any student in group Q.
+
+      (C) Most students of group Q scored marks in a narrower range than students in group P.
+
+      (D) The median of the marks of group P is 100.
+
+
+Q.7   A smart city integrates all modes of transport, uses clean energy and promotes sustainable use of
+      resources. It also uses technology to ensure safety and security of the city, something which critics
+      argue, will lead to a surveillance state.
+
+      Which of the following can be logically inferred from the above paragraph?
+
+          (i)     All smart cities encourage the formation of surveillance states.
+          (ii)    Surveillance is an integral part of a smart city.
+          (iii)   Sustainability and surveillance go hand in hand in a smart city.
+          (iv)    There is a perception that smart cities promote surveillance.
+
+      (A) (i) and (iv) only                             (B) (ii) and (iii) only
+
+      (C) (iv) only                                     (D) (i) only
+
+
+Q.8   Find the missing sequence in the letter series.
+
+      B, FH, LNP, _ _ _ _.
+
+      (A) SUWY                (B) TUVW                  (C) TVXZ                  (D) TWXZ
+
+
+Q.9   The binary operation □ is defined as a □ b = ab+(a+b), where a and b are any two real numbers.
+      The value of the identity element of this operation, defined as the number x such that a □ x = a, for
+      any a, is      .
+
+      (A) 0                   (B) 1                     (C) 2                     (D) 10
+
+
+
+
+                                                                                                                  2/3
+          GATE 2016                                                                General Aptitude - GA Set-2
+
+Q.10                                                                  |   (| |)|
+       Which of the following curves represents the function = ln(|                |) for | | < 2 ?
+       Here, represents the abscissa and represents the ordinate.
+
+
+
+
+                         (A)
+
+
+
+
+                         (B)
+
+
+
+
+                         (C)
+
+
+
+
+                         (D)
+
+
+                           END OF THE QUESTION PAPER
+                                                                                                          3/3
+GATE 2016 Mining Engineering (MN)
+
+Q. 1 – Q. 25 carry one mark each.
+ Q.1    The differential of the equation, x  y  1, with respect to x is
+                                                  2         2
+
+
+
+        (A)  x y                    (B) x y                         (C)  y x                (D) y x
+
+
+ Q.2    If [ A][ B]  [ I ] then
+
+        (A) [ B]  [ A]T             (B) [ A]  [ B]T                (C) [ B]  [ A]1        (D) [ B]  [ A]
+
+
+ Q.3    X 4  C is the general integral of
+
+        (A) 3 x 3 dx                      1 3                       (C)  x 3 dx             (D) 4  x 3 dx
+                                           4
+                                     (B)      x dx
+
+
+
+ Q.4    Sinh (x) is
+
+              e x  e x                   e x  e x                      e x  e x               e x  e x
+        (A)                          (B)                             (C)                      (D)
+                  4                            2                               2                        4
+
+
+ Q.5    Identify the correct statement.
+        NONEL is used for surface connection of the blast holes in order to
+        (A) achieve better water resistance over detonating fuse
+        (B) have a precise delay timing
+        (C) provide noiseless shock front movement
+        (D) avoid deflagration
+
+
+ Q.6    Identify the pattern of surface blasting given in the figure. The values of delay time, in ms,
+        are given against each blasthole.
+
+                               100         75         50        25         25       50   75         100
+
+
+
+
+                               50          25           0       0          0        0    25         50
+
+
+
+
+        (A) V- cut
+        (B) extended V- cut
+        (C) row to row
+        (D) en echelon
+
+
+
+
+MN                                                                                                               1/14
+GATE 2016 Mining Engineering (MN)
+ Q.7    Identify the initiation sequence which is NOT possible for surface blasting.
+        (A) Detonating fuse NonelElectronic detonator
+        (B) Electric detonatorNonelDetonating fuse
+        (C) Electric detonator Detonating fuse  Nonel
+        (D) Electronic detonator Detonating fuse  Nonel
+
+
+ Q.8    Parallel holes at right angles to the face with some holes uncharged are associated with the
+        following shot hole pattern
+        (A) drag cut           (B) wedge cut           (C) pyramid cut         (D) burn cut
+
+
+ Q.9    Bieniawski’s Rock Mass Rating considers the parameters: RQD, spacing of joints, condition of
+        joints, ground water condition, and
+        (A) tensile strength
+        (B) uniaxial compressive strength
+        (C) shear strength
+        (D) buckling strength
+
+
+ Q.10   A rockmass is subjected to hydrostatic pressure of 6 MPa. If each of the measured strains
+         xx   yy   zz , is 2.0 mm/m, then the bulk modulus, in GPa, is _______
+
+
+
+ Q.11   Identify the uniaxial compressive loading condition from the following four Mohr circles.
+
+
+
+
+        (A) (1)                (B) (2)                 (C) (3)                 (D) (4)
+
+
+
+
+MN                                                                                                     2/14
+GATE 2016 Mining Engineering (MN)
+ Q.12   Out of the given stress-strain curves, identify the rock type that is most prone to rock burst.
+                                                                             (1)
+
+                                                                                (2)
+                                σ
+
+                                                                          (3)
+                                                               (4)
+
+
+                                0,0                            ε
+        (A) (1)                  (B) (2)                  (C) (3)                  (D) (4)
+
+
+ Q.13   A longwall panel of width 120 m is extracted at a depth of 200 m. Critical subsidence is reached
+        when the panel length becomes 150 m. If the seam were to be worked at a depth of 300 m, critical
+        subsidence would be observed at a panel length, in m, of _______.
+
+
+
+ Q.14   The support system followed along the goaf edge in a depillaring panel is
+        (A) rope stitching
+        (B) cable bolting
+        (C) wooden/steel chock
+        (D) hydraulic prop
+
+
+ Q.15   Which one of the following ropes CANNOT be an effective cable bolt?
+        (A) locked coil wire rope
+        (B) Langs lay wire rope
+        (C) ordinary lay wire rope
+        (D) bird-caged wire rope
+
+
+ Q.16   In metalliferous mines, the sublevel interval does NOT depend on
+        (A) capacity of drilling equipment
+        (B) capacity of loading equipment
+        (C) strength of rib pillar
+        (D) strength of wall rock
+
+
+
+
+MN                                                                                                         3/14
+GATE 2016 Mining Engineering (MN)
+
+
+ Q.17   Jack hammer does NOT contain
+        (A) pawl and ratchet
+        (B) gear box
+        (C) rifle bar
+        (D) piston
+
+
+ Q.18                                                                                    0       0
+        At the inlet of a mine roadway, the dry and wet bulb temperatures of air are 38 C and 29 C ,
+                                                                          0          0
+        respectively. At the outlet, the corresponding temperatures are 32 C and 29 C , respectively. The
+        process of heat transfer in the airway is described as
+        (A) evaporative cooling
+        (B) sensible cooling
+        (C) sensible heating
+        (D) dehumidification
+
+
+ Q.19   Underground coal mines are in principle ventilated by exhausting system, so that
+        (A) spontaneous heating risk is reduced
+        (B) fumes can be quickly removed in case of an underground fire
+        (C) build-up of methane concentration is decreased
+        (D) cool and fresh intake air can enter underground
+
+
+ Q.20   Identify the WRONG statement.
+        Pit bottom air lock
+        (A) prevents the short circuiting of air when the flow is reversed in coal mines
+        (B) has at least three doors
+        (C) has at least one door that has provision for latching
+        (D) all doors are in principle designed to open towards high pressure side of the air
+
+
+ Q.21   Identify the WRONG statement.
+         The ‘temperature inversion’ of the atmosphere in surface mines aggravates the problem of
+        (A) airborne dust
+        (B) noise
+        (C) ground vibrations
+        (D) visibility
+
+
+ Q.22   In a CO self rescuer, the purpose of the calcium bromide and lithium chloride mixture is to
+        (A) dry the incoming air
+        (B) convert the CO catalytically to CO2
+        (C) absorb and thereby neutralise CO
+        (D) cool the inhaled air from excess exothermic heat due to chemical reaction
+
+
+
+
+MN                                                                                                      4/14
+GATE 2016 Mining Engineering (MN)
+
+
+ Q.23   IRR of a project is the discount rate at which
+        (A) profit after tax is zero
+        (B) written down value of the project is zero
+        (C) revenue from the project is zero
+        (D) NPV is zero
+
+
+ Q.24   For the critical path network shown, the slack for the activity ‘b’, in months, is
+
+
+
+
+        (A) 4                    (B) 6                    (C) 9                    (D) 13
+
+
+ Q.25   The three axes comprising the numerical codification of resources, as per the UNFC, are
+        (A) Economic Viability, Geological Assessment, Geotechnical Assessment
+        (B) Geological Assessment, Environmental Assessment, Feasibility Assessment
+        (C) Feasibility Assessment, Geological Assessment, Mining Assessment
+        (D) Economic Viability, Geological Assessment, Feasibility Assessment
+
+
+Q. 26 – Q. 55 carry two marks each.
+
+ Q.26   Equations of two planes are z  4 and z  4  3 x . The included angle between the two planes in
+        degrees, is ____________
+
+
+
+                 
+ Q.27   A force P  2iˆ  5 ˆj  6kˆ acts on a particle. The particle is moved from point A to point B, where
+                                        
+        the position vectors of A and B are 6iˆ  ˆj  3kˆ and 4iˆ  3 ˆj  2kˆ respectively. The work done is
+        ____________
+
+
+
+
+ Q.28   The value of x in the simultaneous equations is ______________
+
+
+                                                   3x  y  2 z  3
+                                                   2 x  3 y  z  3
+                                                   x  2y  z  4
+
+
+
+
+MN                                                                                                               5/14
+GATE 2016 Mining Engineering (MN)
+
+
+ Q.29   Two persons P and Q toss an unbiased coin alternately on an understanding that whoever gets the
+        head first wins. If P starts the game, then the probability of P winning the game is ____________
+
+
+
+
+ Q.30   Data pertaining to a surface bench blast is given below:
+
+        Burden = 3.0 m                      Sub-grade drilling = 1.0 m
+        Spacing = 4.0 m                     Collar stemming = 4.0 m
+        Bench height = 10.0 m               Air decking length = 1.0 m
+        Density of rock = 2000 kg/m3        Linear charge concentration = 10 kg/m
+
+        The powder factor of the blast, in kg/tonne, is _______
+
+
+
+
+ Q.31   Match the following for a typical slurry explosive.
+
+                        Chemical                                   Purpose
+
+                    P. Calcium nitrate                   1. Cross linking agent
+                    Q. Potassium dichromate              2. Gelling agent
+                    R. TNT                               3. Oxidiser
+                    S. Starch                            4. Fuel
+        (A) P-1, Q-2, R-3, S-4
+        (B) P-2, Q-4, R-3, S-1
+        (C) P-3, Q-1, R-4, S-2
+        (D) P-4, Q-3, R-2, S-1
+
+
+ Q.32   A 10 m thick coal block is excavated by a contractor at a cost of Rs. 40 per m3 . The excavated
+                                                              2
+        area, measured in the mine plan, is found to be 50 cm . If the mine plan has been drawn to a scale
+        of 1:1000, the payment to be made to the contractor, in lakhs of Rs., is _______
+
+
+
+
+ Q.33   Two vertical shafts of a mine have the following parameters:
+
+                                             Shaft            Shaft‐A   Shaft‐B
+                                     Collar RL (m)              0.0       0.0
+                                     Depth (m)                  250       200
+                                     Northing (m)               200       100
+                                     Easting (m)                100      ‐100
+        The gradient of the drift connecting the shaft bottoms, in degrees, is_____
+
+
+
+
+MN                                                                                                           6/14
+GATE 2016 Mining Engineering (MN)
+ Q.34   For a station ‘A’ on the Earth’s surface, as shown in the figure, match the following
+                                                                     P
+
+                                                                              A
+
+
+                                              Equator                O
+
+
+                                         Reference meridian
+                                                                 L            M
+
+
+
+
+                                                                     P’
+
+
+                            Arc                                         Description
+                         Q. MA                                       1. Longitude
+                         R. LM                                       2. Co-latitude
+                         S. PA                                       3. Latitude
+
+        (A) Q-2, R-3, S-1
+        (B) Q-3, R-1, S-2
+        (C) Q-2, R-1, S-3
+        (D) Q-3, R-2, S-1
+
+
+ Q.35   Match the following for the prismatic compass shown below
+
+
+
+
+                                             Component                        Name
+
+                                        P.      X1                       1.       Agate bearing
+                                        Q.      X2                       2.       Object vane
+                                        R.      X3                       3.       Magnetic needle
+                                        S.      X4                       4.       Prism
+        (A) P-1, Q-2, R-3, S-4
+        (B) P-1, Q-3, R-2, S-4
+        (C) P-2, Q-1, R-4, S-3
+        (D) P-3, Q-1, R-4, S-2
+
+
+ Q.36                                                                              0
+        A ladder placed against a frictionless wall at an inclination of 60 with horizontal, is in a state of
+        limiting equilibrium. The ladder has a length of 13 m and a uniform mass of 4 kg/m. The
+        coefficient of friction between the ladder and the floor is ______
+
+
+
+MN                                                                                                              7/14
+GATE 2016 Mining Engineering (MN)
+
+
+ Q.37   A cubical rock sample is enclosed between two fixed hard steel plates as shown in the figure below.
+        The modulus of elasticity and Poisson’s ratio of the rock are 2 GPa and 0.25, respectively. If the
+        rock is subjected to the stresses as shown in the figure, the strain in x-direction, in mm/m, is
+        _______.
+
+                                                                 10 MPa
+
+
+
+                                                                                    Rock block
+                                Steel plate
+                                                                                 5 Mpa
+
+                         z
+
+                                                     8 MPa
+
+                                    x
+
+                     y
+
+
+
+
+ Q.38   In a hydrostatic stress field, point A is in the middle of two circular openings as shown in the
+        figure. The radial stress, in MPa, at point A is _________.
+
+
+
+                                                                 5 MPa
+
+
+
+                                                           A
+         5 MPa                                                                                         5 MPa
+                                    2.5 m                                       2.5 m
+
+
+                                                         10 m
+
+                                                                 5 MPa
+
+
+
+
+MN                                                                                                         8/14
+GATE 2016 Mining Engineering (MN)
+ Q.39   Curves (a) and (b) represent the stress distributions along the length of a ‘full column grouted bolt’
+        shown in the figure. Curves (a) and (b) are
+
+                           Stress
+
+                                    (a)                         (b)
+          Rock surface
+                                                                                                       Grouted material
+                  Bolt
+                         0,0                                                                          Length
+                                     Pickup length            Anchor length
+
+
+
+        (A) Tensile stress, Compressive stress
+        (B) Axial stress, Shear stress
+        (C) Compressive stress, Tensile stress
+        (D) Shear stress, Axial stress
+
+
+ Q.40   Match the following mechanical properties with the formulae
+
+                                       Mechanical property                    Formula
+                                    P. Modulus of elasticity          1. c   n tan
+                                    Q. Compressive strength           2.  lateral /  longitudinal
+                                    R. Shear Strength                 3.  / 
+                                    S. Poisson’s ratio                4. Fn /  r
+                                                                                  2
+
+
+
+        (A) P-1, Q-2, R-3, S-4
+        (B) P-1, Q-4, R-3, S-2
+        (C) P-3, Q-4, R-1, S-2
+        (D) P-3, Q-2, R-1, S-4
+
+
+ Q.41   A skip of 10 tonne capacity hoists ore through a 1000 m deep shaft at a speed of 20 m/s. The skip
+                                              2
+        accelerates and decelerates at 2.0 m/s . The loading and unloading times for the skip are 2.5 min
+        and 1.5 min, respectively. The maximum hourly capacity of the hoisting system, in tonnes, is
+        _____________
+
+
+
+
+ Q.42   Match the following:
+
+                                        Haulage unit                    Safety device
+                                    P. Friction winder             1. Run-away switch
+                                    Q. Drum winder                 2. Lilly controller
+                                    R. Direct rope haulage         3. Regenerative braking
+                                    S. Endless rope haulage        4. Monkey/back catch
+
+        (A) P-1, Q-2, R-3, S-4
+        (B) P-3, Q-2, R-1, S-4
+        (C) P-1, Q-3, R-4, S-2
+        (D) P-2, Q-3, R-1, S-4
+
+
+MN                                                                                                                        9/14
+GATE 2016 Mining Engineering (MN)
+ Q.43   In the gear assembly shown, the rpm of Gear 1 is 600. The number of teeth in Gear 1, Gear 2, Gear
+        3, Gear 4, Gear 5 and Gear 6 is 30, 45, 15, 20, 10 and 30, respectively. The rpm of Gear 6 is
+        ______
+
+
+
+
+ Q.44   An operating surface mine is proposed to be deepened by 30 m as shown in the figure. If the
+        density of the ore is 2.4 tonne m3 , the incremental stripping ratio for the deepening, in
+        m3 tonne , is ______.
+                                                                Proposed line of deepening
+
+
+                                                                                               Overburden
+
+              150 m
+
+                                        300
+                                                     100 m            300                    30 m Ore
+
+                                                                                             30 m
+                                                                             300
+                                                              100 m
+
+
+
+
+ Q.45   From an openpit sump, mine water is lifted using a 250 m long straight pipeline laid along a
+                        0
+        gradient of 34 . The pumping rate is 500 gpm (1 gallon = 3.8 litres). Additional head loss due to
+        pipe friction can be considered to be 10% of head lifted. At an overall efficiency of 70%, the
+        electric power consumed by the pump, in kW, is __________.
+
+
+
+
+MN                                                                                                          10/14
+GATE 2016 Mining Engineering (MN)
+ Q.46   With reference to Coward diagram, match the following in the context of explosibility of a mixture
+        of ‘normal air’ and ‘methane’.
+
+                (O2 %, CH4 %)                        Mixture status
+
+                 P. 20.5, 2.4                     1. Impossible mixture
+                 Q. 19.0, 9.5                     2. Non-explosive
+                 R. 17.0, 19.0                    3. Potentially explosive
+                 S. 20.0, 19.5                    4. Explosive
+        (A) P-2, Q-4, R-3, S-1
+        (B) P-2, Q-3, R-1, S-4
+        (C) P-2, Q-4, R-1, S-3
+        (D) P-3, Q-2, R-1, S-4
+
+
+ Q.47   A U-tube manometer is subjected to differential pressure as shown. If specific gravity of kerosene
+        is 0.8, the value of  P1  P2  , in Pa, is_________.
+
+
+
+
+ Q.48   An air stream having an enthalpy of 100 kJ/kgda, is flowing at 20 kgda/s. It is cooled by water at
+                        0
+        temperature 10 C circulating in a cooling coil at a flow rate of 10.0 l/s. If the return temperature of
+                    0
+        water is 20 C , the enthalpy of the cooled air, in kJ/kgda, is ___________.
+         (Specific heat of water: 4.18 kJ kg 0C ; kgda: kg of dry air).
+
+
+
+
+MN                                                                                                          11/14
+GATE 2016 Mining Engineering (MN)
+ Q.49   The static pressure characteristic of a mine fan is as shown. If the mine resistance is 0.3 Ns 2 m8 ,
+        the quantity generated by the fan, in m3 s , is _______.
+
+
+
+                                    1000
+
+
+
+
+                                      P (Pa)
+
+
+                                               0.0                             100
+                                                         Q (m3/s)
+
+
+
+
+ Q.50   In the context of ventilation plan symbols, match the following:
+
+
+                 Symbol                                       Description
+
+                P.                                   1. Temporary stopping
+
+                Q.                                   2. Regulator
+
+                R.     R                             3. Air-crossing
+
+                S.                                   4. Ventilation stopping
+
+
+        (A) P-3, Q-4, R-2, S-1
+        (B) P-2, Q-3, R-1, S-4
+        (C) P-1, Q-3, R-4, S-2
+        (D) P-3, Q-2, R-1, S-4
+
+
+ Q.51   A mill concentrate, having 25% copper, is proposed to be sold at Rs. 1,25,000 per tonne. The grade
+        of the deposit is 0.8% Cu and the overall cost of mining and milling is Rs. 2,520 per tonne of ore.
+        At a recovery of 75%, the estimated profit, in Rs./tonne of concentrate, is ________.
+
+
+
+
+MN                                                                                                          12/14
+GATE 2016 Mining Engineering (MN)
+ Q.52   Copper grade distribution in an ore body has the probability density function, f  x  , as shown in
+        the figure. The average grade of the deposit, in % Cu, is ______.
+
+
+
+
+ Q.53   The semivariogram shown belongs to a bauxite deposit. The expected difference in the Al2O3 (%)
+        values between two boreholes separated by a distance of 200 m is _______.
+
+
+
+
+                                         300 (%)2
+
+                                 γ (h)
+
+                                         100 (%)2
+
+
+                                                0.0       300 m
+                                                                    Lag distance
+
+
+
+
+ Q.54   A surface mine has 15 identical dumpers and two shovels. For shovel 1, the dumper cycle time is
+        30 min and the shovel loading time is 5 min. For shovel 2, the dumper cycle time is 32 min and the
+        shovel loading time is 4.0 min. Based on match factor optimisation (equitable match factor), the
+        ideal allocation of dumpers to shovel 1 and shovel 2, respectively is
+        (A) 6, 9                (B) 7, 8                 (C) 9, 6                  (D) 8, 7
+
+
+
+
+MN                                                                                                         13/14
+GATE 2016 Mining Engineering (MN)
+ Q.55   The composited grade value, in %, between the RLs 10 m to 20 m for the following borehole
+        configuration is __________.
+
+                                                                 RL = 0 m
+
+
+
+                                           25%          14 m
+
+
+
+
+                                           35%
+                                                       18 m
+
+
+
+
+                            END OF THE QUESTION PAPER
+
+
+
+
+MN                                                                                            14/14
+Q. No Type Section        Key          Marks
+  1   MCQ    GA            B            1
+  2   MCQ    GA            A            1
+  3   MCQ    GA            D            1
+  4   MCQ    GA            C            1
+  5   MCQ    GA            B            1
+  6   MCQ    GA            C            2
+  7   MCQ    GA            C            2
+  8   MCQ    GA            C            2
+  9   MCQ    GA            A            2
+ 10 MCQ      GA            C            2
+  1   MCQ    MN            A            1
+  2   MCQ    MN            C            1
+  3   MCQ    MN            D            1
+  4   MCQ    MN            B            1
+  5   MCQ    MN            C            1
+  6   MCQ    MN            B            1
+  7   MCQ    MN            A            1
+  8   MCQ    MN            D            1
+  9   MCQ    MN            B            1
+ 10   NAT    MN        1.00 : 1.00      1
+ 11 MCQ      MN            A            1
+ 12 MCQ      MN            D            1
+ 13   NAT    MN      225.00 : 225.00    1
+ 14 MCQ      MN            C            1
+ 15 MCQ      MN            A            1
+ 16 MCQ      MN            B            1
+ 17 MCQ      MN            B            1
+ 18 MCQ      MN            A            1
+ 19 MCQ      MN            C            1
+ 20 MCQ      MN            C            1
+ 21 MCQ      MN            C            1
+ 22 MCQ      MN            A            1
+ 23 MCQ      MN            D            1
+ 24 MCQ      MN            B            1
+ 25 MCQ      MN            D            1
+ 26   NAT    MN      100.00 : 110.00    2
+ 27   NAT    MN       22.00 : 22.00     2
+ 28   NAT    MN        1.00 : 1.00      2
+ 29   NAT    MN        0.66 : 0.67      2
+ 30   NAT    MN        0.25 : 0.25      2
+ 31 MCQ      MN            C            2
+ 32   NAT    MN       20.00 : 20.00     2
+ 33   NAT    MN       12.00 : 13.00     2
+ 34 MCQ      MN            B            2
+ 35 MCQ      MN            C            2
+ 36   NAT    MN        0.28 : 0.30      2
+ 37   NAT    MN        0.20 : 0.30      2
+ 38   NAT    MN        7.00 : 8.00      2
+ 39 MCQ      MN            D            2
+40   MCQ   MN            C            2
+41   NAT   MN      100.00 : 110.00    2
+42   MCQ   MN            D            2
+43   NAT   MN      100.00 : 100.00    2
+44   NAT   MN        0.55 : 0.75      2
+45   NAT   MN       60.00 : 70.00     2
+46   MCQ   MN            A            2
+47   NAT   MN     -960.00 : -930.00   2
+48   NAT   MN       78.00 : 80.00     2
+49   NAT   MN       43.00 : 44.00     2
+50   MCQ   MN            A            2
+51   NAT   MN   19500.00 : 20500.00   2
+52   NAT   MN        0.77 : 0.84      2
+53   NAT   MN        0.00 : 0.00      2
+54   MCQ   MN            A            2
+55   NAT   MN       31.00 : 31.00     2
+

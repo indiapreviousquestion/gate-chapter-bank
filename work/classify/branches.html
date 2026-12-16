@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All papers · GATE Chapter Bank</title><link rel="stylesheet" href="style.css"><main><nav id="nav"><a href="../index.html">GATE Chapter Bank</a> / All papers</nav><h1 id="title">Browse by paper</h1><div id="intro"><p>{{NOTE}}</p></div><div id="body"><p>Loading papers…</p></div></main><script>
+{
+const $=id=>document.getElementById(id);
+const el=(t,txt,attrs={})=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;for(const k in attrs)e.setAttribute(k,attrs[k]);return e};
+const syllabus='https://gate2027.iitm.ac.in/exam_papers_and_syllabus',note=$('intro').innerHTML,fmt=n=>n.toLocaleString('en-IN');
+let papers=[];
+const piLink=c=>c==='PI'?el('a','Open the original PI collection · 1,270 questions',{href:'../index.html#pi'}):null;
+function list(){
+ $('nav').replaceChildren(el('a','GATE Chapter Bank',{href:'../index.html'}),' / All papers');
+ $('title').textContent='Browse by paper';$('intro').innerHTML=note;document.title='All papers · GATE Chapter Bank';
+ $('body').replaceChildren(...papers.map(p=>{
+  const a=el('article',null,{class:'paper'}),d=el('div');
+  d.append(el('a',p.name,{href:'#'+p.code}),el('br'),el('small',fmt(p.tagged)+' grouped · '+fmt(p.total)+' indexed'));
+  const pi=piLink(p.code);if(pi)d.append(el('br'),pi);
+  a.append(el('b',p.code),d);return a}));
+}
+function questions(p,qs){
+ const ul=el('ul');
+ ul.append(...qs.map(([i,pg,desc])=>{
+  const src=p.sources[i],li=el('li'),sm=el('small','p. '+pg);
+  li.append(el('a',desc,{href:src[1]+'#page='+pg}),' ');
+  if(src[2])sm.append(' · ',el('a','Answer key',{href:src[2]}));
+  li.append(sm);return li}));
+ return ul;
+}
+function show(p){
+ $('nav').replaceChildren(el('a','GATE Chapter Bank',{href:'../index.html'}),' / ',el('a','All papers',{href:'#'}),' / '+p.code);
+ $('title').textContent=p.name;document.title=p.name+' · GATE Chapter Bank';
+ const b=el('p','Chapter labels are provisional matches to the ');
+ b.append(el('a','2027 syllabus',{href:syllabus}),'. Open a question to read the original page, including figures and options.');
+ $('intro').replaceChildren(el('p',p.files+' official paper files · '+fmt(p.total)+' question references · '+fmt(p.tagged)+' grouped by chapter or aptitude.'),b);
+ const out=[],pi=piLink(p.code);
+ if(pi){const art=el('article');art.append(pi);out.push(art)}
+ for(const [name,qs] of p.groups){
+  const d=el('details'),s=el('summary',name+' ');
+  s.append(el('small','('+qs.length+')'));d.append(s);
+  d.addEventListener('toggle',()=>{if(d.open&&!d.querySelector('ul'))d.append(questions(p,qs))});
+  out.push(d);
+ }
+ const d=el('details'),ul=el('ul');d.append(el('summary','Official source files'));
+ ul.append(...p.sources.map(([label,url,key,n])=>{
+  const li=el('li',label+' · ');li.append(el('a','Paper',{href:url}));
+  if(key)li.append(' · ',el('a','Answer key',{href:key}));
+  li.append(' ',el('small','('+n+' indexed)'));return li}));
+ d.append(ul);out.push(d);
+ $('body').replaceChildren(...out);window.scrollTo(0,0);
+}
+function route(){const p=papers.find(p=>'#'+p.code===location.hash);p?show(p):list()}
+fetch('data.json').then(r=>r.json()).then(d=>{papers=d;route();addEventListener('hashchange',route)})
+ .catch(()=>{$('body').textContent='The paper index could not be loaded. Please reload the page.'});
+}
+</script></html>

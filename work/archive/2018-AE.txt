@@ -1,0 +1,716 @@
+GATE 2018                                                                General Aptitude (GA) Set-2
+
+Q. 1 – Q. 5 carry one mark each.
+ Q.1   “The dress _________ her so well that they all immediately _________ her on her
+       appearance.”
+
+       The words that best fill the blanks in the above sentence are
+
+       (A) complemented, complemented                 (B) complimented, complemented
+       (C) complimented, complimented                 (D) complemented, complimented
+
+
+ Q.2   “The judge’s standing in the legal community, though shaken by false allegations of
+       wrongdoing, remained _________.”
+
+       The word that best fills the blank in the above sentence is
+
+       (A) undiminished       (B) damaged             (C) illegal           (D) uncertain
+
+
+ Q.3   Find the missing group of letters in the following series:
+       BC, FGH, LMNO, _____
+
+       (A) UVWXY              (B) TUVWX               (C) STUVW             (D) RSTUV
+
+
+ Q.4   The perimeters of a circle, a square and an equilateral triangle are equal. Which one of the
+       following statements is true?
+
+       (A) The circle has the largest area.
+       (B) The square has the largest area.
+       (C) The equilateral triangle has the largest area.
+       (D) All the three shapes have the same area.
+
+
+ Q.5                                      1                   1             1
+       The value of the expression                +                 +               is _________.
+                                      1+log𝑢 𝑣𝑤       1+log𝑣 𝑤𝑢         1+log𝑤 𝑢𝑣
+
+       (A) -1                 (B) 0                   (C) 1                 (D) 3
+
+
+Q. 6 – Q. 10 carry two marks each.
+
+ Q.6   Forty students watched films A, B and C over a week. Each student watched either only
+       one film or all three. Thirteen students watched film A, sixteen students watched film B
+       and nineteen students watched film C. How many students watched all three films?
+
+       (A) 0                  (B) 2                   (C) 4                 (D) 8
+
+
+
+GA                                                                                                  1/3
+GATE 2018                                                           General Aptitude (GA) Set-2
+ Q.7 A wire would enclose an area of 1936 m2, if it is bent into a square. The wire is cut into
+     two pieces. The longer piece is thrice as long as the shorter piece. The long and the short
+     pieces are bent into a square and a circle, respectively. Which of the following choices is
+     closest to the sum of the areas enclosed by the two pieces in square meters?
+
+       (A) 1096             (B) 1111             (C) 1243              (D) 2486
+
+
+ Q.8   A contract is to be completed in 52 days and 125 identical robots were employed, each
+       operational for 7 hours a day. After 39 days, five-seventh of the work was completed. How
+       many additional robots would be required to complete the work on time, if each robot is
+       now operational for 8 hours a day?
+
+       (A) 50               (B) 89               (C) 146               (D) 175
+
+
+ Q.9   A house has a number which needs to be identified. The following three statements are
+       given that can help in identifying the house number.
+           i. If the house number is a multiple of 3, then it is a number from 50 to 59.
+          ii. If the house number is NOT a multiple of 4, then it is a number from 60 to 69.
+         iii. If the house number is NOT a multiple of 6, then it is a number from 70 to 79.
+
+       What is the house number?
+
+       (A) 54               (B) 65               (C) 66                (D) 76
+
+
+
+
+GA                                                                                             2/3
+GATE 2018                                                             General Aptitude (GA) Set-2
+
+Q.10 An unbiased coin is tossed six times in a row and four different such trials are conducted.
+     One trial implies six tosses of the coin. If H stands for head and T stands for tail, the
+     following are the observations from the four trials:
+     (1) HTHTHT (2) TTHHHT (3) HTTHHT (4) HHHT__ __.
+
+       Which statement describing the last two coin tosses of the fourth trial has the highest
+       probability of being correct?
+
+       (A) Two T will occur.
+       (B) One H and one T will occur.
+       (C) Two H will occur.
+       (D) One H will be followed by one T.
+
+
+                           END OF THE QUESTION PAPER
+
+
+
+
+GA                                                                                                 3/3
+GATE 2018                                                                                 Aerospace Engineering
+
+
+Q. 1 – Q. 25 carry one mark each.
+     Q.1    Let 𝑎⃗, 𝑏⃗ be two distinct vectors that are not parallel. The vector 𝑐⃗ = 𝑎⃗ × 𝑏⃗ is
+            (A) zero.                                       (B) orthogonal to 𝑎⃗ alone.
+            (C) orthogonal to 𝑎⃗ + 𝑏⃗⃗.                     (D) orthogonal to 𝑏⃗ alone.
+
+
+     Q.2                                       𝑥2    𝑦2
+            Consider the function 𝑓(𝑥, 𝑦) = 2 + 3 − 5. All the roots of this function
+
+            (A) form a finite set of points.
+            (B) lie on an elliptical curve.
+            (C) lie on the surface of a sphere.
+            (D) lie on a hyperbolic curve.
+
+
+     Q.3    Consider a vector field given by 𝑥𝑖̂ + 𝑦𝑗̂ + 𝑧𝑘̂. This vector field is
+            (A) divergence-free and curl-free.
+            (B) curl-free but not divergence-free.
+            (C) divergence-free but not curl-free.
+            (D) neither divergence-free nor curl-free.
+
+
+     Q.4    A jet aircraft is initially flying steady and level at its maximum endurance condition. For the
+            aircraft to fly steady and level, but faster at the same altitude, the pilot should
+            (A) increase thrust alone.
+            (B) increase thrust and increase angle of attack.
+            (C) increase thrust and reduce angle of attack.
+            (D) reduce angle of attack alone.
+
+
+     Q.5    The pilot of a conventional airplane that is flying steady and level at some altitude, deflects
+            the port side aileron up and the starboard aileron down. The aircraft will then
+            (A) pitch, nose up.
+            (B) roll with the starboard wing up.
+            (C) pitch, nose down.
+            (D) roll with the port wing up.
+
+
+     Q.6    A NACA 0012 airfoil has a trailing edge flap. The airfoil is operating at an angle of attack
+            of 5 degrees with un-deflected flap. If the flap is now deflected by 5 degrees downwards, the
+            𝐶𝐿 versus 𝛼 curve
+            (A) shifts right and slope increases.
+            (B) shifts left and slope increases.
+            (C) shifts left and slope stays the same.
+            (D) shifts right and slope stays the same.
+
+
+
+
+AE                                                                                                                1/9
+GATE 2018                                                                                Aerospace Engineering
+
+     Q.7    An airplane requires a longer ground roll to lift-off on hot summer days because
+            (A) the thrust is directly proportional to free-stream density.
+            (B) the thrust is directly proportional to weight of the aircraft.
+            (C) the lift-off distance is directly proportional to free-stream density.
+            (D) the runway friction is high on hot summer days.
+
+
+     Q.8    The velocity profile in an incompressible, laminar boundary layer is shown in the figure
+            below. U is the free-stream velocity, u(y) is the stream-wise velocity component. The area
+            of the black shaded region in the figure below represents the
+
+
+
+                                                       u(y)/U
+                                              y
+
+
+
+
+            (A) boundary layer thickness.
+            (B) momentum thickness.
+            (C) displacement thickness.
+            (D) shape factor.
+
+
+     Q.9    The tangential velocity component ‘V’ of a spacecraft, which is in a circular orbit of radius
+            ‘R’ around a spherical Earth (µ = GM  gravitational parameter of Earth) is given by the
+            following expression.
+                                                                     2𝜋      3                        2
+                        µ                      µ                                               2𝜋
+            (A) 𝑉 = √              (B) 𝑉 = √               (C) 𝑉 =        𝑅2      (D) 𝑉 =           𝑅3
+                        2𝑅                     𝑅                     √µ                        √µ
+
+
+
+
+     Q.10 Equation of the trajectory of a typical space object around any planet, in polar coordinates
+          (r, ) (i.e. a general conic section geometry), is given as follows. (h is angular momentum,
+          µ is gravitational parameter, e is eccentricity, r is radial distance from the planet center, ,
+          is angle between vectors 𝑒⃗ and 𝑟⃗.
+                        2                                             2
+                      (ℎ ⁄µ)                                        (ℎ ⁄µ)
+            (A) 𝑟 = 1−𝑒 𝑐𝑜𝑠                               (B) 𝑟 = 𝑒−𝑐𝑜𝑠
+                        2                                             2
+                      (ℎ ⁄µ)                                        (ℎ ⁄µ)
+            (C) 𝑟 = 1+𝑒 𝑐𝑜𝑠                               (D) 𝑟 = 𝑒+𝑐𝑜𝑠
+
+
+
+     Q.11 In an elliptic orbit around any planet, the location at which a spacecraft has the maximum
+          angular velocity is
+            (A) apoapsis.                                  (B) periapsis.
+            (C) a point at +45o from periapsis.            (D) a point at 90o from apoapsis.
+
+
+
+AE                                                                                                               2/9
+GATE 2018                                                                              Aerospace Engineering
+
+
+
+     Q.12 The pitching moment of a positively cambered NACA airfoil about its leading edge at zero-
+          lift angle of attack is
+            (A) negative.
+            (B) positive.
+            (C) indeterminate.
+            (D) zero.
+
+
+     Q.13 In a low-speed wind tunnel, the angular location(s) from the front stagnation point on a
+          circular cylinder where the static pressure equals the free-stream static pressure, is
+            (A) ± 380              (B) ± 300               (C) ± 600               (D) 00
+
+
+     Q.14 A thermocouple, mounted flush in an insulated flat surface in a supersonic laminar flow of
+          air measures the
+            (A) static temperature.
+            (B) temperature greater than static but less than total temperature.
+            (C) total temperature.
+            (D) temperature greater than total temperature.
+
+
+     Q.15 A shock wave is moving into still air in a shock tube. Which one of the following happens
+          to the air?
+            (A) static temperature increases, total temperature remains constant.
+            (B) static temperature increases, total temperature increases.
+            (C) static temperature increases, total temperature decreases.
+            (D) static pressure increases, total temperature remains constant.
+
+
+     Q.16 The highest limit load factor experienced by a civil transport aircraft is in the range
+            (A) 0.0 – 2.0          (B) 2.0 – 5.0           (C) 5.0 – 8.0           (D) 8.0 – 10.0
+
+
+     Q.17 Determine the correctness or otherwise of the following statements, [a] and [r]:
+
+            [a] A closed-section box beam configuration is used in aircraft wings.
+
+            [r] Closed-section box beam configuration is capable of resisting torsional loads.
+            (A) Both [a] and [r] are true and [r] is the correct reason for [a].
+            (B) Both [a] and [r] are true but [r] is not the correct reason for [a].
+            (C) Both [a] and [r] are false.
+            (D) [a] is true but [r] is false.
+
+
+
+
+AE                                                                                                             3/9
+GATE 2018                                                                            Aerospace Engineering
+
+     Q.18 The first law of thermodynamics is also known as conservation of
+            (A) mass.
+            (B) momentum.
+            (C) energy.
+            (D) species.
+
+
+     Q.19 In an ideal gas turbine cycle, the expansion in a turbine is represented by
+            (A) an isenthalpic process.                 (B) an isentropic process.
+            (C) an isobaric process.                    (D) an isochoric process.
+
+
+     Q.20                                  1    1 −1
+            The determinant of the matrix [2    1 0 ] is ______ (accurate to one decimal place).
+                                           3    1 1
+
+
+     Q.21 The theoretical maximum velocity (in m/s) of air expanding from a reservoir at 700 K is
+          __________ (accurate to two decimal places). Specific heat of air at constant pressure is
+          1005 J/(kg-K).
+
+
+
+     Q.22 For a damped single degree of freedom system with damping ratio of 0.1, ratio of two
+          successive peak amplitudes of free vibration is ___________ (accurate to two decimal
+          places).
+
+
+
+     Q.23 The natural frequency (in rad/s) of the spring-mass system shown in the figure below is
+          _____ (accurate to one decimal place).
+
+
+
+
+     Q.24 The stagnation pressures at the inlet and exit of a subsonic intake are 100 kPa and 98 kPa,
+          respectively. The pressure recovery of this intake will be ______ (accurate to two decimal
+          places).
+
+
+
+     Q.25 A combustor is operating with a fuel-air ratio of 0.03. If the stoichiometric fuel-air ratio of
+          the fuel used is 0.06, the equivalence ratio of the combustor will be _______ (accurate to
+          two decimal places).
+
+
+
+
+AE                                                                                                           4/9
+GATE 2018                                                                                    Aerospace Engineering
+
+Q. 26 – Q. 55 carry two marks each.
+
+     Q.26                                                    𝑑2𝑦         𝑑𝑦                                   𝑑𝑦
+            The solution of the differential equation               +3        = 0, given that 𝑦 = 0 and            = 1 at
+                                                             𝑑𝑥 2        𝑑𝑥                                   𝑑𝑥
+            𝑥 = 0 is
+                                                  1                 1                                   −3𝑥
+            (A) 𝑥(1 − 𝑒 −3𝑥 )            (B) (1 − 𝑒 −3𝑥 )     (C)       (1 + 𝑒 −3𝑥 )        (D)
+                                                                                                  1
+                                                                                                      𝑥𝑒 2
+                                                  3                 3                             3
+
+
+
+
+     Q.27 The relation between pressure (p) and velocity (V) for a steady, isentropic flow at two points
+          along a streamline is, (c is a constant)
+                       𝛾      𝛾         𝑉2        𝑉2
+            (A) 𝑐(𝑝2 − 𝑝1 ) = 21 − 22
+                       𝛾           𝛾
+                      𝛾−1         𝛾−1        𝑉2        𝑉2
+            (B) 𝑐(𝑝2        − 𝑝1 ) = 21 − 22
+                      𝛾−1         𝛾−1
+                       𝛾           𝛾         𝑉2        𝑉2
+            (C) 𝑐(𝑝2        − 𝑝1 ) = 21 − 22
+                      𝛾−1         𝛾−1         𝑉2        𝑉2
+            (D) 𝑐(𝑝2        − 𝑝1        ) = 21 − 22
+
+
+
+     Q.28 A thin airfoil is mounted in a low-speed, subsonic wind tunnel, in which the Mach number
+          is 0.1. At a point on the airfoil, the pressure coefficient is measured to be 1.2. If the flow
+          velocity is increased such that the free-stream Mach number is 0.6, the pressure coefficient
+          at the same point on the airfoil will approximately be:
+            (A) 3.5                         (B) 2.9           (C) 1.5                  (D) 0.75
+
+
+     Q.29 A solid circular shaft of diameter d is under pure torsion of magnitude T. The maximum
+          tensile stress experienced at any point on the shaft is
+                32𝑇                                   16𝑇               32𝑇                   16𝑇
+            (A) 𝜋𝑑3                          (B) 𝜋𝑑4            (C) 𝜋𝑑4                   (D) 𝜋𝑑3
+
+
+
+     Q.30 A clamped-clamped beam, subjected to a point load P at the midspan, is shown in the figure
+          below. The magnitude of the moment reaction at the two fixed ends of the beam is
+
+
+
+
+            (A) PL/2                         (B) PL/4           (C) PL/8                  (D) PL/16
+
+
+
+
+AE                                                                                                                     5/9
+GATE 2018                                                                            Aerospace Engineering
+
+
+
+     Q.31 Which of the following statement(s) is/are true about the state of a body in plane strain
+          condition?
+          P: All the points in the body undergo displacements in one plane only, for example the x-y
+          plane, leading to 𝜀𝑧𝑧 = 𝛾𝑥𝑧 = 𝛾𝑦𝑧 = 0.
+          Q: All the components of stress perpendicular to the plane of deformation, for example the
+          x-y plane, of the body are equal to zero, i.e. 𝜎𝑧𝑧 = 𝜏𝑥𝑧 = 𝜏𝑦𝑧 = 0.
+          R: Except the normal component, all the other components of stress perpendicular to the
+          plane of deformation of the body, for example the x-y plane, are equal to zero, i.e. 𝜎𝑧𝑧 ≠ 0,
+          𝜏𝑥𝑧 = 𝜏𝑦𝑧 = 0.
+
+
+            (A) P only             (B) Q only             (C) P and Q           (D) P and R
+
+
+     Q.32 An aircraft with a turbojet engine flies at a velocity of 100 m/s. If the jet exhaust velocity is
+          300 m/s, the propulsive efficiency of the engine, assuming a negligible fuel-air ratio, is
+            (A) 0.33               (B) 0.50               (C) 0.67              (D) 0.80
+
+
+     Q.33 An aircraft with a turboprop engine produces a thrust of 500 N and flies at 100 m/s. If the
+          propeller efficiency is 0.5, the shaft power produced by the engine is
+            (A) 50 kW                                     (B) 100 kW
+            (C) 125 kW                                    (D) 500 kW
+
+
+     Q.34 An axial compressor that generates a stagnation pressure ratio of 4.0, operates with inlet and
+          exit stagnation temperatures of 300 K and 480 K, respectively. If the ratio of specific heats
+          (𝛾) is 1.4, the isentropic efficiency of the compressor is
+            (A) 0.94                                      (B) 0.81
+            (C) 0.72                                      (D) 0.63
+
+
+     Q.35 A rocket has an initial mass of 150 kg. After operating for a duration of 10 s, its final mass
+          is 50 kg. If the acceleration due to gravity is 9.81 m/s2 and the thrust produced by the rocket
+          is 19.62 kN, the specific impulse of the rocket is
+            (A) 400 s                                     (B) 300 s
+            (C) 200 s                                     (D) 100 s
+
+
+     Q.36 Consider the vector field 𝑣⃗ = − 𝑦 𝑖̂ + 𝑥 𝑗̂ ; where 𝑟 = √𝑥 2 + 𝑦 2 . The contour integral
+                                              𝑟2     𝑟2
+          ∮ 𝑣⃗ ⋅ ⃗⃗⃗⃗⃗
+                 𝑑𝑠, where ⃗⃗⃗⃗⃗
+                           𝑑𝑠 is tangent to the contour that encloses the origin, is __________ (accurate
+          to two decimal places).
+
+
+
+     Q.37 The magnitude of the x-component of a unit vector at the point (1, 1) that is normal to equi-
+                                                              1
+          potential lines of the potential function 𝜙(𝑟) = 𝑟 2 +4 , where 𝑟 = √𝑥 2 + 𝑦 2 , is _______
+          (accurate to two decimal places).
+
+
+AE                                                                                                           6/9
+GATE 2018                                                                             Aerospace Engineering
+
+     Q.38 Assuming ISA standard sea level conditions (288.16 K, density of 1.225 kg/m3,
+          g = 9.81 m/s2, R = 287 J/(kg-K)), the density (in kg/m3) of air at Leh, which is at an altitude
+          of 3500 m above mean sea level is ________ (accurate to two decimal places).
+
+
+
+     Q.39 Consider a cubical tank of side 2 m with its top open. It is filled with water up to a height of
+          1 m. Assuming the density of water to be 1000 kg/m3, g as 9.81 m/s2 and the atmospheric
+          pressure to be 100 kPa, the net hydrostatic force (in kN) on the side face of the tank due to
+          the air and water is ______ (accurate to two decimal places).
+
+
+
+     Q.40 An aircraft with mass of 400,000 kg cruises at 240 m/s at an altitude of 10 km. Its lift to drag
+          ratio at cruise is 15. Assuming g as 9.81 m/s2, the power (in MW) needed for it to cruise is
+          _______ (accurate to two decimal places).
+
+
+
+     Q.41 A statically-stable aircraft has a 𝐶𝐿𝛼 = 5 (where the angle of attack, α, is measured in radians).
+          The coefficient of moment of the aircraft about the center of gravity is given as
+          𝐶𝑀,𝑐.𝑔 = 0.05 − 4𝛼. The mean aerodynamic chord of the aircraft wing is 1 m. The location
+          (positive towards the nose) of the neutral point of the aircraft from the center of gravity is
+          ______ (in m, accurate to two decimal places).
+
+
+
+     Q.42 An aircraft with a gross weight of 2000 kg, has a speed of 130 m/s at sea level, where the
+          conditions are: 1 atmosphere (pressure), 288 K (temperature), and 1.23 kg/m3 (density). The
+          speed (in m/s) required by the aircraft at an altitude of 9000 m, where the conditions are:
+          0.31 atmosphere, 230 K, and 0.47 kg/m3, to maintain a steady, level flight is ________
+          (accurate to two decimal places).
+
+
+
+     Q.43 A pitot probe on an aircraft in a steady, level flight records a pressure of 55,000 N/m2. The
+          static pressure and density are 45,280 N/m2 and 0.6 kg/m3, respectively. The wing area and
+          the lift coefficient are 16 m2 and 2, respectively. The wing loading (in N/m2) on this aircraft
+          is _________ (accurate to one decimal place).
+
+
+
+     Q.44 A spacecraft forms a circular orbit at an altitude of 150 km above the surface of a spherical
+          Earth. Assuming the gravitational parameter, µ = 3.986 × 1014 m3/s2 and radius of earth,
+          RE = 6,400 km, the velocity required for the injection of the spacecraft, parallel to the local
+          horizon, is _______________ (accurate to two decimal places).
+
+
+
+     Q.45 Air at 50 kPa pressure and 400 K temperature flows in a duct at Mach 3.0. A part of the flow
+          leaks through an opening on the duct wall into the ambient, where the pressure is 30 kPa.
+          The maximum Mach number achieved in the discharge is _______ (accurate to two decimal
+          places). (Ratio of specific heats of air is 𝛾 = 1.4).
+
+
+
+
+AE                                                                                                            7/9
+GATE 2018                                                                           Aerospace Engineering
+
+     Q.46 Consider a 200 half-angle wedge in a supersonic flow at Mach 3.0 at standard sea-level
+          conditions. If the shock-wave angle on the wedge is 360, the Mach number of the tangential
+          component of the flow post-shock is _______ (accurate to two decimal places).
+
+
+
+     Q.47 The boundary layer thickness at the location of a sensor on a flat plate in an incompressible,
+          laminar flow of air is required to be restricted to 1 mm for an effective measurement. If the
+          flow velocity is 20 m/s with 1 bar pressure, 300 K temperature, and 1.789×10˗5 kg/(m-s)
+          viscosity, the maximum distance (in mm) of the sensor location from the leading edge is
+          ________ (accurate to one decimal place).
+
+
+
+     Q.48 Gross weight of an airplane is 7000 N, wing area is 16 m2, and the maximum lift coefficient
+          is 2.0. Assuming density at the altitude as 1.23 kg/m3, the stall speed (in m/s) of the aircraft
+          is _________ (accurate to two decimal places).
+
+
+
+     Q.49 A thin-walled tube with external radius of 100 mm and wall thickness of 2 mm, is fixed at
+          one end. It is subjected to a compressive force of 1 N acting at a point on the circumference
+          parallel to its length. The maximum normal stress (in kPa) experienced by the structure is
+          _____________ (accurate to two decimal places).
+
+
+
+     Q.50 A 1 m long massless cantilever beam oscillates at 2Hz, while a 60 kg mass is attached at the
+          tip of it. The flexural rigidity of the beam (in kN-m2) is _________________ (accurate to
+          two decimal places).
+
+
+
+     Q.51 A cantilever beam having a rectangular cross-section of width 60 mm and depth 100 mm, is
+          made of aluminum alloy. The material mechanical properties are: Young’s modulus,
+          E = 73 GPa and ultimate stress, 𝜎𝑢 = 480 MPa. Assuming a factor of safety of 4, the
+          maximum bending moment (in kN-m) that can be applied on the beam is _____ (accurate to
+          one decimal place).
+
+
+
+     Q.52 The components of stress in a body under plane stress condition, in the absence of body
+          forces, is given by:
+          𝜎𝑥𝑥 = 𝐴𝑥 2 ; 𝜎𝑦𝑦 = 12𝑥 2 − 6𝑦 2 and 𝜎𝑥𝑦 = 12𝑥𝑦.
+          The coefficient, A, such that the body is under equilibrium is _____ (accurate to one decimal
+          place).
+
+
+
+     Q.53 An axial compressor rotor with 50 % degree of reaction, operates with an axial velocity of
+          200 m/s. The absolute flow angle at the inlet of the rotor is 22o with reference to the axial
+          direction. If the axial velocity is assumed to remain constant through the rotor, the magnitude
+          of the relative velocity (in m/s) at the rotor exit is __________ (accurate to one decimal
+          place).
+
+
+
+AE                                                                                                          8/9
+GATE 2018                                                                          Aerospace Engineering
+
+     Q.54 The relative velocity of air leaving a straight radial impeller of a centrifugal compressor is
+          100 m/s. If the impeller tip speed is 200 m/s, for a slip free operation, the absolute velocity
+          (in m/s) at the impeller exit is _________ (accurate to one decimal place).
+
+
+
+     Q.55 An aircraft wind tunnel model, having a pitch axis mass moment of inertia (Iyy) of
+          0.014 kg-m2, is mounted in such a manner that it has pure pitching motion about its centre
+          of gravity, where it is supported through a frictionless hinge. If the pitching moment (M)
+          derivative with respect to angle of attack (α), denoted by ‘Mα’, is -0.504 N-m/rad and the
+          pitching moment (M) derivative with respect to pitch rate (q), denoted by ‘Mq’, is
+          -0.0336 N-m/(rad/s), the damping ratio of the resulting motion due to an initial disturbance
+          in pitch angle is approximately _________ (accurate to three decimal places).
+
+
+
+
+                                 END OF THE QUESTION PAPER
+
+
+
+
+AE                                                                                                         9/9
+Q.No.   Type   Section   Key/Range      Marks
+
+ 1      MCQ      GA           D           1
+
+ 2      MCQ      GA           A           1
+
+ 3      MCQ      GA           B           1
+
+ 4      MCQ      GA           A           1
+
+ 5      MCQ      GA           C           1
+
+ 6      MCQ      GA           C           2
+
+ 7      MCQ      GA           C           2
+
+ 8      MCQ      GA      Marks to All     2
+
+ 9      MCQ      GA           D           2
+
+ 10     MCQ      GA           B           2
+
+ 1      MCQ      AE           C           1
+
+ 2      MCQ      AE           B           1
+
+ 3      MCQ      AE           B           1
+
+ 4      MCQ      AE           C           1
+
+ 5      MCQ      AE           B           1
+
+ 6      MCQ      AE           C           1
+
+ 7      MCQ      AE           A           1
+
+ 8      MCQ      AE           C           1
+
+ 9      MCQ      AE           B           1
+
+ 10     MCQ      AE           C           1
+
+ 11     MCQ      AE           B           1
+
+ 12     MCQ      AE           A           1
+
+ 13     MCQ      AE           B           1
+Q.No.   Type   Section      Key/Range         Marks
+
+ 14     MCQ      AE              B              1
+
+ 15     MCQ      AE              B              1
+
+ 16     MCQ      AE              B              1
+
+ 17     MCQ      AE              A              1
+
+ 18     MCQ      AE              C              1
+
+ 19     MCQ      AE              B              1
+
+ 20     NAT      AE          0.0 to 0.0         1
+
+ 21     NAT      AE      1185.00 to 1186.50     1
+
+ 22     NAT      AE         1.75 to 1.95        1
+
+ 23     NAT      AE          2.0 to 2.0         1
+
+ 24     NAT      AE         0.98 to 0.98        1
+
+ 25     NAT      AE         0.50 to 0.50        1
+
+ 26     MCQ      AE              B              2
+
+ 27     MCQ      AE              C              2
+
+ 28     MCQ      AE              C              2
+
+ 29     MCQ      AE              D              2
+
+ 30     MCQ      AE              C              2
+
+ 31     MCQ      AE              D              2
+
+ 32     MCQ      AE              B              2
+
+ 33     MCQ      AE              B              2
+
+ 34     MCQ      AE              B              2
+
+ 35     MCQ      AE              C              2
+
+ 36     NAT      AE         6.25 to 6.35        2
+Q.No.   Type   Section         Key/Range             Marks
+
+ 37     NAT      AE            0.68 to 0.73            2
+
+ 38     NAT      AE            0.85 to 0.88            2
+
+ 39     NAT      AE            9.80 to 9.81            2
+
+ 40     NAT      AE           62.00 to 63.50           2
+
+ 41     NAT      AE           ‐0.81 to ‐0.79           2
+
+ 42     NAT      AE         209.00 to 211.00           2
+
+ 43     NAT      AE          18000 to 19440            2
+                         7.80 to 7.80 (or) 7800 to
+ 44     NAT      AE                                    2
+                                   7802
+ 45     NAT      AE            3.30 to 3.40            2
+
+ 46     NAT      AE            1.90 to 2.20            2
+
+ 47     NAT      AE            47.0 to 55.0            2
+
+ 48     NAT      AE           18.80 to 18.90           2
+
+ 49     NAT      AE           ‐2.50 to ‐2.20           2
+
+ 50     NAT      AE            3.10 to 3.20            2
+
+ 51     NAT      AE            12.0 to 12.0            2
+
+ 52     NAT      AE            ‐6.0 to ‐6.0            2
+
+ 53     NAT      AE           215.0 to 216.5           2
+
+ 54     NAT      AE           222.0 to 225.0           2
+
+ 55     NAT      AE           0.195 to 0.205           2
+

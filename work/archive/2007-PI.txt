@@ -1,0 +1,543 @@
+2007
+PI: Production and Industrial Engineering
+Duration : Three Hours Maximum Marks :150
+Read the following instructions carefully.
+1. This question paper contains 85 objective type questions. Q.1 to Q.20 carry one mark
+each and Q.21 to Q.85 carry two marks each.
+2. Attempt all the questions.
+3. Questions must be answered on Objective Response Sheet (ORS) by darkening the
+appropriate bubble (marked A, B, C, D) using HB pencil against the question number on
+the left hand side of the ORS. Each question has only one correct answer. In case you
+wish to change an answer, erase the old answer completely.
+4. Wrong answers will carry NEGATIVE marks. In Q.1 to Q.20, 0.25 mark will be
+deducted for each wrong answer. In Q.21 to Q.76, Q.78, Q.80, Q.82 and in Q.84, 0.5
+mark will be deducted for each wrong answer. However, there is no negative marking in
+Q.77 , Q.79, Q.81, Q.83 and in Q.85. More than one answer bubbled against a question
+will be taken as an incorrect response. Unattempted questions will not carry any marks,
+5. Write your registration number, your name and name of the examination centre at the
+specified locations on the right half of the ORS.
+6. Using HB pencil, darken the appropriate bubble under each digit of your registration
+number and the letters corresponding to your paper code.
+7. Calculator is allowed in the examination hall.
+8. Charts, graph sheets or tables are NOT allowed in the examination hall.
+9. Rough work can be done on the question paper itself. Additionally blank pages are given
+at the end of the question paper for rough work.
+10. This question paper contains 20 printed pages including pages for rough work. Please
+check all pages and report, if there is any discrepancy.
+PI 1/20
+S/121 Food/06-PI-1AQ. 1-Q. 20 carry one mark each.
+Q.1
+If a complex variable z = 4 +15 , then zt is
+(A) 2V3 +1-2 @)-14i8 (C) jt (D) 43, j1
+2 2 8 68
+Q.2
+Two cards are drawn at random in succession, with replacement, from a deck of 52
+well shuffled cards. Probability of getting both ‘Aces’ is
+(A) 1/169 (B) 2/169 (C) 1/13 (D) 2/13
+Q.3
+The angle (in degrees) between two planar vectors @ = 8, + 5 j and
+= aaa blipaats
+b=-—i+-j is
+2 2
+(A) 30 (B) 60 (C) 90 (D) 120
+Q.4
+What is the value of
+, cos x —sin x
+wT
+area x -—
+4
+(A) V2 (B) 0
+(C Hve (D) Limit does not exist
+Q.5
+1+b 5b |
+The determinant} 6 146 1 evaluates to
+1 25 1
+(A) 0 (B) 2b(b-1) (C) 2(1-6)(1+26) (D) 36(1+6)
+Q.6
+J(x) = |x| is a function defined for real numbers x. The directional derivative of fat
+x= 0 in the direction d =—1 is
+(A) 1 (B) 0 (C) -1/2 (D)i=1
+Which one of the following planar mechanisms does NOT provide quick-return
+Q.7
+motion?
+(A) Scotch- Yoke (B) Whitworth
+(C) Off-set slider crank (D) Drag link
+PI 2/20
+S/121 Food/06-PI-1BQ.8
+The geometric tolerance that does NOT need a datum for its specification is
+(A) Concentricity (B) Runout (C) Perpendicularity (D) Flatness
+Oil in a hydraulic cylinder is compressed from an initial volume of 2 m? to 1.96 m°.
+Q.9
+If the pressure of oil in the cylinder changes from 40 MPa to 80 MPa during
+compression, the bulk modulus of elasticity of oil is
+(A) 1000 MPa (B) 2000 MPa (C) 4000 MPa (D) 8000 MPa
+A component made of a material with a modulus of elasticity of 200 MPa and
+Q.10
+modulus of rigidity of 80 MPa experiences an axial strain of 1000. The lateral strain
+experienced by the component within the elastic limit is
+(A) 250 (B) 400 (C) 500 (D) 800
+Q.11
+Which one of the following cooling methods is best suited for converting Austenite
+steel into very fine Pearlite steel?
+(A) Oil quenching (B) Water quenching
+(C) Air cooling (D) Furnace cooling
+Q.12
+Reaming is primarily used for achieving
+(A) Higher MRR (B) Improved dimensional tolerance
+(C) Fine surface finish (D) Improved positional tolerance
+Q.13
+The interpolator in a CNC machine controls
+(A) Spindle speed (B) Coolant flow
+(C) Feed rate (D) Tool change
+Q.14
+Which one of the following instruments is a comparator?
+(A) Tool Maker’s Microscope (B) GO/NO GO gage
+(C) Optical Interferometer (D) Dial Gauge
+Q.15
+Which one of the following is an indispensable part of Just-in-Time manufacturing of
+multiple products on a line?
+(A) Outbound quality inspection (B) Lot sizing
+(C) Safety stocks (D) Set up time reduction
+During an economic analysis of a capital investment proposal, the cost that can be
+Q.16
+ignored is
+(A) Sunk cost (B) Fixed cost
+(C) Marginal cost (D) Variable cost
+PI 3/20Which one of the following is an effective therblig?
+Quy
+(A) Position _  (B) Inspect (C) Grasp (D) Search
+Q.18
+In queueing models, M/M/c denotes a Poisson arrival process and
+(A) exponentially distributed service times and c servers in series
+(B) constant service times and c servers in series
+(C) exponentially distributed service times and c servers in parallel
+(D) constant service times and c servers in parallel
+Q.19
+A product is made by mixing three raw materials 1, 2, 3 in varying proportions, where
+material | must account for not more than 50% of the total. If x, y and z are the
+amounts of raw materials 1, 2, 3 respectively, this constraint can be modeled as
+(A) x $0.5 (B)x $0.5(x+ y+z)
+(C) O.5xSx+y+z (D) x 20.5(y +z)
+Q.20
+Which one of the following cost components is a part of appraisal costs related to
+quality?
+(A) Quality planning and engineering cost
+(B) Process control cost
+(C) Quality data acquisition and analysis cost
+(D) Product inspection and testing cost
+Q. 21 to Q. 75 carry two marks each.
+If V is a continuous random variable whose probability density function is given by
+K(5x—2x"*), O<x<2
+f (x)=
+0, otherwise
+Then PLY > 1) is:
+(A) 3/14 (B) 4/5 (C) 14/17 (D) 17/28
+The random variable X takes on the values 1, 2, or 3 with probabilities (2+5P)/5,
+(1+3P)/5, and (1.5+2P)/5, respectively. The values of P and EX] are respectively
+(A) 0.05, 1.87 (B) 1.90, 5.87 (C) 0.05, 1.10 (D) 0.25, 1.40
+Q.23
+If A is square symmetric real valued matrix of dimension 2n, the eigenvalues of A are
+(A) 2n distinct real values
+(B) 2n real values, not necessarily distinct
+(C) n distinct,pairs of complex conjugate numbers
+(D) n pairs of complex conjugate numbers, not necessarily distinct
+PI 4/20The function e° over the interval [0,1] is to be evaluated using the Taylor series
+2 3
+oe: , , ,
+l+x te + a +... to an accuracy of §> 0. The number of terms in the series that is
+considered for this accuracy is n. Then
+(A) for a given x [0,1] anda given 6, there is no finite n that is valid
+(B) for a given 8 > 0, there is a valid n that is finite for a given x [0,1], but there
+is no finite » that is valid for all x € (0,1)
+(C) for a given & > 0, there is a finite » that is valid for all x € [0,1]
+(D) there is a finite n that is valid for all x in [0,1] and alld >0
+Q.25
+For the function f(x, y) = me SS defined on R’, the point [0,0] is
+(A) a local minimum
+(B) a local maximum
+(C) neither a local minimum nor a local maximum
+(D) both a local minimum and a local maximum
+Q.26
+1, «--» Ym are n-dimensional vectors, with m <n, This set of vectors is linearly
+dependent. Q is the matrix with 1, «+s Ym as the columns. The rank of Q is
+(A) Less than m (B)m (C) between m and n (D) n
+Q.27
+“Matching Exercise”. Choose the correct one out of the alternatives A,B,C,D
+Group | Group 2
+P — Second order differential equations | 1 — Runge-Kutta method
+Q-Nonlinear algebraic equations 2—Newton-Raphson method
+R -Linear algebraic equations 3 — Gauss elimination
+S — Numerical integration 4 —Simpson’s rule
+(A) P-3, Q-2, R-4, S-1 (B) P-2, Q-4, R-3, S-1
+(C) P-1, Q-2, R-3, S-4 (D) P-1, Q-3, R-2, S-4
+Q.28
+A disc type flywheel having a mass of 10 kg and radius 0.2 m is replaced in a single
+cylinder engine by a system of dynamically equivalent concentrated masses m, and
+m2 rotating about the flywheel axis as shown below. If the distance x; is 0.1 m then
+the distance xp is
+(A) 0.1 m
+(C) 0.4m
+PI 5/20A radial disc cam rotating at a constant speed of 60 rpm provides a parabolic
+displacement of 0.2 m to its flat faced rectilinear follower during 90° of its rotation.
+The acceleration (m/s~) experienced by the follower is
+(A) 0.8 (B) 1.6 (C) 3.2 (D) 6.4
+Figure below shows a mass of 300 kg being pushed using a cylindrical rod made of a
+material having E = 22 MPa and of 2 m length and 0.1 m in diameter. In order to
+avoid the failure of the rod due to elastic instability, the maximum value of the co-
+efficient of Coulomb friction permissible between the mass and the floor is
+(A) 0.22 (B) 0.36 (C) 0.65 (D) 0.75
+A cylindrical tank is filled with water as shown in the Figure below. The force
+Q.31
+required to close the discharge tube at the bottom of the tank is
+0.3 m
+Force
+0.3m
+(A) 18.5N (B) 37 N (C) 45.5N (D) 74N
+When an ideal gas (C, = 3.5) is heated at constant pressure from 25°C to 425°C, the
+Q.32
+change in entropy is
+(A) 1.48 (B) 2.97 (C) 4.2 (D) 5.98
+A long glass cylinder of inner diameter = 0.03 m and outer diameter = 0.05 m carries’
+Q.33
+hot fluid inside. If the thermal conductivity of glass = 1.05 W/mK, the thermal
+resistance (°K/W) per unit length of the cylinder is
+(A) 0.031 (B) 0.077 (C) 0.17 (D) 0.34
+A tool with Side Cutting Edge angle of 30° and End Cutting Edge angle of 10° is used
+for fine turning with a feed of 1 mm/rev. Neglecting nose radius of the tool, the
+maximum (peak to valley) height of surface roughness produced will be
+(A) 0.16 mm (B) 0.26 mm (C) 0.32 mm (D) 0.48 mm
+PI 6/20Q.35
+Which one of the following process conditions leads to higher MRR in ECM process?
+(A) higher current, larger atomic weight (B) higher valency, lower current
+(C) lower atomic weight, lower valency  (D) higher valency, lower atomic weight
+Q.36
+In an Abrasive Jet Machining process, if O = flow rate of the abrasives and
+d= the mean diameter of the abrasive grain, then material removal rate is
+proportional to
+(A) Of (B) Qa (©) od (D) od’
+Q.37
+“Matching Exercise”. Choose the correct one out of the alternatives A, B, CD
+Group | Group 2
+P — Plastic Carry-bags 1 — Thermo-Vacuum Forming
+Q-O-rings 2 — Blow Molding
+R —Shrink:Wrappers 3 — Compression Molding
+S — Automobile Dashboards 4— Resin Transfer Molding
+(A) P-2, Q-3, R-1, S-4 (B) P-1, Q-2, R-3, S-4
+(C) P-3, Q-4, R-1, S-2 (D) P-2, Q-3, R-4, S-1
+Q.38
+“Matching Exercise”. Choose the correct one out of the alternatives A, B, C, D
+Group | Group 2
+P — Sand Casting 1 — Turbine blades
+Q — Centrifugal Casting 2-L.C. Engine Pistons
+R — Investment Casting 3 — Large bells
+S — Die Casting 4- Pulleys
+(A) P-4, Q-1, R-3, S-2 (B) P-2, Q-4, R-3, S-1
+(C) P-3, Q-4, R-1, S-2 (D) P-3, Q-2, R-1, S-4
+Q.39
+Tolerance on the dimension x in the two component assembly shown below is
+L 50 + 0.02
+>
+(All dimensions in mm)
+38 + 0.015
+(A) + 0.025 (B) + 0.030 (C) + 0.040 (D) + 0.045
+PI 7/20The maximum possible percentage reduction in area per pass during wire drawing of
+Q.40
+an ideal plastic material without friction is of the order of
+(A) 37 (B) 50 (C) 63 (D) 75
+Circular blanks of 35 mm diameter are punched from a steel sheet of 2 mm thickness.
+Q.41
+If the clearance per side between the punch and die is to be kept as 40 microns, the
+sizes of punch and die should respectively be
+0,040
+— 0.080
+(A) 35 and 35.72%? (B) 35
+and 35
++0.040
+— 0.080
+(Cya5a°0 anda (D) 35
+and 35
+In a CAD package, a point P (6, 3, 2) is projected along a vector v (—2, 1, -1). The
+Q.42
+projection of this point on X-Y plane will be
+(A) (4, 4, 0) (B) (8, 2, 0) (C) (7, 4, 0) (D) (2, 5, 0)
+Q.43
+Os oO 0
+The geometric transformation specified by [x' y'1]=[xy1]] 0 0.25 OJ}ina2D
+1 Pi
+CAD system represents
+(A) Scaling and Translation (B) Scaling and Rotation
+(C) Rotation and Translation (D) Rotation
+The figure below shows the cross-section of circular fillet weld joining a cylindrical
+Q.44
+steel pin to a steel plate. If the pin is subjected to a pure torsional load, the shear stress
+(MPa) occurring at the throat of the weld is
+0.03 m
+a=
+0.01 m
+| T=S0Nm
+(A) 2.5 (B) 5.0 (C) 7.0 (D) 10
+PI 8/20Q.45
++0.050
+Diameter of a hole after plating needs to be controlled between 30*°°!° mm. If the
+plating thickness varies between 10-15 microns, diameter of the hole before plating
+should be
++0.070 +0.065
++0.030
+(A) 30 wa (B) 39 *0.020 ci
++0.080 +0.070
+(Cc) 3010-030 Ae (D) 30*° 040 anh
+Q.46
+The D.C. power source for arc welding has the characteristic 3V + I = 240, where
+V = Voltage and | = Current in amp. For maximum arc power at the electrode,
+voltage should be set at
+(A) 20 V (B) 40 V (C) 60 V (D) 80 V
+Q.47
+In aCNC machine feed drive, a stepper motor with step angle of 1.8° drives a lead
+screw with pitch of 2mm. The Basic Length Unit (BLU) for this drive is
+(A) 10 microns (B) 20 microns (C) 40 microns (D) 100 microns
+Q.48
+Which one of the following gear manufacturing processes is NOT based on
+generation principle?
+(A) Gear Hobbing (B) Gear Shaping
+(C) Gear Milling (D) Gear Shaving
+Q.49
+Based on the general characteristics of the different types of layout, which of the
+following are true?
+P — Work-in-process and throughput time are high in process layout
+Q — Production cost per unit is high in product layout
+R — Work-in-process and throughput time are high in product layout
+(A) P and Q (B) QandR (C) Only P (D) Only R
+Q.50
+In sensitivity analysis of LP models, which of the following holds true?
+P — Reduced cost of basic variables are zero at optimality
+Q Constraints are binding when shadow prices are non-zero
+R — Constraints are binding when shadow prices are zero
+S — Reduced cost is same as shadow price
+(A) PandQ (B) QandR (C) PandR (D) QandS
+PI 9/20
+$/121 Food/06-—-P}-2Consider the symmetric dual pair of LPs [P] and [D], where A is an mxn matrix, b is
+Q.51
+an m-vector and ¢ is an n-vector.
+(P] Min c'x |{D] Max b'y
+st.  Ax2b st. A'y<e
+Hi
+x20 y20
+Assume that [P] is feasible. If the optimal values are z; for [P] and z, for [D],
+whenever they exist, then which one of the following is true?
+(A) If [D] is infeasible, then z; can be determined and is equal to z;
+(B) If [D] is feasible, then z; cannot be determined
+(C) If [D] is feasible, then z; can be determined and is equal to z;
+(D) If [D] is feasible, then z; can be determined but not equal to z;
+The moving average method is to be used for forecasting demand based on m periods
+of data. Two values of m are tried, m, and m2 with m, > mp, to get two different
+forecasts, denoted by F(t) and G(f).
+P— F(t) has less variability than G(t)
+Q-— Forecast error of F(£) is less than that of G(t)
+Which of the above statements are true?
+(A) Only P (B) Only Q (C) Both P and Q (D) Neither P nor Q
+In an optimization problem, let y be a 0-1 variable and x be a positive real number.
+Q.53
+Now, the condition that x can take non-zero values only if y= 1 can be modeled using
+the linear constraint
+(A) x < My (M is a large number) (B)x2y
+(C) x> My (M is a large number) (D) xvy20
+The average number of accidents occurring monthly on an assembly shop floor is 2.
+Q.54
+The probability that there will be at least one accident in this month is estimated to be
+(A) 0.055 (B) 0.456 (C) 0.865 (D) 0.950
+Q.55
+X,,..., Xj99are Bernoulli random variables with a probability of success equal to 0.6.
+By the Central Limit Theorem, the random variable Y= z Xx, : is approximately
+=1,...,100
+normally distributed. Then Y has mean and variance respectively equal to
+(A) 40 and 24 (B) 60 and 24 (C) 40 and 12 (D) 60 and 12
+Karmarkar’s algorithm for Linear Programming
+Q.56
+(A) moves along different extreme point solutions of the feasible region
+(B) enumerates all possible extreme point solutions
+(C) divides the feasible region into different parts for function evaluation
+(D) generates interior point iterates which converges to the optimum solution
+PI 10/20Q.57 For a transportation problem that has a feasible solution, the northwest corner rule
+gives a possible solution which is
+(A) a basic feasible solution to the problem
+(B) a near optimal solution to the problem
+(C) the optimal solution to the problem
+(D) one of the many optimal solutions to the problem
+Q.58
+The assignment problem in Linear Programming is also an example of a discrete
+optimization problem. How many feasible solutions are there to this problem defined
+on 7 jobs and n persons?
+n 2
+(A)n (B) n(n-1) (C)an (D) n!
+Q.59
+“Matching Exercise”. Choose the correct one out of the alternatives A,B,C,D
+Group | Group 2
+P — Knowledge Based System 1 — responds to queries with reports
+Q Decision Support System 2 — uses statistical rules of inference
+R— Management Information System 3 — provides recommendations
+S — Data Mining 4 — uses reasoning techniques
+(A) P-4, Q-3, R-1, S-2 (B) P-2, Q-3, R-1, S-4
+(C) P-4, Q-2, R-3, S-1 (D) P-3, Q-4, R-1, S-2
+Q.60
+A process is to be controlled with standard values = 15 and o=3.6. The sample size
+is 9. The control limits for the ¥ chart are
+(A) 15+ 10.8 (B) 15 + 3.6
+(C) 0.4 + 10.8 (D) 0.4 + 3.6
+Q.61
+Item P is made from components Q and R. Item Q, in turn, is made from S and T. The
+lead times for items P, Q, R, S, and T are 2, 3, 10, 5, and 6 weeks, respectively. The
+lead time (in weeks) needed to respond to a customer order for item P is
+(A) 10 (B) 11 (C) 12 (D) 26
+Q.62
+The reliability of an equipment for a time to failure exceeding / is given by
+R(®) = exp(—At). The mean time to failure (MTTE) for this equipment (in hours) is
+(A)A (B) 1A (C) (iA?) (D)?
+PI 11/20Four jobs have to be sequenced on a single facility, with the objective of minimizing
+Q.63
+the maximum tardiness (= max; |Completion time; — Due datej| ). The jobs have due
+dates and processing times as follows
+aa8 Due date Processing
+(day number) | time (days)
+3 5 2
+me) 6 10
+| R 3 3
+Ss 7 4
+The last job that should be taken up is
+(AYP (B)Q (C)R (D)S
+Q.64
+An asset investment is made for Rs. 1,20,000. The uniform costs per year are
+Rs. 40,000 in operating the asset. Uniform benefits per year are either Rs. 60,000 or
+Rs. 80,000, judged to be equally likely. What is the expected payback period?
+(A) 3 (B) 4.5 (C) 6 (D) 9
+Q.65
+| Activity Time (minutes)
+| machine loading + unloading 2
+| machining 4
+| walking from one machine to the next 1
+For the data given above, how many machines can be assigned to an operator to
+minimize idle time of the operator and machines?
+(A) 1 (B)2 (C) 3 (D) 4
+Q.66
+Given
+Assertion [a]: Value engineering of a new product is to be done after the original
+design concept is nearly ready for release for manufacture
+Reason [r]: Value engineering aims at reducing the cost of manufacture of a new
+product
+(A) Both [a] and [r] are true and [r] is the correct reason for [a]
+(B) Both [a] and [r] are true, but [r] is not the correct reason for [a]
+(C) Both [a] and [r] are false
+(D) [a] is true but [r] is false
+PI 12/20Q.67
+Given
+Assertion [a]: There is a continuous reduction of life cycles of modern day products
+Reason [r]: Product life cycle management reduces to a large extent the new product
+development time from concept to production
+(A) Both [a] and [r] are true and [r] is the correct reason for [a]
+(B) Both [a] and [r] are true, but [r] is not the correct reason for [a]
+(C) Both [a] and [r] are false
+(D) [a] is true but [r] is false
+Q.68
+The problem of finding the rectangle of maximum area with perimeter equal to 20 can
+be posed as the constrained optimization problem
+Max xy
+St, 2x + 2y=20
+x,y20
+The solution to this problem is x = y= 5. What is the value of the Lagrange multiplier
+corresponding to the perimeter constraint?
+(A) 2.5 (B) 5 (C) 7.5 (D) 10
+Q.69
+A manufacturing system with a production rate p units/day experiences a demand rate
+of d units/day where p > d. Let Q be the maximum production quantity per period.
+When the total production in a period reaches Q units, the production is stopped and
+restarted only when inventory becomes zero. In such a scenario, the maximum cycle
+inventory is
+Q Q P(p-d)
+(A) O-p-(p~d)  B) ap Cis aS MD)
+‘Al Oreipew Rae C) =(p=d Dd) ——
+Q.70
+In a time study, the observed times and ratings for an elemental operation are as
+shown below:
+| Reading 1 | Reading 2
+Rating (%) 80 100
+Observed time (minutes) 0.60 0.50
+Considering an allowance of 10% of the normal time, the standard time (in minutes)
+for the operation is
+(A) 0.49 (B) 0.54 (C) 0.98 (D) 1.08
+PI 13/20Common Data Questions
+Common Data for Questions 71,72,73:
+The figure below illustrates a project network describing the precedence relationships among
+different activities (A-J). The activities along with their duration in weeks are represented as
+arcs, and the events are shown as nodes (1 is the start event and 9 is the end event).
+F-7
+Q.71 The length of the critical path in weeks is
+(A) 29 (B) 31 (C) 38 (D) 66
+Q.72 If Uais the earliest start time of event a, then the recurrence equation defining U; is
+(A) Us = Max{ Us, 8} (B) Us = Us-8
+(C) Us = Max{U3, Us, 7, 5} (D) Us = Max{ U; + 7, Us + 5}
+Q.73 If activity B has uncertain duration and is uniformly distributed over the interval
+(8, 12], and 7 is the earliest start time of event 3 (assume that event | starts at time 0),
+then the mean and variance of T are
+(A) 10 and 0.4 (B) 10 and 1.33 (C) 16 and 0.4 (D) 16 and 1.33
+Common Data for Questions 74, 75:
+In an orthogonal machining test, the following observations were made
+Cutting force 1200 N
+Thrust force 500 N
+Tool rake angle Zero
+Cutting speed | m/s
+Depth of cut 0.8 mm
+Chip thickness 1.5 mm
+Q.74 Friction angle during machining will be
+(A) 22.6° (B) 32.8° (C) 57.1° (D) 67.4°
+Q.75 Chip speed along the tool rake face will be
+(A) 0.83 m/s (B) 0.53 m/s (C) 1.2 m/s (D) 1.88 m/s
+PI 14/20Linked Answer Questions: Q.76 to Q.85 carry two marks each.
+Statement for Linked Answer Questions 76 & 77:
+In the setup shown below, 2kW power is supplied by oil flowing into the cylinder of the
+hydraulic actuator at the rate of 400 x 10 — m'/s.
+Hydraulic Actuator [
+Oil
+Q.76 If the diameter of the piston is 0.05 m, the force (kN) generated on the piston is
+(A) 1.6 (B) 4.8 (C) 9.8 (D) 12.2
+Q.77 The pinion is a spur gear having 30 teeth of 2 mm module. The torque T (Nm)
+generated is
+(A) 36 (B) 72 (C) 147 (D) 294
+Statement for Linked Answer Questions 78 & 79:
+Consider an unbalanced serial assembly line consisting of three workstations that produces a
+single part. The part visits each workstation exactly once. The number of parallel machines
+at each workstation and the processing time at a machine is shown below:
+Workstation Number of Processing time
+machines (minutes)
+1 1 2
+2 2 5
+3 6 10
+Q.78 What is the capacity (in parts/minute) of the above assembly line?
+(A) 0.1 (B) 0.4 (C) 0.5 (D) 0.6
+Q.79 The minimum WIP level that allows the line to operate under maximum capacity is
+(A) 1.7 (B) 4.0 (C)6.8 (D) 8.6
+PI 15/20Statement for Linked Answer Questions 80 & 81:
+Blind holes 10 mm diameter, 50 mm deep are being drilled in steel block. Drilling spindle
+speed is 600 rpm, feed 0.2 mm/rev, Point angle of drill is 120°.
+Q.80 Machining time (in minutes) per hole will be
+(A) 0.08 (B) 0.31 (C) 0.44 (D) 0.86
+Q.81 During the above operation, the drill wears out after producing 200 holes.
+Taylor's tool life equation is of the form VT” = C, where V = cutting speed in
+nm/minute and 7'= tool life in minutes. Taylor’s constant C will be
+(A) 15 (B) 72 (C) 93 (D) 490
+Statement for Linked Answer Questions 82 & 83:
+A company manufactures light bulbs using a production process that yields bulbs with an
+average life of 1000 hours and a standard deviation of 50 hours. The nominal value, USL and
+LSL are 1100 hours, 1300 hours, and 900 hours respectively.
+Q.82 The process capability index (C,,) for the manufacturing process is
+(A) 0.67 (B) 1.00 (C) 1.33 (D) 2.00
+Q.83 For the above manufacturing process, the ratio of the potential process capability to
+its actual process capability is
+(A) 0.50 (B) 0.67 (C) 1.00 (D) 2.00
+Statement for Linked Answer Questions 84 & 85:
+In a sand casting process, a sprue of 10 mm base diameter and 250 mm height leads to a
+runner which fills a cubical mould cavity of 100 mm size
+Q.84 The volume flow rate (in mm/s) is
+(A) 0.8 x 10° (B) 1.1 « 10° (C) 1.7« 10° (D) 2.3 x 10°
+Q.85 The mould filling time (in seconds) is
+(A) 2.8 (B) 5.78 (C) 7.54 (D) 8.41
+END OF THE QUESTION PAPER
+PI 16/20

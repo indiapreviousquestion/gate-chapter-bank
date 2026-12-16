@@ -1,0 +1,1536 @@
+2007
+XE : Engineering Sciences
+Duration : Three Hours Maximum Marks :150
+Read the following instructions carefully.
+. This question paper contains seven sections as listed below. Each section contains 28
+objective questions. Q.1 to Q.6 carry one mark each and Q.7 to Q.28 carry two marks
+each.
+Section Page Section Page
+A. Engineering Mathematics 02 E. Material Science a1
+B. Computational Science 09 F. Solid Mechanics 36
+C. Electrical Sciences 16 G. Thermodynamics 46
+D. Fluid Mechanics 25,
+Section A is compulsory. Choose two more sections from the remaining.
+Using HB pencil, mark the sections you have chosen by darkening the appropriate
+bubbles on the left hand side of the Objective Response Sheet (ORS) provided. Make
+sure you have correctly bubbled the sections you have chosen. ORS will not be
+evaluated if this information is NOT marked.
+Questions must be answered on ORS by darkening the appropriate bubble (marked A, B,
+C, D) using HB pencil against the question number on the left hand side of the ORS under
+the sections you have chosen. Each question has only one correct answer. In case you
+wish to change an answer, erase the old answer completely.
+Wrong answers will carry NEGATIVE marks. In Q.1 to Q.6 of each section, 0.25 mark
+will be deducted for each wrong answer. In Q.7 to Q.25 and in Q.27 0.5 mark will be
+deducted for each wrong answer. However, there is no negative marking in Q.26 and in
+Q.28 More than one answer bubbled against a question will be taken as an incorrect
+response. Unattempted questions will not carry any marks.
+Write your registration number, your name and name of the examination centre at the
+specified locations on the right half of the ORS.
+Using HB pencil, darken the appropriate bubble under each digit of your registration
+number and the letters corresponding to your paper code.
+8. Calculator is allowed in the examination hall.
+Charts, graph sheets or tables are NOT allowed in the examination hall,
+10.
+Rough work can be done on the question paper itself. Additionally blank pages are given
+at the end of the question paper for rough work.
+Il.
+This question paper contains 56 printed pages including pages for rough work. Please
+check all pages and report, if there is any discrepancy.
+XE 1/56
+S/121 Food/06—XE-1AA: Engineering Mathematics (Compulsory)
+Q. 1-Q. 6 carry one mark each.
+Q.1
+111
+Let M=/0 1 1). Then the maximum number of linearly independent
+001
+eigenvectors of M is
+(A) 0 (B) 1 {C) 2 (D) 3
+Q.2
+sin? 2
+Let L=lim Bn Ae oy . Then L is equal to
+| pes
+Z
+(A) -4 (B)0 (C) 2 (D) 4
+Q.3
+Let f(z) = : The coefficient of in the Laurent expansion of f(z)
+1-2? z-l
+about z=1 is
+(A) -1 (B) -1/2 (C) 1/2 (D) 1
+Q.4
+Let u(x,t) be the solution of the initial value problem
+oe ee t>0, -w<x<o,
+2 2
+er
+u(x,0)=x+5,
+Ou
+—(x,0) = 0.
+rs (x,0)
+Then u(2,2) is
+(A)7 (B) 13 (C) 14 (D) 26
+Q.5
+Two students take a test consisting of five TRUE / FALSE questions. To pass the test
+the students have to answer atleast three questions correctly. Both of them know the
+correct answers to two questions and guess the answers to the remaining three. The
+probability that only one student passes the test is equal to
+6 7 1 3
+as ®) 3 rt oe ir
+XE 2/56 $/121 Food/06-XE-1BQ.6
+The equation g(x) = x is solved by Newton-Raphson iteration method, starting with
+an initial approximation x, near the simple root a. If X,4; is the approximation to
+@ atthe (n+1)” iteration, then
+(A) x, = 228 Gn)=8(%,)
+rs 1-g'(x,)
+_ X,8'(%)- 9(x,)
+(B) x, = aa re
+(C) Xp = 8(%,)
+_ ¥8'(x,)— 8(x,) + 2x,
+(D) Xn “re g'(x,)+1
+Q. 7-—Q. 24 carry two marks each.
+Q.7
+Let Ax=b be asystem of m linear equations in n unknowns with m < n and
+6 #0. Then the system has
+(A) n-~™m solutions
+(B) either zero or infinitely many solutions
+(C) exactly one solution
+(D) n solutions
+Q.8
+Let R be an nxn nonsingular matrix. Let P and Q betwo nxn matrices such
+that O=R™'PR. If x isan eigenvector of P corresponding to a nonzero eigenvalue
+A of P, then
+(A) Rx is an eigenvector of Q corresponding to the eigenvalue A of Q
+(B) Rx is an eigenvector of 0 corresponding to the eigenvalue + of O
+(C)R'x is an eigenvector of Q corresponding to the eigenvalue i of O
+(D) R"'x is an eigenvector of Q corresponding to the eigenvalue 2 of Q
+Q.9
+Let M be a 2x2 matrix with eigenvalues 1 and 2. Then M~ is
+M-3I 31+M
+(A) 5 (B) 3
+31-M =M-3I
+(C) 3 a eee a
+XE 3/ 56Q.10
+The number of 7xn matrices that are simultaneously Hermitian, unitary and.
+diagonal is
+(A) 2” (B) n? (C) 2n (D) 2
+Q.11
+l1 ba
+Let M=|0 2 c]|, where a, b, c are real numbers. Then M is diagonalizable
+001
+(A) for all values of a, b, c
+(B) only when be #a
+(C) only when b+c=a
+(D) only when be = a
+Q.12
+The maximum value of the function 2x + 3y + 4z on the ellipsoid
+2x? +3y? +42? =1 is
+(A) 2 (B) 3 (C) 6 (D) 9
+Q.13
+Let f :®R— R bea twice differentiable real valued function such that f(I/n)=1
+for n=1, 2), 3..... Then
+(A) f'(0) =0 (B) f'(0) =1
+(C)0< f'(0) <1 (D) f'(0) >1
+Q.14
+Let f(x)= fin Vidt for x >0.Then f'(z/2) is equal to
+0
+(A) 0 (B) z (C) 1 (D) 2/2
+Q.15
+The value of the contour integral f ore ae is equal to
++
+|=fet
+(A) 2acosh(i/2) (B) zcosh(i/2) (C) 0 (D) 271
+—-
+XE 4/56Q.16
+Let f(x+ iy) = u(x, y)+iv(x, y) be an analytic function defined on the complex
+plane satisfying 2u? +3v? =1. Then
+(A) f isa constant
+(B) f(z) =z for some nonzero real number k
+(©) u(x, y= SEY)
+sin(x — y)
+(D) v(x, y) = B
+The value of f(xy? + 2x)dx +(x? y +4x)dy along the circle C:x? +? =4 inthe
+Q.17
+c
+anticlockwise direction is
+(A) -167 (B) -4z (C) 4x (D) 167
+Q.18
+The volume of the prism whose base is the triangle in the xy —plane bounded by the
+x-axis and the lines y=x and x =2 and whose top lies in the plane z=5—x-y
+is
+(A) 2 (B) 4 (C) 6 (D) 10
+Q.19
+The general solution of x(z? VIZ eye ay, =2(y? — x?) is
+(A) F(x? + y? +27, xyz) =0 (B) F(x? + y? —z?, xyz) =0
+(C) F(x? - y? +27, xyz) =0 (D) F(-x? + y? +.2?, xyz) =0
+Q.20
+Choose a point uniformly distributed at random on the disc x? + y? <1. Let the
+random variable X denote the distance of this point from the center of the disc. Then
+the variance of X is
+(A) 1/16 (B) 1/17 (C) 1/18 (D) 1/19
+XE 5/ 56Q.21 _ IfRunge-Kutta method of order 4 is used to solve the differential equation
+e = f(x), y(0) =0 in the interval [0,/] with step size h, then
+(A) A) =2Lf0)+4fh/2)+ 0]
+@) A)=2[70)+ FO]
+©) yh) =F14O+ F009]
+©) yh) =2[4)+2F0H/2)+F00]
+Q.22 Ifa polynomial of degree three interpolates a function f(x) at the points (0, 3),
+(1, 13), 3, 99) and (4, 187), then f(2) is
+(A) 20 (B) 36 (C) 43 (D) 58
+Common Data Questions
+Common Data for Questions 23, 24:
+Let f:® —® be defined by f(x) =x? for—a<x<_a and f(x+2z2) = f(x).
+Q.23 _ The Fourier series of f in [-2,z] is
+x? 2 cosnx
+(A) 3 x 7
+A) —+4
+) Ed p a
+n=l n
+2
+Gy Dygcd ee
+3
+n=l n
+nm @.cosnx
+(D) 7 2
+D) —+
+Q.24 The sum of the absolute values of the Fourier coefficients of fis
+(A) 27/6 (B) x?/3 (C) 227/3 (D) x?
+XE 6/ 56Linked Answer Questions: Q. 25 to Q. 28 carry two marks each.
+Statement for Linked Answer Questions 25 & 26
+2
+Let y(x) = dian" be a solution of the differential equation a +xy=0.
+n=0
+Q.25 The value of a,, is
+(A) 0 (B) 1 (C) 2 (D) 3
+Q.26 The solution of the differential equation given above satisfying (0) =1 and
+y'(0) =0 is
+1 1 1
+Oy veyel+ Ta" ~ 3358" "235683"
+A = ee yf
+1
+1 4 1 6
+On a5" apee* “aasgas*
+B) y(@x)=1-1 x? ~ 235689
+Cc =1+ oe) - 5 x +
+1 l l
+Ym) =| aa" ~san6* 23.5.6.8.9
+1 1 u
+ees 34 earned Bet He 2 sk ores
+MOY OI“ 5 a" Taaee” sa5e8o
+XE 7/ 56Statement for Linked Answer Questions 27 & 28:
+2 2
+The potential u(x, y) satisfies the equation at + a =0 inthe square 0<x<7z,
+x
+O0<ysz. Three of the edges x=0, x= and y=0 of the square are kept at zero potential
+and the edge y = z is kept at nonzero potential.
+Q.27 The potential u(x, y) is given by
+(A) u(x, y) = > A, cosh nx sin ny
+n=l
+(B) u(x,y)= 4, sin nx cosh ny
+n=l
+(©) a(x,y)= 4, sinh nx sin ny
+n=l
+(D) u(x, y) =>). A, sinnxsinh ny
+n=l
+Q.28 If the edge y = z is kept at the potential sin x, then the potential u(x, y) is given by
+(Ay ately x sin nx sinh ny
+‘2 ©Ssinhnaz
+By sx» sin xeiohy
+sinh z
+sin xcosh
+© ux).
+cosh z
+< cosh nx sin ny
+D) u(x, y) = > ae
+(D) u(x) ‘21 coshnrz
+END OF THE SECTION
+XE 8/56B: Computational Science
+Q. 1-Q. 6 carry one mark each
+Q.1
+If the 7-base representation of a number is 123, then its octal representation is
+(A) 102 (B) 103 (C) 111 (D) 112
+Q.2
+Consider the following four FORTRAN statements
+SI X=5 "3 S22-X =(-5) ** 3.0
+S3: X=§ **-3 S4; X= 5 ** 3.0
+Which of the following sets contains the set of valid statements from above?
+(A) {S1, $3} (B) { S1, $4} (C) {S2, $3} (D) {S2, $4}
+Q.3
+Which of the following sets contains the set of the basic data types in C?
+(A) {char, int, float, logical}
+(B) {char, boolean, int, float}
+(C) {char, int, long, short, float, double}
+(D) {char, int, float, void}
+Q.4
+If a root of f(x)=x?-2x+1=0 is obtained by using the iterative scheme
+=x,- La)
+with initial value x, =0.5, then the convergence rate is
+‘n+l n
+f',)
+(A) 1 (B) 1.62 (C) 1.84 (D) 2
+Q.5
+Let S; be the sum of the eigen values of a 2x2 matrix P and S2 be the sum of the
+eigen values of another 2 x 2 matrix Q. If S, = S2, then P and Q are
+(sal 3) els )=( 1)
+41 1 4 3 4 2 4
+(C) (3 i and t 5) (D) é 3 and ( 1
+4 1 3 4 143 4. 3
+Q.6
+If yj denotes the value of y(x) at x = xj in x9 < x; <...< Xj <...<X_ and xj - Xx.) =h
+2
+for 1 <i<n, then a at x = xj, | <i <n-1 is approximated using finite difference
+scheme by
+(A) x (yier — 2yi + yi) (B) x Cyitt — yi + yi-t)
+(©) = Cyie1 -— 2yi + yin) (D) = Cyitt —yi + Yi)
+XE 9/ 56
+$/121 Food/06-XE-2AQ. 7 - Q. 24 carry two marks each
+Q.7
+The minimum number of terms required in the series expansion of e* to evaluate
+at x = | correct up to 3 places of decimals is
+(A) 8 (B) 7 (C) 6 (D) 5
+Q.8
+The iteration scheme x,,, =1/(1+x?) converges to areal number x in the interval
+(0, 1) with x, =0.5. The value of x correct up to 2 places of decimal is equal to
+(A) 0.65 (B) 0.68 (C) 0.73 (D) 0.80
+Q.9
+If the diagonal elements of a lower triangular square matrix A are all different from
+zero, then the matrix A will always be
+(A) symmetric (B) non-symmetric (C) singular (D) non-singular
+Q.10
+If two eigen values of the matrix
+2 60
+M=|1 p 0
+0 0 3
+are —1 and 4, then the value of p is
+(A) 4 (B)2 (C) 1 (D) -1
+Q.1
+Consider the system of linear simultaneous equations
+x+10y=5; y+5z=1; 10x-y+z=0
+On applying Gauss-Seidel method the value of x correct up to 4 decimal places is
+(A) 0.0385 (B) 0.0395 (C) 0.0405 (D) 0.0410
+Q.12
+The graph of a function y= f(x) passes through the points (0, -3), (1, -1) and (2, 3).
+Using Lagrange interpolation, the value of x at which the curve crosses the x-axis
+is obtained as
+(A) 1.375 (B) 1.475 (GC) 1575 (D) 1.675
+Q.13
+The equation of the straight line of best fit using the following data
+x 1 213 )4{5
+14} 13:] 9] 5 | 2
+by the principle of least square is
+(A) y=18-3x (B) y = 18.1 -3.1x
+(C) y= 18.2-3.2x (D) y= 18.3 -3.3x
+XE 10/56 $/121 Food/06-XE-2BQ.14
+On solving the initial value problem
+- = xy’, y(1)=1 by Euler’s method, the value of y at x= 1.2 withh=0.1 is
+(A) 1.1000 (B) 1.1232 (C) 1.2210 (D) 1.2331
+Q.15
+The local error of the following scheme
+BPs 2 ym +BY; =¥, 4)
+2
+by comparing with the Taylor series Vnar = Yq + hy, S y, +... is
+(A) O(h*) (B) O(h*) (C) O(n’) (D) O(h’)
+Q.16
+The area bounded by the curve y = 1 — x? and the x-axis from x =—] tox=1 using
+Trapezoidal rule with step length h = 0.5 is
+(A) 1.20 (B) 1.23 (C) 1.25 (D) 1.33
+Q.17
+The iteration scheme
+2 2
+Xne = va (1+ Ld ya, a> 0 converges to the real number
+x, nm
+(A) Va (B) a (C) ava (D) a@
+Q.18
+If the binary representation of two numbers m and n are 01001101 and 00101011,
+respectively, then the binary representation of m—n is
+(A) 00010010 (B) 00100010 (C) 00111101 (D) 00100001
+Q.19
+Which of the following statements are true ina C program?
+P: A local variable is used only within the block where it is defined, and its
+sub-blocks
+Q: Global variables are declared outside the scope of all blocks
+R: Extern variables are used by linkers for sharing between other compilation
+units
+S: By default, all global variables are extern variables
+(A) Pand Q (B) P, Qand R (C) P,QandS (D) P,Q, RandS
+XE 11/56Q.20 Consider the following recursive function g () .
+Recursive integer function g(m,n)
+result (r)
+integer:: m,n
+if (n == 0) then
+r=m
+else if (m <= 0) then
+r= n+l
+else if ((n - n/2*2) == 1) then
+r= oit0-2, A+)
+else r = g(m-2, n/2)
+end if
+end
+Which value will be returned if the function g is called with 6, 6?,
+(A) 2 (B) 4 (C) 6
+(D) 8
+Q.21
+If the following function is called with x = 1
+real function print_value (x)
+real:: x, sum, term
+integer :: i
+i=0
+sum = 2.0
+term = 1.0
+do while (term > 0.00001)
+term = x * term/(it+1)
+sum = sum + term
+it 038 tend
+end do
+print_value = sum
+end
+the value returned will be close to
+(D) e
+(A) loge 2 (B) loge 3 (C): The
+XE 12/56
+iQ.22 Consider the following C program
+#include <stdio.h>
+#include <string.h>
+void main()
+{
+char s[80], *p;
+int sum = 0;
+P= Ss;
+gets(s);
+while (*p)
+‘
+if (*p == ‘1’)
+sum = 2*sum +1;
+else if (*p == ‘Q*)
+sum = sum*2;
+else
+printf(“invalid string”) ;
+ptt;
+}
+printf ("%d”, sum);
+}
+Which number will be printed if the input string is 10110?
+(A) 31
+(B) 28 (C) 25 (D) 22
+XE 13/56Common Data Questions
+Common Data for Questions 23, 24:
+Consider the following C program segment
+#include <stdio.h>
+void print_mat (int [][3]);
+void main ()
+{
+int i,j; sum = 0;
+int. m[3][3] = {{1,3,5}, {7,9,11}, {13715;:17}};
+for ( i =O; i < 3; i++)
+for (3. S27 1.9.2 d5-s)
+sum += m[i] [j]*m[i] [j-1];
+printf (“%d”, sum);
+print_mat (m); // FUNCTION CALL
+}
+void print_mat (int mat[] [3])
+{
+int (*p) [3] = &mat[1];
+printf( “td and %d”, (*p)[1], (*p)[2]);
+Q.23 The value of sum that will be printed by the above program is
+(A) 369 (B) 361 (C) 303 (D) 261
+Q.24 The values printed after the function call (marked as FUNCTION CALL) are
+(A) 3 and 5 (B) 7 and 9 (C) 9and 11 (D) 13 and 15
+XE 14/ 56Linked Answer Questions: Q. 25 to Q. 28 carry two marks each
+Statement for Linked Answer Questions 25 & 26:
+Consider the following quadrature formula
+1
+fl 2f (x)dx =[f (0) + 2bf (0.25) + 2 £ (0.5) + 2df (0.75) + S()).
+0
+Q.25 If the above formula is used as Simpson’s 1/3 rule, then
+(A) b=d=1 (B) b=d=2 (C) b=2d=1 (D) b=2d=2
+Q.26 — Using the correct values of b and d from Q.25 in the quadrature formula the value of
+1
+[? ax evaluated correct up to 4 decimal places is
+jl+x
+(A) 8.3091 (B) 8.3121 (C) 8.3151 (D) 8.3191
+Statement for Linked Answer Questions 27 & 28:
+Consider the initial value problem a = f(x,y)=2xy with y(0)=1, y(0.2)=1.0408,
+y(0.4)=1.1735 and (0.6) =1.4333
+Q.27 Choose the correct predictor scheme to solve the above initial value problem at
+x=0.8 from the following
+4h
+(A) You =n ty Oh att eiua)
+4h
+(B) vais Vas +7 Cha ai) fs +2f,)
+h
+(C) Yao = Yn 3 Sut ~5Sn + 4 Snot)
+4h
+(D) VYnvr = Vasa ty Ole SO 2fi-3)
+Q.28 Using the correct predictor scheme from Q.27, the value of y(0.8) is
+(A) 1.8680 (B) 1.8750 (C) 1.8890 (D) 1.9055
+END OF THE SECTION
+XE 15/56Section C: Electrical Sciences
+Q. 1-Q. 6 carry one mark each.
+Q.1
+Assuming all components are ideal, the average power delivered by the dc voltage
+source in the network shown in the figure is
+19
+WW
+@ i= 10 cos (100 nt) A
+_
+Vv
+|
+|
+t
+KH
+(A) -28 W (B) 0 W (C) 64 W (D) 80 W
+Q.2
+An ideal transformer with 10 turns ‘in primary and 30 turns in secondary has its
+primary connected to external circuits as shown in the figure.
+1
+“ELLY a
+b q
+gq b 1209
+sozoey Nd Po NGL
+4P q] =
+eo
+The current provided from the sinusoidal voltage source is
+(A) 0.67.20° (B) 2.0.20° (C) 2.6720° (D) 10.67.20°
+Q.3
+In a three-phase, Y-connected squirrel cage induction motor, if N, is the synchronous
+speed, N, is the rotor speed and s is the slip, then the speeds of the airgap field and the
+rotor field with respect to the stator structure will respectively be
+(A) Ns, SN, (B) Ns, Ns (C) N,, N, (D) Ns, sNs
+Q.4
+The equivalent conductance of the forward biased diode, with bias voltage V, at the
+room temperature is
+(A) constant
+(B) proportional to V
+(C) proportional to V?
+(D) proportional to exp (KV).
+XE 16/56Q.5 A number is represented as (1010 1010) using 8-bits in signed magnitude
+representation. The decimal number represented is
+(A) -42 (B) -85 (C) -86 (D) -176
+Q.6 A 10-bit DAC has a full scale output of 5 V. The DAC’s resolution and step size will
+respectively be
+(A) 0.0978%, 500 mV
+(B) 0.0978%, 4.88 mV
+(C) 0.195%, 9.76 mV
+(D) 0.195%, 500 mV
+Q. 7 —Q. 24 carry two marks each.
+Q.7 A power source has open circuit voltage of 24V and short circuit current of 16A. At
+intermediate operating conditions its terminal characteristics is as shown in the figure.
+The condition under which maximum power can be extracted from the power source
+is when the
+Vv
+s
+24V
++
+Power y I
+Source *
+16A I
+(A) load current is 16 A
+(B) source voltage is 24 V
+(C) load power is 96 W
+(D) load power is 384 W
+Q.8 A 100 KVA, 11 kV/415 V transformer has 2% winding resistance and 4% leakage
+reactance. The voltage regulation at rated kVA, 0.8 pf lagging load is
+(A) 2% (B) 4% (C) 4.8% (D) 6%
+XE 17/56
+S/121 Food/06-XE-3AQ.9
+The source voltage of the three-phase network shown in the figure is 11 kV.
+MAA — 100A, 0.8 pf
+11kV
+20
+~ WNi—
+22
+SOURCE LOAD
+The line voltage at the load end and the phase angle with respect to the source voltage
+will be
+(A) 10.7 kV, 0°.
+(B) 10.7 kV, 1.08° lagging
+(C) 10.7 kV, 1.08° leading
+(D) 11 kV, 1.08° lagging
+Q.10
+A sine-wave voltage at 400 Hz feeds the transformer having 50 turns in the primary
+winding as shown in the figure. The transformer core material has a saturation flux
+density of 1.2 T and the hysteresis effects are neglected. The core area is 10 cm? and
+its relative permeability is 10° till the core reaches saturation.
+= pe
+Amplitude A S 7 Vs
+Frequency 400 Hz TP iP
+oP oe
+The maximum amplitude of the sine-wave that can be applied on the primary winding
+without causing saturation under steady state condition is
+(A) 24V (B) 48 V (C) 75.4V (D) 150.8 V
+Q.11
+A 415 V/240 V transformer rated at 1 kVA, 50 Hz has a leakage reactance of 4%. The
+leakage inductance of the secondary winding is
+(A) 7.3 mH (B) 21.9 mH (C) 183 mH (D) 2300 mH
+XE 18/56 $/121 Food/06-XE-3BQ.12
+A transformer with a 100 turn primary and 50 turn secondary is wound on an ideal C
+core with 1.0 mm airgap. The core area is 1.0 cm”. The transformer primary is
+connected to a voltage source, vp = 10cos(2000nt) V. Assume that the reluctance of
+the airgap is dominant compared to that of the core and neglect the fringing effects.
+rf
+++ |
+10 cos(2000zt) y Yp 4] ag
+—,
+|
+The peak value of the MMF of the primary winding is
+(A) 126.65 AT (B) 253.3 AT (C) 314 AT (D) 1000 AT
+The armature of a permanent magnet de generator has a resistance of 0.5 Q. When the
+Q.13
+speed is 600 rpm, the machine generates a voltage of 60 V. Now, if the armature is
+connected to a de source of 150 V, the starting current and the line current when the
+machine is running at a speed of 1200 rpm, will respectively be
+(A) 120 A, 60 A
+(B) 300 A, 60 A
+(C) 120 A, 120A
+(D) 300 A, 120A
+Q.14
+A 4-pole de machine has a lap wound armature of radius 14.2 cm and an effective
+length of 26.3 cm. The poles cover 80% of the armature periphery. The armature
+winding consists of 39 coils each having 5 turns. The coils are accommodated in 39
+slots. The average flux density under each pole is 0.68 T. The flux per pole of this
+machine will be
+(A) 15.95 mWb (B) 31.9 mWb (C) 39.9 mWb (D) 63.8 mWb
+Q.15
+A de shunt motor rotating at 1400 rpm is fed by a 220 V de source. The line current is
+101 A and the shunt field resistance is 220 Q. If the armature resistance is 0.2 Q, the
+mechanical power developed by the motor will be
+(A) 22.22 kW (B) 22 kW (C) 20kW (D) 2kW
+XE 19/ 56A transistor oscillator uses a 3-section R-C phase shift circuit. Each section uses same
+Q.16
+R and C values. The gain of the circuit is adjusted for oscillation. The required
+oscillation frequency is 10 k rad/s. The suitable R-C combination is
+(A) R= 3 kQ, C=0.33 pf
+(B) R= ; kKQ, CC =0.33 pF
+(C) R= V3 kQ, C=0.1 pF
+(D) R= x kQ,  C=0.1 pF
+Q.17
+Consider the following circuit:
++21V
+A) Sr 1.5 kQ 1kQ
+Given, B for the transistor is 50, and the capacitance C is very large (leading to
+infinity), the value of the quiescent collector current, Icq is
+(A)7mA (B) 10 mA (C) 14mA (D) 35mA
+Q.18
+The CMOS circuit shown below represents
+Va 1
+p-Channel
+s
+Va € 1 D
+Vo
+D
+>| g -Channel
+(A) AND gate (B) NAND gate (C) OR gate (D) NOR gate
+XE 20/ 56Q.19 In the circuit shown in figure, v(t) = 3 cos wt and cut-in voltage of each diode is 0.7
+V. Given V1=2V and V2=1V.
+1kQ
+WA i
+Fr DI D2 ve
+vI=F val
+The maximum and minimum values of vo(t) are
+(A) +2.3 V and -1.7 V respectively
+(B) +2.7 V and -1.7 V respectively
+(C) +1.3 V and -0.3 V respectively
+(D) +2.3 V and -1.3 V respectively
+Q.20 Given v(t) = 2 cos 2000nt and OPAMP is ideal.
+Ika 1 Jiao
+vin)
+10kQ
+The current i,(t) in 5 kQ resistor is
+(A) 0.66 cos 2000xt mA
+(B) 0.33 cos 2000xt mA
+(C) 0.2 cos 2000at mA
+(D) 0.1 cos 20002t mA
+Q.21 The simplified logic expression for the circuit shown in the figure is
+s—1 »—J>_;
+—)>-
+(A) AB+B.C
+(B) AB+C
+(C) A+B+C
+(D) A+B+C
+XE 21/56Q.22 AD flip-flop is converted to T flip-flop by connecting a logic circuit at the input as
+shown in the figure.
+|
+a Logic D
+Q
+ro)
+Circuit ["
+>
+CLK =
+The logic circuit is
+(A) ,_)) >?
+i
+>) >
+(B) 9
+ID
+(C) aa
+e D
+(D) @
+Common Data Questions
+Common Data for Questions 23, 24: A three-phase, 4-pole, 400 V, 50 Hz, 1450 rpm, Y-
+connected induction motor has the following parameters referred to the stator side:
+R2=0.35Q, X2=0.25Q, Xn=25Q
+Stator impedance and the iron loss component are neglected.
+Q.23 _ Fora direct-on-line starting with full voltage, the starting current will be
+(A) 542.36 A
+(B) 659.83 A
+(C) 939.4 A
+(D) 1142.85 A
+Q.24 The full load current, when the motor is running at the rated speed will be
+(A) 13.88 A
+(B) 24.04 A
+(C) 33.99 A
+(D) 41.64A
+XE 22/ 56Linked Answer Questions: Q. 25 to Q. 28 carry two marks each.
+Statement for Linked Answer Questions 25 & 26: The switch SI turns on and off
+repeatedly at a rate of 20 kHz with an ON duration of 20 ps. The switch and diode are
+considered ideal.
+a Sl 2 mH
+| a! +
+mie T 100uF 80 Sie
+}<—sous—>
+Q.25 The average voltage (V) seen by the load is
+(A) 667 V (B) 400 V (C) 240 V (D) 160 V
+Q.26 The average current (I,) provided by the 400V source is
+(A) 8A (B) 12A © 20A (D) 160A
+XE 23/56Statement for Linked Answer Questions 27 & 28: A divide by N-counter is designed using
+J-K flip-flops as shown in the figure.
+| A B Cc
+Foe ee
+—d> ro >
+a) k Qq K G)
+CLK
+E
+Q.27 The value of N is
+(A) 4 (B) 5 (C) 6 (D) 7
+Q.28 The output of the above counter is given to the circuit shown below, which consists of
+3 line to 8 line decoder and LEDs.
++5V
+ca; Skee oD Ds} Dal Ds} Del D>
+3x8 Decoder Ve Va = Ye Ye
+B—A, Or
+A— Ag Oz
+QO3
+Oop -
+Osp————}~
+Ooop————)~—
+07->——-
+The LEDs that will never glow are
+(A) Do and D;
+(B) Do and D,
+(C) D2 and Ds
+(D) Ds and D,
+END OF THE SECTION
+XE 24/56D : Fluid Mechanics
+Useful Data:
+Acceleration due to gravity g = 10 m/s?
+Density of water p, = 1000 kg/m?
+Q. 1-Q. 6 carry one mark each.
+Q.1
+A projection manometer is to be used for measuring the dynamic pressure of an
+airstream (p = 1.2 kg/m). The least count of the manometer scale is 0.1 mm. The
+manometric liquid is alcohol of specific gravity 0.8. The lowest velocity that can be
+measured is
+(A) ¥3/2 m/s (B) 2/3 m/s (C) ¥3m/s (D) 2 m/s
+Q.2
+The velocity of sound
+(A) is a thermodynamic state variable
+(B) is constant for a particular fluid
+(C) depends on the velocity field for the flow
+(D) depends on whether the flow is laminar or turbulent
+Q.3
+Consider the mass balance equation tno The most appropriate set of
+conditions for this equation to hold good is:
+(A) steady or unsteady, and compressible or incompressible
+(B) steady or unsteady, and compressible
+(C) steady or unsteady, and incompressible
+(D) steady, and compressible or incompressible
+Q.4
+The non-dimensional number obtained from specific heat (c,), thermal conductivity
+(k) and viscosity (42) is
+(A) ke, /u (B) Jkule, (C) kulc, (D) ue, /k
+Q.5
+For a two-dimensional turbulent boundary layer, the wall shear stress can be
+expressed as 7, = we where u is the velocity parallel to the wall and y is the
+wall
+coordinate perpendicular to the wall. In the above expression, 4 denotes
+(A) the molecular viscosity of the fluid
+(B) the turbulent eddy viscosity
+(C) an effective viscosity which is greater than the molecular viscosity
+(D) an effective viscosity that is less than the molecular viscosity
+$/121 Food/06-XE-4 XE 25/ 56Flow-separation from a solid surface may take place if the flow is
+Q.6
+(A) viscous, in a positive streamwise pressure gradient
+(B) viscous, in a negative streamwise pressure gradient
+(C) inviscid, in a positive streamwise pressure gradient
+(D) inviscid, in a negative streamwise pressure gradient
+Q. 7-Q. 24 carry two marks each.
+Q.7
+It is given that a solid sphere and a hollow cube have the same outer surface area. The
+ratio of buoyancy force on the sphere to that on the cube, when they are fully
+submerged in a liquid, is given by
+(A) - (B) Ag (C) A (D) A
+7 Fa n 1
+Q.8
+Given that temperature T(x,y) does not change along a streamline in a steady two-
+dimensional, incompressible flow, the equation of the streamline is obtained from
+{2 (2) (= 2)
+ay __\e&} dy \y BN) py
+(A) = B) ee ©.
+Q.9
+Consider a two-dimensional laminar boundary layer with a constant freestream
+velocity. For a fluid particle very close to the wall, the signs of the material
+acceleration components in directions parallel and perpendicular to the solid surface
+are, respectively
+(A) + and — (B)—and + (C) +and + (D) — and —
+Q.10
+Water enters a pipe of cross-sectional area A 1 that branches out into sections of equal
+areas Az and A3, as shown in the figure below.
+——— pT
+Vv, a
+—>
+Ay > V;
+Ay
+At one instant, the flow velocities are V,=2 m/s, V,=3 m/s and V,=5 m/s. At another
+instant, V,=3 m/s and V,=4 m/s. What is the value of V, at this instant?
+(A) 5 m/s (B) 6 m/s (C) 7 m/s (D) 8 m/s
+XE 26/ 56 3/12) Feod Job = KELQi
+For a two-dimensional incompressible irrotational flow, the x-component of velocity
+u = 2x + 3y. The corresponding y-component of velocity is
+(A) 2y-3x (B) 2y+3x
+(C) -2y +3x (D) -2y-—3x
+Q.12
+For a certain two-dimensional steady incompressible flow, the horizontal and vertical
+velocity components are given by u = 6y, v=0, where y is the vertical distance.
+The angular velocity and rate of shear strain respectively are
+(A) -3 and 3 (B) 3 and -3
+(C) 3 and-6 (D) -6 and 3
+Q.13
+In a steady two-dimensional incompressible flow, the stream function (y) obeys the
+2 2
+equation = eh = 4. A solution of this equation is
+ox” oy
+(A) y=x? +y?
+(B) y=y?-x?
+(C) y=xy
+(D) y=x+y
+Q.14
+A uniform stream of an ideal fluid with velocity U and pressure p.. flows past a
+circular cylinder as shown in the figure below.
+Po, U
+The fluid velocity on the cylinder wall is given by V, =2Usin@. The pressure
+P-Pe
+coefficient is defined asC, = CPT.
+. The minimum value of C, on the surface of
+5p
+the cylinder is
+(A) 1 (B) -1 (© -3 (D) -4
+Q.15
+A model of characteristic length 20 cm is built to study the flow of water
+(v =10° m?/s) in an open channel of 5 m characteristic length. What should be the
+kinematic viscosity of the fluid used in the model?
+(A) 4x10° m/s (B) 8 x10° m/s (C) 4 «10° m/s (D) 8 x10° m/s
+XE 27/ 56Q.16
+Water flows steadily through a smooth circular tube of 5 cm diameter at a flow rate of
+m kg/s. Take viscosity » = 0.001 Ns/m? and density p = 1000 kg/m*. The Darcy
+friction factor is given as: Sp =64/Re, for fully developed laminar flow and
+fy = 0.316 Re;?* for fully developed turbulent flow. The approximate pressure
+drop per unit length in the fully developed region of the tube is
+(A) 20 Pa/m (B) 120 Pa/m (C) 480 Pa/m (D) 960 Pa/m
+Q.17
+Consider a constant pressure boundary layer over a flat plate of length ZL = 3 m. The
+freestream velocity is U = 60 m/s and the density and viscosity of the fluid
+respectively are p = 1.23 kg/m? and # = 1.79 x 10° Ns/m?. Transition occurs at a
+distance x¢=0.1m from the leading edge. If the free stream velocity is changed to U=
+120 m/s, xe, becomes
+(A) 0.2 m (B) 0.1 m (C) 0.05 m (D) 0.005 m
+Q.18
+For a laminar boundary layer with constant freestream velocity (i.e. dp/dx = 0), the
+variation of du/@y with distance from the wall is given by
+(A) (B)
+y y
+dul dy au / ay
+(C) (D)
+du/ dy au /ay
+Q.19
+Consider the steady flow of a uniform stream past a circular cylinder, for a viscous
+fluid. The following two cases are compared: (I) cylinder is rotating at a slow rate
+about its axis (II) cylinder is not rotating. Consider the statements
+P: The lift force in case I is zero
+Q: The lift force in case II is zero
+R: The drag force in case I is non-zero
+S: The drag force in case II is zero
+Which one of the following combinations is TRUE?
+(A) PQR (B) PRS (C) PS (D) QR
+XE 28/ 56Q.20 An orifice plate of 60 mm diameter and discharge coefficient 0.6 is used for
+measuring the flow rate of air (p = 1.2 kg/m’, = 1.810° kg m''s"') through a pipe
+of 100 mm diameter. A manometer (with water as the working liquid) connected
+across the orifice plate reads 180 mm. The air flow rate is approximately equal to
+(A) 0.3 m?/s (B) 0.1 m*/s (C) 0.01 m*/s (D) 0.003 m?/s
+Q.21
+The velocity of an airstream (p = 1.0 kg/m?) is to be measured using a pitot-static
+tube. The level difference between the two arms of the manometer is 2 cm of water.
+The velocity is
+(A) 0.02 m/s (B) 2.0 m/s (C) 10 m/s (D) 20 m/s
+Q.22
+Match the items in the following columns using the most appropriate combinations:
+P. dp _- Pg 1. Volume flow rate
+dz RT
+Q. Lift 2. Variable density atmosphere
+Stream function 3. Mach Number
+S. Compressibility 4. Circulation
+5. Reynolds Number
+(A) P-3,Q-4,R-1,S-5 (B) P-1,Q-2,R-4,S-3
+(C) P-4,Q-5,R-2,S-3 (D) P-2,Q-4,R-1,S-3
+Common Data Questions
+Common Data for Questions 23, 24: A line source and a line sink, both of unit strength, are
+placed on the x-axis at x =—1 and x = +1 respectively.
+Q.23
+In terms of the Cartesian unit vectors i and j, the velocity at the point (0,1) is given as
+ae | Mar es Iss
+(A) 0i+0j ey— 1 (C) == DO)
+22 2a n
+Q.24
+If the source and sink are placed in a uniform approach stream, the resulting external
+flow corresponds to that
+(A) of a doublet
+(B) over a circular cylinder
+(C) over a Rankine half-body
+(D) over a Rankine oval
+XE 29/ 56Linked Answer Questions: Q. 25 to Q. 28 carry two marks each.
+Statement for Linked Answer Questions 25 & 26: A motorboat is cruising in a lake (see
+figure below) at a uniform speed of 10 m/s. A 180 kW pump sucks water at a rate 1 m°/s
+through an inlet pipe in the front and pumps it out with a velocity of 10 m/s with respect to the
+lake, through an outlet pipe at the rear.
+10 m/s “r
+a ian
+10 m/s
+Water
+Q.25 The total drag on the boat is
+(A) 30 KN (B) 20 kN (C) 10 kN (D) Zero
+Q.26 The power utilized for propelling the boat is
+(A) 130 kW (B) 100 kW (C) 80 kW (D) 30 kW
+Statement for Linked Answer Questions 27 & 28: Consider a fully developed laminar flow
+in a pipe of radius R in which r and x represent the radial and axial co-ordinates respectively.
+=P apy,
+The axial velocity distribution is u(r) = 1——, | and the average axial velocity is
+4u dx R
+y.-(—
+r Bu dx)
+Q.27 The magnitude of shear stress on the wall (r,,,,,) is
+(A) we (B) 4uu,,
+Hu R’ d’p
+oO; Dy
+c * pope n! 53
+Q.28
+The local friction factor C,= {a , With y= & is given by
+16? 24y
+(A) pis (B) pRy
+A) —— B
+R? d*p 647
+(C) Doul dk ( ) Ry
+Cc) -— D
+END OF THE SECTION
+XE 30/ 56E: Materials Science
+Useful Information (in sI units)
+Avogadro Number, Ny : 6.023 x 10”° per kg-mole
+Boltzmann Constant, kg 3 13810
+Universal Gas Constant, R - 8.314 Jmol“. K™
+Q. 1-Q. 6 carry one mark each.
+Q.1
+High bond energy in a crystal leads to
+(A) high elastic modulus, low melting point and high coefficient of thermal expansion
+(B) low elastic modulus, high melting point and low coefficient of thermal expansion
+(C) high elastic modulus, high melting point and low coefficient of thermal expansion
+(D) low elastic modulus, low melting point and high coefficient of thermal expansion
+Which of the following oxides does NOT form glass by itself ?
+Q.2
+(A) SiO2 (B) B203 (C) P20s (D) Al,03
+Q.3
+In a material, which of the following diffusion mechanisms would have lowest
+activation energy ?
+(A) Lattice diffusion (B) Grain boundary diffusion
+(C) Surface diffusion (D) Diffusion through dislocations
+Q.4
+In a tensile test, necking starts at
+(A) lower yield point (B) upper yield point
+(C) ultimate tensile stress (D) proof stress
+Q.5
+Si is added to transformer grade steel to
+(A) decrease the magnetic permeability
+(B) decrease the electrical resistivity
+(C) improve the ductility
+(D) increase the magnetic permeability
+Q.6
+According to Galvanic series, the most active metal among the following is
+(A) Mg (B) Zn (C) Sn (D) Al
+XE 31/56Q. 7 — Q. 24 carry two marks each.
+The enthalpy of formation of vacancies in Cu is 120 kJ.mol~'. The equilibrium
+O;7
+fraction of vacant lattice sites in Cu at 1000 K would be
+(A) 1.35 x 10% (B) 5.39 x 107”
+(C) 7.76 x 10° (D) 2.58 x 10°
+Melting point of a metal is 1000 K and its enthalpy of melting is 2.0x10° J.m™. If the
+Q.8
+solid-liquid interface energy is 0.5 J.m~, the radius of critical nucleus during
+solidification at 900 K would be
+(A) 10.0 nm (B) 5.0 nm (C) 5.0 pm (D) 2.5 nm
+Q.9
+In a binary system A-B at one atmosphere, the parameter(s) that can be
+independently varied in the two phase (a+) region is(are)
+(A) composition of a-phase as well as temperature
+(B) composition of a-phase as well as composition of B-phase
+(C) either composition of a-phase or composition of B-phase or temperature
+(D) only temperature
+cd** doped NaCl crystal has higher conductivity at room temperature as compared to
+Q.10
+pure NaCl due to
+(A) lower activation energy for movement of cations
+(B) increase in the concentration of cation vacancies
+(C) introduction of holes in the crystal
+(D) increase in concentration of anion vacancies
+Q.1
+Match the heat treatment with the resultant microstructure of a hypoeutectoid steel
+and choose the correct matching from (A), (B), (C) and (D).
+Heat Treatment Microstructure
+P Austempering 1. Martensite
+Q_ Martempering 2. Ferrite + Spherodized Cementite
+R Full Annealing 3. Ferrite + Coarse Pearlite
+S Quench Hardening + 4. Bainite
+Tempering at 700°C 5. Tempered Martensite
+(A) P-4, Q-1, R-3, S-2 (B) P-5, Q-1, R-3, S-2
+(C) P-1, Q-4, R-2, S-3 (D) P-2, Q-5, R-3, S-4
+Second peak in the powder X-ray diffraction pattern of a material with FCC crystal
+Q.12
+structure appears at a Bragg angle of 23.21°. If wavelength of Cu-K, radiation used in
+the experiment is 0.154 nm, lattice parameter (in nm) of the material would be
+(A) 0.391 (B) 0.338
+(C) 0.276 (D) 0.437
+XE 32/56Q.13
+Which of the following directions lies in (111) plane?
+(A) [211] (B) [121]
+(C) [121] (D) [211]
+Q.14
+The yield strength of a metal varies with its average grain size ‘d’ as
+(A) ci? (8) ©d (D) a?
+Q.15
+The mechanism which does NOT contribute to toughening in a SiC whisker
+reinforced alumina ceramic matrix composite is
+(A) crack tip deflection
+(B) transformation toughening
+(C) forming bridges across the crack face
+(D) absorbing energy during pull-out of whiskers from the matrix
+Q.16
+Match the experimental techniques in Group I with the applications in Group II and
+choose the correct matching from (A), (B), (C) and (D).
+Group I (Technique) Group II (Application)
+P X-ray diffraction 1, Resistivity determination
+Q__ Transmitted polarized light 2. Measurement of crystallite size
+microscopy 3. Observation of inclusion
+R___ Four probe technique 4. Observation of spherulites
+S Zone refining 5. Purification of materials
+(A) P-2, Q-3, R-1, S-5 (B) P-4, Q-3, R-5, S-3
+(C) P-4, Q-3, R-1, S-2 (D) P-2, Q-4, R-1, S-5
+Q.17
+Match the following types of polymers given in the Group I with their applications in
+Group II and choose the correct matching from (A), (B), (C) and (D).
+Group I (Polymer) Group II (Application)
+js Polycarbonates 1. Anti adhesive coating
+Q __ Fluorocarbons 2. Packaging film
+R_ Polyaniline 3. Outdoor light globes
+S Polypropylene 4. Magnetic recording tapes
+5. Polymer LEDs
+(A) P-2, Q-1, R-4, S-3 (B) P-4, Q-1, R-3, S-2
+(C) P-3, Q-1, R-5, S-4 (D) P-3, Q-1, R-5, S-2
+XE 33/56Q.18
+Match the materials given in Group I with the applications in Group II and choose the
+correct matching from (A), (B), (C) and (D).
+Group I (Material) Group II (Application)
+P GaAs)_xPx 1. Prosthetic applications
+Q MgB. 2. Bulletproof jackets
+R Hydroxyapatite (HAp) 3. LEDs
+S$ Kevlar™ Fibers 4. Abrasives
+5. Superconducting magnets
+(A) P-3, Q-5, R-1, S-2 (B) P-3, Q-5, R-4, S-2
+(C) P-5, Q-4, R-1, S-2 (D) P-3, Q-5, R-4, S-1
+Optical transparency ofa single crystal depends upon its
+Q.19
+(A) band gap
+(B) lattice parameter
+(C) crystal structure
+(D) work function
+Q.20
+In the intrinsic region, drift mobility of electrons in a doped semiconductor as a
+function of temperature
+(A) is limited due to scattering by ionized impurities
+(B) is limited due to scattering by phonons
+(C) is limited due to scattering by point defects
+(D) remains unaffected
+Q.21
+ZnFe2O, has inverse spinel structure. Atomic numbers of Zn, Fe and O are 30, 26 and
+8 respectively. The net magnetic moment of ZnFe2O, per formula unit in terms of
+Bohr magneton (1g) will be
+(A) 2 pe (B) 1 pp (C) 4 up (D) 0 pp
+Q.22
+NbsSn is widely used as current carrying element in fabrication of superconducting
+magnets since it
+(A) is a Type I superconductor
+(B) is a Type II superconductor and has large critical magnetic field
+(C) has T, above boiling point of liquid helium (coolant used in superconducting
+magnets)
+(D) is an intermetallic
+XE 34/56Q. 23 and Q. 24 are Common Data Questions
+Common Data for Questions 23, 24:
+Mo has BCC structure and its lattice parameter is 0.315 nm. Atomic mass of Mo is 96.
+Q.23
+The Mo-Mo nearest neighbour distance (in nm) is
+(A) 0.223 (B) 0.273 (C) 0.136 (D) 0.1575
+Theoretical density of Mo (in kg.m™) is
+Q.24
+(A) 20400 (B) 2550 (C) 10200 (D) 5100
+Linked Answer Questions: Q. 25 to Q. 28 carry two marks each.
+Statement for Linked Answer Questions 25 & 26:
+A continuous and aligned Carbon fiber reinforced hardened epoxy matrix composite consists
+of 40 vol% of Carbon fibers.
+Elastic modulus of Carbon fibers = 400 GPa
+Elastic modulus of hardened epoxy = 2.40 GPa
+Density of Carbon fiber = 1800 kg.m~
+Density of hardened epoxy = 1200 kg.m™>
+The density of the composite in kg.m™ is
+Q.25
+(A) 1440 (B) 1200 (C) 1800 (D) 1340
+The specific modulus of elasticity of the composite in the longitudinal direction is
+Q.26
+(A) 2.76 MPa.m3.kg~! (B) 112.11 GPa
+(C) 161.44 GPa (D) 112.11 MPa.m3,kg~!
+Statement for Linked Answer Questions 27 & 28:
+Intrinsic carrier density in Si at 300 K is 1.45 x 10'° m>. The sample is doped with 1 ppm of
+As. Density of Si is 2330 kg.m™ and its atomic weight is 28.
+Number of As atoms per m? would be
+Q.27
+(A) 5.01 x 107 (B) 5.01 x 107
+(C) 5.01 x 10'° (D) 3.929 x 107
+Q.28
+Assuming all impurities are ionized, the hole concentration per m? would be
+(A) 2.894 x 1077 (B) 4.197 x 10°
+(C) 4.197 x 10° (D) 4.197 x 102
+END OF THE SECTION
+XE 35/56F: Solid Mechanics
+Q.1-Q.6 carry one mark each.
+Q.1
+A simply supported beam AB is subjected to a horizontal force, P, as shown in the
+figure.
+Shear force at section a-a is given by
+(A) PH/L (B) 3Ph(2L) (C) 3PA/L (D) PL/h
+Q.2
+The two-dimensional state of Stress at a point is given by
+4 10 MPa
+10 MPa
+-—
+i"
+The corresponding Mohr’s circle is
+(A) a circle of radius 10 MPa with center at 10 MPa on the G-axis
+(B) a circle of radius 10 MPa with center at — 10 MPa on the o-axis
+(C) a point on the positive c-axis
+(D) a point on the negative o-axis
+Q.3
+The kind of fracture surface observed in a brittle specimen that fails under a uniaxial
+tensile test is
+(A) cup and cone
+(B) flat rough surface perpendicular to the axis of the specimen
+(C) helical rough surface with a 45° inclination to the axis of the specimen
+(D) flat rough surface with a 45° inclination to the axis of the specimen
+XE 36/ 56Q.4
+Two masses are attached to the two ends of a cable which passes over two frictionless
+pulleys as shown in the figure. (acceleration due to gravity = g)
+gy Z
+50 kg
+100 kg
+The acceleration of the 100 kg mass is
+(A) g (B) g/2 (C) 3/3 (D) g/4
+Q.5
+A block of mass m is released at rest from a point P of a rough circular path of radius
+ras shown in the figure. There is a spring of stiffness k at the other end of the path.
+(acceleration due to gravity = g)
+The maximum spring deflection is
+(A) independent of r
+(B) more than /2mgr/k
+(C) equal to /2mgr/k
+(D) less than ./2mgr/k
+XE 37/56Q.6
+The truss shown in the figure is
+(A) stable and indeterminate
+(B) stable and determinate
+(C) unstable and indeterminate
+(D) unstable and determinate
+Q. 7 —Q. 24 carry two marks each.
+Q.7
+A mass m, with velocity v, impacts with a mass m2 at rest. After the impact, the mass
+m) comes to rest. Then the coefficient of restitution e should be
+(A) es—24 (B) e=—™ (C) ene (D) e=™
+m +m, m, +m, m, ™m,
+Q.8
+A beam ABCD with simple supports at A, B and D and an internal hinge at C is
+subjected to loads as shown in the figure.
+20 KN 20 KN
+Wickes ab,
+: Se eras
+2m 2m Im lm
+The reaction at middle support is given by
+(A) 7.5 kN (B) 10 kN (C) 20 kN (D) 22.5 kN
+XE 38/56Q.9
+A bar of cross sectional area, A, is loaded as shown in the figure. The normal stress on
+a section a-a inclined at 45° to the axis of the bar is
+ay
+gh erie <P... 44 pa a Ee
+oe
+7
+(A) tensile with a magnitude of 3P/2A4
+(B) compressive with a magnitude of 3P/2A
+(C) tensile with a magnitude of P/2A
+(D) compressive with a magnitude of P/2A
+Q.10
+In a two-dimensional state of stress at a point, the maximum shear strain is found to
+be Ymax=500 4am/m. The sum of the normal stresses on two perpendicular planes at
+that point is 40MPa. (Young’s Modulus E=200 GPa; Modulus of rigidity G=80 GPa;
+Poisson’s ratio v=0.25). The principal stresses at the point are
+(A) o; = 20 MPa and o) = 20 MPa (B) 0; = 60 MPa and o> = —20 MPa
+(C) 0; = 50 MPa and 62 = —10 MPa (D) o; = 80 MPa and o2 = —40 MPa
+Q.1
+A mass of 2 kg is hung by a string of length 1.5m as shown in the figure. The mass
+revolves in a horizontal circular path at 50 revolutions per minute.
+The tension in the string in Newtons is
+(A) 25n/3 (B) 2517/3 (C) 50n/3 (D) 50n?/3
+Q.12
+A simply supported beam of span L is subjected to a concentrated load P at midspan.
+The cross-section of the beam is rectangular. The ratio of the shear stress at 1/4" the
+depth of the beam to the shear stress at the center of the cross-section is
+(A) 3/8 (B) 1/2 (C) 3/4 (D) 2
+XE 39/ 56An L-shaped bar of Square cross-section with Sides, b, is loaded as shown in the
+If the value of the stress component Oxx at point P is zero, the distance a of the force F
+from the x-axis should be
+(A) b (B) 62 (C) 4/3 (D) 4/6
+Q.14
+The rigid links PQ and PR of length Z each are connected to 3 sliders P, Q and R, by
+pin-joints as shown in the figure. The sliders, Q, and R, slide in the y-direction while
+the slider, P, slides in the x-direction.
+Ty
+Saaa33334°
+SS Sahhaaaaasaasassian
+NNT
+When the Slider, P, is at the Position x=40 mm, its velocity is 30 mm/s along the
+Positive x-direction. .At that instant, the velocity of Slider, Q, will be
+(A) 40 mm/s along the Positive y-direction
+(B) 40 mm/s along the negative y-direction
+(C) 22.5 mm/s along the positive y-direction
+(D) 22.5 mm/s along the negative y-direction
+Q.15
+XE 40/56Q.16 A stepped shaft PQR is fixed at both the ends as shown in the figure. A torque T is
+applied at point Q. The polar moments of inertia of the shafts PQ and QR are J; and
+J respectively. G is the modulus of rigidity.
+aoa).
+J) {fe J ZR
+2L
+The angle of twist at point Q due to torque, 7, is given by (in radians)
+Bie. ; te of2-4)2) S 474)
+ONL 1 (TL 2, 1)(TL 2 TL
+A) =|—= B) —| = fg Sai 2s
+Q.17
+Group I contains beams with different types of supports and loading conditions. The
+beams have the same flexural rigidity EJ and span L. Group II contains the maximum
+deflections. Match the beam from Group I with the maximum deflection given in
+Group II.
+Group I Group II
+1( FE
+P l.
+we ta + yp eS
+3Er
+% : (=)
+1( FC
+R. y * E 3. aS)
+q 48\ El
+w= F/L 5
+s. Add 4. aS]
+4 384| EI
+| L |
+| |
+(A) P-3, Q-4, R-1, S-2 (B) P-3, Q-2, R-1, S-4
+(C) P-4, Q-3, R-1, S-2 (D) P-3, Q-4, R-2, S-1
+XE 41/56Q.18
+Two bars of different Young’s moduli, £, and E>, but with the same cross sectional
+area, A, and coefficient of thermal expansion, a, are attached together at one end and
+fixed at the other as shown in the figure. The construction of this setup was carried
+out at an ambient temperature of 25° Celsius.
+Soa
+E; E,
+ASNT
+Igual L L
+4
+The stress in the bars when the temperature is uniformly increased by 10° Celsius is
+(A) o =10a(E, +£,) (B) o=20a(E,+£,)
+(© o=2ta{ Fe) ©) o=100{ Ae)
+5 EE, - EE,
+Q.19
+A cylinder of radius r and mass m is placed with no initial velocity on a conveyor belt
+as shown in the figure. There is a frictional contact between the cylinder and the belt
+Slee
+WSs
+J
+The valid free-body diagram of the cylinder just after placing it on the belt (that
+shows inertial forces also) is
+Na rc
+(A) (B) ;
+Js = uNg fa =uNg
+Np Ng
+Na N
+© ; (0)
+Ne <yNg fa <HNp Np
+XE 42/56Q.20 The figure below shows 4 long columns with different support conditions but the
+same flexural rigidity E7. Let P, Q, R, and S be the values of their critical buckling
+load as shown below the respective columns.
+aie eeu
+rim L L bit
+A. oh cee ot ie
+Pp Q R S
+P, Q, Rand S can be arranged in increasing order as
+(A) Q, 8, R, P (B) Q, P, R, S (C)Q,R,P,S (D) Q, R, S, P
+Q.21 A circular shaft of diameter, d, is fixed at one end and subjected to an axial force, P
+and a torque, 7, at the other end. The torque, 7; is equal to Pd/8. The tensile yield
+stress of the shaft material is oy. A point on the surface of the shaft will yield
+according to the Tresca yield criterion if P is equal to
+(A) o, (25) (B) o, (4) (©) o,(d*) (©) o, (xd?)
+Q.22 A single degree freedom system consisting of 2 springs and a mass is shown in the
+figure.
+Z
+i=
+<4
+lp JJ
+ca
+Tm]
+The natural frequency of the system in radians/sec is given by
+a) |B ®) |- (C) ake (Ohagaieo®
+k, ky [kk k+k
+XE 43/56Common Data Questions
+Common Data for Questions 23, 24:
+For the truss shown in the fi
+igure, both the members have a cross sectional area A and Young’s
+modulus £.
+>
+L
+F
++ = wi ft
+R
+Ss
+Q.23 The vertical deflection at point Q is
+(2) @ (=) © 23( 2) ©) (1+2V3)( 2)
+FL FL FL FL
+A) | — B) 2) — C) 2¥2| — D) (1+2¥2)} —=
+Q.24 The horizontal deflection at point Q is
+Ae) 1%) 0) oX*)
+1( FL 3( FL FL 3( FL
+A)—j— B) —| — Cc) | — D) =| —
+Linked Answer Questions: Q. 25 to Q. 28 carry two marks each.
+Statement for Linked Answer Questions 25 & 26:
+A propped cantilever beam
+of span 4m is subjected to a uniformly distributed load of 20
+kN/m as shown in the figure.
+20 kKN/m
+= 4m a 3
+—
+Q.25 The reaction at the roller support is
+(A) 20 kN (B) 30 kN (C) 40 kN (D) 80 kN
+Q.26 = The maximum bending moment in the beam is
+(A) 7.5 kNm (B) 22.5 kNm (C) 67.5 kNm (D) 97.5 kNm
+XE 44/56Statement for Linked Answer Questions 27 & 28:
+A cylinder of mass, m, and radius; r, is rolling without slipping down an inclined plane that
+makes an angle, @ with the horizontal. The radius of gyration, k, of the cylinder is half the
+radius. (The coefficient of friction is, £ ; Acceleration due to gravity is, g)
+7]
+Q.27 The frictional force acting on the cylinder is given by
+(A) sme sind (B) mg sin@ (C) umgsing (D) mgsin@
+Q.28 The angular acceleration of the cylinder is given by
+(A) (e222) @) 2( asin?) © 4n( £808) (©) $(e2)
+r r
+Fr r
+END OF THE SECTION
+XE 45/ 56G: Thermodynamics
+Useful data:
+Universal gas constant: R, = 8.314 kJ/kmol.K
+For water (saturated):
+wee p Ss * uy u, h, h, S; Sy
+(m'/kg) _| (m’/kg) _| (kJ/kg) _| (kJ/kg) _| (kJ/kg) _| (kJ/kg) _| (kJ/kg.K) | (kJ/kg.K)
+12.349 | 50 0.001012 | 12.0318 | 209.32 | 2443.5 | 209.33 | 2592.1 | 0.7038 8.0763
+50 81.33. | 0.001030 | 3.24034 | 340.42 | 2483.85 | 340.47 | 2645.87] 1.0910 7.5939
+1000 | 179.91 | 0.001127 | 0.19444 | 761.67 | 2583.64 | 762.79 | 2778.08 | 2.1386 6.5864
+10000 | 311.06 | 0.001452 | 0.01802 | 1393.04 | 2544.4 | 1407.56 | 2724.7 | 3.3596 5.6141
+22090 | 374.14 | 0.003155 | 0.003155 | 2029.6 | 2029.6 | 2099.3 | 2099.3 | 4.4298 4.4298
+For water (superheated)
+Ny T v u h s
+(kPa) | °C) | (m*/kg) | (ki/kg) | (ki/kg)_| (ki/kg.K)
+1000 | 400 | 0.3066 | 2957.3 | 3263.9 | 7.4651
+4000 | 450 | 0.08003 | 3010.13 | 3330.23 | 6.9362
+Q. 1-Q. 6 carry one mark each.
+The specific gravity of ice at 0°C is
+Q.1
+(A) greater than unity
+(B) less than unity
+(C) equal to unity
+(D) cannot say; insufficient information
+Q.2
+Which one of the following equations is correct?
+(A) v=(1-x)v, + xv,
+(B) v=v, +v,
+(C) v=xv, +(1—x)y,
+(D) v=x(v, +v,)
+Q.3
+In an ideal vapour compression refrigeration system, the process in the condenser is
+(A) heat addition at constant pressure
+(B) heat removal at constant volume
+(C) heat removal at constant pressure
+(D) heat addition at constant volume
+One kilogram of a perfect gas at 15°C and 100 kPa is heated to 45°C by (i) a constant
+Q.4
+pressure process and (ii) a constant volume process. cp of the gas = 1.042 kJ/kg.K and
+R‘= 0.2968 kJ/kg.K. Heat added in the constant pressure (Qp) and constant volume
+(Qy) processes are
+(A) Qp = 31.26 kJ, Qy = 22.35 kJ
+(B) Qp = 22.35 kJ, Qy = 31.26 kJ
+(C) Qp = 31.26 kJ, Qy = 31.26 kJ
+(D) Qp = 22.35 kJ, Qy = 0 kJ
+XE 46/ 56Q.5
+A system is capable of exchanging energy with its surroundings in the form of n
+reversible work modes. The number of independent variables that completely
+specify the state of the system is
+(A) n-2 (B) n-1 (C) n (D) n+J
+Q.6
+A system is partitioned into two equal parts. An intensive property of each part will
+(A) become half (B) remain unchanged
+(C) double (D) depend on the nature of the intensive property
+Q.7-Q.24 carry two marks each.
+Q.7
+The polytropic index n of an isochoric process is equal to
+(A) zero (B) one (C) minus one (D) infinity
+Q.8
+Two systems A and B, Possessing the same internal energy, contain saturated liquid-
+vapour mixture of water at 1 MPa. The maximum value of the ratio of their masses is
+(A) 1.4 (B) 2.4 (C) 3.4 (D) 4.4
+Q.9
+The net work output for the cycle 1-2-3-4-5-6-1 shown in figure F9 is
+p (barf A
+CAS Feel cia cae +
+3.0 [----- a
+Schorr
+Erioeah ek ii
+2.0 3.0 4.0 V(m’)
+Fig. F9
+(A) 200 kJ (B) 1200 kJ (C) OkJ (D) 1000 kJ
+Q.10
+Steam enters an adiabatic turbine steadily at 450°C and 4.0 MPa and leaves at 50 kPa.
+The minimum possible dryness fraction of the steam at the turbine exit is
+approximately
+(A) 85 % (B) 90 % (C) 95% (D) 97%
+XE 47/56A rigid vessel contains saturated liquid-vapour mixture of water at 10 MPa. On being
+Q.11
+heated, the mixture reaches the critical point. The initial quality of the mixture is
+approximately
+(A) 1% (B) 5%
+(C) 10% (D) 15%
+A Diesel engine has a compression ratio of 16 and cut-off takes place at 8% of stroke.
+Q.12
+Assuming an air-standard cycle, the cut-off ratio is
+(A) 1.20 (B) 2.20 (C) 3.20 (D) 4.20
+In a Brayton cycle, if AT, is the temperature change during the expansion process,
+Q.13
+and AT, is the change in temperature during the compression process, then
+>0 (B) |A7,|-|AT7,| <0
+(A) |A7,|-|AT,
+-|AT,|=0 (D) |A7,|-|A7,| solely depends
+(C) |A7,
+on the compression ratio
+A rigid tank is connected through a valve to steam mains supplying steam at 1 MPa,
+Q.14
+400°C. Heat is transferred from the tank to the surroundings, and the valve is closed
+when the total amount of cooling is 2000 kJ. The energy contained in the tank is the
+same before and after the process. Neglecting potential and kinetic energy changes,
+the mass of the steam that enters the tank is
+(A) 0.676 kg (B) 6.76 kg (C) 0.612 kg (D) 6.12 kg
+Steady heat transfer takes place through a plane wall in the outward direction at the
+Q.15
+rate of 1500 W. The inner surface temperature of the wall is 27°C. The entropy
+generation is 0.25 W/K. The outer-surface temperature of the wall is
+(AV2.7°C (B) 5.1°C (C)-7:2°C (D) 12.7°C
+Consider an ideal gas in a frictionless piston cylinder assembly. The weightless
+Q.16
+piston is initially loaded with a large number of small weights. How would you carry
+out a reversible isothermal expansion process? Assume that a large number of very
+small weights, and an arrangement for reversible heat transfer are available.
+(A) without adding or removing weights on the piston, transfer heat to the system
+(B) without adding or removing weights on the piston, transfer heat from the system
+(C) adding weights on the piston, transfer heat to the system.
+(D) removing weights from the piston, transfer heat to the system.
+Consider an isentropic process undergone by an incompressible liquid. The change in
+Q.17
+temperature experienced by the liquid is AT = T2 —T;. Which one of the following is
+correct?
+(A) AT=0 (B) AT>0
+(C) AT <0 (D) AT depends on the liquid under consideration
+XE 48/ 56Q.18
+In the following T-p diagram, an inversion curve is shown. Which one of the
+following is correct?
+st
+Region | Region 2
+(A) Region 1: Cooling, Region 2: Cooling
+(B) Region 1: Heating, Region 2: Cooling
+(C) Region 1: Cooling, Region 2: Heating
+(D) Region 1: Heating, Region 2: Heating
+Q.19
+A large furnace can supply heat at a temperature of 1200 K at a steady rate of
+3200 kW. The ambient temperature is 27°C. The availability of this energy is
+(A) 0kW (B) 800 kw (C) 1200kW (D) 2400 kw
+Q.20
+For a system containing an ideal gas, the difference between Gibbs function and
+Helmholtz function
+(A) depends on pressure only
+(B) depends on temperature only
+(C) depends on both pressure and temperature
+(D) is independent of both pressure and temperature
+Q.21
+Match items in Group I with those in Group II
+Group I Group II
+P Critical point 1 Quality = 1.0
+Q __ Dry saturated vapour 2 W,=v,
+R__Superheated vapour ee > Vas
+4 T< Ty
+(A) P-1,Q-2,R-3 (B) P-1,Q-3,R-2
+(C) P-2,Q-1,R-3 ; (D) P-2,Q-1,R-4
+Q.22
+Consider steady flow of air (cp = 1005 J/kg.K) in an adiabatic passage. Air enters the
+passage at 100 kPa, 500 K at a velocity of 150 m/s and exits the passage at 510 K.
+Assume air to be an ideal gas and neglect gravitational effects. The passage is a
+(A) diffuser, and the velocity at the exit is approximately 49 m/s
+(B) diffuser, and the velocity at the exit is approximately 79 m/s
+(C) nozzle, and the velocity at the exit is approximately 179 m/s
+(D) nozzle, and the velocity at the exit is approximately 249 m/s
+XE 49/56Common Data Questions
+Common Data for Questions 23, 24:
+A reversible heat engine receives heat inputs of 300 kJ and 200 kJ from two thermal
+reservoirs at 1000 K and 800 K, respectively. The engine rejects heat Q to a reservoir at
+300 K.
+Q.23 The value of Q is
+(A) 65 kJ (B) 165 kJ (C) 100 kJ (D) 265 kJ
+Q.24 The work delivered by the engine is
+(A) 35 kJ (B) 135 kJ (C) 235 kJ (D) 335 kJ
+Linked Answer Questions: Q. 25 to Q. 28 carry two marks each.
+Statement for Linked Answer Questions 25 & 26:
+A piston-cylinder arrangement contains an ideal gas mixture of 1 kg Nitrogen
+(M = 28 kg/kmol, y = 1.4) and 2 kg of Argon (M = 40 kg/kmol, y = 1.667), at 100 kPa, 300 K.
+The gas expands at constant pressure until the volume increases by 1 m°.
+Q.25 The initial volume of the gas mixture is approximately
+(A) 2.14 m? (B) 1.07 m? (C) 4.28 m® (D) 3.21 m?
+Q.26 ‘The heat added is approximately
+(A) 145.81 kJ (B) 97.21 kJ (C) 291.65 kJ (D) 218.72 kJ
+Statement for Linked Answer Questions 27 & 28:
+A rigid tank contains a mixture of 0.2 kg of saturated water vapour and 2 kg of air
+(M = 29 kg/kmol) at a temperature of 50°C.
+Q.27 ‘The volume of the mixture is approximately
+(A) 1.42 m? (B) 2. 41 m? (C) 4. 12 m? (D) 0.412 m?
+Q.28 The pressure of the tank is approximately
+(A) 89.4 kPa (B) 98.4 kPa (C) 48.9 kPa (D) 148.9 kPa
+END OF THE SECTION
+XE 50/ 56

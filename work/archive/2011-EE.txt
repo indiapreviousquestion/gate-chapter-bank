@@ -1,0 +1,607 @@
+Question Booklet Code—> A
+2011
+EE : ELECTRICAL ENGINEERING
+Duration: Three Hours Maximum Marks: 100
+Read the following instructions carefully.
+Do not open the seal of the Question Booklet until you are asked to do so by the invigilator.
+Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal.
+If you find that the Question Booklet Code printed at the right hand top corner of this page does not
+match with the Booklet Code on the ORS, exchange the booklet immediately with a new sealed
+Question Booklet.
+Write your registration number, your name and name of the examination centre at the specified
+locations on the right half of the ORS. Also, using HB pencil, darken the appropriate bubble under
+each digit of your registration number and the letters corresponding to your test paper code (EE).
+Write your name and registration number in the space provided at the bottom of this page.
+This Booklet contains 24 pages including blank pages for rough work. After opening the seal at the
+specified time, please check all pages and report discrepancy, if any.
+There are a total of 65 questions carrying 100 marks. All these questions are of objective type.
+Questions must be answered on the left hand side of the ORS by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number. For each question darken the
+bubble of the correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+Questions Q.1 — Q.25 carry 1-mark each, and questions Q.26 — Q.55 carry 2-marks each.
+Questions Q.48 — Q.51 (2 pairs) are common data questions and question pairs (Q.52, Q.53) and
+(Q.54, Q.55) are linked answer questions. The answer to the second question of the linked answer
+questions depends on the answer to the first question of the pair. If the first question in the linked pair
+is wrongly answered or is unattempted, then the answer to the second question in the pair will not be
+evaluated.
+Questions Q.56 — Q.65 belong to General Aptitude (GA). Questions Q.56 — Q.60 carry 1-mark each,
+and questions Q.61 — Q.65 carry 2-marks each. The GA questions begin on a fresh page starting from
+page 17.
+Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.
+10.
+For Q.1 — Q.25 and Q.56 — Q.60, % mark will be deducted for each wrong answer. For Q.26 — Q.51
+and Q.61 — Q.65, % mark will be deducted for each wrong answer. The question pairs (Q.52, Q.53),
+and (Q.54, Q.55) are questions with linked answers. There will be negative marks only for wrong
+answer to the first question of the linked answer question pair, i.e. for Q.52 and Q.54, % mark will be
+deducted for each wrong answer. There is no negative marking for Q.53 and Q.55.
+Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall.
+11.
+Rough work can be done on the question paper itself. Additionally, blank pages are provided at the
+12.
+end of the question paper for rough work.
+Name
+Registration Number | KE
+1/24
+EE-AEE
+2011
+Q. 1-Q. 25 carry one mark each.
+Q.1 — Roots of the algebraic equation x° +x? +x+1=Oare
+(A) +1, +), -)) (B) (+1, -1, +) (C) (0, 0, 0) () (-1, +), -))
+A . F A . _ dy —3x .
+Q.2 With K as a constant, the possible solution for the first order differential equation mn =e is
+1 3x 1 3x —3x x
+(A) a +K (B) wee +K (C) 36 °° + K (D) -3e¢€°+K
+Q.3 Ther.m-s value of the current i(t) in the circuit shown below is
+1F 1H
+1Q
+i(t) 1Q
++
+(1.0 sin 2) V
+(A) ! A (B) — A (C1A V2
+2 v2 @D) 2A
+Q.4 The Fourier series expansion f(t) =a, + da, cos nat +b, sinnat of the periodic signal shown
+n=l
+below will contain the following nonzero terms
+iG
+0 t
+(A) ag and b, ,n = 1, 3,5, ... 2 (B) ag and a, ,n = 1, 2, 3, ... ©
+(C) ao, a, and b,,n = 1, 2, 3, ... (D) ap and a,, n= 1, 3,5, ... ©
+Q.5 A 4-point starter is used to start and control the speed of a
+(A) de shunt motor with armature resistance control
+(B) de shunt motor with field weakening control
+(C) dc series motor
+(D) de compound motor
+Q.6 A three-phase, salient pole synchronous motor is connected to an infinite bus. It is operated at no
+load at normal excitation. The field excitation of the motor is first reduced to zero and then
+increased in the reverse direction gradually. Then the armature current
+(A) increases continuously (B) first increases and then decreases steeply
+(C) first decreases and then increases steeply (D) remains constant
+BE-A 2/24EE
+2011
+A nuclear power station of 500 MW capacity is located at 300 km away from a load center. Select
+Q.7
+the most suitable power evacuation transmission configuration among the following options
+(A) C+ 3€eH44 -> Load center
+132 kV, 300 km double circuit
+(B) CH3e€ tt Load center
+132 kV, 300 km single circuit with 40 % series capacitor compensation
+(C) C+3e } 1> Load center
+400 kV, 300 km single circuit
+(D) C+ 3€44 +> Load center
+400 kV, 300 km double circuit
+The frequency response of a linear system G(jq@) is provided in the tabular form below
+Q.8
+|G(ja)| 1.3 1.2 1.0 0.8 0.5 0.3
+Z G(ja) -130° -140° —150° —160° —180° ~200°
+The gain margin and phase margin of the system are
+(A) 6 dB and 30° (B) 6 dB and —30° (C) -6 dB and 30° (D) -6 dB and -30°
+The steady state error of a unity feedback linear system for a unit step input is 0.1. The steady state
+Q.9
+error of the same system, for a pulse input r(t) having a magnitude of 10 and a duration of one
+second, as shown in the figure is
+ry
+10
+ls t
+(A) 0 (B) 0.1 (C) 1 (D) 10
+Q.10
+Consider the following statements:
+(i) The compensating coil of a low power factor wattmeter compensates the effect of the
+impedance of the current coil.
+(ii) The compensating coil of a low power factor wattmeter compensates the effect of the
+impedance of the voltage coil circuit.
+(A) (i) is true but (ii) is false (B) (i) is false but (ii) is true
+(C) both (i) and (ii) are true (D) both (i) and (ii) are false
+3/24
+EE-A2011 EE
+Q.11 A low-pass filter with a cut-off frequency of 30 Hz is cascaded with a high-pass filter with a cut-off
+frequency of 20 Hz. The resultant system of filters will function as
+(A) an all-pass filter (B) an all-stop filter
+(C) a band stop (band-reject) filter (D) a band-pass filter
+Q.12 For the circuit shown below, R
++12V
+—
+-12V |
+the CORRECT transfer characteristic is —L. — R LL
+(A) (B)
+Vv
+H2y 412V t
+146V ; +6V
+-|-12v tev)...
+(C) (D)
+Vv hve
++12V f ° +12v ><
+Y Y t
+Tvl ~_ > -6V| vo
+Vi vi
+=r ~12V
+EE-A 4/24EE
+2011
+Q.13 A three-phase current source inverter used for the speed control of an induction motor is to be
+realized using MOSFET switches as shown below. Switches S; to S¢ are identical switches.
+la
+THO
+fA
+Sif: Ssf Ss/
+{ 1M.
+: Sé/, S2/ LLT
+o-—
+The proper configuration for realizing switches S; to S¢ is
+OR ORR
+A point z has been plotted in the complex plane, as shown in figure below.
+Q.14
+Im |Unit circle
+The plot of the complex number y = i is
+Zz
+Im | Unit circle Im| Unit circle
+(A) y, Re (B) Re
+ye
+Im| Unit circle Im) Unit circle
+(©) A (D)
+y
+Re Re
+°y
+EE-A
+5/242011
+EE
+Q.15
+The voltage applied to a circuit is 100-V2 cos (100nt) volts and the circuit draws a current of
+10-V2 sin (100mt + 1/4) amperes. Taking the voltage as the reference phasor, the phasor
+representation of the current in amperes is
+(A) 10V2 2-0/4 (B) 1020/4 (C) 1024/4 (D) 10V2 Z+n/4
+Q.16
+In the circuit given below, the value of R required for the transfer of maximum power to the load
+having a resistance of 3 Q is
+R
+10V 3Q S Load
+a 6Q
+(A) zero (B)3Q (C)6Q (D) infinity
+Given two continuous time signals x(t)=e’ and y(t) =e 2 which exist for t > 0, the
+Q.17
+convolution z(t) = x(t)* y(t) is
+(A) oe! -e (B) e (©) e** (D) e+e"
+A single-phase air core transformer, fed from a rated sinusoidal supply, is operating at no load. The
+Q.18
+steady state magnetizing current drawn by the transformer from the supply will have the waveform
+(A) ! LA (B) | LA
+Va VO
+~
+(©) ; _ (D) | ne
+a
+A negative sequence relay is commonly used to protect
+Q.19
+(A) an alternator (B) a transformer (C) atransmission line (D) a bus bar
+EE-A
+6/24EE
+2011
+Q.20 For enhancing the power transmission in a long EHV transmission line, the most preferred method
+is to connect a :
+(A) series inductive compensator in the line
+(B) shunt inductive compensator at the receiving end
+(C) series capacitive compensator in the line
+(D) shunt capacitive compensator at the sending end
+21 =A l t ted by the transfer function G(s) es
+7 na ac aeaaat y (s+ 2)(s+3)
+: n open loop system represente e transfer function =—_—
+(A) stable and of the minimum phase type (B) stable and of the non-minimum phase type
+(C) unstable and of the minimum phase type (D) unstable and of the non-minimum phase type
+Q.22 The bridge circuit shown in the figure below is used for the measurement of an unknown element
+Zx. The bridge circuit is best suited when Zx isa
+(A) low resistance (B) high resistance (C) low Q inductor (D) lossy capacitor
+Q.23 A dual trace oscilloscope is set to operate in the ALTernate mode. The control input of the
+multiplexer used in the y-circuit is fed with a signal having a frequency equal to
+(A) the highest frequency that the multiplexer can operate properly
+(B) twice the frequency of the time base (sweep) oscillator
+(C) the frequency of the time base (sweep) oscillator
+(D) half the frequency of the time base (sweep) oscillator
+Q.24 The output Y of the logic circuit given below is
+xX
+Y
+(A) 1 (B) 0 (C) xX (D) X
+Q.25 Circuit turn-off time of an SCR is defined as the time
+(A) taken by the SCR to turn off
+(B) required for the SCR current to become zero
+(C) for which the SCR is reverse biased by the commutation circuit
+(D) for which the SCR is reverse biased to reduce its current below the holding current
+124
+EE-A2011
+EE
+Q. 26 to Q. 55 carry two marks each.
+Q.26
+Solution of the variables x, and x for the following equations is to be obtained by employing the
+Newton-Raphson iterative method.
+equation (i) 10x, sin x, -0.8=0
+equation (ii) 10x; -10x, cos x, -0.6=0
+Assuming the initial values x, = 0.0 and x, =1.0, the Jacobian matrix is
+( | 1h M ( 7m oa ©) If Sol
+10 -0.8 10 0 0 -0.8 10 0
+A B Cc
+0 -0.6
+Q.27
+The function f(x) = 2x—x? +3 has
+(A) a maxima at x = 1 and a minima at x = 5 (B) a maxima at x = 1 and a minima at x = —5
+(C) only a maxima at x = 1 (D) only a minima at x = 1
+Q.28
+A lossy capacitor Cy, rated for operation at 5 kV, 50 Hz is represented by an equivalent circuit with
+an ideal capacitor Cp in parallel with a resistor Rp. The value of Cp is found to be 0.102 uF and the
+value of Rp= 1.25 MQ. Then the power loss and tan 5 of the lossy capacitor operating at the rated
+voltage, respectively, are
+(A) 10 W and 0.0002 (B) 10 Wand 0.0025 (C) 20 W and 0.025 (D) 20 W and 0.04
+Let the Laplace transform of a function f(t) which exists for t > 0 be F,(s) and the Laplace
+Q.29
+transform of its delayed version f(t—7) be F;(s). Let F;(s) be the complex conjugate of F;(s)
+F,(s).F"
+with the Laplace variable set as s=o'+ jw. If G(s) ae then the inverse Laplace
+F(s)
+transform of G(s) is
+(A) an ideal impulse (ft) (B) an ideal delayed impulse 6(t — 7)
+(C) an ideal step function u(t) (D) an ideal delayed step function u(t —7)
+Q.30
+A zero mean random signal is uniformly distributed between limits —a and +a and its mean square
+value is equal to its variance. Then the r.m.s value of the signal is
+Oe (B) ri (©) av2 () av3
+a
+Q.31
+A 220 V, DC shunt motor is operating at a speed of 1440 rpm. The armature resistance is 1.0 Q and
+armature current is 10 A. If the excitation of the machine is reduced by 10 %, the extra resistance to
+be put in the armature circuit to maintain the same speed and torque will be
+(A) 1.79 Q (B)2.1Q (C)3.1Q (D) 18.99
+EE-A
+8/24EE
+2011
+A load center of 120 MW derives power from two power stations connected by 220 kV
+Q.32
+transmission lines of 25 km and 75 km as shown in the figure below. The three generators G1, G2
+and G3 are of 100 MW capacity each and have identical fuel cost characteristics. The minimum loss
+generation schedule for supplying the 120 MW load is
+25 km 75 km —(-) &2
+Gl | |
+| y L-(~) as
+120 MW
+(A) P1 = 80 MW + losses (B) P1 = 60 MW
+P2 = 20 MW P2 = 30 MW + losses
+P3 = 20 MW P3 = 30 MW
+(C) P1 = 40 MW (D) P1 = 30 MW + losses
+P2 = 40 MW P2 = 45 MW
+P3 = 40 MW + losses P3 = 45 MW
+The open loop transfer function G(s) of a unity feedback control system is given as,
+Q.33
+e( s+]
+G(s)= 4
+s?(s+2)°
+From the root locus, it can be inferred that when k tends to positive infinity,
+(A) three roots with nearly equal real parts exist on the left half of the s-plane
+(B) one real root is found on the right half of the s-plane
+(C) the root loci cross the j@ axis for a finite value of k, k #0
+(D) three real roots are found on the right half of the s-plane
+A portion of the main program to call a subroutine SUB in an 8085 environment is given below.
+Q.34
+LXI D, DISP
+LP: CALL SUB
+It is desired that control be returned to LP + DISP + 3 when the RET instruction is executed in the
+subroutine. The set of instructions that precede the RET instruction in the subroutine are
+(A) POP D (B) POP H (C) POP H (D) XTHL
+DAD H DAD D DAD D INX D
+PUSH D INX H PUSH H INX D
+INX H INX D
+INX H XTHL
+PUSH H
+9/24
+EE-A2011 EE
+Q.35 The transistor used in the circuit shown below has a B of 30 and Icgo is negligible.
+aE
+2.2 k °
+15k
+~ a Vece= 0.7 V
+Veeeaty= 0.2 V
+V2=5V
+-12V
+If the forward voltage drop of diode is 0.7 V, then the current through collector will be
+(A) 168 mA (B) 108 mA (C) 20.54 mA (D) 5.36 mA
+Q.36 A voltage commutated chopper circuit, operated at 500Hz, is shown below.
+*e pt —
+Mom i=10 A
+h our A
+Dee
+00 V x LOAD
+Nn
+1mH
+V
+So}.
+—o—
+If the maximum value of load current is 10 A, then the maximum current through the main (M) and
+auxiliary (A) thyristors will be
+=10A (B) itm =12 A and ix, =2A
+(A) tng
+=12 Aandi
+Amax
+Mmax
+(C) igmax = 10 A and i
+=12A (D) ism =10 A and i,,,, =8A
+Mmax Amax Mmax
+EE-A 10/24EE
+2011
+The matrix [A] = 4-1 is decomposed into a product of a lower triangular matrix {L] and an
+2 1), . ; .
+Q.37
+upper triangular matrix [U ] . The properly decomposed {L] and [U ] matrices respectively are
+K 1 0 d 1 1 B) 2 0 nd 11
+Q.1 y 1] \0 -2 4 -1|" {0 1
+a
+1 0 2 1 2 0 1 0.5
+(C) and (D) and
+4 1 0 -l 4 -3 0 1
+The two vectors [1, 1, 1] and [1, a, a’], where a= (+68), are
+1 v3
+Q.38
+(A) orthonormal (B) orthogonal (C) parallel (D) collinear
+A three-phase 440V, 6 pole, 50Hz, squirrel cage induction motor is running at a slip of 5%. The
+Q.39
+speed of stator magnetic field with respect to rotor magnetic field and speed of rotor with respect to
+stator magnetic field are
+(A) zero, -5 rpm (B) zero, 955 rpm
+(C) 1000 rpm, -5 rpm (D) 1000 rpm, 955 rpm
+A capacitor is made with a polymeric dielectric having an &; of 2.26 and a dielectric breakdown
+Q.40
+strength of 50 kV/cm. The permittivity of free space is 8.85 pF/m. If the rectangular plates of the
+capacitor have a width of 20 cm and a length of 40 cm, then the maximum electric charge in the
+capacitor is
+(A) 2 pC (B) 4 pC (C) 8 uC (D) 10 pC
+The response A(t) of a linear time invariant system to an impulse O(f), under initially relaxed
+Q.41
+condition is h(t) =e +e. The response of this system for a unit step input u(t) is
+(A) u(t) te" +e™ (B) (e" +e™ )u@)
+(© (1.5-e -0.5e™ )u(r) (D) e“d(t) +e"u(t)
+The direct axis and quadrature axis reactances of a salient pole alternator are 1.2 p.u and 1.0 p.u
+Q.42
+respectively. The armature resistance is negligible. If this alternator is delivering rated kVA at upf
+and at rated voltage then its power angle is
+(A) 30° (B) 45° (C) 60° (D) 90°
+11/24
+EE-A2011
+EE
+Q.43
+A 4% digit DMM has the error specification as: 0.2 % of reading + 10 counts. If a dc voltage of
+100 V is read on its 200 V full scale, the maximum error that can be expected in the reading is
+(A) +0.1% (B)+0.2 % (C) +0.3 % (D) +04 %
+Q.44
+A three-bus network is shown in the figure below indicating the p.u. impedances of each element.
+@ @ @
+| coon] 1 |
+j01 a —j 0.08 j0.1
+T ; I mt
+j0.2 .
+The Bus admittance matrix, Y-bus, of the network is
+03 -02 0 [-15 5 0
+(A) jj -0.2 0.12 0.08 (B) jj 5 7.5 -12.5
+0 0.08 0.02 | O -125 2.5
+0.1 0.2 0 [-10 5 0
+(C) 30.2 0.12 -0.08 (D) jj 5 7.5 12.5
+0 -0.08 0.10 | O 12.5 ~10
+Q.45
+A two-loop position control system is shown below.
+Motor
+1
+R(s) s(s-+1) Ys)
+ks
+Tacho-generator
+The gain k of the Tacho-generator influences mainly the
+(A) peak overshoot
+(B) natural frequency of oscillation
+(C) phase shift of the closed loop transfer function at very low frequencies (@ — 0 )
+(D) phase shift of the closed loop transfer function at very high frequencies (@ — ©)
+EE-A
+12/24EE
+2011
+Q.46 A two-bit counter circuit is shown below.
+fox
++
+4
+J
+‘eee cee
+a
+ol
+ol
+K
+f
+CLK
+If the state Q,Qx of the counter at the clock time f, is “10” then the state Q,Qz of the counter at
+t,+3 (after three clock cycles) will be
+(D) 11
+(A) 00
+(B) 01
+(C) 10
+Q.47 Acclipper circuit is shown below.
+Assuming forward voltage drops of the diodes to be 0.7 V, the input-output transfer characteristics
+of the circuit is
+(A) "
+(B)
+f+
+Vo
+Vo
+AB [rrrrrry
+4.3
+a Vi
+4.3 10
+—_—_———Svi
+(C)
+(D)
+— > Vi
+EE-A
+13/242011
+EE
+Common Data Questions
+Common Data for Questions 48 and 49:
+The input voltage given to a converter is
+v, = 100V2 sin(100 21) V
+The current drawn by the converter is
+i, = (10V2 sin (0021 - 2/3) +52 sin 300 21+ 2/4) + 22 sin (5001 —116)) A
+Q.48 The input power factor of the converter is
+(A) 0.31 (B) 0.44 (C) 0.5 (D) 0.71
+Q.49 The active power drawn by the converter is
+(A) 181 W (B) 500 W (C) 707 W (D) 887 W
+Common Data for Questions 50 and 51:
+An RLC circuit with relevant data is given below.
+Vs = 120 V
+Is= V2 ZW/4A
+Ipn= V2 2-0/4 A
+Q.50 The power dissipated in the resistor R is
+(A) 0.5 W (B)1W (C) V2 Ww (D) 2 W
+Q.51 The current Jc in the figure above is
+1 _ 1 .
+A)-j2A (B)-j=A (C) 4} A (D) +j2 A
+(A) -j Th Ty J
+EE-A
+14/242011 EE
+Linked Answer Questions
+Statement for Linked Answer Questions 52 and 53:
+Two generator units G1 and G2 are connected by 15 kV line with a bus at the mid-point as shown below.
+T10km | 10km |
+Gl 15 KV 15 kV G2
+G1 = 250 MVA, 15 kV, positive sequence reactance X = 25 % on its own base
+G2 = 100 MVA, 15 kV, positive sequence reactance X = 10 % on its own base
+L, and L, = 10 km, positive sequence reactance X = 0.225 Q/km
+Q.52 For the above system, the positive sequence diagram with the p.u values on the 100 MVA common
+base is
+(A)
+@) § jo.10
+(B)
+@  jo.10
+© ;
+(D)
+50.25 ) j2.25 ® _ @ J j0.10
+Q.53 Inthe above system, the three-phase fault MVA at the bus 3 is
+(A) 82.55 MVA (B) 85.11 MVA (C) 170.91 MVA (D) 181.82 MVA
+EE-A 15/242011 EE
+Statement for Linked Answer Questions 54 and 55:
+A solar energy installation utilizes a three-phase bridge converter to feed energy into power system through
+a transformer of 400 V/ 400 V, as shown below.
+Filter Choke
+EH x Battery
+The energy is collected in a bank of 400 V battery and is connected to converter through a large filter
+choke of resistance 10 Q.
+Q.54 The maximum current through the battery will be
+(A) 14A (B) 40A (C) 80A (D) 94 A
+Q.55 The kVA rating of the input transformer is
+(A) 53.2 kVA (B) 46.0 kVA (C) 22.6 kVA (D) 19.6 kVA
+EE-A 16/24EE
+2011
+General Aptitude (GA) Questions
+Q.56 -
+Q. 60 carry one mark each.
+Choose the most appropriate word from the options given below to complete the following
+Q.56
+sentence:
+Under ethical guidelines recently adopted by the Indian Medical Association, human genes
+are to be manipulated only to correct diseases for which ———-———— treatments are
+unsatisfactory.
+(A) similar
+(B) most
+(C) uncommon
+(D) available
+The question below consists of a pair of related words followed by four pairs of words. Select the
+Q.57
+pair that best expresses the relation in the original pair:
+Gladiator : Arena
+(A) dancer : stage
+(B) commuter : train
+(C) teacher : classroom
+(D) lawyer : courtroom
+There are two candidates P and Q in an election. During the campaign, 40% of the voters promised
+Q.58
+to vote for P, and rest for Q. However, on the day of election 15% of the voters went back on their
+promise to vote for P and instead voted for Q. 25% of the voters went back on their promise to vote
+for Q and instead voted for P. Suppose, P lost by 2 votes, then what was the total number of voters?
+(A) 100 (B) 110 (C) 90 (D) 95
+Choose the most appropriate word from the options given below to complete the following
+Q.59
+sentence:
+It was her view that the country’s problems had been ———————— by foreign technocrats,
+so that to invite them to come back would be counter-productive.
+(A) identified
+(B) ascertained
+(C) exacerbated
+(D) analysed
+Choose the word from the options given below that is most nearly opposite in meaning to the given
+Q.60
+word:
+Frequency
+(A) periodicity
+(B) rarity
+(C) gradualness
+(D) persistency
+Q. 61 to Q. 65 carry two marks each.
+The sum of n terms of the series 4+44+444+.... is
+Q.61
+(A) (4/81) [10"*! - 9n - 1)
+(B) (4/81) [10° !- 9n = 1]
+(C) (4/81) [10"*! — 9n — 10]
+(D) (4/81) [10"- 9n - 10]
+17/24
+EE-A2011
+EE
+Q.62
+The horse has played a little known but very important role in the field of medicine. Horses
+were injected with toxins of diseases until their blood built up immunities. Then a serum was
+made from their blood. Serums to fight with diphtheria and tetanus were developed this way.
+It can be inferred from the passage, that horses were
+(A) given immunity to diseases
+(B) generally quite immune to diseases
+(C) given medicines to fight toxins
+(D) given diphtheria and tetanus serums
+Q.63
+The fuel consumed by a motorcycle during a journey while traveling at various speeds is indicated
+in the graph below.
+120
+Q ico}
+[o} fe}
+(kilometres per litre)
+Fuel consumption
+oO
+°o
+L
+Oo : + ss ,
+Oo 15 30 45 60 75 90
+Speed
+(kilometres per hour)
+The distances covered during four laps of the journey are listed in the table below
+Distance Average speed
+Lap (kilometres) | (kilometres per hour)
+P 15 15
+Q 75 45
+R 40 75
+Ss 10 10
+From the given data, we can conclude that the fuel consumed per kilometre was least during the lap
+(A)P (B)Q (C)R (D)S
+Three friends, R, S and T shared toffee from a bowl. R took 1/3” of the toffees, but returned four to
+Q.64
+the bowl. S took 1/4" of what was left but returned three toffees to the bowl. T took half of the
+remainder but returned two back into the bowl. If the bowl had 17 toffees left, how many toffees
+were originally there in the bowl?
+(A) 38 (B) 31 (C) 48 (D) 41
+Given that f(y)=| y | / y, and q is any non-zero real number, the value of | f(q) — f(a) | is
+Q.65
+(A) 0 (B) -1 (C) 1 (D) 2
+END OF THE QUESTION PAPER
+EE-A
+18/24

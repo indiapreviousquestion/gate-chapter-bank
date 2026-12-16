@@ -1,0 +1,529 @@
+2010 MA
+‘MA : MATHEMATICS
+Duration: Three Hours Maxiniun Marks: 100
+Read the following instructions carefully.
+1. This question paper contains 24 pages including blank pages for rough work. Please check all pages
+and report discrepancy, if any.
+ed
+Wrile your registration number, your name and name of the examination centre at the specified
+locations on the right half of the Optical Response Sheei (ORS).
+3. Using HB pencil. darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+4, All questions in this paper are of objeclive type.
+5. Questions must be answered on the ORS by darkening the appropriate bubble {marked A, B, C, D)
+using HB pencil against the question number on the left hand side of the ORS. For each question
+darken the bubble of the correct answer. In case you wish to change an answer, erase the ald
+answer completely. More than one answer bubbled against a question will be treated as an incorrect
+Tesponse.
+6. There are a total of 65 questions carrying 100 marks.
+7, Questions Q.1 -Q.25 will carry L-mark each. and questions Q.26 - Q.55 will carry 2-marks each.
+8. Questions Q.48 - Q.51 (2 paics) ace common data questions and question pairs (Q.52, Q.53) and
+(Q.54, Q.55) are linked answer questions. The answer to the second question of the linked answer
+questions depends on the answer to the firs¢ question of the pair. If the first question in the linked pair
+is wrongly answered or is un-aitempted, then the answer to the second question in the pair will not be
+evaluated.
+9, Questions Q.56 - Q.65 belong to General Aptitude (GA). Questions Q.56 - Q.60 will carry 1-mark
+each, and questions Q.61 - Q.65 will carry 2-marks each. The GA questions will begin on a fresh
+page slarting from page 13.
+10. Un-atternpted questions will carry zero marks.
+LJ. Wrong answers will carry NEGATIVE marks. For Q.1 — Q.25 and Q.56 ~ Q.6U. 4% mark will be
+deducted for each wrong answer, For Q.26 - Q.5] and Q.61 - Q.65. % mark will be deducted for each
+wrong answer. The question pairs (Q.52, Q.53), and (Q.54, Q.55) are questions with linked answers.
+There will be negative marks only for wrong answer to the first question of the linked answer question
+pair ic, for Q.52 and Q.54, % mark will be deducted for each wrong answer. There is no negative
+marking for Q.53 and Q.55.
+12. Calculator (without data connectivity) is allowed in the examination hall.
+13. Charts, graph sheets or tables are NOT allowed in the examination hall.
+14. Rough work can be done on the question paper itself. Additionally, blank pages are provided at the
+end of the question paper for rough work.
+MA , 1724MA
+2010
+Notations and Symbol d
+X\Y
+{xe X:x€¥}
+: The set of all natural numbers
+: The set of all integers
+: The set of ali integers modulo #
+: The set of all rational numbers
+: The set of all real numbers
+: The set of all na -tuples of real numbers
+: The set of all complex numbers
+: The set of all complex valued continuous functions oa [0.3]
+79,1]
+: The set of all polynomials of degree al most #1 defined on [@,4)]
+P[a.6]
+: The group of all 2x 2 real invertible matrices under multiplication
+Gi2, RB)
+: The set of all permutations on # symbols
+5
+A,
+: Ahemating group on #7 symbols
+: Probability of an event £
+P(E)
+P(E|F)
+: Conditional probability of FE given F
+E(X)
+: Expectation of the random variable X
+E(X |¥ =y)} : Conditional expectation of X given ¥ = y
+MA2010
+MA
+Q.1 -— Q.25 carry one mark each.
+Q. Let E and F be any two events with P(EUS)=0.8, P(E) =O4and P(E| F)=0.3. Then
+P(P )is
+3 4 3 2
+(A) j (B) 7 {C) 5 (D) 5
+A) = RB) = q+ D) =
+Q.2 Let X have a binomial distribution with parameters 2 and p , where 7 is an integer greater than 1
+and O< p<. If P(X =0)= P(X =1), then the value of p is
+1 n 1 1
+(A) — {(B) — (c} — (D) j
+n-l atl n+l =
+Itan
+Q.3 Let ulxy}=2x(l-y¥) for all real x and y. Then a function v(x,y), so. that
+F(z)=utx, y)4i v(x, ¥) is analytic, is
+(A) x? -(y- 1 (B) (x-1)?- 3°
+(C) (x- 1 + y* (D) x7 +(y¥-17
+Q.4 + Let f(z} be analytic on D=(zeC :]z-1[<)} such that f(D=1. If f(z)= fz") for all
+2€ D, then which one of the foilowing statements is NOT correct?
+(A) f(2=(f(2)) forall ce D (B) i(S}=470 for all ze D
+(C) f(2)=(f()P for alt ze D (D) f( =0
+Q.5 — The maximum number of linearly independent solutions of the differential equation —_ = 0, with
+the condition y(0)=1, is
+{A} 4 (B)3 (C) 2 {D) |
+Q.6 Which one of the following sets of functions is NOT orthogonal (with respect to the L? -inner
+product) over the given interval?
+(A) (sinmx:née N}, -wexexr (B) {cosax:n€ N), -t#<x<x9
+wx : nenf, ~lex<l WD) tx ne Nj, I<x<l
+net dael oe _
+Q.7 ff F:i,2]5R is a non-negative Ricmann-integrable function such that
+z 2
+j fi) dx =kf f@) dx #0. then & belongs to the interval
+1 vx
+[e.5| a(t. 3) © (2 (1,4
+(A) 10, = a(x, = Cc (=. ] D) | 1, =
+3 L 2 24 4
+MA isMA
+2010
+The set X = R with the metric d(x, y) _ ol is
+Q.8
+I+ |x - 3
+(A) bounded but not compact (B) bounded but not complete
+(C) complete but not bounded (D) compact but not complete
+er! coax? + y*)], (x, y) # (0,0)
+Let f(x. y)= (x3 +y*} *
+Q.9
+k, (x, y) = (@,0).
+Then the value of k for which f{x, y)is continuous at (0,0) is
+{A) 0 ) + (C) 1 (D) =
+Let A and B be disjoint subsets of R and let m* denote the Lebesgue outer measure on R.
+Q.10
+Consider the statements:
+P:m*(AUB)=m*(A)+ in *{B)
+@: Both Aand 8 are Lebesgue measurable
+R: One of A and B is Lebesgue measureable
+Which one of the following is correct?
+(A) If P is wue, then @ is true (B) if Pis NOT ue. then & is tue
+(C) I€ Ris true, then P is NOT true {D) If Ris true. then P is true
+Let f : R ->10, 0%) be a Lebesgue measurable function and E be a Lebesgue measurable subset
+Q.t1
+of R such that ff dm = 0, where mt is the Lebesgue measure on R. Then
+E
+(A) m(E) =O (B) {xe Rs f(x) = 0) =E
+(C) m((xe £: f(x) #9j) =0 (D) m({xe E: f(x) =0)) =0
+k 1 2
+If the nullity of the matrix] 1 -] —2/ is L, then the value of & is
+Q.i2
+{ i 4
+(A) -1 (B) 0 (c) | (D) 2
+Ifa 3x3 real skew-symmetric matrix has an eigenvalue 2, then one of the remaining eigenvalues
+Q.13
+is
+l 1
+A B) -— Cc) 0 D) 1
+Asi 5 (C) (D)
+MA2010 MA
+Q.14 For the linear programming problem
+Minimize z= x-— y, subjectto 2x+3y <6, O<x<3, OS ys3,
+the number of extreme points of its feasible region and the number of basic feasible solutions
+respectively, are
+{A) 3 and 3 (B) 4and 4 (C) 3and 5 (D) 4and 5
+Q.15 Which one of the following statements is correct?
+{A) lf a Linear Programming Problem (LPP) is infeasible, then its dual is also infeasible
+(B) If an LPP is infeasible, then its dual always has unbounded solution ;
+{C) If an LPP has unbounded solution, then its dual also has unbounded solution
+{D) If an LPP has unbounded solution, then its dual is infeasible
+Q.16 Which one of the following groups is simple?
+(A) 8, (B) GL(2.R) (C) Z,xZ, (D) A,
+Q.17 Consider the algebraic extension E = Q (¥2, 43, ¥5) of the field Q of rational numbers. Then
+[E:Q], the degree of E over Q, is
+(A)3 (B)4 (C) ? (D} 8
+Q.18 The general solution of the partial differential equation ax dy =x+ » is of the form
+l 1
+(A) puert y)+ F{x) + GCy) (B) 5 yx y)+ FG) + G(y)
+L t
+«) Ze y+ F(x)G(y) (D) Zt + FOIGO)
+Q.19 The numerical value obtained by applying the two-point trapezoidal rule to the integral
+i
+i In(1+ x) dv is
+0 x
+(A) 2 (n241) (py 4 (c) tan2- wm) Ain?
+2 2 2 2
+Q.20 Let i.{x),k =0,1,...,2 denote the Lagrange's fundamental polynomials of degree 7 for the nodes
+Xy+X,.---.4, - Fhen the value of Sh) is
+*-0
+(A) 0 (B} 3 (C) x" 41 (D) x*-1
+MA 57242010 ‘ MA
+Q.21 Let X and Y be normed linear spaces and (7, } be a sequence of bounded linear operators from X
+to ¥ . Consider the statements:
+P:{|T,x|:1éN} is bounded for each x€ X
+Q:{[T,||:1€ N} is bounded
+Which one of the following is correct?
+(A) If P implies @, then bath X and ¥ are Banach spaces
+(B) if P implies Q, then only one of X and Y is a Banach space
+(©) if X is a Banach space, then P implies Q
+(D) If ¥ is a Banach space, then P implies Q
+1
+Q.22 Let X =C[0, 1) with the norm [xf, =f |x(1)| dt, xe C10.) and Q={ fe X": f=, where
+°
+X’ denoses the dual space of X . Let C(Q) be the linear space of continuous functions on 2 with
+the norm {uf = sup|u(s)], ue C(). Then
+#2
+{A) X is linearly isometric with C(22)
+{B) X is linearly isomevric with a proper subspace of C(%2)
+{C) there does noi exist a linear isometry from X into C(&2}
+(D) every linear isometry from X 10 C{&2)is onta
+Q.23 Let X = R equipped with the topology generated by open intervals of the form (2,8) and sets of
+the form (¢,4)11Q. Then which one of the following statements is correct?
+(A) X is regular (B) X is normal
+(C) X \Qis dense in X (D) Q is dense in X
+Q.24 Let H,T and V denote the Hamiltonian, the kinetic energy and the potential energy respectively of
+oH
+a mechanical system at time f. If H contams ft explicitly, then is equal to
+Hi
+oF av or ov OV aT ov aT
+—— 4+ —_—-— —-_— DBD) -—-—
+) ar * or 8) or Ok ©) Oo at o) a oot
+1
+Q.25 The Euler’s equation for the variational problem: Minimize /(y(x)] = fox -—xy—y)y’ dx, is
+0
+{A) 2y*-y=2 (B) 2y*+ y= 2 () y"+2y=0 (D) 2y"-y=0
+MA 6/242010 MA
+Q.26 — Q.55 carry two marks each.
+Q.26 Let X have a binomial distribution with parameters 7 and p, 2=3-. For testing the hypothesis
+Hy: p=5 against H,: p =3. let a test be: “Reject H, if X¥ 2 2and accept Hyif X 1". Then
+the probabilities of Type I and Type II errors respectively are
+A and — B) — and 22 Cc) — and — sand
+20 20 20 20 7
+‘ a 27 ‘ 3 27 © 27 27 ©) 27 27
+Q.27 1=/—+— f(z) dz, where f(z}=sin ey cos 2% and Cis the curve z|=3 oriented
+2 {z—-I(z—2) 2 2
+anti-clockwise. Then the vatue of 7 is
+(A) 4zi (B) 0 (C) -27i (D) 4zi
+Q.28 Let > b, z" be the Lanrent series expansion of the function —— ,0< |z| <#.Then which
+= zsinh z
+one of the following is correct?
+1 7 1 7
+(A) b, v= Er b= (B) .; =e B=
+A) b,=1, b,=--, bb =—. B) b,=1, b,=--, B=.
+1 7 1 7
+C) 2, =0, b, =--, b, =—. D) 6, =1, 6, =-—, 6, =—.
+©) Poe = 36g ehh ia i
+Q.29 Under the transformation w= ,|—~ . the region D={zeC :|d <1} is transformed to
+z-i
+(A) {zEC :O0<argz <2}
+(B) {zéC :-2< argz <0
+(C) {zeC O<arge< or marge < |
+(D) {zeC Fx age < Or oe arg z < 22}
+Q.30 Let y(x) be the solution of the initial value problem
+y"-y"+4y'-4y=0, y= y'(0)=2, y"(0)=0.
+Then the value of WF) is
+da) wy Hse +2]
+wf 46
+a
+rs
+1 = 1
+wis
+wan |
+A) —| 4e? -6 B) —} 6
+oo
+Py
+=~
+5
+~
+!
+MA
+Wt2010
+MA
+Q.31
+Let y{x) be the solution of the initial value problem
+xy tay tysx, y=y Wal.
+a
+Then the value of y(e?) is
+1 a 1 x 1 2@ | #
+A) sul e*) (B) 5(l+e?) 5 4 (D5 4
+-—{l-e* ae 2 C) -+— Db) --—
+Let 7: R' R’ be a linear transformation defined by 7{x.y¥,2)= (4+ yyy + 2,2~ 2). Then, an
+Q.32
+orthonormal basis for the range of 7 is
+La 7: PO, PO, L} be defined by (Tp)(x} = P(x) + p(x). Then the matrix representation
+Q.33
+of T with respect to the bases {1,.x,.7,.x°} and {1,«,x7} of P[O,L) and A[0,1] respectively is
+000 0120 0210 00 0
+(Ay| 1 0 0 (B}0 0 2 6 ©l]6 200) g{oo1
+220 000 3 3000 022
+0 6 3 36 0
+Consider the basis {i,,i¢,,4,} of R’. where #, = (1.0.0), #, = (1.0), «, = (11,1). Let
+Q.34
+{fi.f,.fy} be the dual basis of {n,,u,,¢,}and f be a linear functional defined by
+fla,b.c)sathec, (a.b.cle Rit fa fi+anf, +af,. then (@,,a,@,)is
+(A) (1.2.3) (B) (1,3,2) (C) (2,31) (D) G3,2,1
+Q.35
+The following ble gives the cost matrix of a transportation problem
+4 5 6
+3.2 2).
+) 3 2
+The basic feasible solution given by x,, = 3.4, =1,4,, =4@.4), = 2,44, 5 is
+(A) degenerate and optimal (B} optimal but not degenerate
+(C) degenerate but not optimal (D) neither degenerate nor optimal
+B24
+MA2010 MA
+Q.36 If z* is the optimal value of the linear programming problem
+Maximize z = 5x, + 9x, + 4x,
+subject to x,+ «,+ x, =5
+4x, + 3x, + 2x, =12
+44,4, 20,
+then
+(A) 05 2*#<10 (B) 10< z*< 20 (C) 20<7*<30 (D) 30< z*<40
+Q.37 Let G,be an abelian group of order 6 and G,=5,. For j=1,2, let P, be the statement:
+“G, has a unique subgroup of order 2". Then
+(A) both 7 and P, hold (B) neither # nor P, holds
+(C) F holds but not P, (D) P, holds but not F
+Q.38 Let G be the group of all symmetries of the square. Then the number of conjugate classes in G is
+(A) 4 (B) 5 (C) 6 (D} 7?
+Q.39 Consider the polynomial ring Q(x). The ideal of Q(x] generated by x? -3 is
+(A) maxima] but not prime (B) prime but not maximal
+(C)} both maximal and prime {D) neither maximal nor prime
+. _ ou du .
+Q.40 Consider the wave equation a = 4a O<x<z, ¢>0, with u(0,1) =u(z,1) =0,
+i x
+u(x,0) = sin x and = 0 at 1=0. Then (2.2) is
+or 2 2
+(A) 2 {B) ] {C) 0 (D} -]
+Q.41 Leti =f © det (e’inxt+x) dy, where Cis the positively oriented boundary of the region
+x
+c
+enclosed by yale, y=2.x=2. Them the value of fis
+1 5 7 3
+‘ 8 24 © 24 ( 8
+A) — (B} — c) — D) —
+Q.42 Let {f,} be a sequence of real valued differentiable functions on (@,6) such that f(x) f(x)
+as n—> ee forevery x€ [a,b] and for some Riemann-integrable function f :{a, 6] 3 R. Consider
+the statements
+Fi: £,) converges uniformly
+P,:(f.) converges uniformly
+6 b
+Pa: fade | £0) dx
+P.: f is differentiable
+Then which one of the following need NOT be true
+(A) P implies P, (B) P, implies P (C) P, implies (D) FP, implies B
+MA 9/242010
+MA
+a 7
+Let f(y=—— and. g, (x) = x
+for x€ (0,1) and ne N. Then on the interval [0,1].
+Q.43
+l+x L+ar
+{A} both {f,} and {2,} converge uniformly
+(B) neither (f,} nor {g,} converges uniformly
+(C) {f,} converges uniformly but { g_} does not converge uniformly
+(D} {2,} converges uniformly but { f,} does not converge uniformly
+Consider the power series )’= and S°~. Then
+nel 5 ae 4
+Q.44
+(A) both converge on (—1,1] (B) both converge on [—1,1)
+(C) exactly one of them converges on (-1,1] (1D) none of them converges on [—-1,1}
+let X =N be equipped with the topology generated by the basis consisting of sets
+Q.45
+A, =( n+l n+2,...J.06€N. Then X is
+(A) Compact and connected (B) Hausdorff and connected
+(C) Hausdorff and compact (D) Neither compact nor connected
+Four weightless rods form a rhombus PQORS with smooth hinges at the joints. Another weightless
+Q.46
+rod joins the midpoints E and F of PQ and PS respectively. The system is suspended from
+P and a weight 2W is attached to R. If the angle between the rods PQ and PS is 20. then the
+thrust in the rod EF is
+(A) W tan@ (B} 2W tan@ (C) 2Weae? (D) 4W tang
+i]
+Fos a continuous function f{¢), OS 6 <4. the integral equation y(t) = f (1) + 3fes y(s} ds has
+Q.47
+r)
+1
+(A) a unique solution if Jy ds #0
+0
+'
+(B) no solution if Je (s)ds=0
+1
+(C) infinitely many solutions if fx ds =0
+a
+1
+(D) infinitely many solutions if ffi ds #0
+9
+1q24
+MAMA
+2010
+Common Data Questions
+Common Data for Questions 48 and 49:
+Let X and ¥ be continuous random variables with the joint probability density function
+FEY 4 otherwise.
+ae, V<xcy<oo,
+ax, cs
+Q.48 The value of a is
+(A} 4 (B) 2 (Cc) 1 (D) 0.5
+Q.49 The value of E(X | ¥ = 2)is
+(A) 4 (B) 3 (C} 2 (D) i
+Common Data for Questions 50 and 51:
+Let X = N x Q with the subspace topology of the usual topology on Rand P= {{«4) née x} :
+wt
+Q.50 In the space X,
+(A) P is closed but not open (B) P is open but not ctosed
+(C) P is beth open and closed (D) P is neither open nor closed
+Q.51 The boundary of P in X is
+(A) an empty set (B) a singleton set (C) P (D) X
+Linked Answer Questions
+Statement for Linked Answer Questions 52 and 53:
+cy
+For a differentiable function f(x), the integral [fax is approximated by the formula
+a
+hla, f (0) + a, f (a)| + A°[b, (0) + 6, f'(R)), which is exact for all polynomials of degree ut most 3.
+Q.52 The values of a, and & respectively are
+1 1 1 1 ] i 1 i
+A) — and -— —— and = C) = and — — and —
+Maat Ora OTM MT 9
+Q.53 The values of a, and 4, respectively are
+1 1 1 ! ] L 1 l
+{A) — and — B) — and —-— (C) — and — D) — and - —
+9 5 ©) pt 2p Ma
+MA V42010 MA
+Statement for Linked Answer Questions 54 and 55:
+! ———
+Let X =C[0,1] with the inner product {x, y) = [x00 dt, x, ye C[O,1),
+ry
+x, -{s« xX : fePxtn) de -0} and X; be the orthogonal complement of X,.
+L
+o
+Q.54 Which one of the following statements is correct?
+(A) Both X, and X} are complete (B) Neither X, nor X; is complete
+(C) X, is complete but Xy isnotcomplete (D) X> is complete but X, is not complete
+Q.55 Let y(s}=1,1€[0,1} and x, € X¢ be the best approximation of y. Then x(t), r€ [0,1], is
+% ry %
+(A) <r (B) of .
+6, 7s
+‘(cyst BD) =r
+6 (Os ®) 5
+MA 12/242010
+MA
+General Aptitude (GA) Questions
+Q.56 — Q.60 carry one mark each,
+Q.56 Which of the following options is the closest in meaning to the word below:
+Circuitous
+(A) cyclic
+{B) indirect
+(C) confusing
+(D) crooked
+QS57 The question below consists of a pair of related words followed by four pairs of words. Select the
+pair that best expresses the relation in the original pair.
+Unemployed : Worker
+(A) fallow : land
+(B} unaware : sleeper
+(C) wit : jester
+{D) renovated : house
+Q.58 Choose the most appropriate ward from the options given below to complete the following
+sentence:
+If we manage to our natural resources, we would leave a better planet for
+our children.
+(A} uphold
+(B) restrain
+(C) cherish
+{D) conserve
+Q.59 Choose the most appropriate word from the options given below to complete the following
+sentence:
+His rather casual remarks on politics his lack of seriousness about the subject.
+(A) masked
+(B) belied
+(C} betrayed
+(D) suppressed
+Q.60 25 persons are in a room. 15 of them play hockey. 17 of them play football and 10 of them play
+both hockey and football. Then the number of persons playing neither hockey nor football is:
+(A) 2 (B) 17 (C) 13 (D) 3
+Q.61 — Q.65 carry two marks each,
+Q.61 Modern warfare has changed from large scale clashes of armies to suppression of civilian
+populations. Chemical agents that do their work silently appear to be suited to such warfare;
+and regretfully, there exist people in military establishments who think that chemical agents
+are useful tools for their cause.
+Which of the following statements best sums up the meaning of the above passage:
+(A) Modem warfare has resulted in civil strife,
+{B) Chemical agents are useful in modern warfare.
+(C) Use of chemical agents in warfare would be undesirable.
+(D) People in military establishments like to use chemical agents in war.
+MA
+13/242010
+MA
+Q.62
+If 137 + 276 = 435 how much is 73] + 672?
+(A) 534 (B) 1403 (C) 1623 (D) 1513
+Q.63
+5 skilled workers can build a wall in 20 days; 8 semi-skilled workers can build a wall in 25 days;
+10 unskilled workers can build a wall in 30 days. If 4 team has 2 skilled, 6 semi-skilled and
+5 unskilled workers, how long will it take to build the wall?
+(A) 20 days (B) 18 days (C) 16 days {D) 15 days
+Q.64
+Given digits 2, 2, 3, 3, 3, 4.4. 4. 4 how many distinct 4 digit numbers greater than 3000 can be
+formed?
+{A) 50 (B) 51 (C) 52 (D) 54
+Hari (H), Gita (G), irfan (1) and Saira (S) are siblings {i.c. brothers and sisters). Al! were born on
+Q.65
+1* January. The age difference between any two successive siblings (that is born one after another)
+is less than 3 years. Given the following facts:
+i. Hari's age + Gita's age > Irfan’s age + Saira’s age.
+ii. The age difference between Gita and Saira is ] year. However, Gita is not the
+oldest and Saira is noi the youngest.
+iii, There are no twins.
+In what order were they born (oldest first)?
+(A) HSIG (B) SGHI (C} IGSH (D} IHSG
+END OF THE QUESTION PAPER
+14/24
+MAMA
+2010
+Space for Rough Work
+MA2010
+MA
+Space for Rough Work
+MA2010
+MA
+Space for Rough Work
+L¥24
+MA2010
+MA
+Space for Rough Work
+MA
+laa2010 MA
+Space for Rough Work
+MA 19242010
+MA
+Space for Rough Work
+MA
+20242010 MA
+Space for Rough Work
+“hea
+MA2D
+MA
+Space for Rough Work
+MA
+224210 MA
+Space for Rough Work
+MA 2yes2010
+MA
+Space for Rough Work
+ES
+MA
+24r34

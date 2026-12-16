@@ -1,0 +1,786 @@
+(e7-4s -ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Mathematics (MA)
+General Aptitude (GA)
+Q.1 — Q.5 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: — 1/3).
+Q.1
+The ratio of boys to girls in a class is 7 to 3.
+Among the options below, an acceptable value for the total number of
+students in the class is:
+(A)
+21
+(B)
+37
+(©)
+50
+()
+a3
+Q.2
+A polygon is convex if, for every pair of points, P and Q belonging to the
+polygon, the line segment PQ lies completely inside or on the polygon.
+Which one of the following is NOT a convex polygon?
+pap
+(A)
+(8)
+©)
+()
+MA-Copyright © GATE 2021 Page 1 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.3 Consider the following sentences:
+(i) Everybody in the class is prepared for the exam.
+(ii) | Babu invited Danish to his home because he enjoys playing chess.
+Which of the following is the CORRECT observation about the above two
+sentences?
+(A) | (@ is grammatically correct and (ii) is unambiguous
+(B) | (i) is grammatically incorrect and (ii) is unambiguous
+(C) | (i) is grammatically correct and (ii) is ambiguous
+(D) | (i) is grammatically incorrect and (ii) is ambiguous
+MA-Copyright © GATE 2021 Page 2 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Q.4
+A circular sheet of paper is folded along the lines in the directions shown. The
+paper, after being punched in the final folded state as shown and unfolded in
+the reverse order of folding, will look like
+(A)
+— —S o =
+(B)
+(©)
+)
+MA-Copyright © GATE 2021 Page 3 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.5 is to surgery as writer is to
+Which one of the following options maintains a similar logical relation in the
+above sentence?
+(A) | Plan, outline
+(B) | Hospital, library
+(C) | Doctor, book
+(D) | Medicine, grammar
+MA-Copyright © GATE 2021 Page 4 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q. 6 — Q.10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer: — 2/3).
+Q.6 We have 2 rectangular sheets of paper, M and N, of dimensions 6 cm x 1 cm
+each. Sheet M is rolled to form an open cylinder by bringing the short edges
+of the sheet together. Sheet N is cut into equal square patches and assembled
+to form the largest possible closed cube. Assuming the ends of the cylinder
+are closed, the ratio of the volume of the cylinder to that of the cube is
+(A) |=
+2
+(B) }3
+1T
+(}|9
+17
+(D) | 3z
+MA-Copyright © GATE 2021 Page 5 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.7
+Items Cost Profit % | Marked Price
+® @)
+P 5,400 — 5,860
+Q _- 25 10,000
+Details of prices of two items P and Q are presented in the above table. The
+ratio of cost of item P to cost of item Q is 3:4. Discount is calculated as the
+difference between the marked price and the selling price. The profit
+percentage is calculated as the ratio of the difference between selling price
+and cost, to the cost (Profit % = wee x 100).
+The discount on item Q, as a percentage of its marked price, is
+(A) | 25
+(B) | 12.5
+(C) | 10
+@)|5
+Q.8 There are five bags each containing identical sets of ten distinct chocolates.
+One chocolate is picked from each bag.
+The probability that at least two chocolates are identical is
+(A) | 0.3024
+(B) | 0.4235
+(C) | 0.6976
+(D) | 0.8125
+MA-Copyright © GATE 2021 Page 6 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.9 Given below are two statements 1 and 2, and two conclusions I and IT.
+Statement 1: All bacteria are microorganisms.
+Statement 2: All pathogens are microorganisms.
+Conclusion I: Some pathogens are bacteria.
+Conclusion II: All pathogens are not bacteria.
+Based on the above statements and conclusions, which one of the following
+options is logically CORRECT?
+(A) | Only conclusion I is correct
+(B) } Only conclusion II is correct
+(C) | Either conclusion I or II is correct.
+(D) | Neither conclusion I nor II is correct.
+Q.10 Some people suggest anti-obesity measures (AOM) such as displaying
+calorie information in restaurant menus. Such measures sidestep addressing
+the core problems that cause obesity: poverty and income inequality.
+Which one of the following statements summarizes the passage?
+(A) | The proposed AOM addresses the core problems that cause obesity.
+(B) | If obesity reduces, poverty will naturally reduce, since obesity causes poverty.
+(C) | AOM are addressing the core problems and are likely to succeed.
+(D) | AOM are addressing the problem superficially.
+MA-Copyright © GATE 2021 Page 7 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Mathematics (MA)
+Q.1 — Q.14 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: — 1/3).
+Qi Let A be a 3 X 4 matrix and B be a4 X 3 matrix with real entries such that
+AB is non-singular. Consider the following statements:
+P: Nullity of A is 0.
+Q: BA is a non-singular matrix.
+Then
+(A) | both P and Q are TRUE
+(B) | P is TRUE and Q is FALSE
+(C) | P is FALSE and Q is TRUE
+(D) | both P and Q are FALSE
+MA-Copyright © GATE 2021 Page 8 of 29(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Mathematics (MA)
+Let f(z) = u(x, y) + iv(x,y) for z = x + iy € C, where x and y are real
+Q.2
+numbers, be a non-constant analytic function on the complex plane C. Let u,,
+vz and Uy, Vy denote the first order partial derivatives of u(x,y) = Re(f(z))
+and v(x, y) = Im(f(z)) with respect to real variables x and y, respectively.
+Consider the following two functions defined on C:
+91(Z) = u,(x,y) — iu, (x,y) for z=x+iyeEC,
+92(Z) = v, (x,y) +iv,(x,y) for z=x+iyeCc.
+Then
+(A)
+both g;(z) and g2(z) are analytic in C
+(B)
+91(Z) is analytic in C and g2(z) is NOT analytic in C
+(©)
+91(Z) is NOT analytic in C and g>(z) is analytic in C
+()
+neither g;(z) nor g2(z) is analytic in C
+Let T(z) = = , ad — bc + 0, be the Mobius transformation which maps
+Q.3
+the points z, = 0, Z2 = —i, Z3 = ~ in the z-plane onto the points w, = 10,
+Ww, = 5— 5i, wz = 5 + Si in the w-plane, respectively. Then the image of the
+set S= {z€C: Re(z) < 0} under the map w = T(z) is
+{weEC: |w| < 5}
+(A)
+(B)
+{weEC: |w|> 5}
+(©)
+{weEC: |w—5| <5}
+)
+{weEC: |w—5|>5}
+MA-Copyright © GATE 2021 Page 9 of 29(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.4 Let R be the row reduced echelon form of a 4 x 4 real matrix A and let the
+0
+third column of R be i . Consider the following statements:
+0
+P: If is a solution of Ax = 0, then y = 0.
+—
+Q: For all b € R*, rank[A| b] = rank[R| b].
+Then
+(A) | both P and Q are TRUE
+(B) | P is TRUE and Q is FALSE
+(C) | P is FALSE and Q is TRUE
+(D) | both P and Q are FALSE
+Q.5 The eigenvalues of the boundary value problem
+d’y
+qa t4y=9 x € (0,70), A>dO,
+y(0)=0, (x) -2 (ar) = 0,
+are given by
+(A) | AL") 23 psc
+(B) | A =n?, n= 1,2,3,...
+(C)|A =k2, where k,,,n = 1,2,3,... are the roots of k —tan(km) = 0
+(D)|A =k2, where k,n = 1,2,3,... are the roots of k + tan(km) = 0
+MA-Copyright © GATE 2021 Page 10 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.6 | The family of surfaces given by u = xy + f(x? — y), where f:R > Risa
+differentiable function, satisfies
+(A)} du du
+par eae J 2
+Ve ay x+y
+(B)| du Otago
+eae: ay * +y
+(C)| du Ou DD
+1 ae y
+(D)}| du du
+— —=x2-y2
+ima ay x y
+Q.7 | The function w(x, t) satisfies the initial value problem
+au au
+Wz oat’ xE€Rt>0,
+u(x, 0) = 0, =, 0) =4xe™".
+Then u(5,5) is
+(A) 1
+1— e100
+(B) | 1— e1
+© 1
+1 PoP, e10
+(D) |} 1-—e?°
+MA-Copyright © GATE 2021 Page 11 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.8 Consider the fixed-point iteration
+Xn41 = G(Xn), n 20,
+with 9) = 3+ (*—3)%, x € (25, 3.5),
+and the initial approximation *o = 3.25.
+Then, the order of convergence of the fixed-point iteration method is
+(A)]}1
+(B) | 2
+(©) }3
+(D) | 4
+Q.9 Let fe, :n— 1,2,3,...} be an orthonormal basis of a complex Hilbert space
+H. Consider the following statements:
+P: There exists a bounded linear functional f: H — C such that f(e,) = =
+for n = 1,2,3.,....
+Q: There exists a bounded linear functional g: H — C such that g(e,) = =
+for n = 1,2,3.,....
+Then
+(A) | both P and Q are TRUE
+(B) | P is TRUE and Q is FALSE
+(C) | P is FALSE and Q is TRUE
+(D) | both P and Q are FALSE
+MA-Copyright © GATE 2021 Page 12 of 29= fT
+Graduate Aptitude Test in Engineering 2021
+ie
+Organising Institute - IIT Bombay
+>
+i@
+|
+i
+Mathematics (MA)
+Let f: (=.3) — R be given by f(x) = =+ x— tan™+x. Consider the
+Q.10
+following statements:
+P: If(x) — FO)| <lx—yl for all x,y € (=,3).
+Q: f has a fixed point.
+Then
+(A)
+both P and Q are TRUE
+(B)
+P is TRUE and Q is FALSE
+(©)
+P is FALSE and Q is TRUE
+)
+both P and Q are FALSE
+Q.it
+Consider the following statements:
+P: d(x, y) = | log ) | is a metric on (0,1).
+Q dy(xyy= {RIP Ph 2
+jxl+lyl if xy,
+is a metric on (0,1).
+Then
+(A)
+both P and Q are TRUE
+(B)
+P is TRUE and Q is FALSE
+P is FALSE and Q is TRUE
+(©)
+(D)
+both P and Q are FALSE
+MA-Copyright © GATE 2021
+Page 13 of 29(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Mathematics (MA)
+Let f: R? > R be a twice continuously differentiable scalar field such that
+Q.12
+div(Vf) = 6. Let S be the surface x? + y? + z* = 1 and fi be unit outward
+normal to S$. Then the value of {{(Vf -7) dS is
+(A)
+210
+(B)
+40
+(©)
+61
+(D)
+81
+Q.13
+Consider the following statements:
+P: Every compact metrizable topological space is separable.
+Q: Every Hausdorff topology on a finite set is metrizable.
+Then
+(A)
+both P and Q are TRUE
+(B)
+P is TRUE and Q is FALSE
+(©)
+P is FALSE and Q is TRUE
+()
+both P and Q are FALSE
+Q.14
+Consider the following topologies on the set R of all real numbers:
+T, ={UCR:0€Uor U=R},
+T, ={UCR:0€Uor U=9},
+T3; = 1, Tp.
+Then the closure of the set {1} in (R, T3) is
+(A)
+(3
+(B)
+{0,1}
+(©)
+R
+)
+R\{0}
+MA-Copyright © GATE 2021
+Page 14 of 29(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.15 — Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative marks).
+Let f: R? > R be differentiable. Let D,,f (0,0) and D,f (0,0) be the
+Q.15
+directional derivatives of f at (0,0) in the directions of the unit vectors
+“a= (4%) and v= (43) respectively. If D,,f (0,0) = V5 and
+Dyf (0,0) = v2, then (0,0) + = (0,0) =
+Q.16
+Let I’ denote the boundary of the square region R with vertices (0,0), (2,0),
+(2,2) and (0, 2) oriented in the counter-clockwise direction. Then
+$1 —y?) dx+-xdy =
+Tr
+Q.17
+The number of 5-Sylow subgroups in the symmetric group S, of degree 5 is
+Let I be the ideal generated by x” + x + 1 in the polynomial ring R = Z3[x],
+Q.18
+where Z3 denotes the ring of integers modulo 3. Then the number of units in
+the quotient ring R/I is
+Let T: R? > R? be a linear transformation such that
+Q.19
+“(HD -Eal Dehn)
+1
+1
+1
+1
+1
+2.
+Then the rank of T is :
+MA-Copyright © GATE 2021 Page 15 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.20 | Let y(x) be the solution of the following initial value problem
+a d
+gerd —4x e+6y=0, x>0,
+d
+y(2)=0, F2)=4.
+Then y(4) =
+Q.21 | Let
+f(x) = x* 4+ 223 —11x7-12%436 for xER
+The order of convergence of the Newton-Raphson method
+fn)
+Xnt1 = Xn — rae: ya
+n=>0,
+n
+with x9 = 2.1, for finding the root a = 2. of the equation f(x) = 0 is
+Q.22 | Ifthe polynomial
+pP(x)= at B(x4+2)4+ y(x4+2)(x4+1) + 6(x4+2)(x4+1)x
+interpolates the data
+x —2 -1 0 1 2
+f(x)| 2 1 8 5 —34
+thn a+Bt+y+t+ 6=
+MA-Copyright © GATE 2021 Page 16 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.23
+Consider the Linear Programming Problem P:
+Maximize 2x, + 3x2
+subject to
+2x, + Xz <6,
+a eee ae
+X4+X2 <3,
+Xx, => O0and x, = 0.
+Then the optimal value of the dual of P is equal to
+Q.24 | Consider the Linear Programming Problem P:
+Minimize 2x, — 5x2
+subject to
+2X, +3x2+ S,=12,
+—X,+X2+ S,=1,
+—X1,+2x2+ S3 = 3,
+x,20, x220, s,=0, s,=0, and s3;=0.
+x4
+2
+If es is a basic feasible solution of P, then x, + 5S, + Sz + S3=
+Q.25 | Let H be a complex Hilbert space. Let u,v € H be such that (u,v) = 2. Then
+1 2
+= | |Ju+ eity||” et dt =
+oO
+MA-Copyright © GATE 2021 Page 17 of 29(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.26 — Q.43 Multiple Choice Question (MCQ), carry TWO mark each (for each wrong
+answer: — 2/3).
+Q.26 | Let Z denote the ring of integers. Consider the subring
+R= {a +byV-17: abe Z} of the field C of complex numbers.
+Consider the following statements:
+P: 2 +--—17 is an irreducible element.
+Q: 2+-V-17 isa prime element.
+Then
+(A) | both P and Q are TRUE
+(B) | P is TRUE and Q is FALSE
+(©) | P is FALSE and Q is TRUE
+(D) | both P and Q are FALSE
+Q.27 | Consider the second-order partial differential equation (PDE)
+a7u 07u 07u
+aaz 4 *axay + (x? + 4y’ ay sin(x+y).
+2 —_—_ >= i
+Consider the following statements:
+2
+P: The PDE is parabolic on the ellipse 7 +y* =1.
+Q: The PDE is hyperbolic inside the ellipse = +y*=1.
+Then
+(A) | both P and Q are TRUE
+(B) | P is TRUE and Q is FALSE
+(C) | P is FALSE and Q is TRUE
+(D) | both P and Q are FALSE
+MA-Copyright © GATE 2021 Page 18 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.28 | If u(x, y) is the solution of the Cauchy problem
+du Ou 1 0) = —x2 0
+xa, + ee u(x,0) = —x*, x>0,
+then u(2, 1) is equal to
+(A) }1—2e2
+(B)|1+4e-2
+(C)}1-—4e?
+(D)}1+2e?
+Q.29 | Let y(t) be the solution of the initial value problem
+ay
+pai by=f@, a>0, b>0, azb, at—4b=0,
+dt?" "dt 2
+y(0)=0, =(0)=0,
+obtained by the method of Laplace transform. Then
+) y(t) = [reF pe—9 dt
+0
+Oe) yO "GF seas
+0
+© y(t) = [re pe-» dt
+0
+)xo=[ ee
+0
+MA-Copyright © GATE 2021 Page 19 of 29E Graduate Aptitude Test in Engineering 2021
+1 Organising Institute - IIT Bombay
+Q.30
+isa
+(A)
+node and is asymptotically stable
+spiral point and is asymptotically stable
+(B)
+(©)
+node and is unstable
+()
+saddle point and is unstable
+Q.31
+The initial value problem
+2 = f(ty), t> 0, y(0)= 1,
+where f(t, y) = —10 y, is solved by the following Euler method
+Yn+i = Yn +h f (ty Yn), n=0,
+with step-size 4. Then y, — 0 as n — o, provided
+(A)
+0< h<02
+(B)
+03< h<04
+(©)
+04< h<05
+(D)
+0.5 < h <0.55
+MA-Copyright © GATE 2021
+Page 20 of 29(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.32
+Consider the Linear Programming Problem P:
+Maximize €4X4 + C2X2
+subject to
+A444 + Ay2X2 < by,
+21X41 + Az2X2 < bo,
+434X4 + A32X2 < b3,
+X, => 0 and x, = O, where aij, b; and cj are real numbers (i = 1,2,3;j =
+1,2).
+Pp
+Let | be a feasible solution of P such that p cy + q Cz = 6 and let all
+a x.
+feasible solutions a of P satisfy —5 < 4x4 + C2Xx2 < 12.
+Then, which one of the following statements is NOT true?
+(A)
+P has an optimal solution
+(B)
+The feasible region of P is a bounded set
+If be is a feasible solution of the dual of P, then byy, + byy2 + b3y3 => 6
+(©)
+V1
+3
+()
+The dual of P has at least one feasible solution
+Let L?[—1, 1] be the Hilbert space of real valued square integrable functions
+Q.33
+1/2
+on [—1, 1] equipped with the norm ||f|| = (I f(x)/? dx)
+Consider the subspace M = {f € L?[—1,1] : a f (x)dx = 0}.
+For f(x) = x’, define d = inf {||f —g|l: g © M}. Then
+(A)
+(B)
+(©)
+0)
+MA-Copyright © GATE 2021 Page 21 of 29(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.34 | Let C[0, 1] be the Banach space of real valued continuous functions on [0, 1]
+equipped with the supremum norm. Define T: C[0,1] — C[0,1] by
+x
+Crp(a) = [xf ae
+0
+Let R(T) denote the range space of T. Consider the following statements:
+P: T is a bounded linear operator.
+Q: T-1: R(T) > C[0,1] exists and is bounded.
+Then
+(A) | both P and Q are TRUE
+(B) | P is TRUE and Q is FALSE
+(C) | P is FALSE and Q is TRUE
+(D) | both P and Q are FALSE
+Q.35 | Let £1 = {x = (x(1),x(2),...,x(n),...) | ¥_4|x(n)| < co} be the sequence
+space equipped with the norm ||x|| = )'°_,|x(1)|. Consider the subspace
+x-free Yn xan) <x
+n=1
+and the linear transformation T:X — £1 given by
+(Tx)(n)=nx(n) forn = 1,2,3,.... Then
+(A) | T is closed but NOT bounded
+(B) | T is bounded
+(C) | T is neither closed nor bounded
+(D) | T~? exists and is an open map
+MA-Copyright © GATE 2021 Page 22 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.36 | Let f,: [0,10] > R be given by f,(x) =nx*e™ for n = 1,2,3,....
+Consider the following statements:
+P: (f,) is equicontinuous on [0, 10].
+Q: Yiv-1 fn does NOT converge uniformly on [0, 10].
+Then
+(A) | both P and Q are TRUE
+(B) | P is TRUE and Q is FALSE
+(C) | P is FALSE and Q is TRUE
+(D) | both P and Q are FALSE
+Q.37 | Let f: R? > R be given by
+f(xy) = es +y2 sin(y?/x) ifx +0,
+0 ifx=0.
+Consider the following statements:
+P: f is continuous at (0,0) but f is NOT differentiable at (0,0).
+Q: The directional derivative D,,f (0,0) of f at (0,0) exists in the direction of
+every unit vector u € R?.
+Then
+(A) | both P and Q are TRUE
+(B) | P is TRUE and Q is FALSE
+(C) | P is FALSE and Q is TRUE
+(D) | both P and Q are FALSE
+MA-Copyright © GATE 2021 Page 23 of 29(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Mathematics (MA)
+Let V be the solid region in R? bounded by the paraboloid y = (x? + z”)
+Q.38
+and the plane y = 4. Then the value of ff, 15 Vx? + z? dV is
+(A)
+1287
+(B)
+647
+28 1
+(©)
+0)
+2567
+Let f:R? > Rbe given by f(x, y) = 4xy — 2 x? — y*. Then f has
+Q.39
+a point of local maximum and a saddle point
+(A)
+a point of local minimum and a saddle point
+(B)
+a point of local maximum and a point of local minimum
+()
+0)
+two saddle points
+The equation xy — zlogy + e** = 1 can be solved in a neighborhood of the
+Q.40
+point (0, 1,1) as y = f(x, z) for some continuously differentiable function f.
+Then
+(A)
+Vf (0,1) = (2,0)
+(B)
+Vf (0,1) = (0,2)
+Vf(0, 1) = (0,1)
+(©)
+()
+Vf (0,1) = (1,0)
+MA-Copyright © GATE 2021 Page 24 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.41 | Consider the following topologies on the set R of all real numbers.
+T, is the upper limit topology having all sets (a, b] as basis.
+T, ={UCR: R\U is finite} u {G}.
+T3 is the standard topology having all sets (a, b) as basis.
+Then
+(A)|T2 © T3 © Ty
+(B)|T, ¢ T, ¢ Ts;
+(© |1T3°¢ To Sty
+()|T, ¢ Ty © Ts
+Q.42 | Let R denote the set of all real numbers. Consider the following topological
+spaces.
+X, = (R,T,), where T, is the upper limit topology having all sets (a, b] as
+basis.
+X_ = (R,T2), where T, = {UC R: R\U is finite} U {9}.
+Then
+(A) | both X, and X> are connected
+(B) | X; is connected and X, is NOT connected
+(C) | X; is NOT connected and X2 is connected
+(D) | neither X; nor X> is connected
+MA-Copyright © GATE 2021 Page 25 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.43 | Let (:, -): IR" x R” > R be an inner product on the vector space R” over R.
+Consider the following statements:
+P: |(u,v)| < 5 ((u,u) + (v,v)) for all u,v € R".
+Q: If (u,v) = (2u, —v) for all v € R", then u = 0.
+Then
+(A) | both P and Q are TRUE
+(B) | P is TRUE and Q is FALSE
+(C) | P is FALSE and Q is TRUE
+(D) | both P and Q are FALSE
+MA-Copyright © GATE 2021 Page 26 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.44 -Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative marks).
+Q.44 | Let G be a group of order 5* with center having 5” elements. Then the
+number of conjugacy classes in G is
+Q.45 | Let F be a finite field and F* be the group of all nonzero elements of F under
+multiplication. If F* has a subgroup of order 17, then the smallest possible
+order of the field F is
+Q.46 |LettR={z=x+iy €C: 0<x<1 and —11m7<y<117}andrbe
+the positively oriented boundary of R. Then the value of the integral
+1 e? dz
+2ni J ex —2
+b=
+is
+Q.47 | Let D= {zE€C: |z| < 2m} and f:D > C be the function defined by
+3 22 ifz40
+f@=)G—-cszy | **”
+6 if z= 0.
+If f(z) = Y5a, Zz" forze€ D,then 6a, =
+Q.48 | The number of zeroes (counting multiplicity) of P(z) = 3z° + 2iz? + 7iz+
+1 in the annular region {z € C :1< |z| < 7} is ;
+Q.49 | Let A be a square matrix such that det(xI — A) = x*(x — 1)?(x — 2)3,
+where det(M) denotes the determinant of a square matrix M.
+If rank(A?) < rank(A*) = rank(A‘*), then the geometric multiplicity of
+the eigenvalue 0 of A is
+MA-Copyright © GATE 2021 Page 27 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.50 | Ify = Ye 44x", (ap + 0) is the power series solution of the differential
+. dy _ a4
+equation > — 24x?y = 0, then a
+Q.51 | If u(x,t) = Ae‘ sinx solves the following initial boundary value problem
+du d7u
+0<x<T, t>0,
+Ot Ox?’
+u(0,t) = u(z, t) = 0, t>0,
+1
+60, O<x<-,
+u(x,0) = a Z
+40, yrs
+then 7 A=
+Q.52 | LetV = {p : p(x) = ag + a,x + Q)x?, ag,a4,az € R } be the vector
+space of all polynomials of degree at most 2 over the real field R. Let T:V >
+V be the linear operator given by
+T(p) = (p(0) — p(4)) + (pO) + p()) x + pO) x?.
+Then the sum of the eigenvalues of T is
+Q.53 | The quadrature formula
+2
+[ xf@ ax ~ af(0)+ BFA) + v FQ)
+0
+is exact for all polynomials of degree < 2.Then 26 — y =
+Q.54 | For each x € (0, 1], consider the decimal representation x = - dyd2d3 ---d,---.
+Define f: [0,1] > R by f(x) = 0 if x is rational and f(x) = 18 nif x is
+irrational, where n is the number of zeroes immediately after the decimal
+point up to the first nonzero digit in the decimal representation of x. Then
+the Lebesgue integral he f(x) dx = .
+MA-Copyright © GATE 2021 Page 28 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Mathematics (MA)
+Q.55 11/3
+Let ¥ = | 2/3 | be an optimal solution of the following Linear Programming
+0
+Problem P:
+Maximize 4x, + X2— 3x3
+subject to
+2x1 + 4x2 + ax3 <= 10,
+X4—X2 + bx3 < 3,
+2x14 + 3x2 + 5x3 < 11,
+xX, > 0, xz => 0 and x, => 0, where a, b are real numbers.
+If y= al is an optimal solution of the dual of P, then p+q+r=
+Tr
+(round off to two decimal places).
+END OF THE QUESTION PAPER
+MA-Copyright © GATE 2021 Page 29 of 29GATE 2021 Answer Key for Mathematics (MA)
+Graduate Aptitude Test in Engineering (GATE 2021)
+Answer Keys and Marks for Subject/Paper: Mathematics (MA)
+1 5 McQ GA (cy 1 1/3
+2 5 MCQ GA A 1 did
+- 5 McQ GA c 1 1/3
+- 5 McQ GA A 1 1/3
+5 5 MCQ GA c 1 1/3
+= 5 McQ GA Cc 2 2/3
+= 5 McQ GA Cc 2 2/3
+8 5 McQ GA (s 2 2/3
+9 5 McQ GA CORD 2 2
+10 5 Mca GA D 2 2/3
+1 5 MCQ MA D 1 1/3
+2 5 McQ MA B 1 1/3
+3 5 MCQ MA Cc 1 1/3
+A 5 MCQ MA D 1 1/3
+5 5 McQ MA Cc 1 1/3
+6 5 McQ MA A 1 us
+7 5 McQ MA A 1 13
+8 5 McQ MA c 1 3
+9 5 McQ MA B 1 13
+10 5 McQ MA D 1 13GATE 2021 Answer Key for Mathematics (MA)
+11 5 MCQ MA A 1 1/3
+12 5 MCQ MA D 1 1/3
+13 5 McQ MA A 1 1/3
+14 5 MCQ MA Cc 1 1/3
+15 5 NAT MA 4to4 1 fe}
+16 5 NAT MA 12 to 12 1 fe)
+17 5 NAT MA 6 to6 4 fe)
+18 5 NAT MA 6 to6 1 fe)
+19 5 NAT MA 2to2 1 fe)
+20 5 NAT MA 32 to 32 af (0)
+21 5 NAT MA 1to1 ak (0)
+22 5 NAT MA 1to1 1 fe}
+23 5 NAT MA 8to8 1 0
+24 5 NAT MA 5to5 1 0
+25 5 NAT MA 2to2 1 0
+26 5 McQ MA B 2 2/3
+27 5 McQ MA A 2 2/3
+28 5 McQ MA c 2 2/3
+29 5 McQ MA A 2 2/3
+30 5 McQ MA A 2 2/3
+31 5 MCQ MA A 2 2/3
+32 5 MCQ MA B 2 2/3
+33 5 MCQ MA A 2 2/3GATE 2021 Answer Key for Mathematics (MA)
+34 5 McQ MA B 2 2/3
+35 5 McQ MA A 2 2/3
+36 5 McQ MA B 2 2/3
+37 5 McQ MA A 2. 2/3
+38 5 McQ MA A 2 2/3
+39 5 McQ MA A Z 2/3
+40 5 McQ MA A 2 2/3
+41 5 McQ MA A 2 2/3
+42 5 McQ MA c 2 2/3
+43 5 McQ MA A 2 2/3
+44 5 NAT MA 145 to 145 2 ie}
+45 5 NAT MA 103 to 103 2 0
+46 5 NAT MA 11 to 11 2 ie}
+47 5 NAT MA 3to3 2 ie}
+48 5 NAT MA 4to4 2 0
+49 5 NAT MA MTA 2 ie}
+50 5 NAT MA 2to2 2 ie}
+51 5 NAT MA MTA 2 0
+52 5 NAT MA 1to1 2 0
+53 5 NAT MA 2to2 2 0
+54 5 NAT MA 2to2 2 ie}
+55 5 NAT MA 3.14 to 3.18 2 0
+MTA means Marks to All

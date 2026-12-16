@@ -1,0 +1,1281 @@
+               GATE 2014: General Instructions during Examination
+
+   1. Total duration of the GATE examination is 180 minutes.
+   2. The clock will be set at the server. The countdown timer at the top right corner of
+      screen will display the remaining time available for you to complete the examination.
+      When the timer reaches zero, the examination will end by itself. You need not
+      terminate the examination or submit your paper.
+   3. Any useful data required for your paper can be viewed by clicking on the Useful
+      Common Data button that appears on the screen.
+   4. Use the scribble pad provided to you for any rough work. Submit the scribble pad at
+      the end of the examination.
+   5. You are allowed to use a non-programmable type calculator, however, sharing of
+      calculators is not allowed.
+   6. The Question Palette displayed on the right side of screen will show the status of
+      each question using one of the following symbols:
+
+
+
+
+The Marked for Review status for a question simply indicates that you would like to look at
+that question again. If a question is answered, but marked for review, then the answer will
+be considered for evaluation unless the status is modified by the candidate.
+
+Navigating to a Question :
+
+   7. To answer a question, do the following:
+         a. Click on the question number in the Question Palette to go to that question
+            directly.
+         b. Select an answer for a multiple choice type question by clicking on the bubble
+            placed before the 4 choices, namely A, B, C and D. Use the virtual numeric
+            keypad to enter a number as answer for a numerical type question.
+         c. Click on Save & Next to save your answer for the current question and then go
+            to the next question.
+         d. Click on Mark for Review & Next to save your answer for the current question
+            and also mark it for review, and then go to the next question.
+Caution: Note that your answer for the current question will not be saved, if you navigate
+to another question directly by clicking on a question number without saving the answer to
+the previous question.
+
+You can view all the questions by clicking on the Question Paper button. This feature is
+provided, so that if you want you can just see the entire question paper at a glance.
+
+Answering a Question :
+
+   8. Procedure for answering a multiple choice (MCQ) type question:
+         a. Choose one answer from the 4 options (A,B,C,D) given below the question,
+            click on the bubble placed before the chosen option.
+         b. To deselect your chosen answer, click on the bubble of the chosen option again
+            or click on the Clear Response button.
+         c. To change your chosen answer, click on the bubble of another option.
+         d. To save your answer, you MUST click on the Save & Next button.
+
+   9. Procedure for answering a numerical answer type question:
+         a. To enter a number as your answer, use the virtual numerical keypad.
+         b. A fraction (e.g. -0.3 or -.3) can be entered as an answer with or without '0'
+             before the decimal point. As many as four decimal points, e.g. 12.5435 or
+             0.003 or -932.6711 or 12.82 can be entered.
+         c. To clear your answer, click on the Clear Response button.
+         d. To save your answer, you MUST click on the Save & Next button
+   10. To mark a question for review, click on the Mark for Review & Next button. If an
+      answer is selected (for MCQ) or entered (for numerical answer type) for a question
+      that is Marked for Review, that answer will be considered in the evaluation unless
+      the status is modified by the candidate.
+
+   11. To change your answer to a question that has already been answered, first select
+      that question for answering and then follow the procedure for answering that type of
+      question.
+   12. Note that ONLY Questions for which answers are saved or marked for review after
+      answering will be considered for evaluation.
+
+
+      Choosing a Section :
+
+   13. Sections in this question paper are displayed on the top bar of the screen. Questions
+      in a Section can be viewed by clicking on the name of that Section. The Section you
+      are currently viewing will be highlighted.
+   14. A checkbox is displayed for every optional Section, if any, in the Question Paper. To
+      select the optional Section for answering, click on the checkbox for that Section.
+   15. If the checkbox for an optional Section is not selected, the Save & Next button and
+      the Mark for Review & Next button will NOT be enabled for that Section. You will
+      only be able to see questions in this Section, but you will not be able to answer
+      questions in the Section.
+   16. After clicking the Save & Next button for the last question in a Section, you will
+      automatically be taken to the first question of the next Section in sequence.
+   17. You can move the mouse cursor over the name of a Section to view the answering
+      status for that Section.
+
+
+Changing the Optional Section :
+
+   18. After answering the chosen optional Section, partially or completely, you can change
+      the optional Section by selecting the checkbox for a new Section that you want to
+      attempt. A warning message will appear along with a table showing the number of
+      questions answered in each of the previously chosen optional Sections and a
+      checkbox against each of these Sections. Click on a checkbox against a Section that
+      you want to reset and then click on the RESET button. Note that RESETTING a Section
+      will DELETE all the answers for questions in that Section. Hence, if you think that you
+      may want to select this Section again later, you will have to note down your answers
+      for questions in that Section. If you do not want to reset the Section and want to
+      continue answering the previously chosen optional Section, then click on the BACK
+      button.
+
+   19. If you deselect the checkbox for an optional Section in the top bar, the following
+      warning message will appear: "Deselecting the checkbox will DELETE all the answers
+      for questions in this Section. Do you want to deselect this Section?” If you want to
+      deselect, click on the RESET button. If you do not want to deselect, click on the BACK
+      button.
+
+   20. You can shuffle between different Sections or change the optional Sections any
+      number of times.
+                                       GATE 2014 Examination
+                                  IN: Instrumentation Engineering
+Duration: 180 minutes                                                                        Maximum Marks: 100
+
+Read the following instructions carefully.
+
+    1. To login, enter your Registration Number and password provided to you. Kindly go through the various
+       symbols used in the test and understand their meaning before you start the examination.
+    2. Once you login and after the start of the examination, you can view all the questions in the question
+       paper, by clicking on the View All Questions button in the screen.
+    3. This question paper consists of 2 sections, General Aptitude (GA) for 15 marks and the subject
+       specific GATE paper for 85 marks. Both these sections are compulsory.
+       The GA section consists of 10 questions. Question numbers 1 to 5 are of 1-mark each, while question
+       numbers 6 to 10 are of 2-mark each.
+       The subject specific GATE paper section consists of 55 questions, out of which question numbers 1 to
+       25 are of 1-mark each, while question numbers 26 to 55 are of 2-mark each.
+    4. Depending upon the GATE paper, there may be useful common data that may be required for
+       answering the questions. If the paper has such useful data, the same can be viewed by clicking on the
+       Useful Common Data button that appears at the top, right hand side of the screen.
+    5. The computer allotted to you at the examination center runs specialized software that permits only one
+        answer to be selected for multiple-choice questions using a mouse and to enter a suitable number for
+        the numerical answer type questions using the virtual keyboard and mouse.
+    6. Your answers shall be updated and saved on a server periodically and also at the end of the
+        examination. The examination will stop automatically at the end of 180 minutes.
+    7. In each paper a candidate can answer a total of 65 questions carrying 100 marks.
+    8. The question paper may consist of questions of multiple choice type (MCQ) and numerical answer
+        type.
+    9. Multiple choice type questions will have four choices against A, B, C, D, out of which only ONE is the
+        correct answer. The candidate has to choose the correct answer by clicking on the bubble (⃝) placed
+        before the choice.
+    10. For numerical answer type questions, each question will have a numerical answer and there will not be
+        any choices. For these questions, the answer should be enteredby using the virtual keyboard that
+        appears on the monitor and the mouse.
+    11. All questions that are not attempted will result in zero marks. However, wrong answers for multiple
+        choice type questions (MCQ) will result in NEGATIVE marks. For all MCQ questions a wrong
+        answer will result in deduction of⅓ marks for a 1-mark question and ⅔ marks for a 2-mark question.
+    12. There is NO NEGATIVE MARKING for questions of NUMERICAL ANSWER TYPE.
+    13. Non-programmable type Calculator is allowed. Charts, graph sheets, and mathematical tables are NOT
+        allowed in the Examination Hall. You must use the Scribble pad provided to you at the examination
+        centre for all your rough work. The Scribble Pad has to be returned at the end of the examination.
+
+    Declaration by the candidate:
+
+    “I have read and understood all the above instructions. I have also read and understood clearly the
+    instructions given on the admit card and shall follow the same. I also understand that in case I am found to
+    violate any of these instructions, my candidature is liable to be cancelled. I also confirm that at the start of
+    the examination all the computer hardware allotted to me are in proper working condition”.
+GATE 2014             SET- 2                                                        General Aptitude -GA
+
+Q. 1 – Q. 5 carry one mark each.
+Q.1    Choose the most appropriate word from the options given below to complete the following
+       sentence.
+
+       A person suffering from Alzheimer’s disease                 short-term memory loss.
+      (A) experienced                                  (B) has experienced
+      (C) is experiencing                              (D) experiences
+
+Q.2    Choose the most appropriate word from the options given below to complete the following
+       sentence.
+
+       ____________ is the key to their happiness; they are satisfied with what they have.
+
+
+
+Q.3
+      (A) Contentment          (B) Ambition
+                                                             20
+                                                       (C) Perseverance
+
+
+
+                                                               14
+                                                                                 (D) Hunger
+
+       Which of the following options is the closest in meaning to the sentence below?
+
+       “As a woman, I have no country.”
+      (A) Women have no country.
+      (B) Women are not citizens of any country.
+      (C) Women’s solidarity knows no national boundaries.
+      (D) Women of all countries have equal legal rights.
+                                                                  )
+Q.4                                                E
+       In any given year, the probability of an earthquake greater than Magnitude 6 occurring in the
+       Garhwal Himalayas is 0.04. The average time between successive occurrences of such earthquakes
+       is ____ years.
+
+                        (G
+Q.5
+
+                          AT
+       The population of a new city is 5 million and is growing at 20% annually. How many years would
+       it take to double at this growth rate?
+      (A) 3-4 years            (B) 4-5 years           (C) 5-6 years             (D) 6-7 years
+
+
+
+
+Q.6
+            02
+Q. 6 – Q. 10 carry two marks each.
+
+
+       In a group of four children, Som is younger to Riaz. Shiv is elder to Ansu. Ansu is youngest in the
+       group. Which of the following statements is/are required to find the eldest child in the group?
+     A Statements
+               1. Shiv is younger to Riaz.
+
+G              2. Shiv is elder to Som.
+      (A) Statement 1by itself determines the eldest child.
+      (B) Statement 2 by itself determines the eldest child.
+      (C) Statements 1 and 2 are both required to determine the eldest child.
+      (D) Statements 1 and 2 are not sufficient to determine the eldest child.
+
+
+
+
+GA                                                                                                           1/2
+GATE 2014             SET- 2                                                        General Aptitude -GA
+Q.7    Moving into a world of big data will require us to change our thinking about the merits of
+       exactitude. To apply the conventional mindset of measurement to the digital, connected world of
+       the twenty-first century is to miss a crucial point. As mentioned earlier, the obsession with
+       exactness is an artefact of the information-deprived analog era. When data was sparse, every data
+       point was critical, and thus great care was taken to avoid letting any point bias the analysis.
+       From “BIG DATA” Viktor Mayer-Schonberger and Kenneth Cukier
+
+       The main point of the paragraph is:
+       (A) The twenty-first century is a digital world
+       (B) Big data is obsessed with exactness
+       (C) Exactitude is not critical in dealing with big data
+       (D) Sparse data leads to a bias in the analysis
+
+Q.8
+
+
+                                                                 20
+       The total exports and revenues from the exports of a country are given in the two pie charts below.
+       The pie chart for exports shows the quantity of each item as a percentage of the total quantity of
+       exports. The pie chart for the revenues shows the percentage of the total revenue generated through
+
+
+                                                                   14
+       export of each item. The total quantity of exports of all the items is 5 lakh tonnes and the total
+       revenues are 250 crore rupees. What is the ratio of the revenue generated through export of Item 1
+       per kilogram to the revenue generated through export of Item 4 per kilogram?
+
+
+                           Exports                                    )          Revenues
+
+                      Item 6
+                       16%
+                                 Item 1
+                                  11%
+                                                     E                    Item 6
+                                                                           19%
+                                                                                         Item 1
+                                                                                          12%
+
+
+
+
+                           (G
+                  Item 5                  Item 2
+                   12%                     20%                                                    Item 2
+                                                                        Item 5                     20%
+                                                                         20%
+
+                       Item 4
+                        22%
+                             AT      Item 3
+                                      19%
+                                                                           Item 4
+                                                                             6%
+                                                                                         Item 3
+                                                                                          23%
+
+
+
+
+Q.9
+       (A) 1:2
+               02               (B) 2:1                  (C) 1:4                 (D) 4:1
+
+
+       X is 1 km northeast of Y. Y is 1 km southeast of Z. W is 1 km west of Z. P is 1 km south of W. Q is
+       1 km east of P. What is the distance between X and Q in km?
+
+     A (A) 1                    (B) √2                   (C) √3                  (D) 2
+
+       10% of the population in a town is HIV+. A new diagnostic kit for HIV detection is available; this
+G
+Q.10
+       kit correctly identifies HIV+ individuals 95% of the time, and HIV− individuals 89% of the time. A
+       particular patient is tested using this kit and is found to be positive. The probability that the
+       individual is actually positive is _______
+
+
+
+                                END OF THE QUESTION PAPER
+
+
+
+
+GA                                                                                                         2/2
+GATE 2014                                              INSTRUMENTATION - IN
+
+
+Q. 1 – Q. 25 carry one mark each.
+ Q.1        Given
+                                                                     𝜋𝜋
+            𝑥𝑥(𝑡𝑡) = 3 sin(1000 𝜋𝜋𝜋𝜋)and 𝑦𝑦(𝑡𝑡) = 5 cos �1000 𝜋𝜋𝜋𝜋 + 4 �
+
+            The x-yplot will be
+
+        (A) a circle                                               (B)a multi-loop closed curve
+
+        (C)a hyperbola                                             (D)an ellipse
+
+
+ Q.2
+
+
+                                                                 20
+            Given that x is a random variable in the range[0,∞]with a probability densityfunction
+              −
+            𝑒𝑒 2
+             𝐾𝐾
+                  𝑥𝑥
+
+                       , the value of the constant K is___________.
+
+
+
+                                                                   14
+ Q.3        The figure shows the plot of y as a function of x
+
+
+                                                                     )
+                                                  E
+                                  AT
+              (G
+            The function shown is the solution of the differential equation (assuming all initial conditions to be
+
+IN      (A)
+            zero) is :
+
+
+                       d2y
+                       dx 2
+                            =1           (B)
+                                               dy
+                                               dx
+                                                  =x               (C) dy = − x
+                                                                        dx
+                                                                                          (D)
+                                                                                                  dy
+                                                                                                  dx
+                                                                                                     = x
+
+
+
+ Q.4        A vector is defined as
+                                                            f = yˆi + xˆj + zkˆ
+            where ˆi , ˆj and kˆ are unit vectors in Cartesian (x,y,z) coordinate system.
+            The surface integral ∯ 𝐟𝐟. 𝐝𝐝𝐝𝐝 over the closed surface S of a cube with vertices having the following
+            coordinates: (0,0,0), (1,0,0), (1,1,0), (0,1,0), (0,0,1), (1,0,1), (1,1,1), (0,1,1) is
+            ___________.
+
+IN                                                                                                              1/15
+GATE 2014                                        INSTRUMENTATION - IN
+
+
+
+ Q.5        The figure shows the schematic of a production process with machines A, B and C. An input job
+            needs to be pre-processed either by A or by B before it is fed to C, from which the final finished
+            product comes out. The probabilities of failure of the machines are given as:
+                    PA=0.15,       PB=0.05, PC=0.1.
+
+
+                                               A
+                          Input job
+                                                                                C                 Finished
+                                                                                                  product
+
+
+                                               B
+            Assuming independence of failures of the machines, the probability that a given job is successfully
+
+
+
+
+ Q.6
+                                                           20
+            processed (up to the third decimal place) is ___________.
+
+
+
+
+                                                             14
+            The circuit shown in figure was at steady state for𝑡𝑡 < 0 with the switch at position ‘A’. The switch
+            is thrown to position ‘B’ at time 𝑡𝑡 = 0. The voltage 𝑉𝑉 (volts) across the 10 Ω resistor at time
+            𝑡𝑡 = 0+ is___________.
+
+
+
+
+                         +             A
+                                                2Ω
+
+                                                 B
+                                                               )
+            10 Ω             V                E t=0           5H
+
+
+
+
+ Q.7
+                           _
+                               AT            6V
+
+
+
+            The average real power in watts delivered to a load impedance 𝑍𝑍𝐿𝐿 = (4 − 𝑗𝑗2)Ω by an ideal current
+
+
+
+ Q.8
+              (G
+            source 𝑖𝑖(𝑡𝑡) = 4 sin(ω𝑡𝑡 + 20°)A is ___________.
+
+            Time domain expressions for the voltage 𝑣𝑣1 (𝑡𝑡) and 𝑣𝑣2 (𝑡𝑡) are given as
+            𝑣𝑣1 (𝑡𝑡) = 𝑉𝑉𝑚𝑚 sin(10𝑡𝑡 − 130°)and𝑣𝑣2 (𝑡𝑡) = 𝑉𝑉𝑚𝑚 cos(10𝑡𝑡 + 10°).
+            Which one of the following statements is TRUE?
+
+
+IN      (A)𝑣𝑣1 (𝑡𝑡)leads 𝑣𝑣2 (𝑡𝑡) by 130o
+
+        (C)𝑣𝑣1 (𝑡𝑡) lags 𝑣𝑣2 (𝑡𝑡) by −130o
+                                                              (B)𝑣𝑣1 (𝑡𝑡) lags 𝑣𝑣2 (𝑡𝑡) by 130o
+
+                                                              (D)𝑣𝑣1 (𝑡𝑡) leads𝑣𝑣2 (𝑡𝑡)by −130o
+
+
+ Q.9        A pHelectrode obeys Nernst equation and is being operated at 25°C. The change in the open
+            circuit voltage in millivolts across the electrode for a pH change from 6 to 8 is ___________.
+
+
+
+
+IN                                                                                                             2/15
+GATE 2014                                       INSTRUMENTATION - IN
+
+ Q.10       The pressure and velocity at the throat of a Venturi tube, measuring the flow of a liquid, are related
+            to the upstream pressure and velocity, respectively, as follows:
+        (A) pressure is lower but velocity is higher
+
+        (B) pressure is higher but velocity is lower
+
+        (C) both pressure and velocity are lower
+
+        (D) pressure and velocity are identical
+
+
+ Q.11       Semiconductor strain gages typically have much higher gage factors than those of metallic strain
+            gages, primarily due to :
+
+
+
+
+                                                          20
+        (A) higher temperature sensitivity
+
+        (B) higher Poisson’s ratio
+
+
+
+
+ Q.12
+        (C) higher piezoresitive coefficient
+
+        (D) higher magnetostrictive coefficient
+                                                            14)
+            For a rotameter, which one of the following statements is TRUE?
+        (A) the weight of the float is balanced by the buoyancy and the drag force acting on the float
+
+        (B) the velocity of the fluid remains constant for all positions of the float
+
+                                              E
+        (C) the measurement of volume flow rate of gas is not possible
+
+
+
+
+ Q.13
+                             AT
+        (D) the volume flow rate is insensitive to changes in density of the fluid
+
+
+
+            For the op-amp shown in the figure, the bias currents are Ib1= 450 nA and Ib2=350 nA. The values
+            of the input bias current (IB) and the input offset current (If) are:
+
+
+              (G
+IN      (A) IB= 800 nA, If=50 nA                             (B) IB= 800 nA, If=100nA
+
+        (C) IB= 400 nA, If=50nA                              (D) IB= 400 nA, If=100nA
+
+
+
+
+IN                                                                                                               3/15
+GATE 2014                                       INSTRUMENTATION - IN
+
+ Q.14       The amplifier in the figure has gain of −10 and input resistance of 50 kΩ. The values of Ri and
+            Rfare:
+                                         Rf
+
+                           Ri
+
+                                                         V0
+            Vin    +
+
+
+
+
+        (A) Ri= 500 kΩ, Rf = 50 kΩ                            (B) Ri= 50 kΩ, Rf = 500 kΩ
+
+
+
+
+ Q.15
+        (C) Ri= 5 kΩ, Rf = 10 kΩ
+                                                          2014
+                                                              (D) Ri= 50 kΩ, Rf = 200 kΩ
+
+
+
+            For the circuit shown in the figure assume ideal diodes with zero forward resistance and zero
+
+
+
+                                                              )
+            forward voltage drop. The current through the diode D2 in mAis ___________.
+
+
+
+
+                                              E
+                            AT
+ Q.16
+             (G
+            The system function of an LTI system is given by
+
+                                                    𝐻𝐻(𝑧𝑧) =
+                                                             1 − 13𝑧𝑧−1
+                                                             1 − 14𝑧𝑧−1
+
+
+IN          The above system can have stable inverse if the region of convergence of H(z)is defined as
+
+        (A) |𝑧𝑧| < 4
+                       1                       1
+                                    (B) |𝑧𝑧| < 12
+                                                                        1
+                                                              (C) |𝑧𝑧| > 4
+                                                                                               1
+                                                                                    (D) |𝑧𝑧| < 3
+
+
+
+
+IN                                                                                                            4/15
+GATE 2014                                       INSTRUMENTATION - IN
+
+ Q.17       The figure is a logic circuit with inputs A and B and output Y.Vss = + 5 V. The circuit is of type
+
+
+
+
+                                                           2014
+        (A) NOR                     (B) AND
+                                                               )
+                                                             (C) OR                   (D) NAND
+
+
+ Q.18
+                                              E
+            The impulse response of an LTI system is given as :
+                      ωc
+                      π        n=0
+            h [ n] = 
+
+                             AT
+                       sin ωc n n ≠ 0
+                       π n
+            It represents an ideal
+        (A)non-causal, low-pass filter                       (B) causal, low-pass filter
+
+
+
+
+ Q.19
+              (G
+        (C) non-causal, high-pass filter                     (D) causal, high-pass filter
+
+
+            A discrete-time signal 𝑥𝑥[𝑛𝑛] is obtained by sampling an analog signal at 10 kHz. The signal 𝑥𝑥[𝑛𝑛]is
+            filtered by a system with impulse response ℎ[𝑛𝑛] = 0.5{𝛿𝛿[𝑛𝑛] + 𝛿𝛿[𝑛𝑛 − 1]}. The 3dB cutoff
+
+
+IN          frequency of the filter is:
+        (A) 1.25 kHz                (B) 2.50 kHz             (C) 4 .00 kHz            (D) 5.00 kHz
+
+
+
+ Q.20       A full duplex binary FSK transmission is made through a channel of bandwidth 10 kHz. In each
+            direction of transmission the two carriers used for the two states are separated by 2 kHz. The
+            maximum baud rate for this transmission is:
+        (A) 2000 bps                (B) 3000 bps             (C) 5000 bps             (D) 10000 bps
+
+
+
+
+IN                                                                                                                  5/15
+GATE 2014                                          INSTRUMENTATION - IN
+
+ Q.21       A loop transfer function is given by :
+                                                                  𝐾𝐾(𝑠𝑠 + 2)
+                                                    𝐺𝐺(𝑠𝑠)𝐻𝐻(𝑠𝑠) =
+                                                                𝑠𝑠 2 (𝑠𝑠 + 10)
+            The point of intersection of the asymptotes of 𝐺𝐺(𝑠𝑠)𝐻𝐻(𝑠𝑠)on the real axis in the 𝑠𝑠-plane is at
+            ___________.
+
+
+
+ Q.22       The resistance and inductance of an inductive coil are measured using an AC bridge as shown in
+            the figure. The bridge is to be balanced by varying the impedance Z2.
+
+
+
+
+                                                                2014
+            For obtaining balance, Z2 should consist of element(s):
+        (A) R and C                  (B) R and L
+                                                                    )
+                                                                   (C) L and C                 (D) Only C
+
+
+ Q.23
+                                                E
+            A plant has an open-loop transfer function,
+                                               Gp ( s ) =
+                                                                          20
+                                                            ( s + 0.1)( s + 2 )( s + 100 )
+                                                                                           .
+
+
+
+
+                  0.1
+                             AT
+            The approximate model obtained by retaining only one of the above poles, which is closest to the
+            frequency response of the original transfer function at low frequency is
+
+
+                                            2                               100                         20
+
+
+
+
+ Q.24
+        (A)
+
+              (Gs + 0.1
+                                     (B)
+                                           s+2
+                                                                   (C)
+                                                                          s + 100
+                                                                                               (D)
+                                                                                                      s + 0.1
+
+
+
+            In order to remove respiration related motion artifacts from an ECG signal, the following filter
+            should be used:
+
+
+IN      (A) low-pass filter with fc = 0.5 Hz
+
+        (B) high-pass filter with fc = 0.5 Hz
+
+        (C)high-pass filter with fc = 49.5 Hz
+
+        (D)band-pass filter with passband between 0.1 Hz and 0.5 Hz
+
+
+ Q.25       In a time-of-flight mass spectrometerif𝑞𝑞 is the charge and 𝑚𝑚 the mass of the ionized species,then
+            the time of flight is proportional to
+
+            √𝑚𝑚                          √𝑞𝑞                             𝑚𝑚                          𝑞𝑞
+                                     (B)                           (C)                         (D)
+        (A)
+            √𝑞𝑞                         √𝑚𝑚                              √𝑞𝑞                         √𝑚𝑚
+
+IN                                                                                                                6/15
+GATE 2014                                             INSTRUMENTATION - IN
+
+
+
+
+Q. 31 – Q. 55 carry two marks each.
+
+ Q.26       A scalar valued function is defined as f ( x ) = xT Ax + bT x + c , where A is a symmetric positive
+            definite matrix with dimension n× n ; b and x are vectors of dimension n×1. The minimum value
+            of f ( x ) will occur when x equals
+
+               (      ) b                                                   (    ) b
+                          −1                                                      −1
+        (A) AT A                                                  (B) − AT A
+
+                     -1
+              A b                                                    A-1 b
+        (C)− �   �                                                (D)
+               2                                                      2
+
+
+ Q.27                                                          20
+            The iteration step in order to solvefor the cube roots of a given number Nusing the Newton-
+            Raphson’s method is
+
+                                                                 14
+        (A) xk +1 =
+
+
+
+        (C) xk +1 =
+                   xk +
+
+
+                   xk −
+                               1
+                               3
+
+                               1
+                               3
+                                 (
+
+                                 (
+                                   N − xk3 )
+
+
+                                   N − xk3 )
+                                                                   )
+                                                                   =
+                                                                  (B) x
+
+
+
+
+                                                                   =
+                                                                  (D) x
+                                                                       k +1
+
+
+
+
+                                                                       k +1
+                                                                                 1
+                                                                                   2 xk + 2 
+                                                                                 3
+
+                                                                                 1
+                                                                                          N
+                                                                                          xk 
+
+                                                                                          N
+                                                                                   2 xk − 2 
+                                                                                 3       xk 
+
+ Q.28
+                                                 E
+            For the matrix A satisfying the equation given below, the eigenvaluesare
+
+
+
+
+        (A)(1, −𝑗𝑗, 𝑗𝑗)
+                               AT
+                   1 2 3 1 2 3
+            [ A ] 7 8 9  =  4 5 6
+                   4 5 6  7 8 9 
+
+                                                                  (B)(1, 1, 0)
+
+
+
+
+ Q.29
+              (G
+        (C)(1, 1, −1)                                             (D)(1, 0, 0)
+
+
+            In the circuit shown in the figure, initially the capacitor is uncharged. The switch ‘S’ is closed at
+            𝑡𝑡 = 0. Two milliseconds after the switch is closed, the current through the capacitor (in mA) is
+
+
+IN          ___________.
+
+                               2 kΩ               S
+                                                                   ic (t)
+                                               t= 0
+            5V                                                   4 µF
+                                               2 kΩ
+
+
+
+
+IN                                                                                                                  7/15
+GATE 2014                                       INSTRUMENTATION - IN
+
+ Q.30       A capacitor ‘C’ is to be connected across the terminals ‘A’ and ‘B’ as shown in the figure so that
+            the power factor of the parallel combination becomes unity. The value of the capacitance required
+            in µF is___________.
+
+                        A
+
+
+                                    4Ω
+
+                    60 V
+                    50 Hz
+                                     j1Ω
+
+
+                         B                                 2014)
+ Q.31       The resistance of a wire is given by the expression
+                                                                  4ρ𝐿𝐿
+                                                          𝑅𝑅 =          ,
+                                                                 𝜋𝜋𝜋𝜋 2
+            where, ρis the resistivity (Ω-meter),L is the length (meter) and D (meter) is the diameter of the
+            wire. The error in measurement of each of the parameters ρ, L, and D is ±1.0% . Assuming that
+            the errors are independent random variables, the percent error in measurement of R is
+            ___________.
+
+ Q.32
+                                              E
+            The circuit shown in the figure contains a dependent current source between A and B terminals.
+
+
+                             AT
+            The Thevenin’s equivalent resistance in kΩbetween the terminals C and D is ___________.
+                          5 kΩ       A     5 kΩ
+                                                     C
+
+                                                      +
+                                      10−4 Vx
+
+              (G
+            10 V
+
+
+                                     B
+                                                     vx
+                                                      _
+                                                      D
+
+
+
+IN
+ Q.33       A thermistor has a resistance of 1 kΩ at temperature 298 Kand 465 Ω at temperature 316 K. The
+            temperature sensitivity in K-1[i.e. (1/R)(dR/dT), where R is the resistance at the temperature T(in
+            K)], of this thermistor at 316 K is ___________.
+
+
+
+ Q.34       A barium titanate piezoelectric crystal with d33=150 pC/N, Ccrystal = 25 pF and Rcrystal = 1010 Ω is
+            used to measure the amplitude of a step force. The voltage output is measured using a digital
+            voltmeter with input impedance 1013 Ω connected across the crystal. All other capacitances and
+            resistances may be neglected. A step force of 2 N is applied from direction “3” on the crystal. The
+            time in milliseconds within which the voltmeter should sample the crystal output voltage so that the
+            drop from the peak value is no more than 0.12V is ___________.
+
+
+IN                                                                                                                8/15
+GATE 2014                                       INSTRUMENTATION - IN
+
+
+
+ Q.35       A thermopile is constructed using 10 junctions of Chromel-Constantan (sensitivity 60µV/°C for
+            each junction) connected in series. The output is fed to an amplifier having an infinite input
+            impedance and a gain of 10. The output from the amplifier is acquired using a 10-bit ADC, with
+            reference voltage of 5 V. The resolution of this system in units of °C is ___________.
+
+
+
+ Q.36       A transit time ultrasonic flowmeter uses a pair of ultrasonic transducers placed at 45° angle, as
+            shown in the figure.
+
+
+
+
+                                                           2014
+            ___________.
+                                                               )
+            The inner diameter of the pipe is 0.5 m. The differential transit time is directly measured using a
+            clock of frequency 5 MHz. The velocity of the fluid is small compared to the velocity of sound in
+            the static fluid, which is 1500 m/s and the size of the crystals is negligible compared to the diameter
+            of the pipe. The minimum change in fluid velocity (m/s) that can be measured using this system is
+
+
+
+ Q.37                                         E
+            Assuming an ideal op-amp in linear range of operation, the magnitude of the transfer impedance
+            𝑣𝑣0
+             𝑖𝑖
+                             AT
+                in MΩ of the current to voltage converter shown in the figure is ___________.
+
+
+
+
+              (G
+IN
+
+IN                                                                                                               9/15
+GATE 2014                                          INSTRUMENTATION - IN
+
+ Q.38       For the circuit shown in the figure, the transistor has β = 40, 𝑉𝑉𝐵𝐵𝐵𝐵 = 0.7 V, and the voltage across
+            the Zener diode is 15 V.The current (in mA) through the Zener diode is ___________.
+
+            +30 V
+
+
+              330 Ω                        100 Ω
+
+
+
+
+ Q.39
+
+                                                               20
+            In the figure, transistors T1 and T2 have identical characteristics. 𝑉𝑉𝐶𝐶𝐶𝐶(𝑠𝑠𝑠𝑠𝑠𝑠 ) of transistor T3 is 0.1 V.
+            The voltage 𝑉𝑉1 is high enough to put T3 in saturation. Voltage 𝑉𝑉𝐵𝐵𝐵𝐵 of transistors T1, T2 and T3is 0.7
+            V. The value of (𝑉𝑉1 − 𝑉𝑉2 ) in Vis ___________.
+
+                              9V
+                                                                 14
+                    5 kΩ
+                           V1            T3
+                                                                   )
+                                                 E
+                                              3 kΩ
+                                                     V2
+            T1
+
+                              AT         T2
+
+
+
+
+ Q.40         (G The figures show an oscillator circuit having an ideal Schmitt trigger and its input-output
+                                                                   ()
+                 characteristics. The time period (in ms) of vo t is___________.
+
+
+
+
+IN
+
+IN                                                                                                                       10/15
+GATE 2014                                      INSTRUMENTATION - IN
+
+
+
+ Q.41       An N-bit ADC has an analog reference voltage V. Assuming zero mean and uniform distribution of
+            the quantization error, the quantization noise power will be:
+
+
+                      𝑉𝑉 2                                         𝑉𝑉 2
+        (A)                                                (B)
+                 12(2𝑁𝑁 −1)2                                  12(2𝑁𝑁 −1)
+
+
+               𝑉𝑉                                              𝑉𝑉 2
+        (C)                                                (D)
+           12(2𝑁𝑁 −1)                                         √12
+
+
+ Q.42       A microprocessor accepts external interrupts (Ext INT) through a Programmable Interrupt
+            Controller as shown in the figure.
+
+
+                                                         2014
+            INT1) is received will be :
+                                                             )
+            Assuming vectored interrupt, a correct sequence of operations when a single external interrupt (Ext
+
+
+
+        (A) Ext INT1→ INTA→Data Read→INT
+
+        (B) Ext INT1→ INT→INTA→Data Read
+                                            E
+                             AT
+        (C) Ext INT1→ INT→INTA→Address Write
+
+        (D) Ext INT1→ INT→ Data Read→Address Write
+
+
+
+             (G
+IN
+
+IN                                                                                                          11/15
+GATE 2014                                        INSTRUMENTATION - IN
+
+ Q.43       The circuit in the figure represents a counter-based unipolar ADC. When SOC is asserted the
+            counter is reset and clock is enabled so that the counter counts up and the DAC output grows.
+            When the DAC output exceeds the input sample value, the comparator switches from logic 0 to
+            logic 1, disabling the clock and enabling the output buffer by asserting EOC. Assuming all
+            components to be ideal, 𝑉𝑉ref , DAC output and input to be positive, the maximum error in
+            conversion of the analog sample value is:
+
+
+
+
+                                                             2014
+        (A)directly proportional to𝑉𝑉ref
+                                                                 ) (B) inversely proportional to 𝑉𝑉ref
+
+        (C)independent of𝑉𝑉ref
+                                              E                    (D)directly proportional to clock frequency
+
+
+ Q.44
+
+                              AT
+            𝑋𝑋(𝑘𝑘)is the Discrete Fourier Transform of a 6-point real sequence 𝑥𝑥(𝑛𝑛).
+
+            If 𝑋𝑋(0) = 9 + 𝑗𝑗0, 𝑋𝑋(2) = 2 + 𝑗𝑗2, 𝑋𝑋(3) = 3 – 𝑗𝑗0, 𝑋𝑋(5) = 1 – 𝑗𝑗1, 𝑥𝑥(0) is
+        (A) 3                        (B) 9                         (C) 15                    (D) 18
+
+
+ Q.45
+              (G
+            The transfer function of a digital system is given by:
+
+
+                                                   −1
+                                                     𝑏𝑏0
+                                              1− 𝑧𝑧 + 𝑎𝑎   2 𝑧𝑧
+                                                                  −2
+                                                                       ; where𝑎𝑎2 is real.
+
+            The transfer function is BIBO stable if the value of 𝑎𝑎2 is:
+
+IN      (A) −1.5                     (B) −0.75                     (C) 0.5                   (D) 1.5
+
+
+
+ Q.46       The transfer function of a system is given by
+                        −𝑠𝑠
+                      𝑒𝑒 �500
+            𝐺𝐺(𝑠𝑠) =
+                     𝑠𝑠 + 500
+            The input to the system is 𝑥𝑥(𝑡𝑡) = sin 100𝜋𝜋𝜋𝜋. In periodic steady state the output of the system is
+            found to be 𝑦𝑦(𝑡𝑡) = 𝐴𝐴sin(100𝜋𝜋𝜋𝜋 − 𝜙𝜙). The phase angle (𝜙𝜙) in degree is ___________.
+
+
+
+
+IN                                                                                                               12/15
+GATE 2014                                           INSTRUMENTATION - IN
+
+ Q.47       In the microprocessor controlled measurement scheme shown in the figure, Rx is the unknown
+            resistance to be measured, while Rref and Cref are known. Cref is charged from voltage VL to VH (by
+            a constant DC voltage source VS), once through Rref in Tref seconds and then discharged to VL . It
+            isagain charged from voltage VL to VH throughRxin Tx seconds.
+
+
+
+
+        =
+        (A)
+            If Tx = kTref then
+
+
+            Rx kRref 1 −
+                           
+                           
+                                 VL 
+                                    
+                                 VH 
+                                                             2014                 VH 
+                                                                (B) Rx = kRref ln    
+                                                                                  VL 
+
+
+
+
+ Q.48
+        (C) Rx = kRref
+
+                                                                 )
+                                                                (D) Rx = Rref ln k
+
+
+
+
+            Frequency of an analog periodic signal in the range of 5kHz - 10kHz is to be measured with a
+
+
+            needed, respectively, are:
+                                                 E
+            resolution of 100Hz by measuring its period with a counter. Assuming negligible signal and
+            transition delays the minimum clock frequency and minimum number of bits in the counter
+
+        (A) 1 MHz, 10-bits
+
+        (C) 1 MHz, 8-bits
+                               AT                               (B) 10 MHz, 10-bits
+
+                                                                (D) 10MHz, 8-bits
+
+
+ Q.49
+
+              (G
+            The loop transfer function of a feedback control system is given by
+                G (s) H (s) =
+                                          1
+                                 s ( s + 1)( 9 s + 1)
+            Its phase crossover frequency (in rad/s), approximated to two decimal places, is ___________.
+
+
+
+
+IN
+ Q.50       Consider a transport lag process with a transfer function
+                                                         𝐺𝐺𝑝𝑝 (𝑠𝑠) = 𝑒𝑒 −𝑠𝑠 .
+            The process is controlled by a purely integral controller with transfer function
+                                                                        𝐾𝐾𝑖𝑖
+                                                          𝐺𝐺𝑐𝑐 (𝑠𝑠) =
+                                                                         𝑠𝑠
+            in a unity feedback configuration. The value of𝐾𝐾𝑖𝑖 for which the closed loop plant has a pole
+            at𝑠𝑠 = −1, is ___________.
+
+
+
+
+IN                                                                                                          13/15
+GATE 2014                                        INSTRUMENTATION - IN
+
+ Q.51       Consider the control system shown in figurewith feedforwardaction for rejection of a measurable
+            disturbance d ( t ) . The value of K, for whichthe disturbance response at the output 𝑦𝑦(𝑡𝑡) is zero
+            mean, is:
+
+
+
+
+ Q.52
+        (A) 1                        (B)−1
+
+
+                                                           20 (C) 2                    (D) −2
+
+            A mixture contains two mutually inert solutions ‘X’ and ‘Y’ in equal volumes. The mixture is
+
+
+
+                                                             14
+            examined in a spectrophotometer using a cuvette. It is observed that the transmittance is 0.40. With
+            only the solution ‘X’ in the same cuvette, the transmittance is 0.20. With only solution ‘Y’ in the
+            cuvette the transmittance is___________.
+
+ Q.53
+
+                                                               )
+            Monochromatic light from a step index (n1 = 1.500; n2 = 1.485), multimode optical fiber of core
+            diameter 100 µm is incident through air (n = 1.000) onto a linear photo-detector array placed at 1
+            mm distance from the tip of the fiber. The tip of the fiber is polished and its exit plane is
+            perpendicular to the axis of the fiber. The detector array is oriented parallel to the exit plane of the
+            tip. The array consists of photo-detector elements each of 5 µm diameter. The distance between the
+            edges of two adjacent elements can be assumed to be zero. The number of elements illuminated by
+                                              E
+            the light coming out of the fiber is___________.
+
+ Q.54
+
+                             AT
+            An image of the chest of a patient is taken with an X-ray machine on a photographic film. The
+            Hurter-Driffield (HD) curve of the film is shown in the figure. The highly absorbing parts of the
+            body (e.g. bones), show up as low exposure regions(mapped near A) and the less absorbing parts
+            (e.g. muscles) show up as high exposure regions(mapped near B).
+
+
+
+
+              (G
+IN
+            If the exposure time is increased 10 times, while keeping the voltages and currents in the X-ray
+            machine constant, in the image,
+        (A)contrast decreases since B moves into the shoulder region
+
+        (B)contrast decreases since both A and B move into the shoulder region
+
+        (C)contrast increases sinceA moves into the toe region
+
+        (D)contrast decreases since both A and B move into the toe region
+IN                                                                                                                14/15
+GATE 2014                                      INSTRUMENTATION - IN
+
+
+
+
+ Q.55
+
+
+
+
+                                                         2014
+            For the given low-pass circuit shown in the figure, the cutoff frequency in Hz will be ___________.
+
+
+
+                                 END OF THE QUESTION PAPER
+                                                             )
+                                            E
+                            AT
+             (G
+IN
+
+IN                                                                                                          15/15
+                                   GATE 2014
+                 Answer Keys for IN ‐ Instrumentation Engineering
+Section Q. No.    Key / Range     Marks    Section Q. No.     Key / Range      Marks
+  GA       1           D           1         IN      24             B           1
+  GA       2           A           1         IN      25             A           1
+  GA       3           C           1         IN      26              C          2
+  GA       4        25 to 25       1         IN      27             B           2
+  GA       5           A           1         IN      28              C          2
+  GA       6           A           2         IN      29         1.5 to 1.6      2
+  GA       7           C           2         IN      30        186 to 188       2
+  GA       8           D           2         IN      31         2.3 to 2.5      2
+  GA       9           C           2         IN      32         20 to 20        2
+  GA      10      0.48 to 0.49     2         IN      33     ‐0.042 to ‐0.038    2
+  IN       1           D           1         IN      34       2.48 to 2.52      2
+  IN       2         2 to 2        1         IN      35      0.800 to 0.833     2
+  IN       3           D           1         IN      36       0.45 to 0.45      2
+  IN       4         1 to 1        1         IN      37         0.6 to 0.6      2
+  IN       5     0.890 to 0.899    1         IN      38         40 to 43        2
+  IN       6       ‐30 to ‐30      1         IN      39         5.5 to 5.8      2
+  IN       7        32 to 32       1         IN      40        8.0 to 8.5       2
+  IN       8           A           1         IN      41             A           2
+  IN       9       117 to 120      1         IN      42             B           2
+  IN      10           A           1         IN      43             A           2
+  IN      11           C           1         IN      44             A           2
+  IN      12           A           1         IN      45              C          2
+  IN      13           D           1         IN      46         67 to 69        2
+  IN      14           B           1         IN      47              C          2
+  IN      15        10 to 10       1         IN      48              C          2
+  IN      16           C           1         IN      49       0.30 to 0.34      2
+  IN      17           D           1         IN      50       0.36 to 0.38      2
+  IN      18           A           1         IN      51             D           2
+  IN      19           B           1         IN      52      0.795 to 0.805     2
+  IN      20           B           1         IN      53        106 to 108       2
+  IN      21        ‐4 to ‐4       1         IN      54             A           2
+  IN      22           B           1         IN      55          15 to 16       2
+  IN      23           A           1
+

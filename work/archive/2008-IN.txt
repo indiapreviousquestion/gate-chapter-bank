@@ -1,0 +1,588 @@
+2008
+MAIN PAPER — IN
+IN: INSTRUMENTATION ENGINEERING
+Duration: Three Hours Maximum Marks: 150
+Read the following instructions carefully
+ie
+This question paper contains 20 printed pages including pages for rough work. Please check all pages
+and report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified
+locations on the right half of the ORS.
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All the questions in this question paper are of objective type.
+Questions must be answered on Objective Response Sheet (ORS) by darkening the appropriate
+bubble (marked A, B, C, D) using HB pencil against the question number on the left hand side of the
+ORS. Each question has only one correct answer. In case you wish to change an answer, erase the
+old answer completely. More than one answer bubbled against a question will be treated as a wrong
+answer.
+Questions 1 through 20 are 1-mark questions and questions 21 through 85 are 2-mark questions.
+Questions 71 through 73 is one set of common data questions, questions 74 and 75 is another pair of
+common data questions. The question pairs (76, 77), (78, 79), (80, 81), (82, 83) and (84, 85) are
+questions with linked answers. The answer to the second question of the above pairs will depend on
+the answer to the first question of the pair. If the first question in the linked pair is wrongly answered
+or is un-attempted, then the answer to the second question in the pair will not be evaluated.
+Un-attempted questions will carry zero marks.
+NEGATIVE MARKING: For Q.1 to Q.20, 0.25 mark will be deducted for each wrong answer. For
+Q.21 to Q.75, 0.5 mark will be deducted for each wrong answer. For the pairs of questions with
+linked answers, there will be negative marks only for wrong answer to the first question, i.e. for Q.76,
+Q.78 , Q.80, Q.82 and Q.84, 0.5 mark will be deducted for each wrong answer. There is no negative
+marking for Q.77, Q.79, Q.81, Q.83 and Q.85.
+10.
+Calculator without data connectivity is allowed in the examination hall.
+1;
+Charts, graph sheets and tables are NOT allowed in the examination hall.
+12.
+Rough work can be done on the question paper itself. Additional blank pages are given at the end of
+the question paper for rough work.
+1/202008
+MAIN PAPER — IN
+Q.1 — Q.20 carry one mark each
+Q.1 Given y= x? +2x+10, the value of 4| is equal to
+dx bee |
+(A) 0 (B) 4 (C) 12 (D) 13
+lim sinx
+Q x70 >
+2 — i
+(A) indeterminate (B) 0 (C) 1 (D)
+Q.3 The power supplied by the de voltage source in the circuit shown below is
+32
+OO)" a1
+3V
+(A) 0 W (B) 1.0 W (C) 2.5 W (D) 3.0 W
+Q.4 The current / supplied by the de voltage source in the circuit shown below is
+I
+be © 1a) -
+(A)OA (B)O0.5A (C)1A (D)2A
+Q.5 For signal conditioning of a piezoelectric type transducer we require
+(A) a charge amplifier (B) a differential amplifier
+(C) an instrumentation amplifier (D) a transconductance amplifier
+Q.6 A linear variable differential transformer (LVDT) is
+(A) a displacement transducer (B) an impedance matching transformer
+(C) a differential temperature sensor (D) an auto transformer
+Q.7 The temperature being sensed by a negative temperature coefficient (NTC) type thermistor is
+linearly increasing. Its resistance will
+(A) linearly increase with temperature (B) exponentially increase with temperature
+(C) linearly decrease with temperature (D) exponentially decrease with temperature
+Q.8 Fora single stage BJT common base amplifier,
+(A) current gain as well as voltage gain can be greater than unity
+(B) current gain can be greater than unity but voltage gain is always less than unity
+(C) voltage gain can be greater than unity but current gain is always less than unity
+(D) current gain as well as voltage gain is always less than unity
+IN2008
+MAIN PAPER ~ IN
+Q.9 In the circuit shown below, the ideality factor 1 of the diode is unity and the voltage drop across it
+is 0.7 V. The dynamic resistance of the diode at room temperature is approximately
+1.7V
+1kQ
+(A) 152 (B) 25Q (C) 502 (D) 7002
+Q.10 An ideal op-amp has the characteristics of an ideal
+(A) voltage controlled voltage source
+(B) voltage controlled current source
+(C) current controlled voltage source
+(D) current controlled current source
+Q.11 The inverters in the ring oscillator circuit shown below are identical. If the output waveform has a
+frequency of 10 MHz, the propagation delay of each inverter is
+output
+(A) 5 ns (B) 10 ns (C) 20 ns (D) 50 ns
+Q.12 A 2Kx8 bit RAM is interfaced to an 8-bit microprocessor. If the address of the first memory
+location in the RAM is 0800H, the address of the last memory location will be
+(A) 1000H (B) OFFFH (C) 4800H (D) 47FFH
+AE )n
+Q.13 The fundamental period of the discrete-time signal x{n]=e | ° ig
+6 12
+(Ay — (B) — (C) 6 (D) 12
+Sa i
+Q.14 _ Which one of the following discrete-time systems is time invariant ?
+(A) y[n] = nx{n] (B) y{n] = x{3n]
+(C) pln] = x{-n] (D) y[n] = x{n-3]
+Q.15 If a current of |- 6V2 sin(L00z t) + 6V2 cos(300zt + m +6V2 Ais passed through a true
+RMS ammeter, the meter reading will be
+(A) 6V2A (B) V126A (C)12A (D) V216A
+IN 3/20MAIN PAPER — IN
+2008
+If the ac bridge circuit shown below is balanced, the element Z can be a
+Q.16
+Detector
+z ae
+(A) pure capacitor (B) pure inductor
+(C) R—L series combination (D) R-L parallel combination
+The Bode asymptotic plot of a transfer function is given below. In the frequency range shown, the
+Q.17
+transfer function has
+dBA
++20dB/decade
+-20dB/decade
+OdB/decade
+:
+H
+H
+:
+:
+‘
+:
+> |
+1 @ ie
+o;
+(A) 3 poles and 1 zero (B) | pole and 2 zeros
+(C) 2 poles and | zero (D) 2 poles and 2 zeros
+For radioisotope imaging, an Anger camera is fitted with a parallel hole collimator. If the thickness
+Q.18
+of the collimator is increased, the camera
+(A) resolution and sensitivity will increase
+(B) resolution and sensitivity will decrease
+(C) resolution will increase and sensitivity will decrease
+(D) resolution will decrease and sensitivity will increase
+In the standard 12-lead ECG recording system, the minimum number of electrodes required to be
+Qi
+attached to a human subject for recording any one of the unipolar chest lead signals is
+(A) 1 (B)2 (4 (D) 5
+A laser light with a wavelength of 633 nm is passed through | cm length of tissue and 2 cm length
+Q.20
+of glass. The refractive indices of tissue and glass are 1.33 and 1.5 respectively. The velocities of
+laser light in the tissue and in the glass are in the ratio of
+(A) 1.33 : 0.75 (B) 1.33 : 3.0 (6)°1.33:--15 (D) 1.5: 1.33
+4/202008
+MAIN PAPER ~ IN
+Q.21 to Q.75 carry two marks each
+Q.21 The expression e~"* for x > Ois equal to
+(A) -x (B) x (ele (D) -x"!
+Q.22 Consider the differential equation & =1+ y*. Which one of the following can be a particular
+solution of this differential equation ?
+(A) y = tan(x +3) (B) y=tanx+3
+(C) x = tan(y +3) (D) x = tan y+3
+Q.23 Consider the function y = x” — 6x +9. The maximum value of y obtained when x varies over the
+interval 2 to 5 is
+(A) 1 (B) 3 (C) 4 (D) 9
+Q.24 _ Itis known that two roots of the nonlinear equation x*° — 6x” +11x—6 =0 are 1 and 3. The third
+root will be
+(A) j (B) =F (C) 2 (D) 4
+Q.25 Consider a Gaussian distributed random variable with zero mean and standard deviation o . The
+value of its cumulative distribution function at the origin will be
+(A) 0 (B) 0.5 © 1 (D) 100
+Q.26 Arandom variable is uniformly distributed over the interval 2 to 10. Its variance will be
+(A) + (B) 6 () = (D) 36
+Q.27 _ The Fourier transform of x(t) =e“ u(—t), where u(t) is the unit step function,
+(A) exists for any real value of a
+(B) does not exist for any real value of a
+(C) exists if the real value of a is strictly negative
+(D) exists if the real value of a is strictly positive
+Q.28 In the circuit shown below the maximum power that can be transferred to the load Z, is
+10Q
+i(t) =10V2 sin(10008) A Ct) [| z.
+10mH
+(A) 250 W (B) 500 W (C) 1000 W (D) 2000 W
+IN 5/202008 MAIN PAPER - IN
+Q.29 Acomplex variable Z = x + j0.1 has its real part x varying in the range — 00 to +00. Which one of
+the following is the locus (shown in thick lines) of ; in the complex plane?
+(A) ‘s (B) a
+3
+z :
+£ 5
+Real axis C) Real axis
+— -j10
+Kj10 ’
+(C) 2 (D) 2
+a a
+Fi F)
+E E
+a P, Resta i 0 Real axis
+~j10 woh
+Q.30 For the circuit shown below the input resistance R,, = is
+I, Iy=0
+31,
+2V,
+19 “ 2Q
+Ao ats Te a
+V, 2S, V,
+(A) -3 (B) 22 (C)3Q (D) 13.Q
+Q.31 In the circuit shown below the average power consumed by the 12 resistor is
+10V2 sin(1000r) V CO a
+100V2 cos(3000")V J mH
+(A) 50 W (B) 1050 W (C) 5000 W (D) 10100 W
+6/20
+INMAIN PAPER - IN
+2008
+Which one of the following equations is valid for the circuit shown below ?
+Q.32
+jin? i abla
+pew
+pV
+1, 12 1Q 1,
+mV —VW
+re I, 10 192
+1,
+(A) 1, +7, -I,+1, =0 (B) J, -1,+1,+1, =0
+(©) G+, +1,+1, =0 (D)7, +1,+1,-I, = 0
+Q.33
+For the circuit shown below the steady-state current / is
+I
+12
+v(t) = 5¥2e* cos(10001) V O
+4
+1 mH 1000 uF
+(A) 0A (B) 5V2 cos(10001) A
+(C) 5V2 cos(1000r — m A (D) 5V2 A
+For the circuit shown below the voltage across the capacitor is
+Q.34
+102
+. -j100Q
+(10+ 50) V0)
+41002
+(A) (10 + j0) V (B) (100 + j0) V (C) (0+ j100) V (D) (0—j100) V
+The speed of a gear having 60 teeth is measured using a proximity sensor. The output of the
+Q.35
+proximity sensor is fed to a counter with a gating time of 1s. The counter indicates a value of 120.
+The speed at which the gear is rotating is
+(A) 60 rpm (B) 120 rpm (C) 600 rpm (D) 1200 rpm
+A piezoelectric type accelerometer has a sensitivity of 100 mV/g. The transducer is subjected to a
+Q.36
+constant acceleration of 5 g. The steady state output of the transducer will be
+(A)0V (B) 100 mV (C) 0.5 V (D) 5V2008
+MAIN PAPER — IN
+A pair of identical thermocouples is employed for measuring the temperature of a specimen as shown
+Q.37
+below. The characteristic of the thermocouples is tabulated below. The reference junction is at 2°C.
+The meter reads 48 1 V. The correct temperature of the specimen is
+Specimen
+wv
+meter
+Reference junction
+Temperature (°C) 0 10 20 30 40 50 60 70 80 90
+Output (V) 35 45 55 65 75 85 95 105 115 125
+(A) 13°C (B) 46°C (C) 48°C (D) 50°C
+Q.38
+A strain gauge has a nominal resistance of 600 Q and a gauge factor of 2.5. The strain gauge is
+connected in a de bridge with three other resistances of 600 Q each. The bridge is excited by a4 V
+battery. If the strain gauge is subjected to a strain of 100 um/m, the magnitude of the bridge output
+will be
+(A)0V (B) 250 nV (C) 500 pV (D) 750 nV
+Q.39
+The torque in a rotating shaft is measured using strain gauges. The strain gauges must be positioned
+on the shaft such that the axes of the strain gauges are at
+(A) 0° with respect to the axis of the shaft (B) 30° with respect to the axis of the shaft
+(C) 45° with respect to the axis of the shaft (D) 90° with respect to the axis of the shaft
+Q.40
+To reduce the effect of fringing in a capacitive type transducer,
+(A) the transducer is shielded and the shield is kept at ground potential
+(B) a guard ring is provided and it is kept at ground potential
+(C) the transducer is shielded and the shield is kept at the same potential as the moving plate
+(D) a guard ring is provided and it is kept at the same potential as the moving plate
+Q.41 A differential amplifier shown below has a differential mode gain of 100 and a CMRR of 40 dB. If
+V, = 0.55 V and V2 = 0.45 V, the output Vp is
+V,
+Vy
+V,
+(A) 10 V (B) 10.5 V (C)11V (D) 15 V
+IN 8/202008
+MAIN PAPER — IN
+Q.42 The op-amp circuit shown below is that of a
+1 uF T° Yo
+1kO
+iia
+(A) low-pass filter with a maximum gain of 1
+(B) low-pass filter with a maximum gain of 2
+(C) high-pass filter with a maximum gain of 1
+(D) high-pass filter with a maximum gain of 2
+Q.43 In the op-amp circuit shown below, the input voltage v,, is gradually increased from —10V to +10V.
+Assuming that the output voltage v,._ saturates at —10V and +10V, vom will change from
+V
+in PY,
+NWN
+9kQ
+1kQ =
+(A) -10 V to +10 V when v,, =—1 V (B) -10 V to +10 V when vj, = +1 V
+(C) +10 V to—10 V when v,;, =—1 V (D) +10 V to—10 V when v,, = +1 V
+Q.44 For the op-amp circuit shown below, v, is approximately equal to
+10V
+10523 950 IMQ
+100kQ
+AWN ea
+W\—»—1-+ Yo
+95Q i 105Q IMQ
+(A) -10 V (B)-5 V (C) +5V (D) +10 V
+IN
+9/202008 MAIN PAPER - IN
+Q.45 In the amplifier circuit shown below, assume Vg = 0.7 V and the f of the transistor and the values
+of C; and C, are extremely high. If the amplifier is designed such that at the quiescent point its
+V,
+You! will be
+Va = x , where Vcc is the power supply voltage, its small signal voltage gain
+in
+10V
+(A) 3.75 (B) 4.5 (D) 19
+Q.46 The result of (45),, —(45),, expressed in 6-bit 2’s complement representation is
+(A) 011000 (B) 100111 (C) 101000 (D) 101001
+Q.47 The output F of the multiplexer circuit shown below expressed in terms of the inputs P, Q and R is
+R—l,
+>] 4x1
+Rh wux yL—F
+R—I,
+Bhan ald
+tame 2
+(A) F=P@®QOR (B) F=PQ+QR+RP
+(C) F=(P®Q)R (D) F=(P@Q)R
+Q.48 A part of a program written for an 8085 microprocessor is shown below. When the program
+execution reaches LOOP2, the value of register C will be
+SUBA
+MOV C,A
+LOOPI: INRA
+DAA
+JC LOOP2
+INRC
+JNC LOOP1
+LOOP2: NOP
+(A) 63H (B) 64H (C) 99H (D) 100HMAIN PAPER — IN
+2008
+The minimum sum of products form of the Boolean expression _ ey
+Q.49
+Y=PORS+PORS+PORS+PORS+PORS+PORS is
+(A)Y=PO0 +O0S (B) Y=PO+ORS
+()Y=PO+ORS (D) Y=OS+POR
+An X-ray tube is operated at 80 kV anode voltage. In order to filter the low intensity X-rays, a
+Q.50
+2.5 mm thick aluminum filter is used. It is given that at 80 kV anode voltage, the mass attenuation
+coefficients and densities of aluminum are 0.02 m’kg” and 2699 kgm?” respectively and for copper
+these are 0.075 m’kg'! and 8960 kgm® respectively. If a copper filter is to replace the aluminum
+filter with the same filtering effect, the thickness of the copper filter should be
+(A) 0.2 mm (B) 0.66 mm (C) 1.5mm (D) 5mm
+Q.51 A 5MHz acoustic pulse travels from a transducer through a 2m thick fat tissue before it
+encounters an interface with a liver tissue at normal incidence. The amplitude attenuation factors of
+fat and liver are 0.075 Npem"'/MHz and 0.1 Npem''/MHz respectively. The amplitude reflectivity
+coefficient of fat-liver interface is 0.1. Taking both attenuation and reflection losses into account,
+the amplitude loss (in dB) of echo pulse when it returns to the transducer is
+(A) 0.74 (B) -2.6 (C) -6 (D) -33
+Q.52 Consider a discrete-time LTI system with input x[”]=6[n]+6[n—1] and impulse response
+A{n] = d[n]— d[n —1]. The output of the system will be given by
+(A) d[n]—d[n-2] (B) d[n]-d[n—1]
+(C) d[n—1] + d[n-2] (D) d[n]+ d[n—1]+ d[n -2]
+Q.53 Consider a discrete-time system for which the input x[m] and the output y[m] are related
+1
+as y[n] = x[n] a" —1]. If y[n]=0 for n <0 and x{n] = d[n], then y[n] can be expressed in
+terms of the unit step u[n]as
+-1)" 1)" n n
+A>] dnl) 5] alr) (©) (3)"ufn] () (-3)"u{n]
+Q.54 If the bandwidth of a low-pass signal g(t) is 3 kHz, the bandwidth of g’(t) willbe
+3
+(A) 3 kHz (B) 3 kHz (C) 6 kHz (D) 9 kHz
+Q.55 Consider the AM signal s(t) = [1+ m(t)]cos(277, t). It is given that the bandwidth of the real,
+low-pass message signal m(t) is 2 kHz. If f. = 2 MHz, the bandwidth of the band-pass signal s(t)
+will be
+(A) 2.004 MHz (B) 2 MHz (C) 4 kHz (D) 2 kHz
+Q.56 Ten real, band-pass message signals, each of bandwidth 3 kHz, are to be frequency division
+multiplexed over a band-pass channel with bandwidth B kHz. If the guard band in between any two
+adjacent signals should be of 500 Hz width and there is no need to provide any guard band at the
+edges of the band-pass channel, the value of B should be at least
+(A) 30 (B) 34.5 @&) 35 (D) 35.5
+IN 11/220MAIN PAPER — IN
+2008
+The region of convergence of the z-transform of the discrete-time signal x[n] = 2” u[n] will be
+Q.57
+(A) |z|>2 (B) |z|<2 (©) [2 >> (D) || <5
+The step response of a linear time invariant system is y(t) = 5e7 u(t) , where u(t) is the unit step
+Q.58
+function. If the output of the system corresponding to an impulse input 5(t) is A(t), then A(t) is
+(A) — 5027! u(t) (B) Se!" 5(t)
+(C) Su(t) —50e 1" 5(t) (D) 55(t) —50e7 u(t)
+A 2A full-scale PMMC type de ammeter has a voltage drop of 100 mV at 2 A. The meter can be
+Q.59
+converted into a 10 A full-scale dc ammeter by connecting a
+(A) 12.5 mQ resistor in parallel with the meter
+(B) 12.5 mQ resistor in series with the meter
+(C) 50.0 mQ resistor in parallel with the meter
+(D) 50.0 mQ resistor in series with the meter
+A 3% digit, 200 mV full scale DVM has an accuracy specification of +0.5% of reading plus 5
+Q.60
+counts. When the meter reads 100 mV, the voltage being measured is
+(A) any value between 99.5 mV and 100.5 mV_(B) any value between 99.0 mV and 101.0 mV
+(C) exactly 99.5 mV (D) exactly 100 mV
+Q.61 A 230V, 5A, 50Hz single phase house service energy meter has a meter constant of
+360 rev/kWhr. The meter takes 50s for making 51 revolutions of the disc when connected to a
+10 kW, unity power factor load. The error in the reading of the meter is
+(A) 0% (B) + 0.5 % (C) -2.0% (D) +2.0%
+Q.62 The op-amp based circuit of a half wave rectifier electronic voltmeter shown below uses a PMMC
+ammeter with a full scale deflection (FSD) current of 1 mA and a coil resistance of 1 kQ. The value
+of R that gives FSD for a sinusoidal input voltage of 100 mV (RMS) is
+sinusoidal
+input ;
+'PMMC
+‘ammeter
+ER
+(A) 45Q (B) 67.5Q (C) 1002 (D) 144.40
+IN 12/202008 MAIN PAPER — IN
+Q.63 The x and y sensitivities of an analog oscilloscope are set as 2 ms/em and 1V/cm respectively. The
+trigger is set at 0 V with negative slope. An input of 2 cos(100 mt + 30°) V is fed to the y input of
+the oscilloscope. The waveform seen on the oscilloscope will be
+(A) (B)
+LZ ~ 7 i
+f \
+va \
+SN ao “a Ss
+(C) (D)
+aN \ Z
+a \ Ny Fé
+\ \ an Re
+N N ge es ~
+K(s+2)
+Q.64 The open loop transfer function of a unity feedback system is G(s) = Gris je+1-s)
+s+1+ji)is+1-J/
+The root locus plot of the system has
+(A) two breakaway points located at s = —0.59 and s =-3.41
+(B) one breakaway point located at s = -0.59
+(C) one breakaway point located at s = 3.41
+(D) one breakaway point located at s =—1 Al
+Q.65 Ifa first order system and its time response to a unit step input are as shown below, the gain K is
++ K ated
+ng I+st y(t)
+y
+[a
+t
+(A) 0.25 (B) 0.8 (Cc) 1 (D) 4
+IN 13/202008
+MAIN PAPER — IN
+Q.66
+The state space representation of a system is given by
+fs}
+x= x+ u
+0 -3 0
+y=[l 0]x
+Y(s)
+The transfer function
+of the system will be
+(s)
+(A) = Oy 3) wares” 5
+1 1 1
+= B ©) = D) =
+A closed loop control system is shown below. The range of the controller gain K,. which will
+Q.67
+make the real parts of all the closed loop poles more negative than —1 is
+re 1
+R(s) Slcdcbe! s(s+3) Ys)
+(A) K. >-4 (B) K. >0 (Cy Ray? (D) K, <2
+For the closed loop system shown below to be stable, the value of time delay T,, (in seconds)
+Q.68
+should be less than
+* 1
+a
+R(s)
+Y(s)
+es ———-
+a 4 4
+(A) 4 (B) 3 (C) 9 (D)
+A) — B) — Cc) — D) z
+Q.69
+A tissue with a refractive index 1.33 is introduced in one of the light paths of a Michelson
+interferometer operating with a monochromatic coherent light source of wavelength 589 nm. After
+the introduction of a tissue sample of thickness Af, the fringe pattern is observed to shift by
+50 fringes. If the thickness is 2 At, the fringe pattern will shift by
+(A) 25 fringes (B) 50 fringes (C) 100 fringes (D) 200 fringes
+Q.70
+In the process of non-destructive testing of a 10cm diameter cylinder, a cross-sectional (trans-
+axial) image of the cylinder is reconstructed with the help of parallel beam computer tomography
+technique. To realize a spatial resolution of 1 mm in the image, the minimum number of ray
+samples in each projection set and the minimum number of projection sets required are
+(A) 200 and 315 respectively (B) 100 and 315 respectively
+(C) 200 and 629 respectively (D) 100 and 629 respectively
+IN
+14/20MAIN PAPER — IN
+2008
+Common Data Questions
+Common Data for Questions 71, 72 and 73:
+A data acquisition system (DAS) shown below employs a successive approximation type 12-bit ADC
+having a conversion time of 5 ps.
+—>
+e—O
++ Filter
+Ci Filt s 8
+2 “ny uter & P
+a iS z
+oa Filter 2 a
+a Filter
+Q.71
+The quantization error of the ADC is
+(A) 0% (B) +0.012 % (C) +0.024 % (D) +0.048%
+Q.72
+The system is used as a single channel DAS with channel 1 selected as input to the ADC which is
+set in the continuous conversion mode. For avoiding aliasing error, the cutoff frequency f. of the
+filter in channel 1 should be
+(A) f < 100 kHz (B) f. = 100 kHz
+(C) 100 kHz < f. < 200 kHz (D) f- = 200 kHz
+Q.73
+If the multiplexer is controlled such that the channels are sequenced every 5 us as 1, 2, 1, 3, 1, 4, 1,
+2, 1,3, 1, 4, 1, »-~, the input connected to channel 1 will be sampled at the rate of
+(A) 25k samples/s (B) 50k samples/s (C) 100k samples/s (D) 200k samples/s
+Common Data for Questions 74 and 75:
+Laser light is generated by energizing helium-neon gas in a chamber. The ground and metastable states of
+helium are 0 eV and 20.61 eV respectively. The ground, higher and metastable energies of neon are 0 eV,
+18.70 eV and 20.66 eV respectively. The values of speed of light, Planck constant and charge of electron
+are 3 x 10° m/s, 6.625 x 10° Js and 1.6 x 10°’ C respectively.
+Q.74
+In this process, helium molecules
+(A) play no role
+(B) produce laser light
+(C) give energy to neon molecules
+(D) absorb energy from neon molecules
+Q.75
+Wavelength of laser light generated in this process is
+(A) 61.6 nm (B) 66.4 nm (C) 633.8 nm (D) 650.3 nm
+15/202008 MAIN PAPER — IN
+Linked Answer Questions: Q.76 to Q.85 carry two marks each
+Statement for Linked Answer Questions 76 and 77:
+In the Wheatstone bridge shown below the galvanometer G has a current sensitivity of 1 »A/mm, a
+resistance of 2.5 kQ and a scale resolution of 1 mm. Let AR be the minimum increase in R from its
+nominal value of 2kQ. that can be detected by this bridge.
+3kQ. 6kQ
+15V a
+x AKQ Vay
+N
+Q.76 When Ris 2kQ+AR, Vay is
+(A) 6 V (B) 6.0024 V (C) 6.0038 V (D) 6.005 V
+Q.77 The value of AR is approximately
+(A) 2.8 Q (B) 3.4.2 (Cy 5.2: 2 (D) 12 Q
+Statement for Linked Answer Questions 78 and 79:
+In the circuit shown below the steady-state is reached with the switch K open. Subsequently the switch is
+closed at timet = 0.
+t=0 L
+1H
+5V 22
+10 V
+sete
+Q.78 Attime t= 0", current J is
+(A) -> A (B) OA (C) ; A (D) oA
+Q.79 Attime t=0", Be.
+dt
+10
+(A) —5 A/s (B) as A/s (C) 0 A/s (D) 5 A/s
+IN 16/202008 MAIN PAPER — IN
+Statement for Linked Answer Questions 80 and 81:
+Consider the counter circuit shown below.
+1
+1 Q pa 1 Q Q
+Clock cP
+Kcr Ker
+¥
+Q.80 Inthe above figure, Y can be expressed as
+(A) Q,(Q; +Q,) (B) Q, +Q,Q,
+© QQ +Q,) (D) Q; +Q,Q,
+Q.81 The above circuit is a
+(A) Mod-8 Counter (B) Mod-9 Counter
+(C) Mod-10 Counter (D) Mod-11 Counter
+Statement for Linked Answer Questions 82 and 83:
+1+6s
+Consider a unity feedback system with open loop transfer function G(s) = (
+s°(1+s)(1+ 2s)
+Q.82 The phase crossover frequency of the system in radians per second is
+(A) 0.125 (B) 0.25 (C) 0.5 (D) 1
+Q.83 The gain margin of the system is
+(A) 0.125 (B) 0.25 (C) 0.5 (D) 1
+Statement for Linked Answer Questions 84 and 85:
+A unity feedback system has open loop transfer function G(s) = G ) The time at which the
+00
+s(s+p
+response to a unit step input reaches its peak is = seconds.
+Q.84 The damping coefficient for the closed loop system is
+(A) 0.4 (B) 0.6 (C) 0.8 (D) 1
+Q.85 The value of p is
+(A) 6 (B) 12 (C) 14 (D) 16
+END OF THE QUESTION PAPER
+17/20

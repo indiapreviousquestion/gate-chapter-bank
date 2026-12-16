@@ -1,0 +1,458 @@
+GATE 2019 General Aptitude (GA) Set-3
+Q.1 -
+Q. 5 carry one mark each.
+I am not sure if the bus that has been booked will be able to all the students.
+Q.1
+(A) sit (B) deteriorate (C) fill (D) accommodate
+The passengers were angry the airline staff about the delay.
+Q.2
+(A) on (B) about (C) with (D) towards
+Q.3
+The missing number in the given sequence 343, 1331, 4913 is
+(A) 3375 (B) 2744 (C) 2197 (D) 4096
+It takes two hours for a person X to mow the lawn. Y can mow the same lawn in four
+Q.4
+hours. How long (in minutes) will it take X and Y, if they work together to mow the lawn?
+(A) 60 (B) 80 (C) 90 (D) 120
+Newspapers are a constant source of delight and recreation for me. The trouble is that
+Qs
+Iread many of them.
+(A) even, quite (B) even, too
+(C) only, quite (D) only, too
+Q. 6-Q. 10 carry two marks each.
+How many integers are there between 100 and 1000 all of whose digits are even?
+Q.6
+(A) 60 (B) 80 (C) 100 (D) 90
+The ratio of the number of boys and girls who participated in an examination is 4:3. The
+Q.7
+total percentage of candidates who passed the examination is 80 and the percentage of girls
+who passed is 90. The percentage of boys who passed is
+(A) 55.50 (B) 72.50 (C) 80.50 (D) 90.00
+GA
+12GATE 2019 General Aptitude (GA) Set-3
+Qs
+An award-winning study by a group of researchers suggests that men are as prone to
+buying on impulse as women but women feel more guilty about shopping.
+Which one of the following statements can be inferred from the given text?
+(A) Some men and women indulge in buying on impulse
+(B) All men and women indulge in buying on impulse
+(C) Few men and women indulge in buying on impulse
+(D) Many men and women indulge in buying on impulse
+Given two sets X = {1, 2, 3} and Y = {2, 3, 4}, we construct a set Z of all possible
+Q.9
+fractions where the numerators belong to set X and the denominators belong to set Y. The
+product of elements having minimum and maximum values in the set Z is
+(A) 1/12 (B) 1/8 (C) 1/6 (D) 3/8
+Consider five people — Mita, Ganga, Rekha, Lakshmi and Sana. Ganga is taller than both
+Q.10
+Rekha and Lakshmi. Lakshmi is taller than Sana. Mita is taller than Ganga.
+Which of the following conclusions are true?
+1. Lakshmi is taller than Rekha
+2. Rekha is shorter than Mita
+3. Rekha is taller than Sana
+4. Sana is shorter than Ganga
+(A) 1 and 3
+(B) 3 only
+(C) 2 and 4
+(D) 1 only
+END OF THE QUESTION PAPER
+GA
+22GATE 2019 Electrical Engineering (Set No)
+Q. 1-Q. 25 carry ONE mark each.
+The inverse Laplace transform of H(s) = 3 fort > 0is
+Q.1
+s?+2s+1
+(A) 3te* +e (B) 3e*
+(C) 2te t+et (D) 4te +e
+Q.2
+M isa 2 x 2 matrix with eigenvalues 4 and 9. The eigenvalues of M? are
+(A) 4 and 9 (B) 2 and 3 (C) -2 and-3 (D) 16 and 81
+Q.3
+The partial differential equation
+2. 2. 2.
+eu (S =) = 0; where c # 0
+atz ax? | dy?,
+is known as
+(A) heat equation (B) wave equation
+(C) Poisson’s equation (D) Laplace equation
+Which one of the following functions is analytic in the region |z| < 1?
+Q.4
+z2-1 22-1 z?-1 z-1
+() Z+2 © 2-05 ( ) z+jo.5
+(A)
+zZ
+._ kT F
+Q.5
+The mean-square of a zero-mean random process is eo where k is Boltzmann’s constant, T
+is the absolute temperature, and C is a capacitance. The standard deviation of the random
+process is
+wz B) EE Og (p) =
+a4s?+ byst+cy
+Q.6
+A system transfer function is H(s) = . If ay = by = 0, and all other coefficients
+a2s*+ bys+cz
+are positive, the transfer function represents a
+(A) low pass filter
+(B) high pass filter
+(C) band pass filter
+(D) notch filter
+Q.7
+The symbols, a and T, represent positive quantities, and u(t) is the unit step function. Which
+one of the following impulse responses is NOT the output of a causal linear time-invariant
+system?
+(A) e**u(t) (B) eo e*Mu(t)
+(C1 +e*u(t) () e-**-Mu(t)
+A 5 kVA, 50 V/100 V, single-phase transformer has a secondary terminal voltage of 95 V
+Q.8
+when loaded. The regulation of the transformer is
+(A) 4.5% (B) 9% (C) 5% (D) 1%
+1/13GATE 2019 Electrical Engineering (Set No)
+Q.9 A six-pulse thyristor bridge rectifier is connected to a balanced three-phase, 50 Hz AC
+source. Assuming that the DC output current of the rectifier is constant, the lowest harmonic
+component in the AC input current is
+(A) 100 Hz (B) 150 Hz (C) 250 Hz (D) 300 Hz
+Q.10 The parameter of an equivalent circuit of a three-phase induction motor affected by reducing
+the mns value of the supply voltage at the rated frequency is
+(A) rotor resistance
+(B) rotor leakage reactance
+(C) magnetizing reactance
+(D) stator resistance
+Q.11 A three-phase synchronous motor draws 200 A from the line at unity power factor at rated
+load. Considering the same line voltage and load, the line current at a power factor of 0.5
+leading is
+(A) 100A (B) 200 A (C) 300A (D) 400A
+Q.12 In the circuit shown below, the switch is closed at t= 0. The value of @ in degrees which
+will give the maximum value of DC offset of the current at the time of switching is
+R=3.77 Q
+L=10 mH t=0
+€~ 1(f)=150 sin (377t + 6)
+(A) 60 (B) —45 (C) 90 (D) —30
+Q.13 The output response of a system is denoted as y(/), and its Laplace transform is given by
+_ 10
+Ys) ~ s(s?+s+100y2)"
+The steady state value of (¢) is
+wc (B) 10V2 Om (D) 1002
+1 1
+Q.14 The open loop transfer function of a unity feedback system is given by
+G( ) _ me 025s
+. an s
+In G(s) plane, the Nyquist plot of G(s) passes through the negative real axis at the point
+(A) (-0.5, j0) (B) (—0.75,j0) (©) (-1.25,j0) — (D) (-15,j0)
+Q.15 The characteristic equation of a linear time-invariant (LTI) system is given by
+A(s) = s* + 3s? +3s?+5+k=0.
+The system is BIBO stable if
+(A0<k<= (B)k >3
+(0<k<s (D)k >6
+EE 2/13GATE 2019 Electrical Engineering (Set No)
+Q.16 Given, V,, is the gate-source voltage, Vq, is the drain source voltage, and V;,, is the threshold
+voltage of an enhancement type NMOS transistor, the conditions for transistor to be biased
+in saturation are
+(A) Vos < Vini Vas = Vas — Ven
+(B) Ys o Vin i Vas - Vgs — Vin
+(C) Vgs > Vin; Vas < Vgs — Vin
+(D) ys < Vini Vas = Vos — Vin
+Q.17 A current controlled current source (CCCS) has an input impedance of 10 Q and output
+impedance of 100 kQ. When this CCCS is used in a negative feedback closed loop with a
+loop gain of 9, the closed loop output impedance is
+(A) 102 (B) 100 (C) 100kQ (D) 1000kQ
+Q.18 if f = 2x3 + 3y? + 4z, the value of line integral So gradf - dr evaluated over contour C
+formed by the segments (-3, -3, 2)—(2, -3, 2) (2, 6, 2) (2, 6, -1) is
+Q.19 The current J flowing in the circuit shown below in amperes (round off to one decimal
+place) is
+22 3Q
+WAV
+20 V=—_ ( tA sr
+Q.20 A co-axial cylindrical capacitor shown in Figure (i) has dielectric with relative permittivity
+€1= 2. When one-fourth portion of the dielectric is replaced with another dielectric of relative
+pennittivity ¢,2, as shown in Figure (ii), the capacitance is doubled. The value of ¢,2 is
+Figure (i) Figure (ii)
+EE 3/13GATE 2019 Electrical Engineering (Set No)
+Q.21
+The Y,,; matrix of a two-bus power system having two identical parallel lines connected
+between them in pu is given as
+y, [78 20
+bus ~~ |j20 —j8}
+The magnitude of the series reactance of each line in pu (round off up to one decimal
+place) is
+Q.22
+Five alternators each rated 5 MVA, 13.2 kV with 25% of reactance on its own base are
+connected in parallel to a busbar. The short-circuit level in MVA at the busbar is
+The total impedance of the secondary winding, leads, and burden of a 5 A CT is 0.01 Q. If
+Q.23
+the fault current is 20 times the rated primary current of the CT, the VA output of the CT is
+011
+Q.24
+The rank of the matrix,M=|1 0 1],is
+110
+The output voltage of a single-phase full bridge voltage source inverter is controlled by
+Q.25
+unipolar PWM with one pulse per half cycle. For the fundamental rms component of output
+voltage to be 75% of DC voltage, the required pulse width in degrees (round off up to one
+decimal place) is .
+4/13GATE 2019 Electrical Engineering (Set No)
+Q. 26 -—Q. 55 carry TWO marks each.
+Q.26 Consider a2 x 2 matrix M = [V1 V2], where, v, and v2 are the column vectors. Suppose
+T
+Mt= el where ut and uJ are the row vectors. Consider the following statements:
+- u : ,
+2
+Statement 1: uty, = 1 and uty, =1
+Statement 2: ul vz = 0 and us vy = 0
+Which of the following options is correct?
+(A) Statement 1 is true and statement 2 is false
+(B) Statement 2 is true and statement | is false
+(C) Both the statements are true
+(D) Both the statements are false
+Q.27 The closed loop line integral
+24+27+8
+dz
+z+2
+|zi=5
+evaluated counter-clockwise, is
+(A) +8j7 (B) —8jz (C) —4jnr (D) +4jz
+Q.28 A periodic function f(t), with a period of 27, is represented as its Fourier series,
+f(t) = ag + YP ay cos nt + YP_, by, sin nt.
+If
+_ Asint, 0O<t<7
+fo = { 0, m<t<2n”
+the Fourier series coefficients a, and b, of f(t) are
+(A) a, =4; by =0 (B) a, =F; b, =0
+(C) a, =0; b) = A/a (D) a, = 0; by =F
+EE 5/13GATE 2019 Electrical Engineering (Set No)
+Q.29 The asymptotic Bode magnitude plot of a minimum phase transfer function G(s) is shown
+below.
+|G(Gjo)| (dB)
+or — 20 dB/decade
+40
+— 40 dB/decade
+207
+0 |
+T
+1 10 120 @ (log scale)
+— 60 dB/decade
+Consider the following two statements.
+Statement I: Transfer function G(s) has three poles and one zero.
+Statement II: At very high frequency (©), the phase angle 24G(jw) = — =
+Which one of the following options is correct?
+(A) Statement I is true and statement II is false.
+(B) Statement I is false and statement II is true.
+(C) Both the statements are true.
+(D) Both the statements are false.
+Q.30 The transfer function of a phase lead compensator is given by
+D(s) = 3(s*37)
+1
+(s+7)
+The frequency (in rad/sec), at which 2D(jw) is maximum, is
+(a) Bi w@ (©) V3T (D) V3T2
+3T?
+Q.31 Consider a state-variable model of a system
+[2] — >| [al + (i r
+%] 70 1 |p 0
+y= olf]
+x
+where y is the output, and 7 is the input. The damping ratio € and the undamped natural
+frequency @, (rad/sec) of the system are given by
+(A)E= Gi oy = Ve BE=Va o,=4
+f=; on = VB M)é= VB; o, = Va
+Q.32 A moving coil instrument having a resistance of 10 Q, gives a full-scale deflection when the
+current is 10 mA. What should be the value of the series resistance, so that it can be used as
+a voltmeter for measuring potential difference up to 100 V?
+(A)9Q (B) 99 Q (C) 9902 (D) 9990 Q
+EE 6/13GATE 2019 Electrical Engineering (Set No)
+Q.33 The enhancement type MOSFET in the circuit below operates according to the square law.
+UnCox = 100 pA/V?, the threshold voltage (Vr) is 500 mV. Ignore channel length
+modulation. The output voltage Vout is
+Vpp= 2V
+(A) 100 mV (B) 500 mV (C) 600 mV (D) 2V
+Q.34 In the circuit below, the operational amplifier is ideal. If Vi = 10 mV and V2 = 50 mV, the
+output voltage (Vout) is
+100 kQ
+—.
+Lt
+10kQ
+viet -
+——o
+V20-L—}4— + Vou
+10 kQ
+[Joe
+(A) 100 mV (B) 400 mv (C) 500 mV (D) 600 mv
+TAZGATE 2019 Electrical Engineering (Set No)
+Q.35
+The output expression for the Karnaugh map shown below is
+PQ
+Rs 0 Ot 10
+00} 9 1 1 0
+01; 1 1 1 1
+WW} 1 J] 1 da]
+10} 0 | o | 0 | O
+(A) QR +S (B)QR +S
+(C)QR+S (D)QR+5
+In the circuit shown below, X and Y are digital inputs, and Z is a digital output. The
+Q.36
+equivalent circuit is a
+b>—~)—
+x
+: =S
+(A) NAND gate (B) NOR gate (C) XOR gate (D) XNOR gate
+ADC-DC buck converter operates in continuous conduction mode. It has 48 V input voltage,
+Q.37
+and it feeds a resistive load of 24 Q. The switching frequency of the converter is 250 Hz. If
+switch-on duration is 1 ms, the load power is
+(A)6W (B) 12 W (C) 24W (D) 48 W
+Q.38
+The line currents of a three-phase four wire system are square waves with amplitude of 100
+A. These three currents are phase shifted by 120° with respect to each other. The mms value
+of neutral current is
+A)OA 100 C) 100A D) 300A
+(A) BZA (©) (D)
+IfA = 2xi+ 3yj+4zk and u=x?+y?+2z?, then div(wA) at (1, 1, 1) is
+Q.39
+Q.40
+The probability of a resistor being defective is 0.02. There are 50 such resistors in a circuit.
+The probability of two or more defective resistors in the circuit (round off to two decimal
+places) is
+8/13GATE 2019 Electrical Engineering (Set No)
+A 0.1 iF capacitor charged to 100 V is discharged through a 1 kQ resistor. The time in ms
+Q.41
+(round off to two decimal places) required for the voltage across the capacitor to drop to 1 V
+is
+Q.42
+The current J flowing in the circuit shown below in amperes is
+Q.43
+The voltage across and the current through a load are expressed as follows
+v(e) = 170 sin (377¢ —2) V
+i(t) = 8cos(377t +2) A
+The average power in watts (round off to one decimal place) consumed by the load is
+The magnetic circuit shown below has uniform cross-sectional area and air gap of 0.2 cm.
+Q.44
+The mean path length of the core is 40 cm. Assume that leakage and fringing fluxes are
+negligible. When the core relative permeability is assumed to be infinite, the magnetic flux
+density computed in the air gap is 1 tesla. With same Ampere-tums, if the core relative
+permeability is assumed to be 1000 (linear), the flux density in tesla (round off to three
+decimal places) calculated in the air gap is .
+10cm
+| its |
+VUVUUVTG
+10 cm
+= 0.2cm
+Q.45 A single-phase transformer of rating 25 kVA, supplies a 12 kW load at power factor of 0.6
+lagging. The additional load at unity power factor in kW (round off to two decimal places)
+that may be added before this transformer exceeds its rated kVA is .
+9/13GATE 2019 Electrical Engineering (Set No)
+Q.46
+A 220 V DC shunt motor takes 3 A at no-load. It draws 25 A when running at full-load at
+1500 rpm. The armature and shunt resistances are 0.5 Q and 220 Q, respectively. The no-
+load speed in rpm (round off to two decimal places) is
+A delta-connected, 3.7 kW, 400 V(line), three-phase, 4-pole, 50-Hz squirrel-cage induction
+Q.47
+motor has the following equivalent circuit parameters per phase referred to the stator:
+Ry, = 5.390, Rp = 5.72.0, X, = Xp = 8.22 0. Neglect shunt branch in the equivalent
+circuit. The starting line current in amperes (round off to two decimal places) when it is
+connected to a 100 V (line), 10 Hz, three-phase AC source is
+A 220 V (line), three-phase, Y-connected, synchronous motor has a synchronous impedance
+Q.48
+of (0.25 + j2.5) Q/phase. The motor draws the rated current of 10 A at 0.8 pf leading. The
+ms value of line-to-line internal voltage in volts (round off to two decimal places) is
+A three-phase 50 Hz, 400 kV transmission line is 300 km long. The line inductance is
+Q.49
+1 mH/km per phase, and the capacitance is 0.01 1F/km per phase. The line is under open
+circuit condition at the receiving end and energized with 400 kV at the sending end, the
+receiving end line voltage in kV (round off to two decimal places) will be .
+A 30kV, 50 Hz, 50 MVA generator has the positive, negative, and zero sequence reactances
+Q.50
+of 0.25 pu, 0.15 pu, and 0.05 pu, respectively. The neutral of the generator is grounded with
+areactance so that the fault current for a bolted LG fault and that of a bolted three-phase fault
+at the generator terminal are equal. The value of grounding reactance in ohms (round off to
+one decimal place) is
+Q.51
+In the single machine infinite bus system shown below, the generator is delivering the real
+power of 0.8 pu at 0.8 power factor lagging to the infinite bus. The power angle of the
+generator in degrees (round off to one decimal place) is .
+Q.52
+In a 132 kV system, the series inductance up to the point of circuit breaker location is 50
+mH. The shunt capacitance at the circuit breaker terminal is 0.05 pF. ‘he critical value of
+resistance in ohms required to be connected across the circuit breaker contacts which will
+give no transient oscillation is
+10/13GATE 2019 Electrical Engineering (Set No)
+Q.53
+In a DC-DC boost converter, the duty ratio is controlled to regulate the output voltage at
+48 V. The input DC voltage is 24 V. The output power is 120 W. The switching frequency
+is 50 kHz. Assume ideal components and a very large output filter capacitor. The converter
+operates at the boundary between continuous and discontinuous conduction modes. The
+value of the boost inductor (in 1H) is
+A fully-controlled three-phase bridge converter is working from a 415 V, 50 Hz AC supply.
+Q.54
+It is supplying constant current of 100 A at 400 V to a DC load. Assume large inductive
+smoothing and neglect overlap. The ms value of the AC line current in amperes (round off
+to two decimal places) is
+Q.55
+A single-phase fully-controlled thyristor converter is used to obtain an average voltage of
+180 V with 10 A constant current to feed a DC load. It is fed from single-phase AC supply
+of 230 V, 50 Hz. Neglect the source impedance. The power factor (round off to two decimal
+places) of AC mains is .
+11/13Q.No. Type Section Key Marks
+1 McQ GA D 1
+2 McQ GA Cc 1
+3 McQ GA Cc 1
+4 McQ GA B 1
+5 McQ GA D 1
+6 MCQ GA Cc 2
+7 McQ GA B 2
+8 McQ GA A 2
+9 McQ GA D 2
+10 McQ GA Cc 2
+1 MCQ EE Cc 1
+2 MCQ EE D 1
+3 McQ EE B 1
+4 MCQ EE B 1
+5 MCQ EE B 1
+6 MCQ EE A 1
+7 MCQ EE Cc 1
+8 McQ EE Cc 1
+9 McQ EE Cc 1
+10 McQ EE Cc 1
+11 MCQ EE D 1
+12 MCQ EE B 1
+13 MCQ EE A 1Q.No. Type Section Key Marks
+14 McQ EE A 1
+15 MCQ EE € 1
+16 McQ EE B 1
+17 MCQ EE D iL
+18 NAT EE 139 to 139 1
+19 NAT EE 1.3to1.5 1
+20 NAT EE 9to11 1
+21 NAT EE 0.095 to 0.105 1
+22 NAT EE 100 to 100 1
+23 NAT EE 100 to 100 1
+24 NAT EE 3to3 1
+25 NAT EE 111.0 to 115.0 1
+26 MCQ EE Cc 2
+27 MCQ EE A 2
+28 MCQ EE D 2
+29 MCQ EE B 2
+30 MCQ EE B 2
+31 McQ EE A 2
+32 MCQ EE D 2
+33 McQ EE Cc 2
+34 MCQ EE B 2
+35 MCQ EE A 2
+36 MCQ EE Cc 2Q.No. Type Section Key Marks
+37 McQ EE AORC 2
+38 MCQ EE € 2)
+39 NAT EE 45 to 45 2
+40 NAT EE 0.25 to 0.27 2
+41 NAT EE 0.45 to 0.47 2
+42 NAT EE O0tod 2
+43 NAT EE 585.0 to 590.0 2
+44 NAT EE 0.820 to 0.850 2
+45 NAT EE 7.10 to 7.30 2
+46 NAT EE 1564.00 to 1596.00 2
+47 NAT EE 13.00 to 16.00 2
+48 NAT EE 240.00 to 250.00 2
+49 NAT EE 414.00 to 423.00 2
+50 NAT EE 1.7 to 1.9 2
+51 NAT EE 19.0 to 22.0 2
+52 NAT EE 500 to 500 2
+53 NAT EE 24 to 24 2
+54 NAT EE 81.00 to 82.00 2
+55 NAT EE 0.75 to 0.80 2

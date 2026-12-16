@@ -1,0 +1,840 @@
+2012                                                                       Question Booklet Code          A
+          EC : ELECTRONICS AND COMMUNICATION ENGINEERING
+Duration: Three Hours                                                                     Maximum Marks: 100
+Read the following instructions carefully.
+
+    1. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator.
+    2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal
+       and read the instructions printed on the ORS carefully. If you find that the Question Booklet Code
+       printed at the right hand top corner of this page does not match with the Booklet Code on the ORS,
+       exchange the booklet immediately with a new sealed Question Booklet.
+    3. On the right half of the ORS, using ONLY a black ink ball point pen, (i) darken the bubble
+       corresponding to your test paper code and the appropriate bubble under each digit of your registration
+       number and (ii) write your registration number, your name and name of the examination centre and
+       put your signature at the specified location.
+    4. This Question Booklet contains 20 pages including blank pages for rough work. After you are
+       permitted to open the seal, please check all pages and report discrepancies, if any, to the invigilator.
+    5. There are a total of 65 questions carrying 100 marks. All these questions are of objective type. Each
+       question has only one correct answer. Questions must be answered on the left hand side of the ORS
+       by darkening the appropriate bubble (marked A, B, C, D) using ONLY a black ink ball point pen
+       against the question number. For each question darken the bubble of the correct answer. More
+       than one answer bubbled against a question will be treated as an incorrect response.
+    6. Since bubbles darkened by the black ink ball point pen cannot be erased, candidates should darken
+       the bubbles in the ORS very carefully.
+    7. Questions Q.1 – Q.25 carry 1 mark each. Questions Q.26 – Q.55 carry 2 marks each. The 2 marks
+       questions include two pairs of common data questions and two pairs of linked answer questions. The
+       answer to the second question of the linked answer questions depends on the answer to the first
+       question of the pair. If the first question in the linked pair is wrongly answered or is unattempted, then
+       the answer to the second question in the pair will not be evaluated.
+    8. Questions Q.56 – Q.65 belong to General Aptitude (GA) section and carry a total of 15 marks.
+       Questions Q.56 – Q.60 carry 1 mark each, and questions Q.61 – Q.65 carry 2 marks each.
+    9. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.
+       For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks questions,
+       ⅔ mark will be deducted for each wrong answer. However, in the case of the linked answer question
+       pair, there will be negative marks only for wrong answer to the first question and no negative marks
+       for wrong answer to the second question.
+    10. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall.
+    11. Rough work can be done on the question paper itself. Blank pages are provided at the end of the
+        question paper for rough work.
+    12. Before the start of the examination, write your name and registration number in the space provided
+        below using a black ink ball point pen.
+
+              Name
+
+              Registration Number            EC
+EC-A                                                                                                         1/20
+2012                                                                                              ELECTRONICS & COMMN. ENGG. - EC
+
+
+Q. 1 – Q. 25 carry one mark each.
+ Q.1   The current ib through the base of a silicon npn transistor is 1  0.1 cos(10000 t ) mA . At 300 K,
+       the r in the small signal model of the transistor is
+                                                 ib B        C
+
+                                                                    r                     r0
+
+
+                                                                         E
+
+       (A) 250                          (B) 27.5                            (C) 25                  (D) 22.5 
+ Q.2   The power spectral density of a real process X(t) for positive frequencies is shown below. The
+       values of E[X2(t)] and E[ X (t )] , respectively, are
+                                           SX(ω)
+
+                                                                          400 d(w-104)
+                                                 6
+
+
+
+
+                                                 0             9         10     11    ω (103 rad/s)
+
+       (A) 6000/π, 0                                                          (B) 6400/π, 0
+       (C) 6400/π, 20 /( 2 )                                                 (D) 6000/π, 20 /( 2 )
+ Q.3   In a baseband communications link, frequencies upto 3500 Hz are used for signaling. Using a
+       raised cosine pulse with 75% excess bandwidth and for no inter-symbol interference, the maximum
+       possible signaling rate in symbols per second is
+       (A) 1750                          (B) 2625       (C) 4000                         (D) 5250
+                                                  
+ Q.4   A plane wave propagating in air with E  (8 aˆ x  6 aˆ y  5 aˆ z ) e j (w t 3 x 4 y ) V/m is incident on a
+                                                           
+       perfectly conducting slab positioned at x  0 . The E field of the reflected wave is
+
+       (A) ( 8 aˆ x  6 aˆ y  5 aˆ z ) e j (w t 3 x 4 y ) V/m
+       (B) ( 8 aˆ x  6 aˆ y  5 aˆ z ) e j (w t 3 x 4 y ) V/m
+       (C) ( 8 aˆ x  6 aˆ y  5 aˆ z ) e j (w t 3 x 4 y ) V/m
+       (D) ( 8 aˆ x  6 aˆ y  5 aˆ z ) e j (w t 3 x 4 y ) V/m
+ Q.5   The electric field of a uniform plane electromagnetic wave in free space, along the positive
+                                
+       x direction, is given by E  10 aˆ y  j aˆ z  e  j 25x . The frequency and polarization of the wave,
+       respectively, are
+       (A) 1.2 GHz and left circular                                          (B) 4 Hz and left circular
+       (C) 1.2 GHz and right circular                                         (D) 4 Hz and right circular
+EC-A                                                                                                                          2/20
+2012                                                                                 ELECTRONICS & COMMN. ENGG. - EC
+
+
+ Q.6    Consider the given circuit.
+                                            A
+
+                                            CLK
+
+
+
+                                            B
+        In this circuit, the race around
+        (A) does not occur                                   (B) occurs when CLK = 0
+        (C) occurs when CLK = 1 and A = B = 1                (D) occurs when CLK = 1 and A = B = 0
+ Q.7    The output Y of a 2-bit comparator is logic 1 whenever the 2-bit input A is greater than the 2-bit
+        input B. The number of combinations for which the output is logic 1, is
+        (A) 4                    (B) 6                      (C) 8                      (D) 10
+ Q.8    The i-v characteristics of the diode in the circuit given below are
+                                                    v  0.7
+                                                            A, v  0.7 V
+                                               i   500
+                                                   
+                                                         0 A, v  0.7 V
+                                                    1k
+                                                                 i
+                                            +                    +
+                                                                      v
+                                            - 10V                 -
+
+
+        The current in the circuit is
+        (A) 10 mA                 (B) 9.3 mA                (C) 6.67 mA          (D) 6.2 mA
+ Q.9    In the following figure, C1 and C2 are ideal capacitors. C1 has been charged to 12 V before the ideal
+        switch S is closed at t = 0. The current i(t) for all t is
+                                                         S           t =0
+
+                                             C1                               C2
+                                                        i(t)
+
+
+
+
+        (A) zero                                             (B) a step function
+        (C) an exponentially decaying function               (D) an impulse function
+ Q.10   The average power delivered to an impedance (4  j3) by a current 5cos(100 t  100) A is
+
+        (A) 44.2 W               (B) 50 W               (C) 62.5 W               (D) 125 W
+                                                        1
+ Q.11   The unilateral Laplace transform of f (t) is 2        . The unilateral Laplace transform of t f (t ) is
+                                                     s  s 1
+                    s                                                   2s  1
+        (A)                                                 (B) 
+              ( s  s  1) 2
+                 2
+                                                                    ( s  s  1) 2
+                                                                          2
+
+
+                  s                                                   2s  1
+        (C)                                                  (D)
+            ( s  s  1) 2
+               2
+                                                                 ( s  s  1) 2
+                                                                    2
+
+
+EC-A                                                                                                             3/20
+2012                                                                                   ELECTRONICS & COMMN. ENGG. - EC
+
+
+ Q.12   With initial condition x(1)  0.5 , the solution of the differential equation,
+          dx
+        t     x  t is
+          dt
+
+        (A) x  t 
+                      1
+                                 (B) x  t 2 
+                                                  1               t2             (D) x 
+                                                                                            t
+                                                                  (C) x 
+                      2                           2                2                       2
+ Q.13   The diodes and capacitors in the circuit shown are ideal. The voltage v(t) across the diode D1 is
+
+                                                  C1       v(t)
+                                                                       D2
+
+                                       +
+                                 cos(wt)                          D1            C2
+                                       -
+
+
+
+        (A) cos(w t )  1        (B) sin (w t )                   (C) 1  cos(w t )      (D) 1  sin (w t )
+ Q.14   In the circuit shown
+                                                       5 Volts
+
+                                            A
+                                                       C
+
+                                            B
+
+                                                                       Y
+
+                                                  C
+
+
+                                            A          B
+
+
+
+
+        (A) Y  A B  C                                           (B) Y  ( A  B) C
+        (C) Y  ( A  B ) C                                       (D) Y  A B  C
+ Q.15   A source alphabet consists of N symbols with the probability of the first two symbols being the
+        same. A source encoder increases the probability of the first symbol by a small amount  and
+        decreases that of the second by  . After encoding, the entropy of the source
+        (A) increases                                             (B) remains the same
+        (C) increases only if N = 2                               (D) decreases
+ Q.16   A coaxial cable with an inner diameter of 1 mm and outer diameter of 2.4 mm is filled with a
+                                                                                   109
+        dielectric of relative permittivity 10.89. Given 0  4 107 H m ,  0         F m , the
+                                                                                    36
+        characteristic impedance of the cable is
+        (A) 330                 (B) 100                (C) 143.3               (D) 43.4 
+ Q.17   The radiation pattern of an antenna in spherical co-ordinates is given by
+                                                F ( )  cos4  ; 0     / 2
+        The directivity of the antenna is
+        (A) 10 dB                (B) 12.6 dB                      (C) 11.5 dB            (D) 18 dB
+EC-A                                                                                                               4/20
+2012                                                                                                  ELECTRONICS & COMMN. ENGG. - EC
+
+
+        If x [n]  (1 / 3)        (1 / 2) n u[n] , then the region of convergence (ROC) of its Z-transform in the
+                             n
+ Q.18
+        Z-plane will be
+        (A)   1
+              3
+                   z 3              (B)   1
+                                            3
+                                                 z  12                (C)   1
+                                                                              2
+                                                                                         z 3          (D)   1
+                                                                                                              3
+                                                                                                                   z
+ Q.19   In the sum of products function f ( X , Y , Z )                (2, 3, 4, 5) , the prime implicants are
+        (A) X Y , X Y                                                   (B) X Y , X Y Z , X Y Z
+        (C) X Y Z , X Y Z , X Y                                         (D) X Y Z , X Y Z , X Y Z , X Y Z
+ Q.20   A system with transfer function
+                                                         ( s 2  9 ) ( s  2)
+                                                  G( s) 
+                                                     ( s  1) ( s  3) ( s  4)
+        is excited by sin (w t ) . The steady-state output of the system is zero at
+        (A) w  1 rad/s                               (B) w  2 rad/s
+        (C) w  3 rad/s                               (D) w  4 rad/s
+ Q.21   The impedance looking into nodes 1 and 2 in the given circuit is
+                                                               ib
+
+
+                                                               1k                    99ib
+
+                                                         9k
+                                                                                  1
+                                                                100
+                                                                                  2
+
+
+        (A) 50                 (B) 100                 (C) 5 k                                       (D) 10.1 k
+ Q.22   In the circuit shown below, the current through the inductor is
+
+
+                                                                                               j1 
+                                                      1
+                                                                              1       0A
+
+                                                           1       0V             1       0V
+                                                     -          +                     +          -
+                                                               1     0A
+
+                                                     - j1                                 1
+
+
+
+
+                2                           1                      1
+        (A)         A                (B)        A            (C)        A             (D) 0 A
+              1 j                         1 j                   1 j
+ Q.23   Given
+                   1         2
+        f ( z)                . If C is a counterclockwise path in the z-plane such that z  1  1 , the value of
+                 z 1 z  3
+          1
+        2 j C   f ( z ) dz is
+
+        (A) –2                        (B) –1                            (C) 1                           (D)   2
+EC-A                                                                                                                              5/20
+2012                                                                               ELECTRONICS & COMMN. ENGG. - EC
+
+
+ Q.24   Two independent random variables X and Y are uniformly distributed in the interval [–1, 1]. The
+        probability that max[X, Y] is less than 1 2 is
+
+        (A) 3 4                  (B) 9 16                  (C) 1 4                    (D) 2 3
+
+ Q.25   If x   1 , then the value of x x is
+
+        (A) e  / 2             (B) e / 2                (C) x                      (D) 1
+
+Q. 26 to Q. 55 carry two marks each.
+ Q.26   The source of a silicon (ni = 1010 per cm3) n-channel MOS transistor has an area of 1 sq µm and a
+        depth of 1 µm. If the dopant density in the source is 1019/cm3, the number of holes in the source
+        region with the above volume is approximately
+        (A) 107                  (B) 100                   (C) 10                     (D) 0
+
+ Q.27   A BPSK scheme operating over an AWGN channel with noise power spectral density of N 0 2 ,
+                                                  2E                              2E
+        uses equiprobable signals s1 (t )            sin (wc t ) and s2 (t )      sin (wc t ) over the symbol
+                                                   T                              T
+        interval (0, T). If the local oscillator in a coherent receiver is ahead in phase by 45 with respect to
+        the received signal, the probability of error in the resulting system is
+
+                2E                     E                       E                        E 
+        (A) Q      
+                                (B) Q      
+                                                          (C) Q       
+                                                                                     (D) Q       
+                                                                                                    
+                N 0                    N 0                     2N 0                     4N 0 
+
+ Q.28   A transmission line with a characteristic impedance of 100 is used to match a 50 section to a
+        200 section. If the matching is to be done both at 429 MHz and 1 GHz, the length of the
+        transmission line can be approximately
+        (A) 82.5 cm              (B) 1.05 m                (C) 1.58 m                 (D) 1.75 m
+                                                                              t
+ Q.29   The input x(t) and output y(t) of a system are related as y (t )     x( ) cos(3 ) d . The system is
+                                                                             
+
+        (A) time-invariant and stable                      (B) stable and not time-invariant
+        (C) time-invariant and not stable                  (D) not time-invariant and not stable
+
+ Q.30   The feedback system shown below oscillates at 2 rad/s when
+
+                               R(s) +                   K ( s  1)                     Y(s)
+                                                     s  as 2  2 s  1
+                                                      3
+
+                                        -
+
+
+
+        (A) K = 2 and a = 0.75                             (B) K = 3 and a = 0.75
+        (C) K = 4 and a = 0.5                              (D) K = 2 and a = 0.5
+
+ Q.31   The Fourier transform of a signal h(t) is H ( j w)  (2 cosw) (sin 2w) / w . The value of h(0) is
+
+        (A) 1/4                  (B) 1/2                   (C) 1                      (D) 2
+EC-A                                                                                                               6/20
+2012                                                                                       ELECTRONICS & COMMN. ENGG. - EC
+
+
+ Q.32   The state variable description of an LTI system is given by
+                                           x1   0 a1 0   x1   0 
+                                                               
+                                           x 2    0 0 a 2   x2    0  u
+                                           x   a              
+                                           3   3 0 0   x3   1 
+                                                                 x1 
+                                                                 
+                                                   y  1 0 0  x2 
+                                                                x 
+                                                                 3
+        where y is the output and u is the input. The system is controllable for
+        (A) a1  0 , a 2  0 , a3  0                           (B) a1  0 , a 2  0 , a3  0
+        (C) a1  0 , a 2  0 , a3  0                           (D) a1  0 , a 2  0 , a3  0
+
+ Q.33   Assuming both the voltage sources are in phase, the value of R for which maximum power is
+        transferred from circuit A to circuit B is
+                                                         2             R
+
+
+
+
+                                              +                             - j1          +
+                                                  10 V                                         3V
+                                              -                                            -
+
+                                                   Circuit A          Circuit B
+
+
+        (A) 0.8                   (B) 1.4                     (C) 2                         (D) 2.8 
+
+ Q.34   Consider the differential equation
+
+         d 2 y (t )    dy(t )                                              dy
+              2
+                    2         y (t )  d (t ) with y (t ) t 0  2 and           0.
+           dt           dt                                                 dt t 0
+
+                                    dy
+        The numerical value of               is
+                                    dt t 0
+
+        (A) –2                     (B) –1                       (C) 0                          (D) 1
+
+ Q.35   The    direction of      vector     A is          radially outward from the             origin, with   A  k rn
+        where r 2  x 2  y 2  z 2 and k is a constant. The value of n for which   A  0 is
+
+        (A) –2                     (B) 2                        (C) 1                          (D) 0
+
+ Q.36   A fair coin is tossed till a head appears for the first time. The probability that the number of
+        required tosses is odd, is
+        (A) 1/3                    (B) 1/2                      (C) 2/3                        (D) 3/4
+
+
+
+
+EC-A                                                                                                                   7/20
+2012                                                                           ELECTRONICS & COMMN. ENGG. - EC
+
+
+ Q.37   In the CMOS circuit shown, electron and hole mobilities are equal, and M1 and M2 are equally
+        sized. The device M1 is in the linear region if
+                                                              5V
+
+                                                                   M1
+                                                                 |VTp|=1V
+                                              Vin
+
+                                                                 VTn=1V
+                                                                   M2
+
+
+        (A) Vin < 1.875 V
+        (B) 1.875 V < Vin < 3.125 V
+        (C) Vin > 3.125 V
+        (D) 0 < Vin < 5 V
+ Q.38   A binary symmetric channel (BSC) has a transition probability of 1/8. If the binary transmit symbol
+        X is such that P(X=0) = 9/10, then the probability of error for an optimum receiver will be
+        (A) 7/80                (B) 63/80                   (C) 9/10                (D) 1/10
+
+ Q.39   The signal m(t) as shown is applied both to a phase modulator (with k p as the phase constant) and
+        a frequency modulator (with k f as the frequency constant) having the same carrier frequency.
+                                      m(t)
+                                         2
+
+
+                                 -2       0         2   4       6      8 t (seconds)
+
+                                         -2
+
+        The ratio k p k f (in rad/Hz) for the same maximum phase deviation is
+
+        (A) 8π                  (B) 4π                      (C) 2π                  (D) π
+ Q.40   The magnetic field along the propagation direction inside a rectangular waveguide with the cross-
+        section shown in the figure is
+        H z  3 cos(2.094  102 x) cos(2.618  102 y ) cos(6.283  1010 t   z )
+
+                                                    Y
+
+
+
+                                              1.2 cm
+
+                                                        3 cm            X
+        The phase velocity v p of the wave inside the waveguide satisfies
+
+        (A) v p  c             (B) v p  c                 (C) 0  v p  c         (D) v p  0
+EC-A                                                                                                       8/20
+2012                                                                                       ELECTRONICS & COMMN. ENGG. - EC
+
+
+ Q.41   The circuit shown is a
+
+                                                                       R2
+
+                                                 C      R1             +5V
+                                             +                     -                +
+                                     Input                                            Output
+                                             -                     +                -
+                                                                       -5V
+
+                                                 1
+        (A) low pass filter with f3dB =                  rad/s
+                                           ( R1  R2 ) C
+                                           1
+        (B) high pass filter with f3dB =       rad/s
+                                          R1C
+                                          1
+        (C) low pass filter with f3dB =       rad/s
+                                         R1C
+                                                1
+        (D) high pass filter with f3dB =                rad/s
+                                          ( R1  R2 ) C
+
+ Q.42   Let y[n] denote the convolution of h[n] and g[n], where h [n]  (1 / 2) n u[n] and g[n] is a causal
+        sequence. If y[0] = 1 and y[1] = 1/2, then g[1] equals
+        (A) 0                    (B) 1/2                     (C) 1                           (D) 3/2
+
+ Q.43   The state transition diagram for the logic circuit shown is
+
+
+                                                                   2-1 MUX
+                                                 D     Q
+                                                                       X1
+                                                                        Y
+                                                 CLK               X0
+                                                       Q            Select
+
+                                                                        A
+                  A=1             A=0                                        A=0             A=0
+
+                          A=1                                                       A=1
+        (A)                                                  (B)
+                  Q=0             Q=1                                        Q=0             Q=1
+                          A=0                                                        A=1
+
+
+
+                   A=0            A=1                                         A=1              A=1
+
+                          A=0                                                         A=0
+        (C)                                                  (D)
+                  Q=0             Q=1                                         Q=0              Q=1
+                          A=1                                                         A=0
+
+
+
+
+EC-A                                                                                                                   9/20
+2012                                                                                            ELECTRONICS & COMMN. ENGG. - EC
+
+
+ Q.44   The voltage gain Av of the circuit shown below is
+                                                                       13.7 Volts
+
+                                                                                   12k
+
+                                                                                     C     vo
+                                                               100k
+                                                           C
+                                                                                   =100
+                                             vi                10k
+
+
+
+
+        (A)   Av  200           (B)       Av  100                 (C)       Av  20             (D)        Av  10
+
+ Q.45   If VA  VB  6 V, then VC  VD is
+                                    R                 VA       2             VB R
+
+                                R
+                                       R                                            R             -
+                                                                                                      10 V
+                                                  R            1         R                       +
+                                                                                           R
+                                        + -           VC                      VD
+                                         5V                    2A
+
+        (A) –5 V                 (B) 2 V                            (C) 3 V                       (D) 6 V
+
+ Q.46   The maximum value of f ( x)  x 3  9 x 2  24 x  5 in the interval [1, 6] is
+
+        (A) 21                   (B) 25                             (C) 41                        (D) 46
+
+
+ Q.47   Given that
+           5  3         1 0
+        A        and I       , the value of A 3 is
+          2    0          0 1 
+        (A) 15 A + 12 I                                             (B) 19 A + 30 I
+        (C) 17 A + 15 I                                             (D) 17 A + 21 I
+
+
+
+
+EC-A                                                                                                                       10/20
+2012                                                                               ELECTRONICS & COMMN. ENGG. - EC
+
+
+Common Data Questions
+ Common Data for Questions 48 and 49:
+
+ With 10 V dc connected at port A in the linear nonreciprocal two-port network shown below, the following
+ were observed:
+
+              (i) 1  connected at port B draws a current of 3 A
+              (ii) 2.5  connected at port B draws a current of 2 A
+
+                                          +
+                                      A                                        B
+
+                                          -
+ Q.48    With 10 V dc connected at port A, the current drawn by 7  connected at port B is
+        (A) 3/7 A             (B) 5/7 A                 (C) 1 A               (D) 9/7 A
+
+ Q.49   For the same network, with 6 V dc connected at port A, 1  connected at port B draws 7/3 A.
+        If 8 V dc is connected to port A, the open circuit voltage at port B is
+        (A) 6 V                   (B) 7 V                   (C) 8 V                  (D) 9 V
+
+
+
+
+ Common Data for Questions 50 and 51:
+ In the three dimensional view of a silicon n-channel MOS transistor shown below, d= 20 nm. The
+ transistor is of width 1 m. The depletion width formed at every p-n junction is 10 nm. The relative
+ permittivities of Si and SiO2, respectively, are 11.7 and 3.9, and 0 = 8.9  10-12 F/m.
+
+                                                                         1m
+
+
+                                                           G
+
+
+                           D                               1nm                     1m
+
+
+                  0.2m                                                  0.2m
+                           D      d                         d      S
+
+                          0.2m              p substrate         0.2m
+
+                                              B
+
+ Q.50    The gate-source overlap capacitance is approximately
+        (A) 0.7 fF             (B) 0.7 pF              (C) 0.35 fF                   (D) 0.24 pF
+
+ Q.51   The source-body junction capacitance is approximately
+        (A) 2 fF                  (B) 7 fF                  (C) 2 pF                 (D) 7 pF
+
+
+EC-A                                                                                                          11/20
+2012                                                                                   ELECTRONICS & COMMN. ENGG. - EC
+
+
+Linked Answer Questions
+
+ Statement for Linked Answer Questions 52 and 53:
+                                                                                           
+ An infinitely long uniform solid wire of radius a carries a uniform dc current of density j .
+
+
+ Q.52    The magnetic field at a distance r from the center of the wire is proportional to
+
+        (A) r for r < a and 1 r 2 for r > a                       (B) 0 for r < a and 1 r for r > a
+        (C) r for r < a and 1 r for r > a                         (D) 0 for r < a and 1 r 2 for r > a
+
+ Q.53   A hole of radius b (b < a) is now drilled along the length of the wire at a distance d from the center
+        of the wire as shown below.
+
+
+
+                                                                           b
+                                                                       d
+
+
+                                                                   a
+
+
+
+        The magnetic field inside the hole is
+        (A) uniform and depends only on d                         (B) uniform and depends only on b
+        (C) uniform and depends on both b and d                   (D) non uniform
+
+
+ Statement for Linked Answer Questions 54 and 55:
+
+ The transfer function of a compensator is given as
+                                                                  sa
+                                                     Gc ( s )        .
+                                                                  sb
+
+ Q.54    Gc (s) is a lead compensator if
+        (A) a =1, b = 2                                           (B) a = 3, b = 2
+        (C) a = –3, b = –1                                        (D) a = 3, b = 1
+
+ Q.55   The phase of the above lead compensator is maximum at
+
+        (A)    2 rad/s           (B)       3 rad/s                (C)      6 rad/s       (D) 1 / 3 rad/s
+
+
+
+
+EC-A                                                                                                              12/20
+2012                                                                          ELECTRONICS & COMMN. ENGG. - EC
+
+
+General Aptitude (GA) Questions (Compulsory)
+
+Q. 56 – Q. 60 carry one mark each.
+
+ Q.56   If (1.001)1259 = 3.52 and (1.001)2062 = 7.85, then (1.001)3321 =
+        (A) 2.23                 (B) 4.33                 (C) 11.37              (D) 27.64
+
+ Q.57   Choose the most appropriate alternative from the options given below to complete the following
+        sentence:
+        If the tired soldier wanted to lie down, he ___ the mattress out on the balcony.
+        (A) should take
+        (B) shall take
+        (C) should have taken
+        (D) will have taken
+
+ Q.58   Choose the most appropriate word from the options given below to complete the following
+        sentence:
+
+        Given the seriousness of the situation that he had to face, his ___ was impressive.
+        (A) beggary              (B) nomenclature         (C) jealousy           (D) nonchalance
+
+ Q.59   Which one of the following options is the closest in meaning to the word given below?
+
+        Latitude
+        (A) Eligibility          (B) Freedom              (C) Coercion           (D) Meticulousness
+
+ Q.60   One of the parts (A, B, C, D) in the sentence given below contains an ERROR. Which one of the
+        following is INCORRECT?
+
+        I requested that he should be given the driving test today instead of tomorrow.
+        (A) requested that
+        (B) should be given
+        (C) the driving test
+        (D) instead of tomorrow
+
+Q. 61 - Q. 65 carry two marks each.
+ Q.61   One of the legacies of the Roman legions was discipline. In the legions, military law prevailed
+        and discipline was brutal. Discipline on the battlefield kept units obedient, intact and fighting,
+        even when the odds and conditions were against them.
+
+        Which one of the following statements best sums up the meaning of the above passage?
+        (A) Thorough regimentation was the main reason for the efficiency of the Roman legions even in
+            adverse circumstances.
+        (B) The legions were treated inhumanly as if the men were animals.
+        (C) Discipline was the armies’ inheritance from their seniors.
+        (D) The harsh discipline to which the legions were subjected to led to the odds and conditions being
+            against them.
+EC-A                                                                                                       13/20
+2012                                                                            ELECTRONICS & COMMN. ENGG. - EC
+
+
+
+
+ Q.62   Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total
+        money value of the notes is Rs. 230. The number of Rs. 10 notes that Raju has is
+        (A) 5                   (B) 6                    (C) 9                    (D) 10
+
+ Q.63   There are eight bags of rice looking alike, seven of which have equal weight and one is slightly
+        heavier. The weighing balance is of unlimited capacity. Using this balance, the minimum number
+        of weighings required to identify the heavier bag is
+        (A) 2                   (B) 3                    (C) 4                    (D) 8
+
+ Q.64   The data given in the following table summarizes the monthly budget of an average household.
+
+                                        Category                 Amount (Rs.)
+                                        Food                        4000
+                                        Clothing                    1200
+                                        Rent                        2000
+                                        Savings                     1500
+                                        Other expenses              1800
+
+        The approximate percentage of the monthly budget NOT spent on savings is
+        (A) 10%                 (B) 14%                  (C) 81%                  (D) 86%
+
+ Q.65   A and B are friends. They decide to meet between 1 PM and 2 PM on a given day. There is a
+        condition that whoever arrives first will not wait for the other for more than 15 minutes. The
+        probability that they will meet on that day is
+        (A) 1/4                 (B) 1/16                 (C) 7/16                 (D) 9/16
+
+
+
+                              END OF THE QUESTION PAPER
+
+
+
+
+EC-A                                                                                                       14/20
+                           GATE 2012 ‐ Answer Key ‐ Paper : EC
+
+Paper   Question no. Code : A         Code : B        Code : C       Code : D
+ EC          1       C                A               D              B
+ EC          2       B                A               D              A
+ EC          3       C                D               B              C
+ EC          4       Marks to All     Marks to All    D              C
+ EC          5       A                B               D              A
+ EC          6       A                C               B              C
+ EC          7       B                A               A              A
+ EC          8       D                C               A              C
+ EC          9       D                A               Marks to All   B
+ EC         10       B                C               C              Marks to All
+ EC         11       D                C               B              D
+ EC         12       D                B               C              A
+ EC         13       A                C               A              A
+ EC         14       A                A               B              D
+ EC         15       D                B               C              D
+ EC         16       Marks to All     C               C              B
+ EC         17       B                Marks to All    A              D
+ EC         18       C                A               C              D
+ EC         19       A                A               A              B
+ EC         20       C                B               C              A
+ EC         21       A                D               B              A
+ EC         22       C                D               Marks to All   Marks to All
+ EC         23       C                B               D              C
+ EC         24       B                D               A              B
+ EC         25       A                D               A              C
+ EC         26       D                A               A              B
+ EC         27       B                D               C              C
+ EC         28       C                B               D              A
+ EC         29       D                Marks to All    A              D
+ EC         30       A                B               D              D
+ EC         31       C                A               C              A
+ EC         32       D                D               A              B
+ EC         33       A                D               D              Marks to All
+ EC         34       D                A               C              B
+ EC         35       A                C               B              D
+ EC         36       C                B               D              A
+ EC         37       A                D               B              C
+ EC         38       D                B               C              A
+ EC         39       B                C               A              D
+ EC         40       Marks to All     D               D              A
+                          GATE 2012 ‐ Answer Key ‐ Paper : EC
+
+Paper   Question no. Code : A        Code : B        Code : C       Code : D
+ EC         41       B               A               D              D
+ EC         42       A               C               A              C
+ EC         43       D               D               B              A
+ EC         44       D               A               Marks to All   D
+ EC         45       A               D               B              C
+ EC         46       C               A               A              B
+ EC         47       B               C               D              D
+ EC         48       C               C               A              B
+ EC         49       C               C               B              A
+ EC         50       A               B               C              C
+ EC         51       B               A               C              C
+ EC         52       C               A               C              A
+ EC         53       A               A               A              A
+ EC         54       A               C               A              C
+ EC         55       A               A               A              A
+ EC         56       D               A               D              B
+ EC         57       A               D               B              B
+ EC         58       D               B               B              D
+ EC         59       B               B               D              A
+ EC         60       B               D               A              D
+ EC         61       A               A               A              D
+ EC         62       A               A               D              C
+ EC         63       A               D               C              A
+ EC         64       D               C               A              A
+ EC         65       C               A               A              A
+

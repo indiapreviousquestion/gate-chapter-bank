@@ -1,0 +1,601 @@
+2007
+PH: Physics
+Duration : Three Hours Maximum Marks :150
+Read the following instructions carefully.
+1. This question paper contains 85 objective type questions. Q.1 to Q.20 carry one mark
+each and Q.21 to Q.85 carry two marks each.
+tN
+Attempt all the questions.
+3. Questions must be answered on Objective Response Sheet (ORS) by darkening the
+appropriate bubble (marked A, B, C, D) using HB pencil against the question number on
+the left hand side of the ORS. Each question has only one correct answer. In case you
+wish to change an answer, erase the old answer completely.
+4. Wrong answers will carry NEGATIVE marks. In Q.1 to Q.20, 0.25 mark will be
+deducted for each wrong answer. In Q.21 to Q.76, Q.78, Q.80, Q.82 and in Q.84, 0.5
+mark will be deducted for each wrong answer. However, there is no negative marking in
+Q.77 , Q.79, Q.81, Q.83 and in Q.85. More than one answer bubbled against a question
+will be taken as an incorrect response. Unattempted questions will not carry any marks.
+5. Write your registration number, your name and name of the examination centre at the
+specified locations on the right half of the ORS.
+6. Using HB pencil, darken the appropriate bubble under each digit of your registration
+number and the letters corresponding to your paper code.
+7. Calculator is allowed in the examination hall.
+8. Charts, graph sheets or tables are NOT allowed in the examination hall.
+9. Rough work can be done on the question paper itself. Additionally blank pages are given
+at the end of the question paper for rough work.
+10. This question paper contains 20 printed pages including pages for rough work. Please
+check all pages and report, if there is any discrepancy.
+. PH-1/20
+$/121 Food/06-PH-1ASome useful physical constants, symbols and formulae
+Speed of light in free space c = 3.0 x 10°ms'
+Atomic mass unit amu = 1.66 x10” kg
+Avogadro’s number Na = 6.02 x 10” mole *!
+Bohr magneton a 9.27 x 107 A m?
+Boltzmann constant kp = 1.38 x 10% JK"
+Electron charge e = 1.60 x 10°C
+Planck’s constant h = 6.63 x 10 Js
+Rest mass of electron Me = 9.11 x 10°! kg
+Reduced Planck’s constant (h/2z) hh = 1.05 x 10" J's
+Permeability of free space fo = 1.26 x 10° N A?
+Permittivity of free space ® = 8.85 x 10°? C2? Nm?
+V operator in spherical coordinates:
+v( =F 527 )+ 6 = sin )+ baoagi
+Q. 1-Q. 20 carry one mark each.
+Ql
+The eigenvalues of a matrix are i, -2i and 3i. The matrix is
+(A) unitary. (B) anti-unitary.
+(C) Hermitian. (D) anti-Hermitian.
+A space station moving in a circular orbit around the Earth goes into a new bound
+Q.2
+orbit by firing its engine radially outwards. This orbit is
+(A) a larger circle. (B) a smaller circle.
+(C) an ellipse. (D) a parabola.
+Q3
+A power amplifier gives 150W output for an input of 1.5W. The gain, in dB, is
+(A) 10 (B) 20 (C) 54 (D) 100
+Q4
+Four point charges are placed in a plane at the following positions:
++Q at (1, 0), -O at (-1, 0), +Q at (0, 1) and -Q at (0, -1).
+At large distances the electrostatic potential due to this charge distribution will be
+dominated by the
+(A) monopole moment. (B) dipole moment.
+(C) quadrupole moment. (D) octopole moment.
+Q.5
+A charged capacitor (C) is connected in series with an inductor (L). When the
+displacement current reduces to zero, the energy of the LC circuit is
+(A) stored entirely in its magnetic field.
+(B) stored entirely in its electric field.
+(C) distributed equally among its electric and magnetic fields.
+(D) radiated out of the circuit.
+PH-2/20
+$/121 Food/06-PH-1BMaich the following
+Q.6
+P. Franck-Hertz experiment 1. electronic excitation of molecules
+Q. Hartree-Fock method 2. wave function of atoms
+R. Stern-Gerlach experiment 3. spin angular momentum of atoms
+§. Franck-Condon principle 4. energy levels in atoms
+(A) (B) (C) (D)
+P-4 P-1 P-3 P-4
+Q-2 Q-4 Q-2 Q-1
+R-3 R-3 R-4 R-3
+S-1 S-2 S-1 S-2
+The wavefunction of a particle, moving in a one-dimensional time-independent
+Q.7
+potential V(x), is given by y(x) = e™*> where a and b are constants. This means that
+the potential V(x) is of the form
+(A) V(x) «x (B) V(x) « x?
+(C) V(x) =0 (D) V(x) «e™
+The D, and Ds lines of Na (3°P\2 > 3°Si2, 3°P32—> 3°Si2) will split on the
+Q.8
+application of a weak magnetic field into
+(A) 4 and 6 lines respectively. (B) 3 lines each.
+(C) 6 and 4 lines respectively. (D) 6 lines each.
+In a He-Ne laser, the laser transition takes place in
+Q.9
+(A) He only. (B) Ne only.
+(C) Ne first, then in He. (D) He first, then in Ne.
+The partition function of a single gas molecule is Z,. The partition function of N
+Q.10
+such non-interacting gas molecules is then given by
+(A) J (B) (Z,)" (Cc) MZ.) (D) et
+A solid superconductor is placed in an external magnetic field and then cooled below
+Q.1
+its critical temperature. The superconductor
+(A) retains its magnetic flux because the surface current supports it.
+(B) expels out its magnetic flux because it behaves like a paramagnetic material.
+(C) expels out its magnetic flux because it behaves like an anti- ferromagnetic
+material.
+(D) expels out its magnetic flux because the surface current induces a field in the
+direction opposite to the applied magnetic field.
+PH-3/20A particle with energy £ is in a time-independent double well
+Q.12
+potential as shown in the figure.
+Which of the following statements about the particle is NOT
+correct?
+(A) The particle will always be in a bound state.
+(B) The probability of finding the particle in one well will be time-dependent.
+(C) The particle will be confined to any one of the wells.
+(D) The particle can tunnel from one well to the other, and back.
+Q.13
+It is necessary to apply quantum statistics to a system of particles if
+(A) there is substantial overlap between the wavefunctions of the particles.
+(B) the mean free path of the particles is comparable to the inter-particle separation.
+(C) the particles have identical mass and charge.
+(D) the particles are interacting.
+Q.14
+When liquid oxygen is poured down close to a strong bar magnet, the oxygen stream
+is
+(A) repelled towards the lower field because it is diamagnetic.
+(B) attracted towards the higher field because it is diamagnetic.
+(C) repelled towards the lower field because it is paramagnetic.
+(D) attracted towards the higher field because it is paramagnetic.
+Q.15
+Fission fragments are generally radioactive as
+(A) they have excess of neutrons,
+(B) they have excess of protons,
+(C) they are products of radioactive nuclides.
+(D) their total kinetic energy is of the order of 200 MeV.
+Q.16
+In a typical npn transistor the doping concentrations in emitter, base and collector
+regions are Ce, Cp and C, respectively. These Satisfy the relation,
+(A) Ce > Cc> Cp (B)Ce>Cp>Cc (C) Co >Cg>Ce (D) Ce=Cc >Cp
+Q.17
+The allowed states for He (2p) configuration are
+(A) 'So, *S1, 'Pi, *Po2,'D2and*Di23 — (B) 'So, °Po2 and 'D,
+(C) 'P; and *Pp.12 (D) 'So and 'P,
+Q.18
+The energy levels of a particle of mass m ina potential of the form
+V(x) = wo, xs0
+= imo*x’?, x>0
+are given, in terms of quantum number n = D,1,2;5,..., By
+(A) (n+4) ho (B) Qn+4)ho (C) @n+3)aw = (D) (u+3)nw
+PH-4/20Q.19
+The electromagnetic field due to a point charge must be described by Liénard-
+Weichert potentials when
+(A) the point charge is highly accelerated.
+(B) the electric and magnetic fields are not perpendicular.
+(C) the point charge is moving with velocity close to that of light.
+(D) the calculation is done for the radiation zone, i.e. far away from the charge.
+Q.20
+The strangeness quantum number is conserved in
+(A) strong, weak and electromagnetic interactions.
+(B) weak and electromagnetic interactions only.
+(C) strong and weak interactions only.
+(D) strong and electromagnetic interactions only.
+Q. 21 to Q, 75 carry two marks each.
+Q.21
+5 4
+The eigenvalues and eigenvectors of the matrix are
+(A) 6, 1 and Ha] (B) 2, 5 and al
+AL y 4))1
+(C) 6, 1 and Rin (D) 2, 5 and Rin
+1 1 ] 1
+Q.22
+2 a =
+A vector field is defined everywhere as F = ae +zk. The net flux of F associated
+with a cube of side L, with one vertex at the origin and sides along the positive X, Y,
+and Z axes, is
+(A) 2L° (B) 41° (©)8r° (D) 101°
+If F =xi+yj, then
+Q.23
+(A)V-7 =0 and Vi7|=F (B) V-F =2 and V|rF|=F
+(C) ¥-F =2 and Y=" (D) ¥-7 =3 and Vr|=—
+Us}
+Consider a vector p= 27 +3j+ 2k in the coordinate system (i, jk . The axes are
+Q.24
+rotated anti-clockwise about the Y axis by an angle of 60°. The vector p in the
+rotated coordinate system (a 7k) is
+(A) (1--V3)i'+37'+ 1 +-3)R (B) (1+ -V3)i' +37" + -V3)k
+(C) d-V3)i'+ 3 +v3)j' + 2k (D) (1—-¥3)i" + (3 — V3)" + 2k"
+PH-S/20Q.25
+The contour integral {a z is to be evaluated on a circle of radius 2a centered at
+the origin. It will have coniaiiiat only from the points
+(A) “a and ne (B) ia and —ia
+l- l=i 1+i Lull ys eae 1-i
+(C) ia, -ia 2a ete O75” ~3* ae oa aie ie
+C) ia, -ia, = d -—— D
+Q.26
+Inverse Laplace transform of cba is
+x=
+(A) cos2x+4sin2x (B) cosx++tsin x
+(C) coshx++sinh x (D) cosh2x +4sinh 2x
+The points, where the series solution of the Legendre differential equation
+Q.27
+(l- -1) eo e +3 +py= 0
+will emne are ae ;
+(A) Oand | (B) 0 and -1 (C) -l and 1 (D) ; and >
+Q.28
+Solution of the differential equation 2 + y =x", with the boundary condition that
+y=l,at x=1, is
+4 4 4
+A) y=5x*-4 [ef peel a celat {0y ec le i D) yas 4a
+(A) y =5x (B) y zi (C) y 5S; (D) y ets,
+Q.29
+Match the following
+P. rest mass 1. timelike vector
+Q. charge 2. Lorentz invariant
+R. four-momentum 3. tensor of rank 2
+S. electromagnetic field 4. conserved and Lorentz invariant
+(A) (B) (C) (D)
+P-2 P-4 P-2 P-4
+Q4 Q-2 Q-4 Q-2
+R-3 R-1 R-l R-3
+S-1 S-3 S-3 S-1
+PH-6/20Q.30
+The moment of inertia of a uniform sphere of
+radius r about an axis passing through its centre
+is given by 2(% +p) .
+a
+A rigid sphere of uniform mass density p and
+radius R has two smaller spheres of radius R/2 ¥
+hollowed out of it, as shown in the figure. The x
+moment of inertia of the resulting body about the
+Y axis is
+mp R* Sap R* Tap R° 329 R®
+w=; (B) 2 (C) 5 a
+A) —— B | D) ———_—
+Q.31
+The Lagrangian of a particle of mass m is
+Z -2(4) (2) (2) bee +7)+Wsinor , where V, W and @ are
+YS 2 2
+=
+constants. The conserved quantities are
+(A) energy and z-component of linear momentum only.
+(B) energy and z-component of angular momentum only.
+(C) z-components of both linear and angular momenta only.
+(D) energy and z-components of both linear and angular momenta.
+Q.32
+Three particles of mass m each situated at x,(t), x,(¢) and x,(¢) respectively are
+connected by two springs of spring constant & and un-stretched length ¢. The system
+is free to oscillate only in one dimension along the straight line joining all the three
+particles. The Lagrangian of the system is
+(A) 1-2(4) (2) (S) [26-28-98 +5 la--
+_mli(d) (de Y (a, ] k Te
+(B) 1~3\(4) +(2) (2) [36-38-9369
+2 2 2]
+(C) L =|() rp iie | he x, +e) 5 0 x, +e)
++46 —%, -ty 36s —%, -0y
+sy
+2
+Seo
+—_
+8.|F
+a|&
+k k
+4
+PH-7/20Q.33
+2
+The Hamiltonian of a particle is H = - + pq, where q is the generalized coordinate
+m
+and p is the corresponding canonical momentum. The Lagrangian is
+m( dq i m( dq y
+f (Fa) ®) (4 7
+A) =| — Sl
+o (4) at Ora) ~ Tart?
+mi(dq\! dq; m (2 echt ae
+Cc) =|| = —- D) —|| | -g—
+A toroidal coil has N closely-wound turns. Assume the current through the coil to be /
+Q.34
+and the toroid is filled with a magnetic material of relative permittivity ,. The
+magnitude of magnetic induction B inside the toroid, at a radial distance r from the
+axis, is given by
+(A) #,MoNIr (B) H, HoNI ©) H,HoNT (D) 274,4,Nir
+t 2ar
+Q.35
+An electromagnetic wave with E(z,t) = E, cos(@ t— kz)i is traveling in free space
+and crosses a disc of radius 2 m placed perpendicular to the z-axis. If E, = 60 V m',
+the average power, in Watt, crossing the disc along the z-direction is
+(A) 30 (B) 60 (C) 120 (D) 270
+Q.36
+Can the following scalar and vector potentials describe an electromagnetic field?
+9(%,t) = 3xyz-4t ;
+A(Z,t) = (2x - ot)i +(y -22)j +(z-2xe™ )k
+where @ is a constant.
+(A) Yes, in the Coulomb gauge. (B) Yes, in the Lorentz gauge.
+(C) Yes, provided w=0. (D) No.
+For a particle of mass m in a one-dimensional harmonic oscillator potential of the
+- Q.37
+form V(x) = smats , the first excited energy eigenstate is y(x) = xe . The value
+of a is
+(A) mo/4h (B) m@/3h (C) mo/2h (D) 2ma/3h
+Q.38
+If [x, p ]=ih, the value of [x’°, p] is
+(A) 2ihx? (B) — 2ihx? (C) 3ihx? (D) -3ihx?
+PH-8/20Q.39 There are only three bound states for a
+particle of mass m ina one-dimensional lv
+potential well of the form shown in the -al2 +al2
+figure. The depth Vo of the potential satisfies > xX
+3¥5
+252 2p2 242 2p2
+yee? Ngee (By) 2 ee
+ma 2ma ma ma
+2,2 2p2 2p2 22
+© = <¥,eee (D) ii en
+ma ma : ma ma
+Q.40 Anatomic state of hydrogen is represented by the following wavefunction:
+voog=t(2) [1-2]
+3/2
+1 1 r =r 2a
+r,0,9) =—=| — pe esret Ks 6.
+where ao is a constant. The quantum numbers of the state are
+(A) £=0,m=0,n=1 (B) @=1,m=1,n=2
+(C) (=1,m=0,n=2 (D) ¢=2,m=0,n=3
+Q.41 Three operators X, Y and Z satisfy the commutation relations
+[X,Y]=ihZ, [Y,Z]=ihX and [Z,X]=ihyY .
+The set of all possible eigenvalues of the operator Z, in units of ”, is
+(A) {0, +1, +2, 43,... } (B) fr d.2gorp
+joes
+2
+(C) fostanedene5o-} (D) {-d.+3}
+1 S| > 1-4
+Q.42 A heat pump working on the Carnot cycle maintains the inside temperature of a house
+at 22° C by supplying 450 kJ s". If the outside temperature is 0° C, the heat taken, in
+kJ s'', from the outside air is approximately
+(A) 487 (B) 470 (C) 467 (D) 417
+Q.43 The vapour pressure p (in mm of Hg) of a solid, at temperature T, is expressed by
+In p = 23-3863/T and that of its liquid phase by In p =19- 3063/T . The triple
+point (in Kelvin) of the material is
+(A) 185 (B) 190 (C) 195 (D) 200
+PH-9/20
+$/121 Food/06-PH-2Q.44
+The free energy for a photon gas is given by F = (3) VT*, where a is a constant.
+The entropy S and the pressure P of the photon gas are
+(A)s=4avr, p=2r' (B) s=lavrt, p=48@p
+3 3 3 3
+(©) s=4avrt, p=2r (D) s=tavr’, p=44r:
+3 3 3 3
+Q.45
+A system has energy levels Eo, 2Eo, 3£o,..., where the excited states are triply
+degenerate. Four non-interacting bosons are placed in this system. If the total energy
+of these bosons is 5£p , the number of microstates is
+(A)2 (B) 3 (C) 4 (D) 5
+Q.46
+In accordance with the selection rules for electric dipole transitions, the 4°P, state of
+helium can decay by photon emission to the states
+(A) 2'So, 2'P, and 3'D, (B) 3'P;, 3'D2 and 3'Sp
+(C) 3°Po, 37D and 3°Po (D) 2°S;, 3°D2 and 3°D,
+If an atom is in the *D; state, the angle between its orbital and spin angular
+Q.47
+momentum vectors (Z and § ) is
+al 2 al 3
+(A) WG (B) B (C) 5 (D) cos ;
+A) cos™ B) cos C) cos = pled
+Q.48
+The hyperfine structure of Na (3°P32) with nuclear spin / = 3/2 has
+(A) | state. (B) 2 states. (C) 3 states. (D) 4 states.
+Q.49
+The allowed rotational energy levels of a rigid hetero-nuclear diatomic molecule are
+expressed asé, = BJ(J +1), where B is the rotational constant and J is a rotational
+quantum number.
+In a system of such diatomic molecules of reduced mass 1, some of the atoms of one
+element are replaced by a heavier isotope, such that the reduced mass is changed to
+1.05. In the rotational spectrum of the system, the shift in the spectral line,
+corresponding to a transition /= 4 > J=5, is
+(A) 0.475 B (B) 0.50 B (C) 0.95 B (D) 1.0B
+Q.50
+The number of fundamental vibrational modes of CO, molecule is
+(A) four: 2 are Raman active and 2 are infrared active.
+(B) four: 1 is Raman active and 3 are infrared active.
+(C) three: 1 is Raman active and 2 are infrared active.
+(D) three: 2 are Raman active and 1 is infrared active.
+PH-10/20Q.51
+A piece of paraffin is placed in a uniform magnetic field H,. The sample contains
+hydrogen nuclei of mass mp, which interact only with external magnetic field. An
+additional oscillating magnetic field is applied to observe resonance absorption. If g;
+is the g-factor of the hydrogen nucleus, the frequency, at which resonance absorption
+takes place, is given by
+3g,eH, (B) 3g,eH (C) g1eH (D) g eH,
+(A)
+2am 4am 2am 4m
+P Ld P a
+Q.52
+The solid phase of an element follows van der Waals bonding with inter-atomic
+potential V(r) = ws. im += Q where P and Q are constants. The bond length can be
+r'??
+r
+expressed as
+20 4 Q ~6 P = P =
+(A) |p (B) Pp (©) \26 () lg
+Q.53
+Consider the atomic packing factor (APF) of the following crystal structures:
+P. Simple Cubic
+Q. Body Centred Cubic
+R. Face Centred Cubic
+S. Diamond
+T. Hexagonal Close Packed
+Which two of the above structures have equal APF?
+(A) P and Q (B) S and T (C) RandS (D) R and T
+In a powder diffraction pattern recorded from a face-centred cubic sample using x-
+Q.54
+rays, the first peak appears at 30°. The second peak will appear at
+(A) 32.8° (B) 33.7° (C) 34.8° (D) 35.3°
+Variation of electrical resistivity with 4
+Q.55
+temperature T of three solids is sketched (on
+different scales) in the figure, as curves P, Q
+and R. =
+=
+Which one of the following statements ge
+describes the variations most appropriately? wz
+0
+Temperature
+(A) P is for a superconductor, and R for a semiconductor.
+(B) Q is for a superconductor, and P for a conductor.
+(C) Q is for a superconductor, and R for a conductor.
+(D) R is for a superconductor, and P for a conductor.
+PH-11/20Q.56 Anextrinsic semiconductor sample of cross-section A and length L is doped in such a
+way that the doping concentration varies as N,,(x) = N, ex) , where No is a
+constant. Assume that the mobility 4. of the majority carriers remains constant . The
+resistance R of the sample is given by
+_ Lt - aL,
+(A)R= 7, exPe-0) 1] (B) R= x rt) 1]
+any Bs sig bx eash
+(C) R= Ny, oP 1.0)-1] (D) R Tien,
+Q.57 __ A ferromagnetic mixture of iron and copper having 75% atoms of Fe exhibits a
+saturation magnetization of 1.3x10° A m''. Assume that the total number of atoms
+per unit volume is 8x10 m”®. The magnetic moment of an iron atom, in terms of the
+Bohr Magneton, is
+(A) 1.7 (B) 2.3 (C) 2.9 (D) 3.8
+Q.58 Half life of a radio-isotope is 4x10* years. If there are 10° radioactive nuclei in a
+sample today, the number of such nuclei in the sample 4x10” years ago were
+(A) 128x10° (B) 256x10° (C) 512x10° (D) 1024x10°
+Q.59 Inthe deuterium + tritium (d + 4) fusion more energy is released as compared to
+deuterium + deuterium (d + d) fusion because
+(A) tritium is radioactive.
+(B) more nucleons participate in fusion.
+(C) the Coulomb barrier is lower for the d + ¢ system than d + d system.
+(D) the reaction product ‘He is more tightly bound.
+Q.60 According to the shell model the ground state spin of the '7O nucleus is
++ +
+a 5 7 §-,
+(A> (B) 3 (C) 3 (D) 3
+Q.61 A relativistic particle travels a length of 3x10" m in air before decaying. The decay
+process of the particle is dominated by
+(A) strong interactions. (B) electromagnetic interactions.
+(C) weak interactions. (D) gravitational interactions.
+Q.62 The strange baryon 2" has the quark structure
+(A) uds (B) uud (C) uus (D) us
+PH-12/20Q.63
+A neutron scatters elastically from a heavy nucleus. The initial and final states of the
+neutron have the
+(A) same energy.
+(B) same energy and linear momentum.
+(C) same energy and angular momentum.
+(D) same linear and angular momenta.
+Q.64
+The circuit shown is based on ideal
+operational amplifiers. It acts as a R
+R
+7 V2 =
+(A) subtractor. (B) buffer amplifier.
+(C) adder. (D) divider.
+Q.65
+Identify the function F generated by
+the logic network shown ean SW eee 4
+Prater
+%
+(A) F=(X+Y)Z (B)F=Z+Y+YX
+(C) F=ZY (Y +X) (D) F= XYZ
+Q.66
+In the circuit shown, the ports Q, 0 Oo:
+and Q are in the state
+Q: = 1, Qo= 0. The circuit is now |
+subjected to two complete clock 14; Q I+; Q
+pulses. The state of these ports SiLne—icik CLK
+now becomes kK O° wk OOF
+(A) Q=1, Q=0 (B)Q@=0,Q:=1 (C) Q=1,Q=1 (WD) Q=0,Q:=0
+The registers Qp, Qc, Qp and Qa shown in the figure
+Q.67
+are initially in the state 1010 respectively. An input
+sequence SI = 0101 is applied. After two clock pulses, = —{cLK SIP 0101
+the state of the shift registers (in the same sequence Qo Qc  Q
+Qb Qc Qs Qa) is a ne Se
+(A) 1001 (B) 0100 (C) 0110 (D) 1010
+PH-13/20Q.68
+For the circuit shown, the potential
+difference (in Volts) across Ry is
+38 V 76V
+(A) 48 (B) 52 (C) 56 (D) 65
+Q.69
+In the circuit shown, the Voltage at test point P P
+is 12 V and the voltage between gate and Voo= 16 V
+source is -2V. The value of R (in kQ) is _—
+R 42k L
+(A) 42 (B) 48 (C) 56 (D) 70
+Q.70
+When an input voltage V; , of the form
+shown, is applied to the circuit given
+below, the output voltage V, is of the
+form
+(A)
+2 yr. oe
+Ie ais ope casa
+(Cc) v=
+OSS
+PH-14/20Common Data Questions
+Common Data for Questions 71,72,73:
+A particle of mass m is confined in the ground state of a one-dimensional box, extending from
+x=-2L to x=+2L. The wavefunction of the particle in this state is Y(X)=Y, cos,
+where y, is a constant.
+Q.71 The normalization factor YW of this wavefunction is
+(A) # (B) Ta (C) fe (D) ¢
+es 1 1 1
+Q.72 The energy eigenvalue corresponding to this state is
+hx? h?x? wr hn?
+4) 2mL? ( ) mE ¢ ) Tomi? ¢ ) ome
+py 2) peal S = D >
+Q.73 The expectation value of p? ( p is the momentum operator) in this state is
+hx? hr? h’x?
+) (B) 337 16L° (D) 8L
+A)0 B) —- Cc - D) —>—
+Common Data for Questions 74,75:
+The Fresnel relations between the amplitudes of incident and reflected electromagnetic waves
+at an interface between air and a dielectric of refractive index H, are
+feced _ COSY — 44COSi sd reflected _ LCOS — COST | incaient
+Fe ad” Ee OT SOI ac
+cosr + 4cosi Hoosr + cosi
+The subscripts || and | refer to polarization, parallel and normal to the plane of incidence
+respectively. Here, i and r are the angles of incidence and refraction respectively.
+Q.74 The condition for the reflected ray to be completely polarized is
+(A) “cosi =cosr (B) cosi = wcosr
+(C) wcosi =—cosr (D) cosi =—ycosr
+Q.75 For normal incidence at an air-glass interface with =1.5 the fraction of energy
+reflected is given by
+(A) 0.40 (B) 0.20 (C) 0.16 (D) 0.04
+PH-15/20Linked Answer Questions: Q.76 to Q.85 carry two marks each.
+Statement for Linked Answer Questions 76 & 77:
+In the laboratory frame, a particle P of rest mass mo is moving in the positive x direction with
+a speed of = It approaches an identical particle Q, moving in the negative x direction with a
+speed of =.
+Q.76 The speed of the particle P in the rest frame of the particle Q is
+Te 13c 3c 63c
+(A) 95 (B) 85 (C) 5 (D) 95
+A) — B) — Cc) = D).——
+Q.77 The energy of the particle P in the rest frame of the particle Q is
+1, > 19 1]
+(A) zme (B) qm (C) nme (D) me
+Statement for Linked Answer Questions 78 & 79
+The atomic density of a solid is 5.85x 10m”. Its electrical resistivity is 1.6x10*Q m,
+Assume that electrical conduction is described by the Drude model (classical theory), and that
+each atom contributes one conduction electron.
+Q.78 — The drift mobility (in m? V's" ) of the conduction electrons is
+(A) 6.67107 (B) 6.67x10° (C) 7.63x107 (D) 7.63x10°
+Q.79 The relaxation time (mean free time), in seconds, of the conduction electrons is
+(A) 3.98x 107" (B) 3.79107" (C) 2.8410"? (D) 2.64x107"'
+Statement for Linked Answer Questions 80 & 81:
+A sphere of radius R carries a polarization P = kr , where & is a constant and F is measured
+from the centre of the sphere.
+Q.80 The bound surface and volume charge densities are given, respectively, by
+(A) — | and 3k. (B)) klr| and-3k ~~ (C) kiF| and -4xkR (D)— (| and 4nkR
+Q.81 The electric field E ata point ¥ outside the sphere is given by
+KR(R® <2
+(A) E=0 (B) E= me
+© puPRR ss ), (D) puo3ke 5,
+2 2 ms <=
+Er 47é,r
+PH-16/20Statement for Linked Answer Questions 82 & 83:
+An ensemble of quantum harmonic oscillators is kept at a finite temperature T =1/k,f.
+ad The partition function of a single oscillator with energy levels (m+ > he is given by
+eProi2 en Pho?
+A) Z=——jy B) Z=——_—
+(A) Z=Se @)2= Sa
+1 1
+© 2-5 ) 2 =a
+Cc) Z=—_— D) Z=———
+Q.83 The average number of energy quanta of the oscillators is given by
+1 ~phe
+A) <a>*4, 55 (B) <">= Fie
+1 -Bho
+©) <0" Fa @) <n>= FF
+Statement for Linked Answer Questions 84 & 85:
+A 16 A beam of alpha particles, having cross-sectional area 10 m’, is incident on a
+rhodium target of thickness | xm. This produces neutrons through the reaction
+a +'°Rh "Pd +3n.
+Q.84 The number of alpha particles hitting the target per second is
+(A) 0.5 x 10" (B) 1.0 x 10" (C) 2.0 x 10” (D) 4.0 x 10”
+Q.85 The neutrons are observed at the rate of 1.806 x 10° s"'. If the density of rhodium is
+approximated as 10* kg m” the cross-section for the reaction (in barns) is
+(A) 0.1 (B) 0.2 (C) 0.4 (D) 0.8
+END OF THE QUESTION PAPER
+Space for Rough Work
+PH-17/20

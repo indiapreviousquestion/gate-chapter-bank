@@ -1,0 +1,751 @@
+2008
+MAIN PAPER — PH
+PH : PHYSICS
+Duration : Three Hours Maximum Marks :150
+Read the following instructions carefully
+1.
+This question paper contains 24 printed pages including pages for rough work. Please check all pages
+and report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified
+locations on the right half of the ORS.
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All the questions in this question paper are of objective type.
+Questions must be answered on Objective Response Sheet (ORS) by darkening the appropriate
+bubble (marked A, B, C, D) using HB pencil against the question number on the left hand side of the
+ORS. Each question has only one correct answer. In case you wish to change an answer, erase the
+old answer completely. More than one answer bubbled against a question will be treated as a wrong
+answer.
+Questions | through 20 are 1-mark questions and questions 21 through 85 are 2-mark questions.
+Questions 71 through 73 is one set of common data questions, questions 74 and 75 is another pair of
+common data questions. The question pairs (76, 77), (78, 79), (80, 81), (82, 83) and (84, 85) are
+questions with linked answers. The answer to the second question of the above pairs will depend on
+the answer to the first question of the pair. If the first question in the linked pair is wrongly answered
+or is un-attempted, then the answer to the second question in the pair will not be evaluated.
+Un-attempted questions will carry zero marks.
+NEGATIVE MARKING: For Q.1 to Q.20, 0.25 mark will be deducted for each wrong answer. For
+Q.21 to Q.75, 0.5 mark will be deducted for each wrong answer. For the pairs of questions with
+linked answers, there will be negative marks only for wrong answer to the first question, i.e. for Q.76,
+Q.78 , Q.80, Q.82 and Q.84, 0.5 mark will be deducted for each wrong answer. There is no negative
+marking for Q.77, Q.79, Q.81, Q.83 and Q.85.
+10.
+Calculator without data connectivity is allowed in the examination hall.
+11.
+Charts, graph sheets and tables are NOT allowed in the examination hall.
+12.
+Rough work can be done on the question paper itself. Additional blank pages are given at the end of
+the question paper for rough work.
+PH
+1/24MAIN PAPER — PH
+2008
+Q. 1-Q. 20 carry one mark each.
+Q.1 Forarbitrary matrices E,F,Gand H , if EF - FE =0 then Trace(EFGH) is equal to
+(A) Trace(HGFE ) (B) Trace(E \Trace( F).Trace(G).Trace(H)
+(C) Trace(GFEH) (D) Trace(EGHF)
+Q.2 ae"
+An unitary matrix ea is given, where a,b,c,d,a and are real. The inverse of the
+ce
+matrix is
+a [ b d - ( b d
+ae’* —ce? ae'* ce?
+A B
+(ee ‘\ . »( b d )
+ae“ b ae" ce#
+(Cc ; D
+Q.3 The curl of a vector field F is 2%. Identify the appropriate vector field F from the choices given
+below.
+(A) F = 22%+3zp +5y2 (B) F =3zp+5y2
+(C) F =3xp +5y2 (D) F =2%+5y2
+Q.4 A rigid body is rotating about its centre of mass, fixed at the origin, with an angular velocity @ and
+angular acceleration @ . If the torque acting on it is 7 and its angular momentum is L, the rate of
+change of its kinetic energy is
+(A) % Tt. (B)% L.@ (C)%(F.6+L@) (D) % La
+Q.5 Acylinder of mass M and radius R is rolling down without slipping on an inclined plane of angle of
+inclination @. The number of generalized coordinates required to describe the motion of this system
+is
+(A)1 (B) 2 (C) 4 (D) 6
+Q.6 A parallel plate capacitor is being discharged. What is the direction of the energy flow in terms of
+the Poynting vector in the space between the plates?
+»
+e r
+(A) Along the wire in the positive z axis (B) Radially inward (- ?)
+(C) Radially outward (7) (D) Circumferential (¢)
+PH 2724MAIN PAPER — PH
+2008
+Q.7
+Unpolarized light falls from air to a planar air-glass interface (refractive index of glass is 1.5) and
+the reflected light is observed to be plane polarized. The polarization vector and the angle of
+incidence 0, are
+(A) perpendicular to the plane of incidence and @,= 42.
+(B) parallel to the plane of incidence and 6, = 56’.
+(C) perpendicular to the plane of incidence and 0,= 56.
+(D) parallel to the plane of incidence and 6, = 42°.
+A finite wave train, of an unspecified nature, propagates along the positive x axis with a constant
+Q.8
+speed v and without any change of shape. The differential equation among the four listed below,
+whose solution it must be, is
+(A) (S- ros =0 (B) [v-4 ano
+2
+8?
+a?
+|
+v? Ot?
+3
+v Or”
+© (- een wean =0 (0) [v: vad We =0
+re. ae
+Q.9
+Let |v) denote the ground state of the hydrogen atom. Choose the correct statement from those
+given below:
+(A) [Lx Ly] |v) =0 (B)F |yo)=0
+(© L-S|y,) #0 (D) [Sx Sy] |y%o) =0
+Thermodynamic variables of a system can be volume V, pressure P, temperature 7, number of
+Q.10
+particles N, internal energy E and chemical potential yz, etc. For a system to be specified by
+Microcanonical (MC), Canonical (CE) and Grand Canonical (GC) ensembles, the parameters
+required for the respective ensembles are:
+(A) MC: (N,V,7); CE: (E,V,N); GC: (V, Tu) (B) MC: (E,V,N); CE: (N,V,7); GC: (V,7,)
+(C) MC: (V,7,4); CE: (N,V,T); GC: (E,V,N) (D) MC: (E,V,N); CE: (V,T,4); GC: (N,V,7)
+The pressure versus temperature diagram of a given system at certain low temperature range is
+Q.1
+found to be parallel to the temperature axis in the liquid-to-solid transition region. The change in
+the specific volume remains constant in this region. The conclusion one can get from the above is
+(A) the entropy of solid is zero in this temperature region.
+(B) the entropy increases when the system goes from liquid to solid phase in this temperature
+region.
+(C) the entropy decreases when the system transforms from liquid to solid phase in this region of
+temperature.
+(D) the change in entropy is zero in the liquid-to-solid transition region.
+Q.12
+The radial wave function of the electrons in the state of n=1 and /=0 in a hydrogen atom is
+Ro cxf - 7 , 4 is the Bohr radius. The most probable value of r for an electron is
+2
+= 3/2
+a)
+ay
+(A) ay (B) 2a, (C) 4a, (D) 8a,
+PH
+3/24MAIN PAPER ~ PH
+The last two terms of the electronic configuration of manganese (Mn) atom is 3d°4s*. The term
+factor of Mn” ion is
+(A) ‘Dia (B) *Fx2 (C) *Fo2 (D) *Dia
+The coherence length of laser light is
+Q.14
+(A) directly proportional to the length of the active lasing medium.
+(B) directly proportional to the width of the spectral line.
+(C) inversely proportional to the width of the spectral line.
+(D) inversely proportional to the length of the active lasing medium.
+Metallic monovalent sodium crystallizes in body centered cubic structure. If the length of the unit
+Q.15
+cell is 4x10 cm, the concentration of conduction electrons in metallic sodium is
+(A) 6.022 x 10% cm? (B) 3.125 x 10 em? (C) 2.562 10% cm? — (D) 1.250 x 10” cm
+The plot of inverse magnetic susceptibility 1/z versus temperature 7 of an antiferromagnetic sample
+Q.16
+corresponds to
+(A) (B)
+W/y l/y
+(C) (D)
+Vy Vy
+0 » Te ES
+According to the quark model, the K* meson is composed of the following quarks:
+Q.17
+(A)uud (B)ué (C)us (D) su
+4
+An O'* nucleus is spherical and has a charge radius R and a volume V = gm. According to the
+Q.18
+empirical observations of the charge radii, the volume of the <4Xe'% nucleus, assumed to be
+spherical, is
+(A) 8V (B) 2V (C) 6.75V (D) 1.89V
+4/24
+PH2008
+MAIN PAPER — PH
+Q.19
+A common emitter transistor amplifier circuit is operated under a fixed bias. In this circuit, the
+operating point
+(A) remains fixed with an increase in temperature.
+(B) moves towards cut-off region with an increase in temperature.
+(C) moves towards the saturation region with a decrease in temperature.
+(D) moves towards the saturation region with an increase in temperature.
+Q.20
+Under normal operating conditions, the gate terminal of an n-channel junction field effect transistor
+(JFET) and an n-channel metal oxide semiconductor field effect transistor (MOSFET) are
+(A) both biased with positive potentials.
+(B) both biased with negative potentials.
+(C) biased with positive and negative potentials, respectively.
+(D) biased with negative and positive potentials, respectively.
+Q. 21 to Q.75 carry two marks each.
+Q.21
+- _ (cosO sind
+The eigenvalues of the matrix al
+sinO cos@
+i : ‘ 1 : .
+(a) 3+) when @ = 45 (B) 5 (3 +i) when 0=30
+(C) £1 since the matrix is unitary ) ts +i) when @ = 30°
+v2
+If the Fourier transform F [5(x = a)] =exp(-i2zva), then F" (cos 27 av) will correspond to
+Q.22
+(A) 5(x-a)-6(x+a) (B) a constant
+(C) $[ax-a)+i5(x+a)] (D) $[6(x-a)+ 5(x+a)]
+Q.23
+Ifiz faz Ln(z), where C is the unit circle taken anticlockwise and Ln (z) is the principal branch
+c
+of the Logarithm function, which one of the following is correct?
+(A) I =0 by residue theorem. (B) J is not defined since Ln (z) has a branch cut.
+(C) #0 (D) faz Ln(z?)= 27
+c
+Q.24
+i
+The value of fz a3 1 )dz is
+sas |
+(A)0 (B) 2ni (C) -2ni (D) (-1+2i)z
+PH
+5/24MAIN PAPER — PH
+2008
+2
+Consider the Bessel equation (v=0), arte. y=0. Which one of the following
+Q.25
+padi
+statements is correct?
+(A) Equation has regular singular points at z = 0 and z = 0.
+(B) Equation has 2 linearly independent solutions that are entire.
+(C) Equation has an entire solution and a second linearly independent solution singular at z = 0.
+(D) Limit z — 2, taken along x axis, exists for both the linearly independent solutions.
+Under a certain rotation of coordinate axes, a rank-1 tensor v, (a=/,2,3) transforms according to
+Q.26
+the orthogonal transformation defined by the relations vy = +¥,) ; Vv; = +¥2) 3
+v=v,. Under the same rotation a rank-2 tensor T,,,, would transform such that
+(A) TaN ha ®) M=Ty
+©) T%y=%.+2T2-Ty () 7, =, 25 Mee ee
+eae oe :
+Q.27
+The Lagrangian of a system is given by L= rhe +qq- rid . It describes the motion of
+(A) a harmonic oscillator. (B) a damped harmonic oscillator.
+(C) an anharmonic oscillator. (D) a system with unbounded motion.
+8 0 -4
+Q.28
+The moment of inertia tensor of a rigid body is given by /=| 0 4 0 |. The magnitude of the
+-4 0 8
+moment of inertia about an axis 7 (480) is
+(A) 6 (B) 5 (C) 2 (D) 8/3
+A hoop of radius R is pivoted at a point on the circumference. The period of small oscillations in
+Q.29
+the plane of the hoop is
+(a) 27 PR _— [z ej 2 [8 — fe
+g 4¢ g 7g
+6/24
+PH2008
+MAIN PAPER ~ PH
+Q.30 A mass m is constrained to move on a horizontal frictionless surface. It is set in circular motion
+with radius 7, and angular speed @, by an applied force F communicated through an inextensible
+thread that passes through a hole on the surface as shown in the figure. This force is then suddenly
+doubled. The magnitude of the radial velocity of the mass
+(A) increases till the mass falls into the hole.
+(B) decreases till the mass falls into the hole.
+(C) remains constant.
+(D) becomes zero at a radius r; where 0<7,<nH.
+on For a simple harmonic oscillator the Lagrangian is given by L= 57 -50.
+If A(p,q) = im and H (p,q) is the Hamiltonian of the system, the Poisson bracket
+(A(p,q),H1(p,q)} is given by
+(A) iA(p,q) (B) 4°(p.q) © -id'(p.q) — ) -iA(p,q)
+Q.32 A plane electromagnetic wave is given by E, (z +e” Sexpfi(k z = at)}. At a given location, the
+number of times E vanishes in one second is
+(A) An integer near = when 6 = nz and zero when 6 # nz, nis integer
+(B) An integer near = and is independent of 5
+(C) An integer near = when 6 = nz and zero when 5 # nz, nis integer
+(D) An integer near = and is independent of 5
+PH Tha2008 MAIN PAPER - PH
+Q.33 _ A dielectric sphere is placed in a uniform electric field directed along the positive y-axis. Which
+one of the following represents the correct equipotential surfaces?
+(A) (B)
+op ie
+(C) (D)
+Q.34 A rod of length L with uniform charge density 2 per unit length is in the xy-plane and rotating
+about z-axis passing through one of its edge with an angular velocity @ as shown in the figure
+below. (74,2) refer to the unit vectors at Q, A is the vector potential at a distance d from the
+origin O along z-axis for d>>L and J is the current density due to the motion of the rod. Which
+one of the following statements is correct?
+(A) J along F; A along 2; la (B) J along ¢; A along ¢; |Al x a
+(C) J along F; A along 2; |Al x + (D) J along ¢; A along é; \ax—
+Q.35 0
+A circular disc of radius a on the xy plane has a surface charge density o = aioe, The
+a
+electric dipole moment of this charge distribution is
+(a) o,na* < 6) o,7a° ; © - o,ra° ; @) - o,2a* :
+4 4 4 a
+PH 8/242008
+MAIN PAPER - PH
+Q.36 At time =0, a charge distribution (7,0) exists within an ideal homogeneous conductor of
+permittivity € and conductivity 7. Ata later time p(7,t) is given by
+(4) ast)= al. d)era{ -24) $= OS
+% am ot ee p(F,0)
+A) p\7,t)= pl¥,0)exp| -— Ort sa
+© plF,t)= p(F,0)exp| -| 24 (D) p(F,t)= ol.0) = si)
+z _ ei yeah iid
+€ ot €
+Q.37 A nonrelativistic charged particle moves along the positive x-axis with a constant positive
+accelerationax. The particle is at the origin at ¢=0. Radiation is observed at ¢=0 at a distant
+point (0,d,0) on the y-axis. Which one of the following statements is correct?
+(A) The radiation is unpolarized.
+(B) The radiation is plane polarized with polarization parallel to the x -axis.
+(C) The radiation is plane polarized with polarization parallel to the xy plane along a line inclined
+to the x axis.
+(D) The radiation is elliptically polarized.
+Q.38 For a physical system, two observables O, and O, are known to be compatible. Choose the correct
+implication from amongst those given below:
+(A) Every eigenstate of O; must necessarily be an eigenstate of O2.
+(B) Every non-degenerate eigenstate of O, must necessarily be an eigenstate of O.
+(C) When an observation of O; is carried out on an arbitrary state |v) of the physical system, a
+subsequent observation of O; leads to an unambiguous result.
+(D) Observation of O; and O;, carried out on an arbitrary state |v) of the physical system, lead to
+the identical results irrespective of the order in which the observations are made.
+Q.39 An exact measurement of the position of a simple harmonic oscillator (SHO) is made with the
+result x =xy. [The SHO has energy levels E, (n =0,1,2,...) and associated normalized wave-
+functions y,]. Subsequently, an exact measurement of energy E is made. Using the general notation
+Pr(E =E') denoting the probability that a result E’ is obtained for this measurement, the
+following statements are written. Which one of the following statements is correct?
+(A) Pr E = E,)=0 (B) Pr( E = E,,) = 1 for some value of n.
+(C) Pr( E = E,,)  wa(x) (D) Pr E > E")>0 for any E".
+Q.40 Consider the combined system of proton and electron in the hydrogen atom in its (electronic)
+ground state. Let J denote the quantum number associated with the total angular momentum and let
+<i> denote the magnitude of the expectation value of the net magnetic moment in the state. Which
+of the following pairs represents a possible state of the system (1g is Bohr magneton)?
+(A) I=0, <ox> = 0 (B)I= 4, <O%>=1p_ (C)I=1,<8>=1 pp, (D) IF0, <> =2 pp
+PH 9/24MAIN PAPER — PH
+2008
+A particle is placed in a one dimensional box of size L along the x-axis (0< x < L). Which of the
+Q.41
+following is true?
+(A) In the ground state, the probability of finding the particle in the interval (L/4,3L/4) is half.
+(B) In the first excited state, the probability of finding the particle in the interval (L/4,3L/) is half.
+This also holds for states with n =4, 6, 8,...
+(C) For an arbitrary state |v) , the probability of finding the particle in the left half of the well is
+half.
+(D) In the ground state, the particle has a definite momentum.
+An inelastic ball of mass m has been thrown vertically upwards from the ground at z = 0. The initial
+Q.42
+kinetic energy of the ball is £. The phase trajectory of the ball after successive bouncing on the
+ground is
+(A) (B)
+(C) (D)
+A system containing N non-interacting localized particles of spin % and magnetic moment “4 each
+Q.43
+is kept in constant external magnetic field B and in thermal equilibrium at temperature 7. The
+magnetization of the system is,
+(a) Nucon{ #2) co Nuran( A)
+LB HB
+A) Nucoth B) Nu tanh
+(C) Nu si (4) (D) Nucos! (4)
+1 MB uB
+C) Nu sinh| —— hi
+Two identical particles have to be distributed among three energy levels. Let rp, rp and rc represent
+Q.44
+the ratios of probability of finding two particles to that of finding one particle in a given energy
+state. The subscripts B, F and C correspond to whether the particles are bosons, fermions and
+classical particles, respectively. Then, tg : rp : fc is equal to
+bY 1
+@ 1:0: @) 1:43 (C1:
+od D) 1:0:—
+22 “ 3
+10/24
+PH2008
+MAIN PAPER — PH
+Q.45
+A photon gas is at thermal equilibrium at temperature 7. The mean number of photons in an energy
+state ¢ =ho is
+(A) ex Jn (B) cxf Jn peices Hi D =
+ho ho ho * ho e
+k,T kT (C)| exp kT + (D) | ex k,T 1
+Q.46
+Consider a system of N atoms of an ideal gas of type A at temperature T and volume V. It is kept in
+diffusive contact with another system of N atoms of another ideal gas of type B at the same
+temperature T and volume V. Once the combined system reaches equilibrium,
+(A) the total entropy of the final system is the same as the sum of the entropy of the individual
+system always.
+(B) the entropy of mixing is 2Nk, In2.
+(C) the entropy of the final system is less than that of sum of the initial entropies of the two gases.
+(D) the entropy of mixing is non-zero when the atoms A and B are of the same type.
+Q.47
+Consider a system of two non-interacting classical particles which can occupy any of the three
+energy levels with energy values E=0,¢ and 2¢€ having degeneracies g(E)=1,2 and 4
+respectively. The mean energy of the system is
+(A) (B
+)
+4exp "ie rp |t8ex 738% rT 2exp| —%, 7 | + 8exp 72% T
+B B B B
+o
+o
+1+2exp} "er + 4exp| — 1+2exp “Ar +4ex a Ae
+B B B B
+© (D)
+2
+ivi
+1+2 ex(-% 7] ie dex ~ 26 ‘r) ie ex -% 7} - exp ~ 2e i
+Three consecutive absorption lines at 64.275 cm’, 77.130 cm’! and 89.985 cm have been observed
+Q.48
+in a microwave spectrum for a linear rigid diatomic molecule. The moments of inertia /, and
+I, are (J, is with respect to the bond axis passing through the centre of mass and /, is with
+respect to an axis passing through the centre of mass and perpendicular to bond axis)
+2 2
+h . v 2
+A) both equal to ————— r (B) zero and —————
+Cee gee ee ae
+C) both equal t : : B . -
+ee a minted >. as
+Q.49
+A pure rotational Raman spectrum of a linear diatomic molecule is recorded using electromagnetic
+radiation of frequency v,. The frequency of two consecutive Stokes lines are
+(A) v,-10B, v,-14B (B) v,-2B, v,—4B
+(C) v,+10B, v,+14B (D) v,+2B, v,+4B
+PH
+11/242008
+MAIN PAPER — PH
+Q.50
+Which one of the following statement is INCORRECT in vibrational spectroscopy with
+anharmonicity?
+(A) The selection rule for vibrational spectroscopy is Av = +1,+2....
+(B) Anharmonicity leads to multiple absorption lines.
+(C) The intensities of hot band lines are stronger than the fundamental absorption.
+(D) The frequencies of hot band lines are smaller than the fundamental absorption.
+Q.51
+The molecular spectra of two linear molecules O-C-O and O-C-S are recorded in the microwave
+region. Which one of the following statement is correct?
+(A) Both the molecules would show absorption lines.
+(B) Both the molecules would not show absorption lines.
+(C) O-C-O would show absorption lines, but not O-C-S.
+(D) O-C-S would show absorption lines, but not O-C-O.
+Q.52
+When the refractive index 4 of the active medium changes by Ay in a laser resonator of length L,
+the change in the spectral spacing between the longitudinal modes of the laser is (c is the speed of -
+light in free space)
+(A) re
+c Au
+c
+€
+2u+An)L . (D) zero.
+A :
+(B) Orr Geran)
+3B) —— ——_—X..
+Q.53
+irre , ; T BeEaC ae mn
+The primitive translation vectors of the body centered cubic lattice are a=>( “§ jp-2),
+b= 5 s+3+2) and ¢ = 5(t-5+ 2). The primitive translation vectors A,B and C of the
+reciprocal lattice are
+() 4-2 0-5), B=2 (p42), C= 2A (e42)
+e[Ps|Ps[Pa lv
+alPel8sl¥a ls
+ws
+OX
+i
+i]
+(B) A= “(845
+By
+S
+au
+~
+—
+S
+Np
+>
+Np
+"
+"
++
+|
+(Cc) A=— (8+ 5);
+wi
+=
+ley)
+Se
++
+i
+"
+a
+~ 2 24 ¥
+(D) A == (+3);
+vt)
+S
+Ade,
+O
+—
+~—
+>
+Np>
+-
+tI
++
+iT
+Q.54
+The structure factor of a single cell of identical atoms of form factor f is given by
+Siu = L>¥ exp(- i2n(x,h +y,k +z,)) where (x,,¥/52,) is the coordinate of an atom, and hkl
+J
+are the Miller indices. Which one of the following statement is correct for the diffraction peaks of
+body centered cubic (BCC) and face centered cubic (FCC) lattices?
+(A)BCC : (200); (110); (222) (B) BCC : (210); (110); (222)
+FCC : (111); (311); (400) FCC : (111); (311); (400)
+(C) BCC : (200); (110); (222) (D) BCC : (200); (210); (222)
+FCC : (111); (211); (400) FCC : (111); (211); (400)
+PH2008
+MAIN PAPER - PH
+Q.55
+The lattice specific heat C of a crystalline solid can be obtained using the Dulong Petit model,
+Einstein model and Debye model. At low temperature ha >> k,T , which one of the following
+statements is true (a and A are constants)
+3
+(A)Dulong Petit : C « exp(-a/7) ; Einstein : C =. constant ; Debye: Ca (7)
+3
+(B) Dulong Petit : C =. constant ; Einstein: C « (3) ; Debye : C « exp(-a/7)
+-alT
+3
+(C) Dulong Petit : C =. constant ; Einstein: C a ; Debye: Cac (Z)
+3
+(D) Dulong Petit : C (7) ; Einstein : C x £ ; Debye: C =. constant
+-a/T
+T*
+Q.56
+A linear diatomic lattice of lattice constant a with masses M and m (mu > m) are coupled by a force
+constant C. The dispersion relation is given by
+OF = Min) | (en) mae ed ;
+2 2 1/2
+Mm Mm) Mm
+Which one of the following statements is INCORRECT?
+(A) The atoms vibrating in transverse mode correspond to the optical branch.
+(B) The maximum frequency of the acoustic branch depends on the mass of the lighter atom m.
+(C) The dispersion of frequency in the optical branch is smaller than that in the acoustic branch.
+(D) No normal modes exist in the acoustic branch for any frequency greater than the maximum
+frequency at k = z/a.
+Q.57
+The kinetic energy of a free electron at a corner of the first Brillouin zone of a two dimensional
+square lattice is larger than that of an electron at the mid-point of a side of the zone by a factor b.
+The value of b is
+(A) b=v2 (B) b=2 (C) b=4 (D) b=8
+Q.58
+An intrinsic semiconductor with mass of a hole m, and mass of an electron m, is at a finite
+temperature 7’. If the top of the valence band energy is E, and the bottom of the conduction band
+energy is E., the Fermi energy of the semiconductor is
+0» &, =( B58) Serf | @ 6, =(4 GF +E.)
+A) E, =| *—* |-=&,T In| + p) &, = (4). 3 (e+ Inj —
+E+, 3 m Kal \7'8
+3
+3|3 3
+€
+(C) é, -( ; )ejaer[ 2) (D) E,-( oa #6. + 8.) }
+_( 2,48.) 3 m, _(kT) 3
+e
+Q.59
+Choose the correct statement from the following:
+(A) The reaction K"K” > pp can proceed irrespective of the kinetic energies of K* and K~.
+(B) The reaction K" K> pp is forbidden by the baryon number conservation.
+(C) The reaction K* K” > 2y is forbidden by strangeness conservation.
+(D) The decay K°> z* 77> proceeds via weak interactions.
+PH
+13/24MAIN PAPER — PH
+2008
+The following gives a list of pairs containing (i) a nucleus (ii) one of its properties. Find the pair
+Q.60
+which is INAPPROPRIATE.
+(A) (i) Ne” nucleus; (ii) stable nucleus
+(B) (i) A spheroidal nucleus; (ii) an electric quadrupole moment
+(C) (i) 50" nucleus; (ii) nuclear spin J=1/2
+(D) (i) U** nucleus; (ii) Binding energy = 1785 MeV (approximately)
+The four possible configurations of neutrons in the ground state of 4Be’ nucleus, according to the
+Q.61
+shell model, and the associated nuclear spin are listed below. Choose the correct one:
+(A) (Isia)*(psa); J=3/2 (B) (1sy2)°(1pi2)(1ps)!; J=3/2
+(C) (1sy2)'(1p3a)", J=1/2 (D) (si) ps2)Upia)', J=1/2
+The mass difference between the pair of mirror nuclei ,C’ and ;B'' is given to be AMeV/c’.
+Q.62
+According to the semi-empirical mass formula, the mass difference between the pair of mirror
+nuclei oF” and ,O'” will approximately be (rest mass of proton m, = 938.27 MeV/c’ and rest mass
+of neutron m, = 939.57 MeV/c’)
+(A) 1.39A MeV/c? (B) (1.39A + 0.5) MeV/c?
+(C) 0.86A MeV/c? (D) (1.6A + 0.78) MeV/c?
+A heavy nucleus is found to contain more neutrons than protons. This fact is related to which one of
+Q.63
+the following statements.
+(A) The nuclear force between neutrons is stronger than that between protons.
+(B) The nuclear force between protons is of a shorter range than those between neutrons, so that a
+smaller number of protons are held together by the nuclear force.
+(C) Protons are unstable, so their number in a nucleus diminishes.
+(D) It costs more energy to add a proton to a (heavy) nucleus than a neutron because of the
+Coulomb repulsion between protons.
+A neutral pi meson (x°) has a rest-mass of approximately 140 MeV/c’ and a lifetime of t sec. A
+Q.64
+x’ produced in the laboratory is found to decay after 1.25 sec into two photons. Which of the
+following sets represents a possible set of energies of the two photons as seen in the laboratory?
+(A) 70 MeV and 70 MeV (B) 35 MeV and 100 MeV
+(C) 75 MeV and 100 MeV (D) 25 MeV and 150 MeV
+An a.c. voltage of 220 Vims is applied to the primary of a 10:1 step-down transformer. The
+Q.65
+secondary of the transformer is centre tapped and connected to a full wave rectifier with a load
+resistance. The d.c. voltage appearing across the load is
+(Are (B) a} (C) kd =
+pes 44
+au nt a a
+14/24
+PH2008
+MAIN PAPER ~ PH
+Q.66 Let /, and /,represent mesh currents in the loop abcda and befch respectively. The correct
+expression describing Kirchoff’s voltage loop law in one of the following loops is,
+a 2 4 20 ,
+2A
+d c Sf
+(A) 30/, -15/, =10 (B) -15/, +201, =-20
+(C) 307, -157, =-10 (D) -15/, + 207, =20
+Q.67
+The simplest logic gate circuit corresponding to the Boolean expression, Y = P + PO is
+(A) (B)
+cD
+P
+=D-'
+Q
+Q
+(C) (D)
+P:
+—pD-? Lay
+Q.68 An analog voltage V is converted into 2-bit binary number. The minimum number of comparators
+required and their reference voltages are
+(A) 3, ea (B) 3, . ey)
+VV w Vw
+42 4 8.3
+Pee pene iyo Of 4 ¥
+V V 4V P-¥-3¥
+is 5 8 42 4
+Q.69 The following circuit (where R, >> R) performs the operation of
+R
+V; VV >| Vo
+Vs —wiw Po
+Rt
+Vl)
+(A) OR gate for a negative logic system (B) NAND gate for a negative logic system
+(C) AND gate for a positive logic system (D) AND gate for a negative logic system
+PH 15/242008 MAIN PAPER - PH
+Q.70 IntheT type master-slave JK flip flop is shown along with the clock and input waveforms. The Q,
+output of flip flop was zero initially. Identify the correct output waveform.
+Input j Q } Q
+Clik
+eB a et, Clk__p> >
+ee Se Kk Q k Q
+Cn ee ss Se
+(A) ' ' ' ' ' '
+(B) 1 ' ' ' ' J
+(©) ' ' ' ' ' '
+(D) ' ' ' ' ' '
+Common Data Questions
+Common Data for Questions 71, 72 and 73: A beam of identical particles of mass m and energy E is
+incident from left on a potential barrier of width L (between 0 <x <L) and height V;,,as shown in the figure
+(E < Vo).
+Vix) 1
+t
+eggs een i Vo
+E
++ \t sas
+0<—_— <j
+L
+For x > L, there is tunneling with a transmission coefficient T> 0. Let Ao,Ag and Ary denote the amplitudes
+for the incident, reflected and the transmitted waves, respectively.
+Q.71 Throughout 0 <x < L, the wave-function
+(A) can be chosen to be real. (B) is exponentially decaying.
+(C) is generally complex. (D) is zero.
+PH 16/24MAIN PAPER ~ PH
+2008
+be the reflection
+Q.72 Let the probability current associated with the incident wave be So. Let R
+coefficient. Then
+(A) the probability current vanishes in the classically forbidden region.
+(B) the probability current is TS, for x > L.
+(C) for, x < 0, the probability current is So 1 +R)
+(D) for x > L, the probability current is complex.
+Q.73 The ratio of the reflected to the incident amplitude Ag/Ao is
+(A) 1-A7/Ao (B) Ja —T) in magnitude
+(C) a real negative number
+Common Data for Questions 74 and 75: Consider two concentric conducting spherical shells with inner
+and outer radii a, b and c, d as shown in the figure. Both the shells are given Q amount of positive
+charges.
+Q.74 The electric field in different regions are
+(A)E =0 for r<a; E= “0 3 fora<r<b
+4né,r
+E=0 forb<r<c; E= Q +P for r>d
+4néor
+(B) E= =O P forr<a; E=Ofora<r<b
+4néqr°
+E= OF trb<r<c; E= OF torr>d
+Azer Aner
+(CQ) E= -2 Pforr<a; E=0 fora<r<b
+Aner?
+E=0 forb<r<c; E= 0 5 te rod
+Aner”
+(D) E=0 for r<a; E=0 fora<r<b
+E= Q Pforb<r<c; E= 20 > forr>d
+Azer 4ze,r
+17/24
+PH2008 MAIN PAPER — PH
+Q.75 In order to have equal surface charge densities on the outer surfaces of both the shells, the
+following conditions should be satisfied
+(A) d =4b and c=2a (B) d =2b adie
+(©) d =V2b and c>a (D) d>b and c= 2a
+Linked Answer Questions: Q.76 to Q.85 carry two marks each.
+Statement for Linked Answer Questions 76 and 77:
+Consider the B-decay of a free neutron at rest in the laboratory.
+Q.76 Which of the following configurations of the decay products correspond to the largest energy of the
+anti-neutrino V ? (rest mass of electron m, = 0.51 MeV/c’, rest mass of proton mp ~ 938.27 MeV/c"
+and rest mass of neutron m, = 939.57 MeV/c’)
+(A) In the laboratory, proton is produced at rest.
+(B) In the laboratory, momenta of proton, electron and the anti-neutrino all have the same
+(C) In the laboratory, proton and electron fly-off with (nearly) equal and opposite momenta.
+magnitude.
+(D) In the laboratory, electron is produced at rest.
+Q.77 _ Using the result of the above problem, answer the following. Which of the following represents
+approximately the maximum allowed energy of the anti-neutrinoV ?
+(A) 1.3 MeV (B) 0.8 MeV (C) 0.5 MeV (D) 2.0 MeV
+Statement for Linked Answer Questions 78 and 79:
+Consider a two dimensional electron gas of N electrons of mass m each in a system of sizeLxL.
+Q.78 The density of states between energy and €+deis
+4nL>m 4nL?m 1 4aL’m 4nL? m
+ae eo ia (© 7 vede () 5
+ede
+d B —=ad © d D
+(A)
+Q.79 The ground state energy E, of the system in terms of the Fermi energy Er and the number of
+electrons N is given by
+1 1 2 3
+(A) 5 NEF (B) 5 NEF (© 5NEr (D) ZNEr
+Statement for Linked Answer Questions 80 and 81:
+The rate ofa clock in a spaceship “Suryashakti” is observed from earth to be 3/5 of the rate of the clocks on
+earth.
+Q.80 The speed of the spaceship “Suryashakti” relative to earth is
+4 3 9 =
+A) = B) = Cc) — D) =
+aye (B) 5° ©) 79° ge
+Q.81 The rate of a clock in a spaceship “Aakashganga” is observed from earth to be 5/13 of the rate of
+the clocks on earth. If both Aakashganga and Suryashakti are moving in the same direction relative
+to someone on earth, then the speed of Aakashganga relative to Suryashakti is
+12 4 8 =}
+A) — B) — Cc = D) =
+aliens at ii © 77° Ore
+PH 18/242008 MAIN PAPER — PH
+Statement for Linked Answer Questions 82 and 83:
+The following circuit contains three operational amplifiers and resistors.
+3R
+3R
+Q.82 The output voltage at the end of second operational amplifier Vo, is
+1
+(A) Voi=3(VatVi+V-) (B) Va=—5 (Vat Vet Ve)
+(© Vo= $(VsAVetV9) (DWVoi-= (Vat Vor V9
+Q.83 The output Vo» (at the end of third op amp) of the above circuit is
+(A)Vo2=2(V.+V,+V.) (B) Vo2=3(V.+Vi+V-)
+1
+(C)Voo= — 5 (VitV5+V,) (D) Zero
+PH 19/242008 MAIN PAPER - PH
+Statement for Linked Answer Questions 84 and 85:
+The set V of all polynomials of a real — x of degree two or less and with real coefficients, constitutes
+areal linear vector space V = {Cy +¢,X +C)X" 2Cy5C,,€, € Rj.
+Q.84 For f(x)=a, +a,x+a,x° EV and g(x)=b, +b,.x+b,x° €V , which one of the following
+constitutes an acceptable scalar product?
+(A)(f,g)= * +a;b, +a3b, (B) (f, g)= pb; + ab; +.a3b;
+©) (Fg) = aqby — a,b, + 2b, (D) (f,g) = aoby + oe a
+Q.85 Using the scalar product obtained in the above question, identify the subspace of V that is
+orthogonal to (1 +x):
+(A) {¢(x): b(l—x)+cx?;b ,ce R} (B) {f(x) = b(1-2x)+ex*;b,c € R}
+(C) {r( ank -byce R| (D) {¢(x):bx +ex?;b,c € R}
+END OF THE QUESTION PAPER
+PH 20/24

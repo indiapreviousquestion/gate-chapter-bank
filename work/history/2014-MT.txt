@@ -1,0 +1,897 @@
+               GATE 2014: General Instructions during Examination
+
+   1. Total duration of the GATE examination is 180 minutes.
+   2. The clock will be set at the server. The countdown timer at the top right corner of
+      screen will display the remaining time available for you to complete the examination.
+      When the timer reaches zero, the examination will end by itself. You need not
+      terminate the examination or submit your paper.
+   3. Any useful data required for your paper can be viewed by clicking on the Useful
+      Common Data button that appears on the screen.
+   4. Use the scribble pad provided to you for any rough work. Submit the scribble pad at
+      the end of the examination.
+   5. You are allowed to use a non-programmable type calculator, however, sharing of
+      calculators is not allowed.
+   6. The Question Palette displayed on the right side of screen will show the status of
+      each question using one of the following symbols:
+
+
+
+
+The Marked for Review status for a question simply indicates that you would like to look at
+that question again. If a question is answered, but marked for review, then the answer will
+be considered for evaluation unless the status is modified by the candidate.
+
+Navigating to a Question :
+
+   7. To answer a question, do the following:
+         a. Click on the question number in the Question Palette to go to that question
+            directly.
+         b. Select an answer for a multiple choice type question by clicking on the bubble
+            placed before the 4 choices, namely A, B, C and D. Use the virtual numeric
+            keypad to enter a number as answer for a numerical type question.
+         c. Click on Save & Next to save your answer for the current question and then go
+            to the next question.
+         d. Click on Mark for Review & Next to save your answer for the current question
+            and also mark it for review, and then go to the next question.
+Caution: Note that your answer for the current question will not be saved, if you navigate
+to another question directly by clicking on a question number without saving the answer to
+the previous question.
+
+You can view all the questions by clicking on the Question Paper button. This feature is
+provided, so that if you want you can just see the entire question paper at a glance.
+
+Answering a Question :
+
+   8. Procedure for answering a multiple choice (MCQ) type question:
+         a. Choose one answer from the 4 options (A,B,C,D) given below the question,
+            click on the bubble placed before the chosen option.
+         b. To deselect your chosen answer, click on the bubble of the chosen option again
+            or click on the Clear Response button.
+         c. To change your chosen answer, click on the bubble of another option.
+         d. To save your answer, you MUST click on the Save & Next button.
+
+   9. Procedure for answering a numerical answer type question:
+         a. To enter a number as your answer, use the virtual numerical keypad.
+         b. A fraction (e.g. -0.3 or -.3) can be entered as an answer with or without '0'
+             before the decimal point. As many as four decimal points, e.g. 12.5435 or
+             0.003 or -932.6711 or 12.82 can be entered.
+         c. To clear your answer, click on the Clear Response button.
+         d. To save your answer, you MUST click on the Save & Next button
+   10. To mark a question for review, click on the Mark for Review & Next button. If an
+      answer is selected (for MCQ) or entered (for numerical answer type) for a question
+      that is Marked for Review, that answer will be considered in the evaluation unless
+      the status is modified by the candidate.
+
+   11. To change your answer to a question that has already been answered, first select
+      that question for answering and then follow the procedure for answering that type of
+      question.
+   12. Note that ONLY Questions for which answers are saved or marked for review after
+      answering will be considered for evaluation.
+
+
+      Choosing a Section :
+
+   13. Sections in this question paper are displayed on the top bar of the screen. Questions
+      in a Section can be viewed by clicking on the name of that Section. The Section you
+      are currently viewing will be highlighted.
+   14. A checkbox is displayed for every optional Section, if any, in the Question Paper. To
+      select the optional Section for answering, click on the checkbox for that Section.
+   15. If the checkbox for an optional Section is not selected, the Save & Next button and
+      the Mark for Review & Next button will NOT be enabled for that Section. You will
+      only be able to see questions in this Section, but you will not be able to answer
+      questions in the Section.
+   16. After clicking the Save & Next button for the last question in a Section, you will
+      automatically be taken to the first question of the next Section in sequence.
+   17. You can move the mouse cursor over the name of a Section to view the answering
+      status for that Section.
+
+
+Changing the Optional Section :
+
+   18. After answering the chosen optional Section, partially or completely, you can change
+      the optional Section by selecting the checkbox for a new Section that you want to
+      attempt. A warning message will appear along with a table showing the number of
+      questions answered in each of the previously chosen optional Sections and a
+      checkbox against each of these Sections. Click on a checkbox against a Section that
+      you want to reset and then click on the RESET button. Note that RESETTING a Section
+      will DELETE all the answers for questions in that Section. Hence, if you think that you
+      may want to select this Section again later, you will have to note down your answers
+      for questions in that Section. If you do not want to reset the Section and want to
+      continue answering the previously chosen optional Section, then click on the BACK
+      button.
+
+   19. If you deselect the checkbox for an optional Section in the top bar, the following
+      warning message will appear: "Deselecting the checkbox will DELETE all the answers
+      for questions in this Section. Do you want to deselect this Section?” If you want to
+      deselect, click on the RESET button. If you do not want to deselect, click on the BACK
+      button.
+
+   20. You can shuffle between different Sections or change the optional Sections any
+      number of times.
+                                       GATE 2014 Examination
+                                   MT: Metallurgical Engineering
+Duration: 180 minutes                                                                        Maximum Marks: 100
+
+Read the following instructions carefully.
+
+    1. To login, enter your Registration Number and password provided to you. Kindly go through the various
+       symbols used in the test and understand their meaning before you start the examination.
+    2. Once you login and after the start of the examination, you can view all the questions in the question
+       paper, by clicking on the View All Questions button in the screen.
+    3. This question paper consists of 2 sections, General Aptitude (GA) for 15 marks and the subject
+       specific GATE paper for 85 marks. Both these sections are compulsory.
+       The GA section consists of 10 questions. Question numbers 1 to 5 are of 1-mark each, while question
+       numbers 6 to 10 are of 2-mark each.
+       The subject specific GATE paper section consists of 55 questions, out of which question numbers 1 to
+       25 are of 1-mark each, while question numbers 26 to 55 are of 2-mark each.
+    4. Depending upon the GATE paper, there may be useful common data that may be required for
+       answering the questions. If the paper has such useful data, the same can be viewed by clicking on the
+       Useful Common Data button that appears at the top, right hand side of the screen.
+    5. The computer allotted to you at the examination center runs specialized software that permits only one
+        answer to be selected for multiple-choice questions using a mouse and to enter a suitable number for
+        the numerical answer type questions using the virtual keyboard and mouse.
+    6. Your answers shall be updated and saved on a server periodically and also at the end of the
+        examination. The examination will stop automatically at the end of 180 minutes.
+    7. In each paper a candidate can answer a total of 65 questions carrying 100 marks.
+    8. The question paper may consist of questions of multiple choice type (MCQ) and numerical answer
+        type.
+    9. Multiple choice type questions will have four choices against A, B, C, D, out of which only ONE is the
+        correct answer. The candidate has to choose the correct answer by clicking on the bubble (⃝) placed
+        before the choice.
+    10. For numerical answer type questions, each question will have a numerical answer and there will not be
+        any choices. For these questions, the answer should be enteredby using the virtual keyboard that
+        appears on the monitor and the mouse.
+    11. All questions that are not attempted will result in zero marks. However, wrong answers for multiple
+        choice type questions (MCQ) will result in NEGATIVE marks. For all MCQ questions a wrong
+        answer will result in deduction of⅓ marks for a 1-mark question and ⅔ marks for a 2-mark question.
+    12. There is NO NEGATIVE MARKING for questions of NUMERICAL ANSWER TYPE.
+    13. Non-programmable type Calculator is allowed. Charts, graph sheets, and mathematical tables are NOT
+        allowed in the Examination Hall. You must use the Scribble pad provided to you at the examination
+        centre for all your rough work. The Scribble Pad has to be returned at the end of the examination.
+
+    Declaration by the candidate:
+
+    “I have read and understood all the above instructions. I have also read and understood clearly the
+    instructions given on the admit card and shall follow the same. I also understand that in case I am found to
+    violate any of these instructions, my candidature is liable to be cancelled. I also confirm that at the start of
+    the examination all the computer hardware allotted to me are in proper working condition”.
+GATE 2014             SET- 1                                                         General Aptitude -GA
+
+Q. 1 – Q. 5 carry one mark each.
+Q.1    A student is required to demonstrate a high level of comprehension of the subject, especially in the
+       social sciences.
+
+       The word closest in meaning to comprehension is
+      (A) understanding          (B) meaning              (C) concentration       (D) stability
+
+Q.2    Choose the most appropriate word from the options given below to complete the following
+       sentence.
+
+       One of his biggest ______ was his ability to forgive.
+      (A) vice                   (B) virtues              (C) choices             (D) strength
+
+
+
+
+                                           20
+Q.3    Rajan was not happy that Sajan decided to do the project on his own. On observing his
+       unhappiness, Sajan explained to Rajan that he preferred to work independently.
+
+       Which one of the statements below is logically valid and can be inferred from the above sentences?
+
+
+
+
+Q.4
+                                             14
+      (A) Rajan has decided to work only in a group.
+      (B) Rajan and Sajan were formed into a group against their wishes.
+      (C) Sajan had decided to give in to Rajan’s request to work with him.
+      (D) Rajan had believed that Sajan and he would be working together.
+
+       If y = 5x2 + 3, then the tangent at x = 0, y = 3
+      (A) passes through x = 0, y = 0
+      (C) is parallel to the x-axis
+                                                          (B) has a slope of +1
+                                                          (D) has a slope of −1
+
+Q.5    A foundry has a fixed daily cost of Rs 50,000 whenever it operates and a variable cost of Rs 800Q,
+
+                          E
+       where Q is the daily production in tonnes. What is the cost of production in Rs per tonne for a daily
+       production of 100 tonnes?
+
+
+
+
+G
+Q. 6 – Q. 10 carry two marks each.
+
+
+
+
+ AT
+Q.6
+
+
+
+Q.7
+       Find the odd one in the following group: ALRVX, EPVZB, ITZDF, OYEIK
+      (A) ALRVX                  (B) EPVZB                (C) ITZDF               (D) OYEIK
+
+       Anuj, Bhola, Chandan, Dilip, Eswar and Faisal live on different floors in a six-storeyed building
+       (the ground floor is numbered 1, the floor above it 2, and so on). Anuj lives on an even-numbered
+       floor. Bhola does not live on an odd numbered floor. Chandan does not live on any of the floors
+       below Faisal’s floor. Dilip does not live on floor number 2. Eswar does not live on a floor
+       immediately above or immediately below Bhola. Faisal lives three floors above Dilip. Which of the
+       following floor-person combinations is correct?
+
+                          Anuj          Bhola        Chandan         Dilip        Eswar           Faisal
+           (A)             6              2             5             1             3               4
+           (B)             2              6             5             1             3               4
+           (C)             4              2             6             3             1               5
+           (D)             2              4             6             1             3               5
+
+
+
+
+GA                                                                                                         1/2
+GATE 2014              SET- 1                                                        General Aptitude -GA
+Q.8    The smallest angle of a triangle is equal to two thirds of the smallest angle of a quadrilateral. The
+       ratio between the angles of the quadrilateral is 3:4:5:6. The largest angle of the triangle is twice its
+       smallest angle. What is the sum, in degrees, of the second largest angle of the triangle and the
+       largest angle of the quadrilateral?
+
+Q.9    One percent of the people of country X are taller than 6 ft. Two percent of the people of country Y
+       are taller than 6 ft. There are thrice as many people in country X as in country Y. Taking both
+       countries together, what is the percentage of people taller than 6 ft?
+       (A) 3.0                  (B) 2.5                  (C) 1.5                  (D) 1.25
+
+Q.10   The monthly rainfall chart based on 50 years of rainfall in Agra is shown in the following figure.
+       Which of the following are true? (k percentile is the value such that k percent of the data fall below
+       that value)
+
+
+
+
+                                          2014
+                            E
+       (i) On average, it rains more in July than in December
+       (ii) Every year, the amount of rainfall in August is more than that in January
+       (iii) July rainfall can be estimated with better confidence than February rainfall
+
+
+
+
+GAT
+       (iv) In August, there is at least 500 mm of rainfall
+       (A) (i) and (ii)
+       (C) (ii) and (iii)
+
+
+
+
+                             END OF THE QUESTION PAPER
+                                                         (B) (i) and (iii)
+                                                         (D) (iii) and (iv)
+
+
+
+
+GA                                                                                                            2/2
+GATE 2014                                                                                  METALLURGY- MT
+
+
+Q. 1 – Q. 25 carry one mark each.
+
+ Q.1        Which one of the following factors is NOT desirable for effective phosphorus removal in BOF
+            steelmaking process?
+        (A) Higher FeO level in slag
+        (B) Higher basicity
+        (C) Higher temperature
+        (D) Lower temperature
+
+ Q.2        Which one of the following microstructures of a Ni-base superalloy imparts the highest creep
+            resistance?                                                                     )
+ Q.3
+        (A) Fine grained equiaxed
+        (C) Columnar
+                                                              20
+                                                              (B) Coarse grained equiaxed
+                                                              (D) Single crystal
+
+
+
+                                                                14
+            Which one of the following plots relating shear stress with strain rate represents Newtonian
+            behaviour of a fluid?
+
+
+
+
+                                                    E
+                                 AT
+        (A) P
+                   (G                (B) Q                    (C) R                    (D) S
+
+ Q.4   T    The respective units for dislocation density and stress intensity factor are
+
+
+MQ.5
+        (A) m2 and MPa.m             (B) m2 and MPa.m1/2      (C) m-2 and MPa.m1/2
+
+            Which one of the following is NOT an intensive property?
+        (A) Temperature              (B) Pressure             (C) Volume
+                                                                                       (D) m-2 and MPa.m
+
+
+
+                                                                                       (D) Refractive index
+
+
+
+
+MT                                                                                                            1/9
+GATE 2014                                                                                          METALLURGY- MT
+
+
+
+ Q.6        Identify the wave equation among the following equations.
+                𝜕𝜕 2 𝑓𝑓      𝜕𝜕 2 𝑓𝑓
+        (A)               + 𝜕𝜕𝜕𝜕 2 = 0
+                𝜕𝜕𝜕𝜕 2
+
+               𝜕𝜕 2 𝑓𝑓           𝜕𝜕𝜕𝜕
+        (B)               = 𝐴𝐴 𝜕𝜕𝜕𝜕
+               𝜕𝜕𝜕𝜕 2
+               𝜕𝜕 2 𝑓𝑓                 𝜕𝜕 2 𝑓𝑓
+        (C)               = 𝐴𝐴2 𝜕𝜕𝜕𝜕 2
+               𝜕𝜕𝜕𝜕 2
+                𝜕𝜕 2 𝑓𝑓       𝜕𝜕 2 𝑓𝑓            𝜕𝜕 2 𝑓𝑓
+        (D)               + 𝜕𝜕𝜕𝜕𝜕𝜕𝜕𝜕 + 𝜕𝜕𝜕𝜕 2 = 0
+                𝜕𝜕𝜕𝜕 2
+
+
+ Q.7        Which one of the following metal forming processes is the earing defect associated with?
+        (A) Deep drawing                                                (B) Rolling                 )
+ Q.8
+        (C) Forging
+
+            The Pilling-Bedworth ratio is defined as                    20
+                                                                        (D) Wire drawing
+
+
+
+
+                                                                          14
+            (A) the molar weight of an oxide divided by the molar weight of the metal consumed in oxide
+                  formation.
+            (B) the volume of the oxide divided by the volume of the metal consumed in oxide formation.
+            (C) the density of the oxide divided by the density of the metal consumed in oxide formation.
+
+
+                  oxide formation.                                      E
+            (D) the molar Gibbs energy of the oxide divided by the Gibbs energy of the metal consumed in
+
+
+
+ Q.9
+
+
+
+ Q.10
+                                                     AT
+            A tensile specimen was deformed at a constant crosshead speed of 6 mm/min. The strain rate at the
+            start of the testing was 5×10-3 s-1. The initial gauge length of the specimen (in mm) was _______
+
+            If all the elements of one row of a 3 × 3 matrix are multiplied by 3, the determinant of the matrix
+
+
+
+ Q.11                 (G
+            changes by a factor of _______
+
+            As mercury is cooled from room temperature to 3 K, its electrical behaviour changes from that of
+        (A) conductor to insulator                                      (B) semiconductor to insulator
+        (C) conductor to superconductor                                 (D) semiconductor to superconductor
+
+ Q.12  T    Which one of the following refers to the ability of a material to absorb energy when deformed
+
+
+M           elastically?
+        (A) Toughness
+        (C) Resilience
+                                                                        (B) Fracture toughness
+                                                                        (D) Hardness
+
+ Q.13       In the trapezoidal rule for numerical integration of a function, the nature of approximation used for
+            the function in each interval is
+        (A) constant                                       (B) linear   (C) parabolic            (D) cubic
+
+
+
+
+MT                                                                                                                  2/9
+GATE 2014                                                                             METALLURGY- MT
+
+
+
+ Q.14       Which one of the following NDT techniques CANNOT be used to detect an internal crack in a
+            steel shaft?
+        (A) Liquid penetrant inspection                      (B) Radiography
+        (C) Ultrasonic testing                               (D) X-ray tomography
+
+ Q.15       Two identical engineering components are made from alloys X and Y. The KIC of alloy X is greater
+            than that of alloy Y. If these components are subjected to the same stress during operation under
+            Mode I loading, which one of the following statements is TRUE?
+        (A) Component made from alloy X can tolerate a larger flaw size compared to that made from Y
+        (B) Component made from alloy Y can tolerate a larger flaw size compared to that made from X
+        (C) Both can tolerate same flaw size                                           )
+ Q.16
+        (D) None of the above
+
+
+                                                              20
+            Which one of the following minerals is a source of titanium?
+        (A) Haematite               (B) Magnetite
+
+                                                                14
+                                                             (C) Ilmenite           (D) Pyrolusite
+
+ Q.17       A steel rod was subjected to a fluctuating stress cycle that varied between a maximum of 400 MPa
+            in tension to a minimum of 300 MPa in compression. What is the stress amplitude, in MPa?______
+
+ Q.18       Which one of the following can avoid weld decay of austenitic stainless steels?
+        (A) Reducing carbon content
+        (B) Increasing carbon content
+                                                 E
+ Q.19
+                                 AT
+        (C) Eliminating strong carbide formers
+        (D) Decreasing chromium content
+
+            Identify the INCORRECT statement with respect to grain growth.
+
+
+                   (G
+        (A) As the average grain size increases, the grain boundary energy per unit area decreases.
+        (B) The driving force for grain growth is the decrease in grain boundary energy per unit volume of
+                the material.
+        (C) Higher the temperature, the faster is the grain growth.
+
+     T  (D) Impurity atoms segregated at grain boundaries can retard grain growth.
+
+
+
+MQ.20       Identify the type of the following invariant reaction:
+
+                                                 liquid 1 + solid 1 ⇌ solid 2
+
+        (A) Eutectic                (B) Eutectoid            (C) Peritectic         (D) Peritectoid
+
+ Q.21       What is the median value of the following set of numbers? ________
+            1, 3, 5, 9, 6, 4, 8.
+
+
+
+
+MT                                                                                                           3/9
+GATE 2014                                                                                       METALLURGY- MT
+
+
+
+ Q.22       Which one of the following welding processes uses a non-consumable electrode?
+        (A) Gas tungsten arc welding
+        (B) Gas metal arc welding
+        (C) Submerged arc welding
+        (D) Flux cored arc welding
+
+ Q.23       Which one of the following processes is performed for inclusion modification in ladle metallurgy of
+            steelmaking?
+        (A) Aluminum wire injection
+        (B) Calcium wire injection
+        (C) Oxygen top blowing
+                                                                                                 )
+ Q.24
+        (D) Oxygen bottom blowing
+
+                                                                  2014
+            If a vector 𝑎𝑎⃗ is defined as gradient of a scalar field 𝜑𝜑 such that 𝑎𝑎⃗ = �∇⃗φ , then which one of the
+            following is equal to the curl of 𝑎𝑎⃗ ?
+        (A) ∇2 φ                       (B) 0                      (C) �∇⃗φ                   (D) 𝜑𝜑
+
+ Q.25       Which one of the following signals from a specimen is used in a scanning electron microscope to
+            get quantitative elemental analysis?
+        (A) Secondary electrons
+        (C) X-rays
+                                                     E            (B) Backscattered electrons
+                                                                  (D) Transmitted electrons
+
+
+Q. 26 – Q. 55 carry two marks each.
+
+ Q.26
+                                   AT
+            A metal powder with an apparent density of 2.5 g/cm3 was compacted in a cylindrical die to a green
+
+
+
+
+ Q.27
+                   (G
+            density of 5.5 g/cm3. If the height of the green sample was 12 mm, then the fill height of powder (in
+            mm) would have been _______
+
+            A tensile specimen was deformed to a true strain of 0.405. The change in the gauge length was
+            5 mm. The final gauge length of the specimen, in mm, is
+
+     T  (A) 10                         (B) 12                     (C) 15                     (D) 18
+
+
+
+MQ.28
+
+
+
+ Q.29
+            If 𝑟𝑟⃗ is a position vector relative to the origin in three dimensional space, then �∇⃗ ∙ r⃗ is
+        (A) 0                          (B) 1                      (C) 2                      (D) 3
+
+            The activity coefficient of Q in a liquid Q-R alloy is represented by the following equation at a
+            given temperature.
+                                                  ln 𝛾𝛾𝑄𝑄 = 0.6𝑥𝑥𝑅𝑅2 − 0.2𝑥𝑥𝑅𝑅3
+
+            What is the activity of Q in an alloy of composition 𝑥𝑥𝑅𝑅 = 0.6 at the same temperature? _______
+
+
+
+
+MT                                                                                                                 4/9
+GATE 2014                                                                                METALLURGY- MT
+
+
+
+ Q.30       Two Cu-Ni alloys, one with 47 wt.% Ni and the other with 53 wt.% Ni, are kept in separate
+            crucibles and are allowed to equilibrate at the same temperature T1 between the liquidus and the
+            solidus. The two alloys have
+        (A) the same weight fraction of the liquid but the liquid compositions are different.
+        (B) the same composition of the liquid but the weight fractions of the liquid are different.
+        (C) the same weight fractions of the liquid and the solid.
+        (D) different compositions and weight fractions of the liquid.
+
+ Q.31       Dissociation of a dislocation into two partials in an FCC metal is given by the following equation.
+                                         𝑎𝑎          𝑎𝑎        𝑎𝑎
+                                            [11� 0] → [21� 1] + [12� 1� ]
+                                         2           6         6                           )
+ Q.32
+        (A) (1� 11)
+                                                              20
+            On which plane do these two partial dislocations lie?
+                                    (B) (111)                 (C) (11� 1)
+
+
+
+                                                                14
+            Match the types of corrosion in Group I with their examples in Group II.
+                                                                                       (D) (111� )
+
+
+
+                              Group I                                    Group II
+                       P. Galvanic corrosion               1. Season cracking in brass
+                       Q. Filiform corrosion               2. Nut-bolt assembly with gasket
+                       R. Stress corrosion cracking        3. Brass fittings joined with lead-tin solder
+                       S. Crevice corrosion                4. Painted food can
+        (A) P-4, Q-1, R-2, S-3
+        (C) P-3, Q-4, R-1, S-2
+                                                 E            (B) P-3, Q-1, R-4, S-2
+                                                              (D) P-4, Q-2, R-3, S-1
+
+ Q.33                            AT
+            What is the theoretical requirement of air (in m3 at STP) for the complete combustion of 100 m3 (at
+            STP) of a fuel consisting of pure CH4? Assume that air contains 21 vol.% of oxygen. _______
+
+ Q.34
+
+                   (G
+            An electrolytic refining cell for copper consists of an alloy with activity of copper aCu = 0.8 as the
+            anode, and pure copper as the cathode. What is the absolute value of the cell potential (in
+            millivolts) at 25°C, given that copper is divalent? Faraday constant is 96500 C/mol and the
+            universal gas constant is 8.314 J/(mol.K). _______
+
+ Q.35       Match the alloy names listed in Group I with the main elements present in them listed in Group II.
+     T                                Group I                   Group II
+
+
+M       (A) P-3, Q-1, R-4, S-2
+                                    P. Babbit
+                                    Q. Muntz metal
+                                    R. Invar
+                                    S. Inconel
+                                                              1. Fe-Ni
+                                                              2. Ni-Cr-Fe
+                                                              3. Cu-Zn
+                                                              4. Sn-Sb-Cu
+                                                              (B) P-3, Q-4, R-1, S-2
+        (C) P-4, Q-1, R-2, S-3                                (D) P-4, Q-3, R-1, S-2
+
+
+
+
+MT                                                                                                                5/9
+GATE 2014                                                                               METALLURGY- MT
+
+ Q.36       What is the hydrostatic stress for the state of stress represented by σij given below? _______
+
+                                                     100 50 50
+                                           𝜎𝜎𝑖𝑖𝑖𝑖 = � 50 125 75�
+                                                      50 75 75
+
+
+ Q.37       Assume that Sievert's law holds for solubility of hydrogen dissolved in a thin metal foil. If the
+            partial pressure of hydrogen in contact with the foil is increased by a factor of 4, the solubility
+            increases by a factor of _______
+
+ Q.38       A body starts yielding when it is subjected to a stress state with principal stresses of 250 MPa,
+            50 MPa and −50 MPa. What is the yield strength of the material, in MPa, if Tresca yield criterion is
+            obeyed? _______                                                               )
+ Q.39
+
+                                                             20
+            Determine the correctness or otherwise of the following Assertion(a) and Reason (r):
+
+
+
+
+                                                               14
+            Assertion (a): Deoxidation and decarburisation of liquid steel are done by vacuum treatment
+            process.
+
+            Reason (r): Decreased partial pressure of CO(g) promotes deoxidation and decarburisation.
+        (A) a is false but r is true
+        (B) a is true but r is false
+
+
+                                                 E
+        (C) a is true and r is also true, but r is not the reason for a
+        (D) a is true and r is also true, and r is the reason for a
+
+ Q.40
+
+
+
+ Q.41
+                                 AT
+            In a sand casting of a rectangular slab, the thickness of the solidified layer after 2 minutes is known
+            to be 3 cm. Based on Chvorinov's rule, the solidified thickness (in cm) after 4 minutes is _______
+
+            A rod of a metal with Young’s modulus of 200 GPa is pulled in tension to a stress of 400 MPa.
+
+
+
+ Q.42              (G
+            What is the elastic strain (in %) that is recovered, when the rod is completely unloaded? _______
+
+            Match the following strengthening methods (Group I) in metallic alloys with typical mechanisms
+            responsible (Group II) for them.
+                                  Group I                          Group II
+
+     T                      P. Grain size strengthening
+                            Q. Work hardening
+                                                               1. Orowan looping
+                                                               2. Suzuki interaction
+
+
+M                           R. Dispersion strengthening
+                            S. Solid solution hardening
+
+        (A) P-3, Q-4, R-2, S-1
+        (C) P-4, Q-3, R-1, S-2
+                                                               3. Lomer-Cottrell barrier
+                                                               4. Dislocation pileup at grain boundaries
+
+                                                             (B) P-3, Q-2, R-1, S-4
+                                                             (D) P-4, Q-1, R-3, S-2
+
+
+
+
+MT                                                                                                                6/9
+GATE 2014                                                                               METALLURGY- MT
+
+ Q.43       Match the operations listed in Group I with the types of processes listed in Group II.
+
+                                         Group I                         Group II
+                                P. Blast Furnace Ironmaking           1. Refining
+                                Q. BOF Steelmaking                    2. Electrolysis
+                                R. Hall-Heroult Process               3. Smelting
+                                S. Bayer Process                      4. Leaching
+        (A) P-1, Q-3, R-2, S-4                               (B) P-3, Q-1, R-2, S-4
+        (C) P-4,Q-2, R-3, S-1                                (D) P-3, Q-1, R-4, S-2
+
+ Q.44       Determine the correctness or otherwise of the following Assertion (a) and Reason (r).
+
+            Assertion (a): Peak aging time for an Al-4 wt.% Cu alloy is indicated by a maximum in the
+            hardness.                                                                     )
+        (A) a is true but r is false                          20
+            Reason (r): The maximum volume fraction of the θ precipitates is formed at the peak aging time.
+
+
+        (B) a is false but r is true
+        (C) both a and r are true, and r is the reason for a    14
+        (D) both a and r are true, but r is not the reason for a
+
+ Q.45       Consider a steady state heat flux across a rectangular slab composed of two layers of equal width as
+                                                                                      𝑘𝑘
+
+
+
+            across the second layer? _______
+                                                 E
+            shown in the figure below. The thermal conductivities are in the ratio of 𝑘𝑘 2 = 10. If the first layer
+                                                                                          1
+            experiences a temperature drop (𝑇𝑇1 − 𝑇𝑇2 ) of 50 K, what is the temperature drop (𝑇𝑇2 − 𝑇𝑇3 ), in K,
+
+
+
+                                 AT
+                   (G
+     T
+MQ.46       Determine the correctness or otherwise of the following Assertion (a) and Reason (r).
+
+            Assertion (a): During welding of aluminium alloys by the gas tungsten arc welding process, direct
+            current reverse polarity (DCRP) mode is used.
+
+            Reason (r): DCRP facilitates breaking up of the oxide film on the workpiece surface.
+        (A) a is true but r is false
+        (B) a is false but r is true
+        (C) both a and r are true, and r is the reason for a
+        (D) both a and r are true, but r is not the reason for a
+
+
+
+MT                                                                                                                7/9
+GATE 2014                                                                                  METALLURGY- MT
+
+ Q.47       Match the elements in Group I with their corresponding crystal structures in Group II.
+
+                                            Group I                 Group II
+                                         P. Tungsten             1. HCP
+                                         Q. Nickel               2. Simple cubic
+                                         R. Magnesium            3. BCC
+                                         S. Polonium             4. FCC
+        (A) P-2, Q-1, R-4, S-3                                  (B) P-3, Q-4, R-1, S-2
+        (C) P-4, Q-2, R-3, S-1                                  (D) P-3, Q-4, R-2, S-1
+
+ Q.48       The atomic radius of aluminium is 1.431 Å. The interplanar spacing of (111) planes in aluminium,
+            in Å, is _______
+
+ Q.49
+                                                                                            )
+            The flow curve of an annealed metal is expressed as 𝜎𝜎 = 200𝜀𝜀 0.25 , where σ is in MPa. If a rod of
+
+
+
+
+ Q.50
+            per unit volume (in MJ/m3) is _______
+                                                                20
+            this metal is subjected to a true strain of ε = 0.3 by extrusion, the ideal plastic work of deformation
+
+
+
+
+                                                                  14
+            Two phases 𝛼𝛼 and 𝛽𝛽 are in thermodynamic equilibrium. If 𝑥𝑥 and 𝑦𝑦 are the only components present
+                                             𝑗𝑗
+            in the phases 𝛼𝛼 and 𝛽𝛽 and if 𝜇𝜇𝑖𝑖 represents the chemical potential of component 𝑖𝑖 in phase j, then the
+            condition for equilibrium is
+                        𝛽𝛽       𝛽𝛽
+        (A) 𝜇𝜇𝑥𝑥𝛼𝛼 = 𝜇𝜇𝑦𝑦 and 𝜇𝜇𝑥𝑥 = 𝜇𝜇𝑦𝑦𝛼𝛼
+                        𝑦𝑦               𝑦𝑦
+        (B) 𝜇𝜇𝛽𝛽𝑥𝑥 = 𝜇𝜇𝛼𝛼 and 𝜇𝜇𝛼𝛼𝑥𝑥 = 𝜇𝜇𝛽𝛽
+                        𝛽𝛽               𝛽𝛽
+        (C) 𝜇𝜇𝑥𝑥𝛼𝛼 = 𝜇𝜇𝑥𝑥 and 𝜇𝜇𝑦𝑦𝛼𝛼 = 𝜇𝜇𝑦𝑦       E
+ Q.51
+                                 𝛽𝛽
+
+
+                                      AT 𝛽𝛽
+        (D) 𝜇𝜇𝑥𝑥𝛼𝛼 = 𝜇𝜇𝑦𝑦𝛼𝛼 and 𝜇𝜇𝑥𝑥 = 𝜇𝜇𝑦𝑦
+
+
+            The important factors for producing low silicon pig iron in a blast furnace are
+        (A) higher temperature and higher basicity
+
+
+                   (G
+        (B) lower temperature and lower basicity
+        (C) lower temperature and higher basicity
+        (D) higher temperature and lower basicity
+
+ Q.52
+     T      The following power series 𝑃𝑃(𝑥𝑥) will converge absolutely if |𝑥𝑥| is less than:
+                                                                  ∞
+
+                                                        𝑃𝑃(𝑥𝑥) = � 4𝑛𝑛 𝑥𝑥 𝑛𝑛
+
+MQ.53
+        (A) 0.25                        (B) 0.5
+                                                                 𝑛𝑛=0
+
+                                                                (C) 2                    (D) 4
+
+            The specific heat (Cp) of pure iron expressed in J/(mol.K) as a function of temperature T (in K) is
+            given as:
+                                                Cp = 17.49 + 24.77 × 10-3 T
+
+            What is the change in the enthalpy of pure iron (in J/mol) when it is heated from 25°C to 700°C?
+            _______
+
+ Q.54       The magnitude of the gradient of the function 𝑓𝑓(𝑥𝑥, 𝑦𝑦) = 𝑥𝑥 2 + 𝑦𝑦 2 + 𝑥𝑥𝑥𝑥 + 𝑥𝑥 evaluated at (1, 1) is
+            _______
+
+
+MT                                                                                                                   8/9
+GATE 2014                                                                           METALLURGY- MT
+
+
+
+ Q.55       A glass fibre reinforced epoxy composite is made with 60 wt.% unidirectional continuous glass
+            fibres. The elastic moduli of the glass fibre and the epoxy matrix are 72.5 and 2.4 GPa,
+            respectively. What is the elastic modulus of this composite along the fibre direction, in GPa? The
+            densities of glass fibre and epoxy are 2.58 g/cm3 and 1.14 g/cm3, respectively. _______
+
+
+
+
+                                 END OF THE QUESTION PAPER
+
+
+
+                                                                                      )
+                                                           2014
+                                               E
+                                AT
+                  (G
+     T
+M
+
+MT                                                                                                           9/9
+                                  GATE 2014
+                 Answer Keys for MT ‐ Metallurgical Engineering
+Section Q. No.    Key / Range     Marks   Section Q. No.    Key / Range     Marks
+  GA       1           A           1        MT      24            B          1
+  GA       2           B           1        MT      25             C         1
+  GA       3           D           1        MT      26      26.3 to 26.5     2
+  GA       4           C           1        MT      27             C         2
+  GA       5      1300 to 1300     1        MT      28            D          2
+  GA       6           D           2        MT      29      0.46 to 0.49     2
+  GA       7           B           2        MT      30            B          2
+  GA       8       180 to 180      2        MT      31            D          2
+  GA       9           D           2        MT      32             C         2
+  GA      10           B           2        MT      33       951 to 953      2
+  MT       1           C           1        MT      34       2.8 to 2.9      2
+  MT       2           D           1        MT      35            D          2
+  MT       3           B           1        MT      36       100 to 100      2
+  MT       4           C           1        MT      37          2 to 2       2
+  MT       5           C           1        MT      38       300 to 300      2
+  MT       6           C           1        MT      39            D          2
+  MT       7           A           1        MT      40        4.2 to 4.3     2
+  MT       8           B           1        MT      41       0.2 to 0.2      2
+  MT       9     19.95 to 20.05    1        MT      42             C         2
+  MT      10         3 to 3        1        MT      43            B          2
+  MT      11           C           1        MT      44            A          2
+  MT      12           C           1        MT      45          5 to 5       2
+  MT      13           B           1        MT      46             C         2
+  MT      14           A           1        MT      47            B          2
+  MT      15           A           1        MT      48      2.30 to 2.38     2
+  MT      16           C           1        MT      49        35 to 36       2
+  MT      17       350 to 350      1        MT      50             C         2
+  MT      18           A           1        MT      51             C         2
+  MT      19           A           1        MT      52            A          2
+  MT      20           C           1        MT      53     22380 to 22480    2
+  MT      21         5 to 5        1        MT      54          5 to 5       2
+  MT      22           A           1        MT      55      30.0 to 30.5     2
+  MT      23           B           1
+

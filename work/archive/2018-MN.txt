@@ -1,0 +1,824 @@
+GATE 2018                                                             General Aptitude (GA) Set-3
+
+Q. 1 – Q. 5 carry one mark each.
+Q.1   “From where are they bringing their books? ________ bringing _______ books from
+      _____.”
+
+      The words that best fill the blanks in the above sentence are
+
+      (A) Their, they’re, there
+      (B) They’re, their, there
+      (C) There, their, they’re
+      (D) They’re, there, there
+
+
+Q.2   “A _________ investigation can sometimes yield new facts, but typically organized ones
+      are more successful.”
+
+      The word that best fills the blank in the above sentence is
+
+      (A) meandering        (B) timely             (C) consistent        (D) systematic
+
+
+Q.3   The area of a square is 𝑑. What is the area of the circle which has the diagonal of the
+      square as its diameter?
+
+                                                       1                     1
+      (A) 𝜋𝑑                (B) 𝜋𝑑 2               (C) 𝜋𝑑 2              (D) 𝜋𝑑
+                                                       4                     2
+
+
+Q.4   What would be the smallest natural number which when divided either by 20 or by 42 or
+      by 76 leaves a remainder of 7 in each case?
+
+      (A) 3047              (B) 6047               (C) 7987              (D) 63847
+
+
+Q.5   What is the missing number in the following sequence?
+
+                                  2, 12, 60, 240, 720, 1440, _____, 0
+
+      (A) 2880              (B) 1440               (C) 720               (D) 0
+
+
+
+
+GA                                                                                             1/3
+GATE 2018                                                                        General Aptitude (GA) Set-3
+Q. 6 – Q. 10 carry two marks each.
+
+ Q.6   In appreciation of the social improvements completed in a town, a wealthy philanthropist
+       decided to gift Rs 750 to each male senior citizen in the town and Rs 1000 to each female
+       senior citizen. Altogether, there were 300 senior citizens eligible for this gift. However,
+       only 8/9th of the eligible men and 2/3rd of the eligible women claimed the gift. How much
+       money (in Rupees) did the philanthropist give away in total?
+
+       (A) 1,50,000                                        (B) 2,00,000
+       (C) 1,75,000                                        (D) 1,51,000
+
+
+                                    1              1               1
+ Q.7   If 𝑝𝑞𝑟 ≠ 0 and 𝑝−𝑥 =             , 𝑞 −𝑦 =       , 𝑟 −𝑧 =        , what is the value of the product 𝑥𝑦𝑧?
+                                    𝑞              𝑟               𝑝
+
+
+       (A) −1                        1                     (C) 1                     (D) 𝑝𝑞𝑟
+                              (B)
+                                    𝑝𝑞𝑟
+
+ Q.8   In a party, 60% of the invited guests are male and 40% are female. If 80% of the invited
+       guests attended the party and if all the invited female guests attended, what would be the
+       ratio of males to females among the attendees in the party?
+
+       (A) 2:3                (B) 1:1                      (C) 3:2                   (D) 2:1
+
+
+ Q.9   In the figure below, ∠𝐷𝐸𝐶 + ∠𝐵𝐹𝐶 is equal to ____________ .
+
+
+             E
+
+
+
+
+             D            C
+                                                       F
+
+
+                                B
+
+                 A
+
+
+       (A) ∠𝐵𝐶𝐷 − ∠𝐵𝐴𝐷                                     (B) ∠𝐵𝐴𝐷 + ∠𝐵𝐶𝐹
+       (C) ∠𝐵𝐴𝐷 + ∠𝐵𝐶𝐷                                     (D) ∠𝐶𝐵𝐴 + ∠𝐴𝐷𝐶
+
+
+
+
+GA                                                                                                               2/3
+GATE 2018                                                       General Aptitude (GA) Set-3
+
+Q.10 A six sided unbiased die with four green faces and two red faces is rolled seven times.
+     Which of the following combinations is the most likely outcome of the experiment?
+
+      (A) Three green faces and four red faces.
+      (B) Four green faces and three red faces.
+      (C) Five green faces and two red faces.
+      (D) Six green faces and one red face.
+
+
+                          END OF THE QUESTION PAPER
+
+
+
+
+GA                                                                                         3/3
+GATE 2018                                                                       Mining Engineering
+
+
+ Q. 1 – Q. 25 carry one mark each.
+
+                    cos      sin  
+ Q.1        If X                      , then XX T is
+                     sin    cos  
+
+            0 1                         1 0             1 0                  0 1
+        (A)                        (B)               (C)                 (D)       
+            1 0                         0 1             0 1                  1 0 
+
+
+ Q.2        The values of x satisfying the following condition are
+            4 x       3
+                           0
+               3    6 x
+
+        (A) 6, 4                     (B) 4, 9            (C) 5, 6              (D) 3,7
+
+
+ Q.3        An azimuth of 330° corresponds to a quadrant bearing of
+        (A) W60oN                    (B) N30oW           (C) S30oW             (D) S30oE
+
+
+ Q.4        Tri-cone drill bit is a type of
+        (A) cross bit                                    (B) button bit
+        (C) rotary roller bit                            (D) button drag bit
+
+
+ Q.5        Exposure of weak roof in junctions of a development district in a coal mine can be
+            decreased by
+        (A) increasing dimension of panel barrier
+        (B) stitching side walls
+        (C) increasing support density at junctions
+        (D) staggering the junctions
+
+
+ Q.6        The property that CANNOT be determined from uniaxial compressive strength test of a
+            rock sample fitted with strain gauges is
+        (A) cohesion                                     (B) Poisson’s ratio
+        (C) modulus of elasticity                        (D) dilation
+
+
+
+
+MN                                                                                                   1/11
+GATE 2018                                                                                                                     Mining Engineering
+
+ Q.7        The radial stress concentration around a long circular tunnel excavated in rock is given by
+            the curve
+
+
+
+
+                                                                Stress concentration
+                                                     p0
+                                                                                         m
+                                                                                                        n
+
+                                                                                                 o
+
+                                p0                                                            p
+                                               a                                                                       r/a
+                                                                                             r - distance from the center
+                                                                                             p0 - in-situ stress
+
+        (A) m                        (B) n                      (C) o                                                        (D) p
+
+
+ Q.8        Ward-Leonard system is provided in the winding system in order to restrict
+        (A) over-winding of the cage
+        (B) deceleration of the cage
+        (C) acceleration of the cage
+        (D) over-speeding of the cage
+
+
+ Q.9        The equipment NOT related to extraction of coal from longwall face operation is
+        (A) AFC              (B) road header                (C) powered support                                              (D) DERD shearer
+
+
+ Q.10 The correct figure depicting the extraction of contiguous seams in bord and pillar working
+      is indicated by
+                                               parting
+                                                                                                       parting
+
+             (A)                                                                       (B)
+                                                                                                                                                   8m
+                                                               10m
+
+
+
+
+                                                   pillar                                                     pillar
+
+             (C)                                                                       (D)
+
+                                                               8m                                                                                  10m
+
+
+
+
+ Q.11 The significance of ‘potentially explosive mixture’ in Coward flammability diagram is -
+        (A) leakage of fresh air may lead to explosive condition for the mixture
+        (B) leakage of firedamp may lead to explosive condition for the mixture
+        (C) increase in the ambient temperature may lead to explosive condition for the mixture
+        (D) introduction of a source of ignition may result in explosion of the mixture
+
+
+
+MN                                                                                                                                                      2/11
+GATE 2018                                                                             Mining Engineering
+
+ Q.12 Considering ‘I’ as ‘intake’ and ‘R’ as ‘return’, the ventilation symbol for the shaft-bottom
+      air-lock in a coal mine is
+                          (A)                                     (B)
+                                    I                    R                   I                         R
+
+
+
+                          (C)                                     (D)
+                                    I                    R                   I                         R
+
+
+
+
+ Q.13 From a coal seam of a mine 1000 tonnes of coal is produced per day. The seam has
+      inflammable gas emission rate of 14000 m3 per day. Percentage of inflammable gas in
+      general body of air is 0.14. The gassiness of the seam is
+        (A) Degree IV                   (B) Degree III       (C) Degree II           (D) Degree I
+
+
+ Q.14 The temperature profiles and the plume patterns that are most likely to result are given in
+      the figures. The dotted line represents ‘adiabatic lapse rate’ and the bold line represents
+      ‘environmental lapse rate’. The WRONG combination is
+
+            (A)                                                  (B)
+
+
+                  z                                                    z
+
+
+                                T
+                                                                                 T
+
+
+
+
+            (C)                                                   (D)
+
+
+                      z                                                z
+
+
+                                T                                            T
+
+
+
+
+MN                                                                                                         3/11
+GATE 2018                                                                               Mining Engineering
+
+ Q.15 The inventory pattern shown does NOT represent the following.
+
+
+
+
+                          Inventory level
+
+
+
+                                                               Time
+        (A) Inventory is replenished                            (B) Demand decreases with time
+            instantaneously
+        (C) Shortage is not permitted                           (D) Demand is uniform
+
+
+ Q.16 The figure depicts a transportation problem along with the solution. The correct statement
+      is
+                                                      D1               D2
+                                                 5                20
+                                            S1        10               5       15
+
+
+                                                 15                5
+                                            S2         0               15      15
+
+
+                                                      10               20
+
+        (A) unbalanced problem, optimal solution
+        (B) unbalanced problem, sub-optimal solution
+        (C) balanced problem, optimal solution
+        (D) balanced problem, sub-optimal solution
+
+
+                                                           2
+ Q.17 The degree of the differential equation d x  2 x3  0 is ______________.
+                                              dt 2
+
+
+ Q.18 The slope of the line connecting the points (20, 6) and (40, 8) is ______________.
+
+
+
+ Q.19 Two contours of RL 60 m and 70 m are separated by 34 m measured along dip of the seam.
+      The dip of the seam in degree is ________________.
+
+
+
+
+MN                                                                                                           4/11
+GATE 2018                                                                   Mining Engineering
+
+ Q.20 The RL of the initial station is 200 m. If  BS  1.54 m and  FS  0.45 m , then the RL
+      of the last station in m is ________________.
+
+ Q.21 For the conveyor belt drive shown, the tension on the tight side T1  is double that of the
+      slack side. The coefficient of friction between belt and drum is 0.21. The minimum angle
+      of lap (in degree) to avoid slippage of the belt is ________________.
+
+                                       T1
+
+
+
+
+                                            T2
+
+
+
+
+ Q.22 In a bord and pillar development district, 6 headings driven along the strike direction are
+      surrounded by panel barriers on the dip and rise sides. The maximum possible number of
+      faces for the panel is ___________________.
+
+ Q.23 A roadway in a mine, a single light source as shown, emits light uniformly in all directions.
+      The floor level illumination at station A is 20 lux. The floor level illumination at a point B
+      in lux is ______________.
+
+
+
+
+                                                          400
+
+
+
+                                                      A                 B
+
+
+ Q.24 A system of two identical components connected in series has reliability of 0.25. The
+      reliability of each component is _______________.
+
+
+
+ Q.25 The operational status of an HEMM in a shift is shown in the diagram. The availability of
+      the machine in % is _____________________.
+
+            0       1                       3                       5        6                   7.5   8
+                                             Shift duration hours
+
+                   Breakdown state
+
+
+MN                                                                                                     5/11
+GATE 2018                                                                        Mining Engineering
+
+Q. 26 – Q. 55 carry two marks each.
+
+
+                                                                          dy
+ Q.26 If c is a constant, the solution of the differential equation 4 y       9 x  0 is
+                                                                          dx
+              x2 y 2                x2 y 2                     x2 y 2                   x2 y 2
+        (A)      c          (B)      c           (C)          c          (D)         c
+              81 16                 16 81                      9 4                      4 9
+
+
+ Q.27 Match the following blasting elements with the corresponding initiators.
+                 Blasting Elements                              Initiators
+        P        Electric detonator                        1    Match stick
+        Q        Safety fuse                               2    Booster
+        R        Detonating fuse                           3    Exploder
+        S        Non cap-sensitive explosive               4    Ordinary detonator
+
+        (A) P-2, Q-3, R-4, S-1                             (B) P-3, Q-1, R-4, S-2
+        (C) P-3, Q-1, R-2, S-4                             (D) P-1, Q-4, R-2, S-3
+
+
+ Q.28 The following plot is developed for a rock type after a series of triaxial tests. The uniaxial
+      compressive strength and tensile strength of the rock type, respectively, in MPa, are
+
+
+
+
+                                                                       1  6 3  30
+                                  1 (MPa)                                       1
+
+
+                                                                                            3
+
+
+
+                                                         3 (MPa)
+
+        (A) 30, 5             (B) 30, 6              (C) 24, 6                 (D) 24, 5
+
+
+ Q.29 Match the following in the context of environmental management.
+                           Technique                                  Purpose
+                       P   Mulching                               1   Dust control
+                       Q   Aeration                               2   Noise control
+                       R   Wet-scrubbing                          3   Soil conservation
+                       S   Silencer                               4   Waste water treatment
+
+        (A) P-1, Q-4, R-3, S-2                       (B) P-3, Q-1, R-4, S-2
+        (C) P-4, Q-3, R-1, S-2                       (D) P-3, Q-4, R-1, S-2
+
+
+
+MN                                                                                                     6/11
+GATE 2018                                                                   Mining Engineering
+
+ Q.30 A panel in coal mine produces 400 tonne per day. The number of persons employed in each
+      of the three shifts is 110, 130 and 120. As per CMR, the minimum quantity of air that
+      needs to be circulated at the last ventilation connection of the panel in m3/min is
+        (A) 780               (B) 900                 (C) 1000             (D) 2400
+
+
+ Q.31 A right conical iron ore stack on level ground of height 10 m has 60% Fe. The height of the
+      conical stack is extended up to 20 m using iron ore of 50% Fe. The angle of repose of iron
+      ore is 38o. The mean grade of the final stack in % Fe is ___________________.
+
+
+
+ Q.32 The feasible region of a linear programming problem is shown in the figure. The maximum
+      value of the objective function Z  4 X  3Y is ____________________.
+
+
+
+
+ Q.33 Cash flow of a project of duration 4 years is shown. The uniform income ‘R’, in Rs. crores,
+      at the end of 2nd, 3rd and 4th years for an internal rate of return of 10% is ______________.
+                                                  R          R         R
+
+
+
+                               0          1           2          3         4
+                                                      year
+
+
+
+                                Rs. 10 crores
+
+
+
+
+MN                                                                                               7/11
+GATE 2018                                                                      Mining Engineering
+
+ Q.34 The grade values of alumina at three sample locations (A, B and C) in a bauxite deposit are
+      as shown. Using the ‘inverse distance’ method, the computed grade in % alumina at
+      location ‘Z’ is ___________________.
+                                                  A (30%)
+
+
+                                                    90 m
+
+
+
+                                        60 m
+                                                       Z
+                                                              60 m
+
+                                B (36%)                              C (42%)
+
+
+
+ Q.35 Economic feasibility of two methods is examined for meeting a targeted mine production.
+      On a yearly basis, the following cost parameters (Rs in crores) are applicable for these
+      methods.
+                                                 Method 1 Method 2
+                                  Fixed cost         20          5
+                                  Variable cost      2X          X2
+      The annual rate of production, ‘X’ in million tonnes for which both the methods will yield
+      the same operating cost is ___________________.
+
+
+
+ Q.36 A person standing 50 m away from an HEMM experiences 90 dB sound pressure level. If
+      the person moves to a new location that is 70 m away from the HEMM, the sound pressure
+      level experienced by the person, in dB, becomes _________________.
+
+
+
+ Q.37 A portion of a ventilation system has two splits as shown. Split ‘A’ has a resistance of
+      0.2 Ns2/m8 and a regulator of size 2.0 m2. The resistance of split ‘B’ in Ns2/m8 is ________
+                                                   A
+                                                           20 m3/s
+                                           R
+
+
+                                                    B      30 m3/s
+
+
+
+
+ Q.38 Air enters a bord and pillar panel at 10 ppm CO and 20.78% O2. The air at the panel return
+      has 80 ppm CO and 20.52% O2. The ‘Graham’s ratio’ for the status of fire in the panel
+      in % is __________________.
+
+
+
+MN                                                                                                  8/11
+GATE 2018                                                                     Mining Engineering
+
+
+
+ Q.39 In a sublevel stope, 20 m high excavation is made with ring drilling in a 6 m wide orebody.
+      In an effective shift time of 6 hrs, three rings are blasted resulting in 9 m extraction length.
+      LHDs of 5.0 m3 bucket capacity and cycle time of 5 minutes are used for ore
+      transportation. The number of LHDs required for this operation is _________________.
+
+
+
+ Q.40 A coal seam lying at a depth of 200 m is developed by bord and pillar method. Pillars are
+      30 m centre to centre with a gallery width of 4 m. Unit weight of the overlying strata is
+      28 kN/m3. If the pillar strength is 9.32 MPa, the factor of safety of pillar is ____________.
+
+
+
+ Q.41 Following information about a longwall retreating panel is given.
+      Panel length = 1800 m
+      Face length = 150 m
+      Depth of web = 0.6 m
+      Shearer travels at a speed of 1.5 m/min along the face.
+      Each cutting cycle requires a non-operational time of 2 h 20 min. The panel is fully
+      extractable. The number of working days required to extract the panel is ______________.
+
+
+
+ Q.42 In a direct rope haulage operating along a 1500 m long incline, 180 tonne of coal is hauled
+      in 7 hours. The average rope speed is 7.5 km/h. The set changing time for the tubs is
+      2 minutes each at the top and bottom of the incline. If the tub capacity is 1.0 tonne, the
+      number of tubs in the set is __________________.
+
+
+
+ Q.43 An SDL of 1.0 tonne capacity operates with a cycle time of 6 minutes. The dimension of
+      the face is 4 m x 3 m. Five blasts are conducted per shift with an average pull of 1.2 m. If
+      the density of blasted coal is 0.8 tonne/m3, the time required by the SDL in the shift to lift
+      all the prepared coal in hours is _________________.
+
+
+
+ Q.44 A force diagram is shown below. Considering clockwise moments to be positive, the
+      resultant moment about A in Nm is _________________.
+
+                                                                             9N
+                                 7N
+                     3N                   70 m                 50 m
+                                      120 m
+
+                                                     A
+
+
+
+
+MN                                                                                                     9/11
+GATE 2018                                                                     Mining Engineering
+
+ Q.45 The experiment to determine permeability of a soil sample is illustrated below. The cross-
+      sectional area of the sample is 20.0 cm2. The permeability of the soil sample in cm/s is
+      ______________.
+
+
+
+
+                                                                              5 cm
+
+
+                                                                     20 cm
+                                Soil sample
+
+
+
+
+                           Water 360 ml/h
+
+
+
+ Q.46 In underground face blasting, the pull is found to be 10% less than the drillhole length. The
+      headings of 3.6 m width are supported by prop density of 1.44/m2. The hole length is
+      1.5 m, and 6 rounds of blasting are done in the panel per shift. The number of props to be
+      erected in a shift is ____________________.
+
+
+
+ Q.47 The immediate roof of a mine is supported by bolts of length 1.5 m, arranged in
+      1.2 m x 1.2 m grid pattern. If the unit weight of roof rock is 2.25 tonne/m3 and load
+      carrying capacity of each bolt is 7.5 tonne, the factor of safety of the support system
+      is _______________.
+
+
+
+ Q.48 In a level terrain, a vertical orebody of 20 m uniform width is worked by surface mining
+      method. The density of the ore is 2.5 tonne/m3. The ultimate pit has a depth of 60 m, width
+      of 20 m at pit bottom, and a pit slope of 45o. The overall stripping ratio for this condition in
+      m3/tonne is ____________________.
+
+
+
+ Q.49 A 20 m long steel tape used for survey is found to be short by 10 cm. If the area measured
+      with the steel tape is 5000 m2, the actual area in m2 is __________________.
+
+
+
+
+MN                                                                                                 10/11
+GATE 2018                                                                           Mining Engineering
+
+ Q.50 The following figure shows the designed blast pattern of a bench. The explosive column is
+      charged at 18 kg/m. If the unit weight of the blasted material is 2.5 tonne/m3, the powder
+      factor for the blast in tonne/kg is _______________.
+
+
+
+
+                                                  4m       3m
+
+
+
+                                                   3m
+
+                                      stemming
+                                                            10 m
+
+                                                   8m
+                                      explosive
+
+
+
+
+ Q.51 Two points on the equator have longitudes 55oE and 25oW. Considering radius of earth as
+      6400 km, the distance between the two points in km is ________________.
+
+
+
+ Q.52 Sum of the series 5, 10, 15, ……….., 500 is __________________.
+
+
+ Q.53 The sample standard deviation for the following set of observations is _______________.
+      40, 45, 50 and 55
+
+
+
+                                                                              f f
+ Q.54 For the given function f  x, y    3  x  4  y  , the value of        at x  2 and y  1 is
+                                                                              x y
+            _____________________.
+
+
+
+ Q.55 Given y  x 2  x  6 , the value of d  ln y  at x  2 is ________________.
+                                           dx
+
+
+
+                                 END OF THE QUESTION PAPER
+
+
+
+
+MN                                                                                                       11/11
+Q.No.   Type   Section   Key/Range   Marks
+
+ 1      MCQ      GA         B          1
+
+ 2      MCQ      GA         A          1
+
+ 3      MCQ      GA         D          1
+
+ 4      MCQ      GA         C          1
+
+ 5      MCQ      GA         B          1
+
+ 6      MCQ      GA         B          2
+
+ 7      MCQ      GA         C          2
+
+ 8      MCQ      GA         B          2
+
+ 9      MCQ      GA         A          2
+
+ 10     MCQ      GA         C          2
+
+ 1      MCQ     MN           C         1
+
+ 2      MCQ     MN          D          1
+
+ 3      MCQ     MN           B         1
+
+ 4      MCQ     MN           C         1
+
+ 5      MCQ     MN          D          1
+
+ 6      MCQ     MN          A          1
+
+ 7      MCQ     MN          D          1
+
+ 8      MCQ     MN          D          1
+
+ 9      MCQ     MN           B         1
+
+ 10     MCQ     MN           C         1
+
+ 11     MCQ     MN          A          1
+
+ 12     MCQ     MN          A          1
+
+ 13     MCQ     MN           B         1
+Q.No.   Type   Section     Key/Range        Marks
+
+ 14     MCQ     MN              C             1
+
+ 15     MCQ     MN              B             1
+
+ 16     MCQ     MN              C             1
+
+ 17     NAT     MN          1.0 to 1.0        1
+
+ 18     NAT     MN          0.1 to 0.1        1
+
+ 19     NAT     MN         16.5 to 17.5       1
+
+ 20     NAT     MN       201.09 to 201.09     1
+
+ 21     NAT     MN        185.0 to 195.0      1
+
+ 22     NAT     MN         16.0 to 16.0       1
+
+ 23     NAT     MN          8.5 to 9.5        1
+
+ 24     NAT     MN          0.5 to 0.5        1
+
+ 25     NAT     MN         56.0 to 56.5       1
+
+ 26     MCQ     MN              D             2
+
+ 27     MCQ     MN              B             2
+
+ 28     MCQ     MN              A             2
+
+ 29     MCQ     MN              D             2
+
+ 30     MCQ     MN              C             2
+
+ 31     NAT     MN         51.0 to 52.0       2
+
+ 32     NAT     MN         74.0 to 74.0       2
+
+ 33     NAT     MN          4.4 to 4.5        2
+
+ 34     NAT     MN         36.0 to 37.5       2
+
+ 35     NAT     MN          5.0 to 5.0        2
+
+ 36     NAT     MN       86.75 to 87.25       2
+Q.No.   Type   Section      Key/Range         Marks
+
+ 37     NAT     MN          0.24 to 0.28        2
+
+ 38     NAT     MN          2.65 to 2.75        2
+
+ 39     NAT     MN           3.0 to 3.0         2
+
+ 40     NAT     MN           1.2 to 1.3         2
+
+ 41     NAT     MN         500.0 to 500.0       2
+
+ 42     NAT     MN          12.0 to 12.0        2
+
+ 43     NAT     MN           5.6 to 5.8         2
+
+ 44     NAT     MN        ‐400.0 to ‐400.0      2
+
+ 45     NAT     MN          0.02 to 0.02        2
+
+ 46     NAT     MN          41.0 to 43.0        2
+
+ 47     NAT     MN           1.4 to 1.6         2
+
+ 48     NAT     MN           1.2 to 1.2         2
+
+ 49     NAT     MN        4945.0 to 4955.0      2
+
+ 50     NAT     MN          2.00 to 2.15        2
+
+ 51     NAT     MN        8930.0 to 8940.0      2
+
+ 52     NAT     MN       25250.0 to 25250.0     2
+
+ 53     NAT     MN           6.4 to 6.5         2
+
+ 54     NAT     MN          10.0 to 10.0        2
+
+ 55     NAT     MN          0.40 to 0.45        2
+

@@ -1,0 +1,724 @@
+Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+General Aptitude (GA)
+Q.1 — Q.5 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: — 1/3).
+Qi Getting to the top is than staying on top.
+(A) | more easy
+(B) | much easy
+(C) | easiest
+(D) | easier
+IN - Copyright © GATE 2021 Page 1 of 29(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.2 Y
+TRIANGLE
+X
+The mirror image of the above text about the x-axis is
+(A)
+LBIVUSTE
+()
+LBIVUGTE
+©)
+LBIVNCTE
+()
+LbBIVUCTS
+Q.3 In a company, 35% of the employees drink coffee, 40% of the employees
+drink tea and 10% of the employees drink both tea and coffee. What % of
+employees drink neither tea nor coffee?
+(A)
+15
+(B)
+25
+(©)
+35
+0)
+40
+IN - Copyright © GATE 2021 Page 2 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.4 @ and © are two operators on numbers p and q such that
+D aeagidl
+p 2
+peq=-2—* andpOq=";
+Pq a
+Ifx Py =2 © 2, then x=
+(A)| y
+2
+®) | y
+©] 3y
+2
+(D) | 2¥
+Q.5 Four persons P, Q, R and S are to be seated in a row, all facing the same
+direction, but not necessarily in the same order. P and R cannot sit adjacent
+to each other. S should be seated to the right of Q. The number of distinct
+seating arrangements possible is:
+(A)
+2
+(B)
+4
+(©)
+(D)
+IN - Copyright © GATE 2021 Page 3 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q. 6- Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer: — 2/3).
+Q.6
+Statement: Either P marries Q or X marries Y
+Among the options below, the logical NEGATION of the above statement is:
+(A)
+P does not marry Q and X marries Y.
+®)
+Neither P marries Q nor X marries Y.
+(o)
+X does not marry Y and P marries Q.
+(D)
+P marries Q and X marties Y.
+Q.7
+Consider two rectangular sheets, Sheet M and Sheet N of dimensions 6 cm x 4
+cm each.
+Folding operation 1: The sheet is folded into half by joining the short edges of
+the current shape.
+Folding operation 2: The sheet is folded into half by joining the long edges of
+the current shape.
+Folding operation 1 is carried out on Sheet M three times.
+Folding operation 2 is carried out on Sheet N three times.
+The ratio of perimeters of the final folded shape of Sheet N to the final folded
+shape of Sheet M is :
+(A)
+13:7
+(B)
+(©)
+@)
+IN - Copyright © GATE 2021 Page 4 of 29(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.8 )
+0
+T Q
+Ss R
+Five line segments of equal lengths, PR, PS, QS, QT and RT are used to
+form a star as shown in the figure above.
+The value of 6, in degrees, is
+(A) | 36
+(B) | 45
+(C) | 72
+(D) | 108
+Q.9 A function, A, is defined by
+2 .
+A(p.q)={P-0) > if p24,
+pt+q, if p<q.
+A(-(-3+2),(-2+3))
+The value of the expression ———————____—— is:
+(-(-2+1))
+(A) | -1
+(B) | 0
+© | 16
+3
+(D) | 16
+IN - Copyright © GATE 2021 Page 5 of 29E Graduate Aptitude Test in Engineering 2021
+1
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.10 Humans have the ability to construct worlds entirely in their minds, which
+don’t exist in the physical world. So far as we know, no other species possesses
+this ability. This skill is so important that we have different words to refer to
+its different flavors, such as imagination, invention and innovation.
+Based on the above passage, which one of the following is TRUE?
+(A) | No species possess the ability to construct worlds in their minds.
+(B) | The terms imagination, invention and innovation refer to unrelated skills.
+(C) | We do not know of any species other than humans who possess the ability to
+construct mental worlds.
+(D) | Imagination, invention and innovation are unrelated to the ability to construct
+mental worlds.
+IN - Copyright © GATE 2021 Page 6 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Instrumentation Engineering (IN)
+Q.1 — Q.8 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: — 1/3).
+Consider the row vectors v = (1,0) and w = (2,0). The rank of the matrix
+Q.1
+M = 2v"v + 3w'w, where the superscript 7 denotes the transpose, is
+(A)
+1
+(B)
+2
+(©)
+(D)
+Q.2
+Consider the sequence x, = 0.5X,-1 + 1,n = 1,2,...... with x» = 0. Then
+lim x,, is
+n-oc
+(A)
+0
+(B)
+1
+(©)
+()
+Q.3
+An infinitely long line, with uniform positive charge density, lies along the z-
+axis. In cylindrical coordinates (1, @,z), at any point P not on the z-axis, the
+direction of the electric field is
+(A)
+~»
+i=)
+(B)
+(©)
+No
+()
+IN - Copyright © GATE 2021 Page 7 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.4 The input-output relationship of an LTI system is given below.
+For an input x[7] shown below
+01
+the peak value of the output when x[7] passes through / is
+(A) | 2
+(B) | 4
+(C)|5
+(D) | 6
+IN - Copyright © GATE 2021 Page 8 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+In an ac main, the rms voltage Vac, rms current Iac and power Wac are
+measured as: Vac = 100 V+ 1%, Iac=1 A+1% and Wac=50 W + 2% (errors
+are with respect to readings). The percentage error in calculating the power
+factor using these readings is
+(A)
+1%
+(B)
+2%
+(©)
+3%
+()
+4%
+Q.6
+Let u(t) denote the unit step function. The bilateral Laplace transform of
+the function f(t) = e*u(—t) is I
+= with real part of s < 1
+(A)
++ -
+(B)
+= with real part of s > 1
+= with real part of s < 1
+(©)
+()
+= with real part of s> 1
+Q.7
+Input-output characteristic of a temperature sensor is exponential for a
+(A)
+Thennistor
+(B)
+Thermocouple
+(©)
+Resistive Temperature Device (RTD)
+()
+Mercury thermometer
+IN - Copyright © GATE 2021 Page 9 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Qs The signal sin(v2706) is
+(A) | periodic with period T= 27
+(B) | not periodic
+(C) | periodic with period T= 27
+(D) | periodic with period T= 417?
+IN - Copyright © GATE 2021 Page 10 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.9 — Q.11 Multiple Select Question (MSQ), carry ONE mark each (no negative
+marks).
+Q.9 The step response of a circuit is seen to have an oscillatory behaviour at the
+output with oscillations dying down after some time. The correct inference(s)
+regarding the transfer function from input to output is/are
+(A) | that it is of at least second order.
+(B) | that it has at least one pole-pair that is underdamped.
+(C) | that it does not have a real pole.
+(D) | that it is a first order system.
+Q.10 For a 4-bit Flash type Analog to Digital Convertor (ADC) with full scale
+input voltage range “V”, which of the following statement(s) is/are true?
+(A) The ADC requires 15 comparators.
+(B) The ADC requires one 4 to 2 priority encoder and 4 comparators.
+© A change in the input voltage by Fa will always flip MSB of the output.
+() A change in the input voltage by Te will always flip the LSB of the output.
+IN - Copyright © GATE 2021 Page 11 of 29E Graduate Aptitude Test in Engineering 2021
+1
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.11
+A 16-bit microprocessor has twenty address lines (Ao to Ais) and 16 data
+lines. The higher eight significant lines of the data bus of the processor are
+tied to the 8-data lines of a 16 Kbyte memory that can store one byte in each
+of its 16K address locations. The memory chip should map onto contiguous
+memory locations and occupy only 16 Kbyte of memory space. Which of the
+following statement(s) is/are correct with respect to the above design?
+If the 16 Kbyte of memory chip is mapped with a starting address of 80000H,
+(A)
+then the ending address will be 83FFFH.
+The active high chip-select needed to map the 16 Kbyte memory with a starting
+(B)
+address at FOOO0H is given by the logic expression (Aig - Aig - Ai7- Ate).
+(©)
+The 16 Kbyte memory cannot be mapped with contiguous address locations with
+a starting address as OFOOOH using only Ais to Ai4 for generating chip select.
+0)
+The above chip cannot be interfaced as the width of the data bus of the processor
+and the memory chip differs.
+IN - Copyright © GATE 2021 Page 12 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.12 — Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative
+marks).
+Q.12 A single-phase transformer has a magnetizing inductance of 250 mH and a
+core loss resistance of 300 Q, referred to primary side. When excited with a
+230 V, 50 Hz sinusoidal supply at the primary, the power factor of the input
+current drawn, with secondary on open circuit, is (rounded off to two
+decimal places).
+Q.13 Taking N as positive for clockwise encirclement, otherwise negative, the
+number of encirclements N of (—1,0) in the Nyquist plot of G(s) = = is
+Q.14 The diode used in the circuit has a fixed voltage drop of 0.6 V when forward
+biased. A signal v; is given to the ideal OpAmp as shown. When »; is at its
+positive peak, the output (vo4) of the OpAmp in volts is
+v, = 0.4 sin(100zt)
+IN - Copyright © GATE 2021 Page 13 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+The transistor Qi has a current gain Bi = 99 and the transistor Q2 has a
+current gain B2 = 49. The current Ip2 in microampere is
+y50 mA
+A 300 V, 5 A, LPF wattmeter has a full scale of 300 W. The wattmeter can
+Q.16
+be used for loads supplied by 300 V ac mains with a maximum power factor
+of (rounded off to one decimal place).
+Q.17
+A 10-bit ADC has a full-scale of 10.230 V, when the digital output is
+(11 1111 1111)2. The quantization error of the ADC in millivolt is :
+Q.18
+A strain gage having nominal resistance of 1000 © has a gage factor of 2.5.
+If the strain applied to the gage is 100 um/m, its resistance in ohm will change
+to (rounded off to two decimal places).
+Given: Density of mercury is 13,600 kg/m? and acceleration due to gravity is
+Q.19
+9.81 m/s*. Atmospheric pressure is 101 kPa. In a mercury U-tube
+manometer, the difference between the heights of the liquid in the U-tube is
+1 cm. The differential pressure being measured in pascal is (rounded
+off to the nearest integer).
+Q.20
+A piezoresistive pressure sensor has a sensitivity of 1 (mV/V)/kPa. The
+sensor is excited with a dc supply of 10 V and the output is read using a 3%
+digit 200 mV _ full-scale digital multimeter. The resolution of the
+measurement set-up, in pascalis _.
+IN - Copyright © GATE 2021 Page 14 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.21
+An amplitude modulation (AM) scheme uses tone modulation, with
+modulation index of 0.6. The power efficiency of the AM scheme is %
+(rounded off to one decimal place).
+When the movable arm of a Michelson interferometer in vacuum (n = 1) is
+Q.22
+moved by 325 pm, the number of fringe crossings is 1000. The wavelength
+of the laser used in nanometers is
+Consider the function f(x) = —x? + 10x + 100. The minimum value of the
+Q.23
+function in the interval [5,10]is__.
+1
+Q.24
+Le is (z) = 2246249
+defined in the complex plane. The integral f. f(z@dz
+over the contour of a circle c with center at the origin and unit radius is
+Q.25
+The determinant of the matrix M shown below is :
+1200
+RW oO
+COW
+oof
+NAO
+M=
+IN - Copyright © GATE 2021 Page 15 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.26 — Q.36 Multiple Choice Question (MCQ), carry TWO mark each (for each wrong
+answer: — 2/3).
+Q.26 f(a = (z-1)71-14 (2-1) — (2-1)? ++ is the series
+expansion of
+(A) a for |z—1| <1
+(®) =a for |z—1| <1
+© <> for |z—1)<1
+@) 4 for |z—1|<1
+Q.27 A single-phase transformer has maximum efficiency of 98 %. The core losses
+are 80 W and the equivalent winding resistance as seen from the primary
+side is 0.5 Q. The rated current on the primary side is 25 A. The percentage
+of the rated input current at which the maximum efficiency occurs is
+(A) | 35.7%
+(B) | 50.6%
+(C) | 80.5%
+(D) | 100%
+Q.28 A slip-ring induction motor is expected to be started by adding extra
+resistance in the rotor circuit. The benefit that is derived by adding extra
+resistance in the rotor circuit in comparison to the rotor being shorted is
+(A) | The starting torque would be higher.
+(B) | The power factor at start will be lower.
+(C) | The starting current is higher.
+(D) | The losses at starting would be lower.
+IN - Copyright © GATE 2021 Page 16 of 29= fT
+Graduate Aptitude Test in Engineering 2021
+ie
+Organising Institute - IIT Bombay
+>
+ig
+|
+i
+Instrumentation Engineering (IN)
+Q.29 Consider a unity feedback configuration with a plant and a PID controller
+as shown in the figure. G(s) = and C(s) = K ceepeD
+1
+(s+1)(s+3)
+with K being scalar. The closed loop is
+(A) | only stable for K > 0
+(B) | only stable for K between -1 and +1
+(C) | only stable for K < 0
+(D) | stable for all values of K
+IN - Copyright © GATE 2021 Page 17 of 29(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.30
+The output Vo of the ideal OpAmp used in the circuit shown below is 5 V.
+Then the value of resistor Rx in kilo ohm (kQ) is
+10kQ
+(A)
+2.5
+@®)
+()
+25
+()
+50
+Q.31
+A Boolean function F of three variables X, Y, and Z is given as
+F (X, Y, Z) =(X' + ¥+Z)-(X+ Y'+Z')(X' + Y4Z')(X'Y'Z'+X'YZ/4+ XY
+Z')
+Which one of the following is true?
+F(X, Y,Z)=(K+Y+Z).(X'+¥'4Z’)
+(A)
+F(X Y, Z)=(X'+Y)(X+ Y'+Z')
+@)
+(co)
+F(X, Y,Z)=X'Z'+YZ!
+F(X, Y,Z)=X'Y'Z+XYZ
+)
+IN - Copyright © GATE 2021 Page 18 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.32 A 10% digit Counter-timer is set in the ‘frequency mode’ of operation (with
+T;=1s). For a specific input, the reading obtained is 1000. Without
+disconnecting this input, the Counter-timer is changed to operate in the
+‘Period mode’ and the range selected is microseconds (1s, with f= 1 MHz).
+The counter will then display
+(A) | 0
+(B) | 10
+(C) | 100
+(D) | 1000
+Q.33 A J-type thermocouple has an output voltage Vo = (13650 + 50 6.) nV, where
+60, is the junction temperature in Celsius (°C). The thermocouple is used with
+reference junction compensation, as shown in the figure. The
+Instrumentation amplifier used has a gain G = 20. If ref is 1°C, for an input
+0: of 100 °C, the output V, of the instrumentation amplifier in millivolt is
++ Instrumentation
+6g amplifier
+Vo
+Prog +
+(A) | 98 mV
+(B) | 99 mV
+(C) | 100 mV
+(D) | 101 mV
+IN - Copyright © GATE 2021 Page 19 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.34 A laser pulse is sent from ground level to the bottom of a concrete water tank
+at normal incidence. The tank is filled with water up to 2 m below the ground
+level. The reflected pulse from the bottom of the tank travels back and hits
+the detector. The round-trip time elapsed between sending the laser pulse,
+the pulse hitting the bottom of the tank, reflecting back and sensed by the
+detector is 100 ns. The depth of the tank from ground level marked as x in
+metre is :
+(Refractive index of water Nwater = 1.3 and velocity of light in air
+Cair = 3 X 10° m/s)
+S
+3 2
+os vo
+a, ee Ground level
+Water
+xm
+(A) | 9
+(B) | 10
+(| 11
+(D) | 12
+IN - Copyright © GATE 2021
+Page 20 of 29= fT
+Graduate Aptitude Test in Engineering 2021
+ie
+Organising Institute - IIT Bombay
+>
+ig
+|
+i
+Instrumentation Engineering (IN)
+Q.35 A 4 X 1 multiplexer with two selector lines is used to realize a Boolean
+function F having four Boolean variables X, Y, Z and W as shown below. So
+and Si denote the least significant bit (LSB) and most significant bit (MSB)
+of the selector lines of the multiplexer respectively. Io, h, I, i are the input
+lines of the multiplexer.
+ZW: I,
+ZW} I,
+4to1 F
+0 —— I,
+MUX
+Z+W ——+ I,
+Si So
+X Y
+The canonical sum of product representation of F is
+(A) | F % Y, Z, W) == m(0,1,3,14,15)
+(B) | F(X, Y, Z, W) == m(0,1,3,11,14)
+(©) | F(X Y, Z, W) == m(2,5,9,11,14)
+(D) | F CX, Y, Z, W) == m(1,3,7,9,15)
+IN - Copyright © GATE 2021 Page 21 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.36 Given below is the diagram of a synchronous sequential circuit with one
+J-K flip-flop and one T flip-flop with their outputs denoted as A and B
+respectively, with Ja = (A’ + B’), Ka = (A+ B), and Tp =A.
+A’+B'
+J AE nil, BL
+nn 0
+Ce re B'L
+Clock
+Starting from the initial state (AB = 00), the sequence of states (AB) visited
+by the circuit is
+(A) | 00 > 01> 10> 1100...
+(B) | 00 > 10> 01 > 11-00...
+(C) | 00 10> 11-01-00...
+(D) | 00 01> 11-00...
+IN - Copyright © GATE 2021 Page 22 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.37 — Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative
+marks).
+Q.37 Consider that X and Y are independent continuous valued random variables
+with uniform PDF given by X ~ U(2, 3) and Y ~ U(1, 4). Then P(Y < X) is
+equal to (rounded off to two decimal places).
+2 5
+Q.38 wen AD
+Given A ( 3
+) . The value of the determinant | A4 -5A? +6A? +2 I] =
+Q.39 The figure below shows an electrically conductive bar of square cross-section
+resting on a plane surface. The bar of mass of 1 kg has a depth of 0.5 m along
+the y direction. The coefficient of friction between the bar and the surface is
+0.1. Assume the acceleration due to gravity to be 10 m/s. The system faces a
+uniform flux density B = —1 Z T. At time ¢= 0, a current of 10 A is switched
+onto the bar and is maintained.
+B
+) > x %
+When the bar has moved by 1 m, its speed in metre per second is
+(rounded off to one decimal place).
+Q.40 A toroid made of CRGO has an inner diameter of 10 cm and an outer
+diameter of 14 cm. The thickness of the toroid is 2 cm. 200 turns of copper
+wire is wound on the core. [lo = 42107 H/m and [lr of CRGO is 3000. When
+a current of 5 mA flows through the winding, the flux density in the core in
+millitesla is
+IN - Copyright © GATE 2021 Page 23 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.41
+An air cored coil having a winding resistance of 10 Q is connected in series
+with a variable capacitor Cy. The series circuit is excited by a 10 V sinusoidal
+voltage source of angular frequency 1000 rad/s. As the value of the capacitor
+is varied, a maximum voltage of 30 V was observed across it. Neglecting skin-
+effect, the value of the inductance of the coil in millihenry is 3
+A household fan consumes 60 W and draws a current of 0.3125 A (rms) when
+Q.42
+connected to a 230 V (rms) ac, 50 Hz single phase mains. The reactive power
+drawn by the fan in VAr is (rounded off to the nearest
+integer).
+Given y(t) = e~3‘u(t) + u(t + 3), where * denotes convolution operation.
+Q.43
+The value of y(t) as t > © is (rounded off to two decimal
+places).
+Q.44
+The input signal shown below
+3333
+2222
+ja a Cs Ks Wis Oa | 1111
+-csselfttttll Mitten
+is passed through the filter with the following taps
+2
+-1  -1
+The number of non-zero output samples is :
+IN - Copyright © GATE 2021 Page 24 of 29= fT
+Graduate Aptitude Test in Engineering 2021
+ie
+Organising Institute - IIT Bombay
+>
+ig
+|
+i
+Instrumentation Engineering (IN)
+Q.45 A sinusoid (V2 sin t) 2(t), where x(t) is the step input, is applied to a system
+1
+with transfer-function G(s) = rh The amplitude of the steady state
+output is
+Q.46 Consider a system with transfer-function G(s) = Pre A unit step function
+2
+H(t) is applied to the system, which results in an output y(t).
+If e(t) = y(t) — w(O), then lim e(t)is_.
+00
+Q.47 The circuit shown below uses an ideal OpAmp. Output Vo in volt is
+(rounded off to one decimal place).
+10 kQ 10 kQ
+IN - Copyright © GATE 2021 Page 25 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.48
+All the transistors used in the circuit are matched and have a current gain
+B of 20. Neglecting the Early effect, the current Io4 in milliampere is r
+Connected to
+separate loads
+1.25mA
+a
+NNONUN
+] Connected to
+negative power supply
+Q.49
+The power in a 400 V (rms, line-line) three-phase, three-wire RYB sequence
+system is measured using the two wattmeters, as shown. The R-line current
+is 5260° A. Wattmeter Wi in the R-line will read (in watt)
+os
+a R
+a
+im
+oa)
+28 Wi z
+os
+23
+od
+& 2 W2 Zz Zz
+—= A
+o>
+Ex
+> CY
+Ss
+_ B
+IN - Copyright © GATE 2021 Page 26 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.50 A 3% digit, rectifier type digital meter is set to read in its 2000 V range. A
+symmetrical square wave of frequency 50 Hz and amplitude +100 V is
+measured using the meter. The meter will read
+Q.51 A bar primary current transformer of rating 1000/1 A, S5VA, UPF has 995
+secondary turns. It exhibits zero ratio error and phase error of 30 minutes
+at 1000 A with rated burden. The watt loss component of the primary
+excitation current in ampere is (rounded off to one decimal
+place).
+Q.52 In the bridge circuit shown, the voltmeter V showed zero when the value of
+the resistors are: Ri= 100 Q, R2= 110 Q, and R3 = 90 Q. If (Ri/R2) = (Ra/Ra),
+the value of R4 in ohm is
+IN - Copyright © GATE 2021 Page 27 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.53 For the full bridge made of linear strain gages with gage factor 2 as shown
+in the diagram, Ri = R2 = R3 = Rs = 100 Q at 0 °C and strain is 0. The
+temperature coefficient of resistance of the strain gages used is 0.005 per °C.
+All strain gages are made of same material and exposed to same
+temperature. While measuring a strain of 0.01 at a temperature of 50 °C, the
+output Vo in millivolt is (rounded off to two decimal places).
+l1mA
+Ri as
+Q.54 A signal having a bandwidth of 5 MHz is transmitted using the Pulse code
+modulation (PCM) scheme as follows. The signal is sampled at a rate of 50%
+above the Nyquist rate and quantized into 256 levels. The binary pulse rate
+of the PCM signal in Mbits per second is ___.
+IN - Copyright © GATE 2021 Page 28 of 29Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Instrumentation Engineering (IN)
+Q.55 In the figure shown, a large multimode fiber with n,,,~2 = 1.5 and n,jgq =
+1.2 is used for sensing. A portion with the cladding removed passes through
+a liquid with refractive index 1j;,,,;q- An LED is used to illuminate the fiber
+from one end and a paper is placed on the other end, 1 cm from the end of
+the fiber. The paper shows a spot with radius 1 cm. The refractive index
+Nyiquia Of the liquid (rounded off to two decimal places) is
+lem
+LED <> Spot
+Radius=1 cm
+Air Cladding
+Liquid Paper
+END OF THE QUESTION PAPER
+IN - Copyright © GATE 2021 Page 29 of 29GATE 2021 Answer Key for Instrumentation Engineering (IN)
+Graduate Aptitude Test in Engineering (GATE 2021)
+Answer Keys and Marks for Subject/Paper: Instrumentation Engineering (IN)
+Q. No. | Session Lesnar ae ae anes ee
+1 1 McQ GA D 1 as
+2 1 Mca GA B 1 1/3
+3 1 Mca GA c 1 1/3
+4 1 McQ GA B 1 1/3
+5 1 McQ GA Cc 1 1/3
+6 1 Mca GA B 2 2/3
+? 1 Mca GA A 2 2/3
+8 1 Mca GA A 2 2/3
+9 1 McQ GA B 2 2/3
+10 1 McQ GA c x 2/3
+1 1 MCQ IN A 1 1/3
+2 1 McQ IN c i, 1/3
+3 1 McQ IN A 1 1/3
+4 1 McQ IN c 1 1/3
+5 1 MCQ IN D 1 1/3
+6 1 McQ IN c 1 v3
+7 1 Mca IN A 1 u/s
+8 1 McQ IN B 1 1/3
+9 1 MSQ IN A;B 1 0
+10 1 MsQ IN A;D 1 °
+11 1 MsQ IN A;C 1 °GATE 2021 Answer Key for Instrumentation Engineering (IN)
+12 1 NAT IN 0.24 to 0.26 1 0
+13 1 NAT IN A to-1 1 0
+14 1 NAT IN 1to1 1 0
+15 1 NAT IN 10 to 10 1 0
+16 1 NAT IN 0.2 to 0.2 1 0
+17 1 NAT IN 4.9 to 5.1 1 0
+18 1 NAT IN vnoaae 1 0
+19 1 NAT IN 1333 to 1360 1 0
+20 1 NAT IN 10 to 10 1 0
+21 1 NAT IN 15.0 to 15.5 1 0
+22 1 NAT IN 650 to 650 1 0
+23 1 NAT IN 100 to 100 1 0
+24 1 NAT IN 0 too 1 0
+25 1 NAT IN AtoA 1 0
+26 1 McQ IN B 2 2/3
+27 1 Mca IN B 2 2/3
+28 1 McQ IN A 2 2/3
+29 1 McQ IN A 2 2/3
+30 1 McQ IN c 2 2/3
+31 1 Mca IN c 2 2/3
+32 1 Mca IN D 2 2/3
+33 1 Mca IN B 2 2/3
+34 1 Mca IN D 2 2/3GATE 2021 Answer Key for Instrumentation Engineering (IN)
+35 1 McQ IN B 2 2/3
+36 1 McQ IN B 2 2/3
+37 1 NAT IN 0.45 to 0.55 2, 0
+38 1 NAT IN 4to4 Pd 0
+39 1 NAT IN 2.7 to 2.9 2 0
+40 1 NAT IN 10 to 10 2 0
+41 1 NAT IN 30 to 30 2 0
+42 1 NAT IN 39 to 40 2 0
+43 1 NAT IN 0.3 to 0.35 2 0
+44 1 NAT IN 10 to 10 2 0
+45 1 NAT IN 0.95 to 1.05 2 fe)
+46 1 NAT IN 1to1 2 0
+47 1 NAT IN 1.0 to 1.1 2 0
+48 1 NAT IN 1to1 2 0
+49 1 NAT IN 0to0 2 0
+50 1 NAT IN 111 to 111 2 0
+51 1 NAT IN 4.9 to 5.1 2 0
+52 1 NAT IN 99 to 99 2 0
+53 1 NAT IN 2.45 to 2.55 2 0
+54 1 NAT IN 120 to 120 2 0
+55 1 NAT IN 1.30 to 1.35 2 0

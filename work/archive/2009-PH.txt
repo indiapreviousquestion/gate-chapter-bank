@@ -1,0 +1,486 @@
+PH
+PH : PHYSICS
+Duration : Three Hours Maximum Marks :100
+Read the following instructions carefully.
+This question paper contains 16 printed pages including pages for rough work. Please check all pages and
+report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified locations
+on the right half of the Optical Response Sheet (ORS).
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All questions in this paper are of objective type.
+Questions must be answered on Optical Response Sheet (ORS) by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number on the left hand side of the ORS. Each
+question has only one correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response,
+There are a total of 60 questions carrying 100 marks. Questions 1 through 20 are 1-mark questions,
+questions 21 through 60 are 2-mark questions.
+Questions 51 through 56 (3 pairs) are common data questions and question pairs (57, 58) and (59, 60) are
+linked answer questions. The answer to the second question of the above 2 pairs depends on the answer
+to the first question of the pair. If the first question in the linked pair is wrongly answered or is
+un-attempted, then the answer to the second question in the pair will not be evaluated.
+Un-attempted questions will carry zero marks.
+Wrong answers will carry NEGATIVE marks. For Q.1 to Q.20, % mark will be deducted for each wrong
+answer. For Q. 21 to Q. 56, % mark will be deducted for each wrong answer. The question pairs
+(Q.57, Q.58), and (Q.59, Q.60) are questions with linked answers. There will be negative marks only for
+wrong answer to the first question of the linked answer question pair i.e. for Q.57 and Q.59, % mark will
+be deducted for each wrong answer. There is no negative marking for Q.58 and Q.60.
+10.
+Calculator (without data connectivity) is allowed in the examination hall.
+i.
+Charts, graph sheets or tables are NOT allowed in the examination hall,
+12.
+Rough work can be done on the question paper itself. Additionally, blank pages are given at the end of
+the question paper for rough work.
+1/16PH
+2009
+Some Useful Symbols
+Speed of light in free space: c
+Boltzmann constant: kp
+Electron charge : e
+Planck’s constant: h
+Rest mass of electron: me.
+Rest mass of proton: Mp
+Rest mass of neutron: My
+Permeability of free space: H,
+Permittivity of free space: &
+All other symbols have their usual meanings unless otherwise specified.
+Q. 1-Q. 20 carry one mark each.
+The value of the contour integral, \F xdé
+, fora circle C of radius r with center at the origin is
+Q.1
+Cc
+(A) 2ar (B) "4 (©) (D)r
+Anelectrostatic field E exists in a given region R. Choose the WRONG statement.
+Q.2
+(A) Circulation of Eis zero
+(B) E can always be expressed as the gradient of a scalar field
+(C) The potential difference between any two arbitrary points in the region R is zero
+(D) The work done in a closed path lying entirely in R is zero
+The Lagrangian of a free particle in spherical polar co-ordinates is given
+Q.3
+byL= sm"? +7°O +r°¢’ sin’ 0 ) . The quantity that is conserved is
+OL OL
+@) Or ®) 00
+A) = —:
+oL OL.
+(C) ag (D) ro pa!
+A conducting loop L of surface area S is moving with a velocity Vin a magnetic field B(F ,t) = Bet i
+Q.4
+B, is a positive constant of suitable dimensions. The emf induced, V,,- , in the loop is given by
+9 emf >
+s
+OB = f/-.3\ 7 B - ye bene
+© obi AcGlnAhe (D) abgregien’) a
+216
+PHPH
+Q.5 The eigenvalues of the matrix A= ( ; 2) are
+Lead
+i
+(A) real and distinct (B) complex and distinct
+(C) complex and coinciding (D) real and coinciding
+Q.6 a, (i =1, 2, 3) represent the Pauli spin matrices. Which one of the following is NOT true ?
+(A) 9,0, +0,0, = 26, (B) Tr(o,)=0
+(C) The eigenvalues of o; are +1 (D) det(a,) =1
+Q.7 Which one of the functions given below represents the bound state eigenfunction of the operator
+2
+——; in the region, 0 <x <0, with the eigenvalue —4 ?
+dx
+(A) 4,e** (B) A, cosh 2x
+(C) 4,e°* (D) A, sinh 2x
+Q.8 Pick the WRONG statement.
+(A) The nuclear force is independent of electric charge
+(B) The Yukawa potential is proportional to 77! exo( "Er , where r is the separation between two
+nucleons
+(C) The range of nuclear force is of the order of 107!5m — 107!4m
+(D) The nucleons interact among each other by the exchange of mesons
+Q.9 If p and q are the position and momentum variables, which one of the following is NOT a canonical
+transformation ?
+1
+(A) Q=aq and P=— p, for a #0
+a
+(B) Q=aq+ Bp and P= Bq+ap for a,f real and a — f? =1
+(C) Q=p and P=q
+(D) Q= p and P=~-q
+Q.10 The Common Mode Rejection Ratio (CMRR) of a differential amplifier using an operational amplifier is
+100 dB. The output voltage for a differential input of 200 pV is 2 V. The common mode gain is
+(A) 10 (B) 0.1
+(C) 30 dB (D) 10 dB
+Q.11 In an insulating solid which one of the following physical phenomena is a consequence of Pauli’s
+exclusion principle ?
+(A) Ionic conductivity
+(B) Ferromagnetism
+(C) Paramagnetism
+(D) Ferroelectricity
+PH 3/16PH
+2009
+Which one of the following curves gives the solution of the differential equation
+Q.12
+k, a k,x =k, where k,,k, and k, are positive constants with initial conditions x =0 at 1=0?
+t
+(A) (B)
+cS
+x>
+(C) (D)
+Ai t>
+Identify which one is a first order phase transition ?
+Q.13
+(A) A liquid to gas transition at its critical temperature.
+(B) A liquid to gas transition close to its triple point.
+(C) A paramagnetic to ferromagnetic transition in the absence of a magnetic field.
+(D) A metal to superconductor transition in the absence of a magnetic field.
+Group I lists some physical phenomena while Group II gives some physical parameters. Match the
+Q.14
+phenomena with the corresponding parameter.
+; Group I Group II
+P. Doppler Broadening Moment of inertia
+YN
+Q. Natural Broadening Refractive index
+R. Rotational spectrum Lifetime of the energy level
+S. Total internal reflection Pressure
+(A) P—4, Q-3, R-
+(B) P-3, Q—2, R-
+(C) P-2, Q-3, R-
+(D) P-1,Q-4, R-
+The separation between the first Stokes and corresponding anti-Stokes lines of the rotational Raman
+Q.15
+spectrum in terms of the rotational constant, B is
+(A) 2B (B) 4B (C) 6B (D) 12B
+A superconducting ring is cooled in the presence of a magnetic field below its critical temperature (Tc).
+Q.16
+The total magnetic flux that passes through the ring is
+(A) zero (B) A
+2e
+nh ne?
+(C) ron (D) -
+Cc) — Aeet
+416
+PHQ.17
+In a cubic crystal, atoms of mass M, lie on one set of planes and atoms of mass M) lie on planes
+interleaved between those of the first set. If C is the force constant between nearest neighbour planes,
+the frequency of lattice vibrations for the optical phonon branch with wavevector k=0is
+in (arse)
+1 il
+- ara]
+il 1
+(D) 0
+Q.18
+In the quark model which one of the following represents a proton ?
+(A) udd
+(B) uud
+(C) ub
+(D) c&
+Q.19
+Ty
+The circuit shown above
+(A) isa common-emitter amplifier
+(B) uses a pnp transistor
+(C) is an oscillator
+(D) has a voltage gain less than one
+Q.20
+Consider a nucleus with N neutrons and Z protons. If m,, m, and BE represent the mass of the proton,
+the mass of the neutron and the binding energy of the nucleus respectively and c is the velocity of light
+in free space, the mass of the nucleus is given by
+(A) Nm, + Zm,
+(B) Nm, + Zm,
+(©)Nm, + Zm, + BE
+c
+(D) Nm, + Zm, =
+é
+PH
+5/16PH
+2009
+Q. 21 to Q. 60 carry two marks each.
+Q.21 The magnetic field (in A m”') inside a long solid cylindrical conductor of radius a = 0.1 m is,
+H= Ld sin (ar) -~cos(ar) ¢, where a= = What is the total current (in A) in the
+4
+rl@ a 2a
+conductor ?
+1 800 400 300
+Co) oom {B)——= o— ©) =
+2a a ca nt
+Q.22 Which one of the following current densities, J, can generate the magnetic vector potential
+A =(y7+2"j) ?
+2 > % 2 : 4
+(A) —(xi+y/) (@B) -—(i+J)
+o o
+Ziyar ee
+2 (j-7) 2 (si)
+©) == J (D) —(xI-y/
+e
+Q.23 The value of the integral oak , where the contour C is the circle |2| =3/2 is
+(A) 2zie (B) zie (C) -2zie (D) -zie
+Q.24 Ina non-conducting medium characterized by ¢=6,, = 4, and conductivity o =0, the electric
+field (in V m’) is given by E = 20sin[10°¢—kz | j. The magnetic field, H (in Am”), is given by
+(A) 20k cos| 10° — kz |i
+jie sin[10°¢- ke | j
+10° 4,
+(C)- ee sin[10°¢— ke |?
+10°,
+(D)-20k cos[ 10° — kz | j
+Q.25 Acylindrical rod of length Z and radius r, made of an inhomogeneous dielectric, is placed with its axis
+along the z direction with one end at the origin as shown below.
+*
+J, —
+If the rod carries a polarization, P= (52? + 7)k , the volume bound charge inside the dielectric is
+(A) Zero (B) 102r7L (C) -Sar°L (D) -SarL
+PH 6/162009
+PH
+Let 7, = )) 644, and B, =) é,,T;, , where é,, is the Levi-Civita density, defined to be zero if two of
+Q.26
+k aj
+the indices coincide and +1 and —1 depending on whether ijk is even or odd permutation of 1,2,3. Then
+A, is equal to
+(A) 2a, (B) —2a, (C) a, (D) —a,
+Q.27
+The dependence of the magnetic susceptibility (y) of a material with temperature (7) can be
+represented by y oc 7S , Where @is the Curie-Weiss temperature. The plot of magnetic susceptibility
+versus temperature is sketched in the figure, as curves P, Q and R with curve Q having 9= 0. Which
+one of the following statements is correct ?
+0
+TT —
+(A) Curve R represents a paramagnet and Q a ferromagnet
+(B) Curve Q represents a ferromagnet and P an antiferromagnet
+(C) Curve R represents an antiferromagnet and Q a paramagnet
+(D) Curve R represents an antiferromagnet and Q a ferromagnet
+Q.28 The dielectric constant of a material at optical frequencies is mainly due to
+(A) ionic polarizability
+(B) electronic polarizability
+(C) dipolar polarizability
+(D) ionic and dipolar polarizability
+Q.29 Anelectron of wavevector k, , velocity V, and effective mass m, is removed from a filled energy band.
+The resulting hole has wavevector k, , velocity V,,, and effective mass m,. Which one of the following
+statements is correct ?
+(A) k, =-k; Vv, =-¥.; m, =-m,
+(B) k, =k; v,=¥.3 m,=m,
+()k,=k; %,=-¥,; m,=-m,
+(D) k, =-k,; v,=¥.3 m,=-m,
+PH
+762009
+Q.30 In a diatomic molecule, the internuclear separation of the ground and first
+excited electronic state are the same as shown in the figure. If the molecule is
+initially in the lowest vibrational state of the ground state, then the absorption
+spectrum will appear as
+Energy >
+r internuclear
+distance >
+Intensity >
+ensity >
+g
+A)
+cm > em? >
+* a %
+© i a continuum (D) :
+em > em >
+Five energy levels of a system including the ground state are shown below. Their lifetimes and the
+Q.31
+allowed electric dipole transitions are also marked.
+1077s 4
+2x10 § 3
+10*s 2
+10°85 1
+0 (ground state)
+Which one of the following transitions is the most suitable for a continuous wave (CW) laser ?
+(A) 13.0 (B) 20 (Cc) 4392 (D) 433
+Assuming the mean life time of a muon (in its rest frame) to be 2x10 s, its life time in the
+Q.32
+laboratory frame, when it is moving with a velocity 0.95c is
+(A) 6.410% s (B) 0.62x10s (C) 2.16x10s (D) 0.19x10~s
+Cesium has a nuclear spin of 7/2. The hyperfine spectrum of the D lines of the cesium atom will consist
+Q.33
+of
+(A) 10 lines (B) 4 lines (C) 6 lines (D) 14 lines
+8/16
+PHQ.34 The probability that an energy level ¢at a temperature 7 is unoccupied by a fermion of chemical
+potential 4 is given by
+1 1 1 1
+y ele) kaT +1 @) glee) kal 1 ©) H-e) kyl +1 @} glume ks _y
+a
+Q.35 Consider the following expression for the mass of a nucleus with Z protons and A nucleons:
+M(4,Z)=-4( f(A) +2 +22") . Here f (A) is a function of A,
+c
+y=-4a,,
+z=a,A"'?+4a,A",
+a, and a, are constants of suitable dimensions. For a fixed A, the expression of Z for the most stable
+nucleus is
+diz— al? @) z-—42
+1+| Se | 42 14| 2 | 422
+a, 4a,
+(C) F wget es, (D) Fars
+i+] 2” ak
+4a,
+Q.36 The de Broglie wavelength of particles of mass m with average momentum p at a temperature T in
+three dimensions is given by
+h h h h
+OA par © tear 2 mei °°
+Q.37 10Q 102
+Assuming an ideal voltage source, Thevenin’s resistance and Thevenin’s voltage respectively for the
+above circuit are
+(A) 15Qand7.5V (B) 20Q and5 V (C) 10Qand10V_ (D) 30Q and 15 V
+PH 9/162009
+Q.38
+Let |n) and | 7) denote the isospin states with I = %, I; = % and I = % , lL = —% of a nucleon
+respectively. Which one of the following two-nucleon states has I= 0, L= 0 ?
+(&) Fe (lm)-L2p)) ©) Fe (lm)+|20))
+(©) Jo(lnr)-|Pn)) ©) J (n») +1)
+Q.39
+An amplifier of gain 1000 is made into a feedback amplifier by feeding 9.9 % of its output voltage in
+series with the input opposing. If f, = 20 Hz and fy = 200 kHz for the amplifier without feedback, then
+due to the feedback
+(A) the gain decreases by 10 times
+(B) the output resistance increases by 10 times
+(C) the fy increases by 100 times
+(D) the input resistance decreases by 100 times
+Q.40
+I Rs=1kQ I,
+WIN
+Vis
+15-25 Vv
+Fr x Vz=10V Ri
+v Iz
+Pick the correct statement based on the above circuit.
+(A) The maximum Zener current, Tmax, When Ry = 10 kQ is 15 mA
+(B) The minimum Zener current, Tyoniny, When Ry = 10 kQ is 5 mA
+(C) With Vin = 20V, I= Iz, when Ry = 2 kQ
+(D) The power dissipated across the Zener when R; = 10 kQ and Vin = 20 V is 100 mW
+Q.41
+The disintegration energy is defined to be the difference in the rest energy between the initial and final
+states. Consider the following process :
+2 Pu 26 U +4 He.
+The emitted particle has a kinetic energy 5.17 MeV. The value of the disintegration energy is
+(A) 5.26 MeV (B) 5.17 MeV (C) 5.08 MeV (D) 2.59 MeV
+PH
+10/162009
+PH
+Q.42
+A classical particle is moving in an external potential field V (x, y,Z) which is invariant under the
+following infinitesimal transformations
+x—>x'=x+06x,
+yry=aytdy,
+C)-b)-«0)
+where R,is the matrix corresponding to rotation about the z axis. The conserved quantities are
+(the symbols have their usual meaning)
+(A) P,, PL, ) p,,P,,L,,£ (C) p,,L,,£ ©) P,.P,.L,,£
+Q.43
+The spin function of a free particle, in the basis in which S, is diagonal, can be written as
+8 and ("] with eigenvalues t and 4, respectively. In the given basis, the normalized
+1 0
+eigenfunction of S,, with eigenvalue 2
+a) © a()) OF) © Ali
+1 (1 1 (0 bee (be 1 fi
+(A / ) , Cc
+A and B Tepresent two physical characteristics of a quantum system. If A is Hermitian, then for the
+Q.44
+product AB to be Hermitian, it is sufficient that
+(A) Bis Hermitian (B) Bis anti-Hermitian
+(C) Bis Hermitian and A and B commute (D) Bis Hermitian and A and B anti-commute
+Q.45
+Consider the set of vectors in three-dimensional real vector space
+R3 S = {(1,1,1),(1,-1,1),(1,1,-1)} . Which one of the following statements is true ?
+(A) Sis not a linearly independent set.
+(B) Sis a basis for R3.
+(C) The vectors in S are orthogonal.
+(D) An orthogonal set of vectors cannot be generated from S.
+Q.46
+For a Fermi gas of N particles in three dimensions at T = 0 K, the Fermi energy, E; is proportional to
+(A) N22 (B) N?? (C;) N? (D) N?
+PH
+11/162009
+PH
+The Lagrangian of a diatomic molecule is given by L = Sle + 4)-p4% , Where m is the mass of
+Q.47
+each of the atoms and x, and x,are the displacements of atoms measured from the equilibrium
+position and k > 0. The normal frequencies are
+1/2 V4 4 “2
+(A) (4) @(4) © (4 } ©) +(* }
+m m 2m 2m
+A particle is in the normalized state ly) which is a superposition of the energy eigenstates
+Q.48
+|E, = 10eV) and| E, = 30eV). The average value of energy of the particle in the state |v) is 20 eV.
+The state ly) is given by
+1 3 1 [2
+A)5|E. =10eV) +7, =30eV) BIE, =10eV) + 5/4 =30eV)
+1 3 ole abi) Sales
+()>|£, =1eV)-*=|E, = 30eV) Ch lFs Siar) ~~ = 20e7)
+The Lagrangian of a particle of mass m moving in one dimension is = exp (as| - =|
++2 2
+mx kx
+ Q.49
+where @ andk are positive constants. The equation of motion of the particle is
+(A) ¥+ax=0 (B) Pee ee
+m
+(C) ayekane (D) gate ahd
+m m
+Q.50
+Two monochromatic waves having frequencies @ and w + Aw (Aw << @) and corresponding
+wavelengths A and 2 — Ad (AA << A) of same polarization, traveling along x-axis are superimposed on
+each other. The phase velocity and group velocity of the resultant wave are respectively given by
+@A Aes? Aas? @AA A@AA
+(A) on? 2nAA OB) Os A os ig
+PH
+12/162009 PH
+Common Data Questions
+Common Data for Questions 51 and 52 :
+Consider a two level quantum system with energies €¢, =0 andé, =€.
+Q.51 The Helmholtz free energy of the system is given by
+(A) ~kpT'In(1+e°*/#" ) (B) kgTIn(I+e°*/#")
+3 D) c-k,T
+) SheP MPLS rhs
+Q.52 The specific heat of the system is given by
+fa ee eae ie ee tee
+—e/kgT 2 -elkgT
+kpT (1+ 60/47) kpT (1+e* aT)
+2 -e/kpT 2 —e/kpT
+ée é e
+(© -———; ©) —;——_,,
+(1+e°0/M") kpT (1+e#/4o")
+Common Data for Questions 53 and 54 :
+A free particle of mass m moves along the x direction. At t=0, the normalized wave function of the particle is
+given byy (x, 0) = pene + a , where @ is a real constant.
+2
+1
+me
+Q.53 The expectation value of the momentum, in this state is
+nae Na
+(A) ha (B) p (C) @ (D) A
+Q.54 The expectation value of the particle energy is
+wo ne WP 4a? +1 nr
+ama og m -
+(A) Li 400 Sma
+Common Data for Questions 55 and 56 :
+Consider the Zeeman splitting of a single electron system for the 3d >3p electric dipole transition.
+Q.55 The Zeeman spectrum is
+(A) randomly polarized (B) only 7 polarized
+(C) only o polarized (D) both x and o polarized
+Q.56 The fine structure line having the longest wavelength will split into
+(A) 17 components (B) 10 components (C) 8 components (D) 4 components
+PH 13/162009
+Linked Answer Questions
+Statement for Linked Answer Questions 57 and 58 :
+The primitive translation vectors of the face centered cubic (fcc) lattice are
+, =5(i+é): 4, =S(i+é); i =5(i+J).
+Q.57 The primitive translation vectors of the fec reciprocal lattice are
+(a) &= 28) is je8)sb -[22)(i-7+8):6 =(#2 (?+3-8)
+®) &= 2\(-is j+k)6,-(2)(- j+i). 6 -(2)(r+ j-k)
+© &= (i+ j+8) bs -(Z)(i-3+8):6-(Z)(i+7-@)
+a a 2a
+o 6-(% (i+ j+8);6,=(%)(i- jk); 6, =(22)(i+3-8)
+Q.58 The volume of the primitive cell of the fcc reciprocal lattice is
+22) xy my 32)
+ys —— (B) 4} — (©) 44— @) 4{/—
+a a 2a a
+Statement for Linked Answer Questions 59 and 60 :
+The Karnaugh map of a logic circuit is shown below:
+RR
+POnin obenier
+PQ leas
+PQ
+POY 1h a
+Q.59 The minimized logic expression for the above map is
+(A)Y=PR+Q = (B) Y=Q- PR (C)¥=0+PR (D)Y=Q-PR
+Q.60 The corresponding logic implementation using gates is given as:
+Q @) 5
+©e é, Saha eran Pa oo
+P “a
+END OF THE QUESTION PAPER
+PH

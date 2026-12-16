@@ -1,0 +1,765 @@
+Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+General Aptitude (GA)
+Q.1 — Q.5 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: — 1/3).
+Qi The people were at the demonstration were from all sections
+of society.
+(A) | whose
+(B) | which
+(C) | who
+(D) | whom
+EE - Copyright © GATE 2021 Page 1 of 30(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.2
+A transparent square sheet shown above is folded along the dotted line.
+The folded sheet will look like
+(A) '
+vg
+Pg
+3
+sky
+LX _| | AAZ
+Ow ¢
+EE - Copyright © GATE 2021 Page 2 of 30(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.3
+For a regular polygon having 10 sides, the interior angle between the sides
+of the polygon, in degrees, is:
+(A)
+396
+(B)
+324
+(©)
+216
+()
+144
+Q.4
+Which one of the following numbers is exactly divisible by (1 134 1) 9
+117° 41
+(A)
+(B)
+113 +1
+1p? -1
+(©)
+(D)
+117-1
+Oasis is to sand as island is to
+Which one of the following options maintains a similar logical relation in
+the above sentence?
+(A)
+Stone
+(B)
+Land
+(©)
+Water
+(D)
+Mountain
+EE - Copyright © GATE 2021 Page 3 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q. 6—Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer: — 2/3).
+Q.6 The importance of sleep is often overlooked by students when they are
+preparing for exams. Research has consistently shown that sleep deprivation
+greatly reduces the ability to recall the material learnt. Hence, cutting down
+on sleep to study longer hours can be counterproductive.
+Which one of the following statements is the CORRECT inference from the
+above passage?
+(A) | Sleeping well alone is enough to prepare for an exam. Studying has lesser
+benefit.
+(B) | Students are efficient and are not wrong in thinking that sleep is a waste of time.
+(C) | Ifa student is extremely well prepared for an exam, he needs little or no sleep.
+(D) | To do well in an exam, adequate sleep must be part of the preparation.
+Q.7
+£
+oC
+3
+* 10cm
+In the figure shown above, each inside square is formed by joining the
+midpoints of the sides of the next larger square. The area of the smallest
+square (shaded) as shown, in cm? is:
+(A) | 12.50
+(B) | 6.25
+(C) | 3.125
+(D) | 1.5625
+EE - Copyright © GATE 2021 Page 4 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.8 Let X be a continuous random variable denoting the temperature measured.
+The range of temperature is [0, 100] degree Celsius and let the probability
+density function of X be f(x) = 0.01 for 0<X< 100.
+The mean of X is
+(A) | 2.5
+(B) | 5.0
+(C) | 25.0
+(D) | 50.0
+EE - Copyright © GATE 2021 Page 5 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Qs 70
+60
+60
+50 50
+50
+40
+30
+20
+10
+10 5 3
+0
+Year 1 Year 2 Year 3
+Pass Fail
+The number of students passing or failing in an exam for a particular subject
+are presented in the bar chart above. Students who pass the exam cannot
+appear for the exam again. Students who fail the exam in the first attempt
+must appear for the exam in the following year. Students always pass the
+exam in their second attempt.
+The number of students who took the exam for the first time in the year 2 and
+the year 3 respectively, are
+A) | 65 and 53
+(B) | 60 and 50
+(C) | 55 and 53
+(D) | 55 and 48
+EE - Copyright © GATE 2021 Page 6 of 30E Graduate Aptitude Test in Engineering 2021
+1
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.10
+Seven cars P, Q, R, S, T, U and V are parked in a row not necessarily in that
+order. The cars T and U should be parked next to each other. The cars S and
+V also should be parked next to each other, whereas P and Q cannot be
+parked next to each other. Q and S must be parked next to each other. R is
+parked to the immediate right of V. T is parked to the left of U.
+Based on the above statements, the only INCORRECT option given below
+is:
+(A)
+There are two cars parked in between Q and V.
+Q and R are not parked together.
+8)
+©)
+V is the only car parked in between S and R.
+Car P is parked at the extreme end.
+)
+EE - Copyright © GATE 2021 Page 7 of 30(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Electrical Engineering (EE)
+Q.1-— Q.12 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: — 1/3).
+Qi Let p and q be real numbers such that Dp + g = 1. The eigenvalues of
+the matrix i ” are
+q —-P
+(A) | 1 and 1
+(B) | 1 and-1
+(©) | j and -j
+(D)| pq and —pq
+Q.2
+Let P(Z)= 2 +(1+ fz" +(2+ j)z+3, where z is a complex number.
+Which one of the following is true?
+(A)
+conjugate{ p(z)} = p(conjugate{Z}) for all z
+@)
+The sum of the roots of D (z ) = 0 is a real number
+©
+The complex roots of the equation PD (z) =0 come in conjugate pairs
+All the roots cannot be real
+(0)
+EE - Copyright © GATE 2021 Page 8 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.3 Let vA (x) be a real-valued function such that ie '(x))=0 for some
+XE (0, 1), and f(x) > 0 for all X € (0, 1). Then f (x) has
+(A) } no local minimum in (0, 1)
+(B) | one local maximum in (0, 1)
+(C) | exactly one local minimum in (0, 1)
+(D) | two distinct local minima in (0, 1)
+Q.4 For the network shown, the equivalent Thevenin voltage and Thevenin
+impedance as seen across terminals ‘ab’ is
+3i
+“za .
+Cy eee 4
+SAH) 1008"
+i
+ob
+(A) | 10 V in series with 12 Q
+(B) | 65 V in series with 15 Q
+(C) | 50 V in series with 2 Q
+(D) | 35 V in series with 2 Q
+Q.5 Which one of the following vector functions represents a magnetic field
+B? (x, y, and Z are unit vectors along x-axis, y-axis, and z-axis,
+respectively)
+(A)| 10xx + 20yy -30zz
+®)| 10yx + 20xy-10zz
+(©)| 10zX + 20vy —30xz
+)| 10xx -30zy+ 20yz
+EE - Copyright © GATE 2021 Page 9 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.6 If the input x(¢) and output y(¢) of a system are related as
+y(t) = max(0, x(t), then the system is
+(A) | linear and time-variant
+(B) | linear and time-invariant
+(C) | non-linear and time-variant
+(D) | non-linear and time-invariant
+Q.7 Two discrete-time linear time-invariant systems with impulse responses
+h {[n]=6[n-1]+6[n+]] ana A,[n]= d[n]+d[n-]] are connected in cascade,
+where 6[7] is the Kronecker delta. The impulse response of the cascaded
+system is
+(A) | 6[n—2]+6[n+]]
+(B) | d[n—1]6[n]+ 6[n +1]d[n-1]
+(| d[n—2]+ 6[n-1]+ d[n]+ 5[n +1]
+(D) | 6[”]é6[n—1]+ 6[n—2]d6[n +1]
+EE - Copyright © GATE 2021 Page 10 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.8 Consider the table given:
+Constructional feature Machine type Mitigation
+(P) Damper bars (S) Induction motor | (X) Hunting
+(Q) Skewed rotor slots (1) Transformer (Y) Magnetic locking
+(R) Compensating (U) Synchronous (Z) Armature reaction
+winding machine
+(V) DC machine
+The correct combination that relates the constructional feature, machine
+type and mitigation is
+(A) | P-V-X, Q-U-Z, R-T-Y
+(B) | P-U-X, Q-S-Y, R-V-Z
+(C) | P-T-Y, Q-V-Z, R-S-X
+(D) | P-U-X, Q-V-Y, R-T-Z
+Q.9 Consider a power system consisting of NV number of buses. Buses in this
+power system are categorized into slack bus, PV buses and PQ buses for load
+flow study. The number of PQ buses is Nz. The balanced Newton-Raphson
+method is used to carry out load flow study in polar form. H, S, M, and R are
+sub-matrices of the Jacobian matrix J as shown below:
+so a7 li 4
+AP Ad Hes:
+= . Where J=
+The dimension of the sub-matrix is
+(A)| N X(N -)
+(B) (N-1)x(N-1-N,)
+(©) N,x(N-1+N,)
+(D) (N-1)x(N-1+N,)
+EE - Copyright © GATE 2021 Page 11 of 30(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.10 Two generators have cost functions Fi and F2. Their incremental-cost
+characteristics are
+dF,
+—!=40+0.2P
+dP,
+dF.
+“2 =32+0.4P
+aP, ;
+They need to deliver a combined load of 260 MW. Ignoring the network
+losses, for economic operation, the generations 7, and P, (in MW) are
+(A) | B =P, =130
+(B)| P=160, P,=100
+(C)| R=140, BR =120
+() | PB =120, B =140
+Qi .  E(s),
+For the closed-loop system shown, the transfer function RO) is
+R(s) +. Els) C(s)
+G
+(A)} _G
+(B)| GH
+(| _!
+()| 1
+EE - Copyright © GATE 2021 Page 12 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.12 Inductance is measured by
+(A) | Schering bridge
+(B) | Maxwell bridge
+(C) | Kelvin bridge
+(D) | Wien bridge
+EE - Copyright © GATE 2021 Page 13 of 30(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.13 — Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative
+marks).
+Q.13 Suppose the circles + y =] and (x-l)’ +( y-ly =r’ intersect each other
+orthogonally at the point (74, V). Then U+V =
+Q.14 In the given circuit, the value of capacitor C that makes current I=0 is
+pF.
+10 V
+Q.15 Two single-core power cables have total conductor resistances of 0.7 O and
+0.5 Q, respectively, and their insulation resistances (between core and
+sheath) are 600 MOQ and 900 MQ, respectively. When the two cables are
+joined in series, the ratio of insulation resistance to conductor resistance is
+x10°.
+Q.16 In the given circuit, for voltage Vy, to be zero, the value of B should be
+- (Round off to 2 decimal places).
+10 Vy 2Q Vy 32
+AVA, AA, ? WA AY,
+EE - Copyright © GATE 2021 Page 14 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.17
+A1 yC point charge is held at the origin of a cartesian coordinate system.
+If a second point charge of 10 Cis moved from (0, 10, 0) to (5, 5, 5) and
+subsequently to (5, 0, 0), then the total work done is mJ.
+(Round off to 2 decimal places).
+1
+Take ie = 9x10° in SI units. All coordinates are in meters.
+‘0
+The power input to a 500 V, 50 Hz, 6-pole, 3-phase induction motor
+Q.18
+running at 975 RPM is 40 kW. The total stator losses are 1 kW. If the total
+friction and windage losses are 2.025 kW, then the efficiency is
+%.
+Q.19
+An alternator with internal voltage of | 76, p.u and synchronous reactance
+of 0.4 p.u is connected by a transmission line of reactance 0.1 p.u to a
+synchronous motor having synchronous reactance 0.35 p.u and internal
+voltage of 0.8526, p.u. If the real power supplied by the alternator is 0.866
+p-u, then (5, -6, )is degrees. (Round off to 2 decimal places.)
+(Machines are of non-salient type. Neglect resistances.)
+The Bode magnitude plot for the transfer function 7A of the circuit is as
+Q.20
+(s
+shown. The value of R is Q. (Round off to 2 decimal places.)
+Bode Diagram
+20 FA
+26dB Nn
+R ImH
+Magnitude [4B]
+0
+V; aan Jv.
+8
+60
+10°
+EE - Copyright © GATE 2021 Page 15 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+A signal generator having a source resistance of 50 Q is set to generate a 1
+Q.21
+kHz sinewave. Open circuit terminal voltage is 10 V peak-to-peak.
+Connecting a capacitor across the terminals reduces the voltage to 8 V
+peak-to-peak. The value of this capacitor is HF. (Round off to 2
+decimal places.)
+Q.22
+A 16-bit synchronous binary up-counter is clocked with a frequency fox.
+The two most significant bits are OR-ed together to form an output Y.
+Measurements show that Y is periodic, and the duration for which Y
+remains high in each period is
+24 ms. The clock frequency fax is MHz.
+(Round off to 2 decimal places.)
+Q.23
+In the BJT circuit shown, beta of the PNP transistor is 100. Assume
+Vee =—0.7V. The voltage across R c Will be 5 V when R 2 is kQ.
+(Round off to 2 decimal places.)
+1.2kQ
+Ry Re
+4.7kQ
+12V
+3.3 kQ
+EE - Copyright © GATE 2021 Page 16 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.24 In the circuit shown, the input Vj is a sinusoidal AC voltage having an RMS
+value of 230 V +20%. The worst-case peak-inverse voltage seen across
+any diode is V. (Round off to 2 decimal places.)
+4
+V; ~) c+ SR
+Q.25 In the circuit shown, a 5 V Zener diode is used to regulate the voltage
+across load R 9. The input is an unregulated DC voltage with a minimum
+value of 6 V and a maximum value of 8 V. The value of Rx is 6 Q. The
+Zener diode has a maximum rated power dissipation of 2.5 W. Assuming
+the Zener diode to be ideal, the minimum value of R 0 is a.
+S
+A/\- t
+Wie 2 Ro
+|
+Vi
+NS
+J
+|
+EE - Copyright © GATE 2021 Page 17 of 30(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.26 — Q.37 Multiple Choice Question (MCQ), carry TWO mark each (for each wrong
+answer: — 2/3).
+Q.26
+In the open interval (0, 1), the polynomial p(x) = x4— 4.342 has
+(A)
+two real roots
+(B)
+one real root
+(©)
+three real roots
+(D)
+no real roots
+Q.27
+Suppose the probability that a coin toss shows “head” is p , where
+0 < p <1. The coin is tossed repeatedly until the first “head” appears.
+The expected number of tosses required is
+(A)
+p/(—p)
+(B)
+(l— p)/p
+(©)
+l/p
+(D)
+2
+1/p
+Let (—1—j), (3—/), (3+) and (—1+/) be the vertices of a rectangle C
+Q.28
+in the complex plane. Assuming that C is traversed in counter-clockwise
+direction, the value of the contour integral tas is
+(A)
+ja/2
+(B)
+0
+(©)
+—ja/8
+ja/16
+(D)
+EE - Copyright © GATE 2021 Page 18 of 30(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.29 In the circuit, switch ‘S’ is in the closed position for a very long time. If the
+switch is opened at time t =0, then i, (t) in amperes, for t>0 is
+t=0
+Ss
+aun 10
+mei
+0ov—= 4Q 30V ‘| 0.5H
+(A) 8 eg lot
+(B)} 10
+©] 949 ,-l0t
+©) | 100-e72)
+Q.30 The input impedance, Z;,(s), for the network shown is
+1H
+eae
+4Q,
+e e
+(A) | 23s7+46s+20
+4s+5
+(B)| 6s+4
+(©) | 7s+4
+(D) | 25s? +46s+20
+4s+5
+EE - Copyright © GATE 2021 Page 19 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+ws The causal signal with z-transform Z7(Z—a) * is
+(u[n] is the unit step signal)
+(A) | a?"u[n]
+(B) | (n+1)a"u[n]
+© | na"u[n]
+©) } n2a"u[n]
+Q.32 Let f (t ) be an even function, i.e. if (-t ) — i (t ) for all ¢. Let the Fourier
+transform of /(f) be defined as (@) = i f Oe 3?"dt . suppose
+a =-oF (o) for all @, and F(0)=1. Then
+()] f(0)<1
+®)| f(0)>1
+©} f(0)=1
+(D)| £(0)=0
+Q.33 | Ina single-phase transformer, the total iron loss is 2500 W at nominal
+voltage of 440 V and frequency 50 Hz. The total iron loss is 850 W at 220 V
+and 25 Hz. Then, at nominal voltage and frequency, the hysteresis loss and
+eddy current loss respectively are
+(A) | 1600 W and 900 W
+(B) | 900 W and 1600 W
+(C) | 250 W and 600 W
+(D) | 600 W and 250 W
+EE - Copyright © GATE 2021 Page 20 of 30E Graduate Aptitude Test in Engineering 2021
+1
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.34 In the figure shown, self-impedances of the two transmission lines are 1.5j
+p-u each, and Zm = 0.5j p.u is the mutual impedance. Bus voltages shown in
+the figure are in p.u. Given that 6>0, the maximum steady-state real
+power that can be transferred in p.u from Bus-1 to Bus-2 is
+Transmission ane
+Bus-1 Line-1 ~\ Bus-2
+ELLs Zni/0-5} iviZo
+a
+Transmission nme
+Line-2
+(A) |E|IV|
+(B) | [EIIV|
+2
+(© | 2|EI|V|
+(D) | 3|EIIV|
+2
+EE - Copyright © GATE 2021 Page 21 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.35 A 3-Bus network is shown. Consider generators as ideal voltage sources. If
+rows 1, 2 and 3 of the You matrix correspond to Bus 1, 2 and 3,
+respectively, then Y,,, of the network is
+a Z,=jQ
+Z,-j2
+Bus-1 A
+pone
+Al [-4 jj @B)}[-4) jj
+Ih 2) -4j i
+um ap -4j [23 2) -4i
+O63, 1, 2, MP1; 1; 1,
+a? a? a? 2° = 4 4
+4) a) 4) 4) 3) 4)
+1A 1, 3; i
+| 4) a) a) ey re 3)
+Q.36 Suppose/,, J, and J c area set of unbalanced current phasors in a three-
+phase system. The phase-B zero-sequence current /,) =0.10°p.u. If
+phase-A current /, =1.120°p.u and phase-C current J, = (12120°+0.1) p.u,
+then J, in p.uis
+(A) | 12240°-0.120°
+(B) | 1.12240°-0.120°
+(C) | 1.1.2-120°+0.120°
+(D) | 12-120°+0.120°
+EE - Copyright © GATE 2021 Page 22 of 30= fT
+Graduate Aptitude Test in Engineering 2021
+ie
+Organising Institute - IIT Bombay
+>
+i@
+|
+i
+Electrical Engineering (EE)
+Q.37 A counter is constructed with three D flip-flops. The input-output pairs are
+named (Do, Qo), (Di, Qi), and (D2, Q2), where the subscript 0 denotes the
+least significant bit. The output sequence is desired to be the Gray-code
+sequence 000, 001, 011, 010, 110, 111, 101, and 100, repeating periodically.
+Note that the bits are listed in the Q2 Qi Qo format. The combinational
+logic expression for Di is
+A | QQ,
+B) | Q,Q) + QQo
+(| QQ + QQ
+) | Q,Q, + QQ;
+EE - Copyright © GATE 2021 Page 23 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.38 — Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative
+marks).
+Q.38 Let A bea 10x10 matrix such that A° is a null matrix, and let | be the
+10 x 10 identity matrix. The determinant of A + I is
+Q.39 A three-phase balanced voltage is applied to the load shown. The phase
+sequence is RYB. The ratio Is) is
+if
+II,
+Q.40 In the given circuit, for maximum power to be delivered to Ri, its value
+should be Qa.
+(Round off to 2 decimal places.)
+4mH
+(YYY\
+V A)o = Ik rad/s $20 R,
+0.5mF
+EE - Copyright © GATE 2021 Page 24 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.41 One coulomb of point charge moving with a uniform velocity 10X mis
+enters the region X 2 0 having a magnetic flux density
+B=(10 yX + 10x¥ + 102) T. The magnitude of force on the charge at
+x= 0° is N.
+(X, y; and Z are unit vectors along x-axis, y-axis, and z-axis,
+respectively.)
+Q.42 Consider a large parallel plate capacitor. The gapd between the two plates
+is filled entirely with a dielectric slab of relative permittivity 5. The plates
+are initially charged to a potential difference of V volts and then
+disconnected from the source. If the dielectric slab is pulled out completely,
+then the ratio of the new electric field E’, in the gap to the original electric
+field E, is
+Q.43 Consider a continuous-time signal X(¢) defined by x(t)=0 for |t|>1,
+and X(t)=1-|¢] for |t|<1. Let the Fourier transform of X(t) be defined
+as X(@)= | x(t)e/°'dt The maximum magnitude of X (@) is
+Q.44 A belt-driven DC shunt generator running at 300 RPM delivers 100 kW to
+a 200 V DC grid. It continues to run as a motor when the belt breaks,
+taking 10 kW from the DC grid. The armature resistance is 0.025 Q, field
+resistance is 50 Q, and brush drop is 2 V. Ignoring armature reaction, the
+speed of the motor is RPM. (Round off to 2 decimal places.)
+EE - Copyright © GATE 2021 Page 25 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.45 An 8-pole, 50 Hz, three-phase, slip-ring induction motor has an effective
+rotor resistance of 0.08 © per phase. Its speed at maximum torque is 650
+RPM. The additional resistance per phase that must be inserted in the
+rotor to achieve maximum torque at start is Q. (Round off to 2
+decimal places.) Neglect magnetizing current and stator leakage
+impedance. Consider equivalent circuit parameters referred to stator.
+Q.46
+__ 144
+Consider a closed-loop system as shown. G,(s) is the plant
+s(1+0.1s)
+transfer function andG,(s)= | is the compensator. For a unit-step input,
+the output response has damped oscillations. The damped natural
+frequency is rad/s. (Round off to 2 decimal places.)
+R(s) +, Ets) C(s)
+G.(s) G,(s)
+EE - Copyright © GATE 2021 Page 26 of 30= fT
+Graduate Aptitude Test in Engineering 2021
+ie
+Organising Institute - IIT Bombay
+>
+ig
+|
+i
+Electrical Engineering (EE)
+Q.47 oy)
+In the given figure, plant G, (s)= (140.19 (1+0.4s(141.2s) and compensator
+G.9)=K|
+} The external disturbance input is D(s). It is desired
+1+T\s
+1+T,s
+that when the disturbance is a unit step, the steady-state error should not
+exceed 0.1 unit. The minimum value of K is
+(Round off to 2 decimal places.)
+D(s)
+R(s) + E(s se Cc
+(s) ) (s) GAs) 1) G,(s) (s)
+Q.48 The waveform shown in solid line is obtained by clipping a full-wave
+rectified sinusoid (shown dashed). The ratio of the RMS value of the full-
+wave rectified waveform to the RMS value of the clipped waveform is
+(Round off to 2 decimal places.)
+J
+VE crt
+0.707V,3 | °° *
+0}; Ae tL 2n 3n at
+IA
++|
+EE - Copyright © GATE 2021 Page 27 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.49
+The state space representation of a first-order system is given as
+e
+x=-X+uU
+Vax
+where, X is the state variable, U/ is the control input and yj is the
+controlled output. Let 1 =—K X be the control law, where K is the
+controller gain. To place a closed-loop pole at —2, the value of K is
+An air-core radio-frequency transformer as shown has a primary winding
+and a secondary winding. The mutual inductance M between the windings
+of the transformer is HH.
+(Round off to 2 decimal places.)
+100 kHz
+A 100 Hz square wave, switching between 0 V and 5 V, is applied to a CR
+high-pass filter circuit as shown. The output voltage waveform across the
+resistor is 6.2 V peak-to-peak. If the resistance R is 820 Q, then the value C
+is HF.
+(Round off to 2 decimal places.)
+c
+a
+input R output
+EE - Copyright © GATE 2021 Page 28 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.52 A CMOS Schmitt-trigger inverter has a low output level of 0 V and a high
+output level of 5 V. It has input thresholds of 1.6 V and 2.4 V. The input
+capacitance and output resistance of the Schmitt-trigger are negligible. The
+frequency of the oscillator shown is Hz.
+(Round off to 2 decimal places.)
+>
+WV —
+47 nF=
+Q.53 Consider the boost converter shown. Switch Q is operating at 25 kHz with
+a duty cycle of 0.6. Assume the diode and switch to be ideal. Under steady-
+state condition, the average resistance R,,, as seen by the source is
+Q.
+(Round off to 2 decimal places.)
+lmH
+(NNN, > T
+15V > oy Q 10 OnE 10Q
+Rag
+EE - Copyright © GATE 2021 Page 29 of 30Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Electrical Engineering (EE)
+Q.54 Consider the buck-boost converter shown. Switch Q is operating at 25 kHz
+and 0.75 duty-cycle. Assume diode and switch to be ideal. Under steady-
+state condition, the average current flowing through the inductor is
+A.
+En
+Q KI I
+20V e ne Oe L 10Q
+100uF |
+Q.55 A single-phase full-bridge inverter fed by a 325 V DC produces a
+symmetric quasi-square waveform across ‘ab’ as shown. To achieve a
+modulation index of 0.8, the angle 0 expressed in degrees should be
+(Round off to 2 decimal places.)
+(Modulation index is defined as the ratio of the peak of the fundamental
+component of V ,,, to the applied DC value.)
+2 :
+re
+t o
+325V = o| |: |:
+I
+— 0: 7% 2n = ot
+END OF THE QUESTION PAPER
+EE - Copyright © GATE 2021 Page 30 of 30GATE 2021 Answer Key for Electrical Engineering (EE)
+Graduate Aptitude Test in Engineering (GATE 2021)
+Subject/Paper: Electrical Engineering (EE)
+Q.No. | Session Question tyne Section Answer Marks Negative
+MCQ/MSQ/NAT | Name Key/Range Marks
+1 3 McQ GA c 1 1/3
+2 3 McQ GA c 7 ifs
+3 3 McQ GA D 1 1/3
+4 3 McQ GA D 1 1/3
+5 3 McQ GA c 1 1/3
+6 3 McQ GA D 2 2/3
+7 3 McQ GA c 2 2/3
+s 3 McQ GA D 2 2/3
+9 3 McQ GA D 2 2/3
+10 3 McQ GA A 5 2/3
+a 3 McQ EE B 1 1/3
+2 3 McQ EE D 1 1/3
+3 3 McQ EE c 1 1/3
+4 3 McQ EE B 1 1/3
+5 3 McQ EE A 1 1/3
+6 3 MCQ EE D 1 1/3
+7 3 McQ EE c 1 1/3
+8 3 McQ EE B 1 1/3
+9 3 McQ EE A 1 1/3
+10 3 McQ EE B 1 1/3GATE 2021 Answer Key for Electrical Engineering (EE)
+Q.No. | Session Question Type Section Answer narks Negative
+MCQ/MSQ/NAT Name Key/Range Marks
+11 3 McQ EE c 1 1/3
+12 3 McQ EE B 1 1/3
+13 3 NAT EE 4to1 1 0
+14 3 NAT EE 20.00 to 20.00 1 0
+15 3 NAT EE 300 to 300 1 0
+16 3 NAT EE -3.30 to -3.20 1 0
+17 3 NAT EE 8.90 to 9.10 1 0
+18 3 NAT EE 89.50 to 90.50 1 0
+19 3 NAT EE 59.00 to 61.00 de fe)
+20 3 NAT EE 0.09 to 0.11 1 0
+21 3 NAT EE 2.30 to 2.50 1 ie)
+22 3 NAT EE 2.00 to 2.10 1 ce)
+23 3 NAT EE 16.70 to 17.70 1 fe)
+24 3 NAT EE 389 to 391 1 0
+25 3 NAT EE 29.00 to 31.00 1 0
+26 3 McQ EE B 2 2/3
+27 3 McQ EE Cc 2 2/3
+28 3 McQ EE c 2 2/3
+29 3 McQ EE c 2 2/3
+30 3 MCQ EE A 2 2/3
+31 3 McQ EE B 2 2/3
+32 3 McQ EE A 2 2/3
+33 3 McQ EE B 2 2/3GATE 2021 Answer Key for Electrical Engineering (EE)
+Q.No. | Session Question Type Section Answer narks Negative
+MCQ/MSQ/NAT Name Key/Range Marks
+34 3 McQ EE A 2 2/3
+35 3 McQ EE c 2 2/3
+36 3 McQ EE D 2 2/3
+37 3 McQ EE Cc 2 2/3
+38 3 NAT EE 1to1 2 0
+39 3 NAT EE 1to1 2 0
+40 3 NAT EE 1.40 to 1.42 2 0
+41 3 NAT EE 100 to 100 2 0
+42 3 NAT EE 5to5 2 fe)
+43 3 NAT EE 1to1 2 0
+44 3 NAT EE 273.00 to 277.00 2 fe)
+45 3 NAT EE 0.50 to 0.54 2 ce)
+46 3 NAT EE 10.80 to 11.00 2 (o)
+47 3 NAT EE 9.50 to 9.60 2 0
+48 3 NAT EE 1.20 to 1.23 2 0
+49 3 NAT EE 1to1 2 .e)
+50 3 NAT EE 50.00 to 52.00 2 0
+51 3 NAT EE 12.30 to 12.60 2 ie)
+52 3 NAT EE 3150.00 to 3170.00 2 0
+53 3 NAT EE 1.55 to 1.65 2 0
+54 3 NAT EE 24 to 24 2 e)
+55 3 NAT EE 50.00 to 52.00 2 0

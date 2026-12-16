@@ -1,0 +1,625 @@
+2008 MAIN PAPER —- MA
+MA : MATHEMATICS
+Duration : Three Hours Maximum Marks :150
+Read the following instructions carefully
+1. This question paper contains 20 printed pages including pages for rough work. Please check all pages
+and report discrepancy, if any.
+2. Write your registration number, your name and name of the examination centre at the specified
+locations on the right half of the ORS.
+3. Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+4. All the questions in this question paper are of objective type.
+5. Questions must be answered on Objective Response Sheet (ORS) by darkening the appropriate
+bubble (marked A, B, C, D) using HB pencil against the question number on the left hand side of the
+ORS. Each question has only one correct answer. In case you wish to change an answer, erase the
+old answer completely. More than one answer bubbled against a question will be treated as a wrong
+answer.
+6. Questions | through 20 are 1-mark questions and questions 21 through 85 are 2-mark questions.
+7. Questions 71 through 73 is one set of common data questions, questions 74 and 75 is another pair of
+common data questions. The question pairs (76, 77), (78, 79), (80, 81), (82, 83) and (84, 85) are
+questions with linked answers. The answer to the second question of the above pairs will depend on
+the answer to the first question of the pair. If the first question in the linked pair is wrongly answered
+or is un-attempted, then the answer to the second question in the pair will not be evaluated.
+8. Un-attempted questions will carry zero marks.
+9. NEGATIVE MARKING: For Q.1 to Q.20, 0.25 mark will be deducted for each wrong answer. For
+Q.21 to Q.75, 0.5 mark will be deducted for each wrong answer. For the pairs of questions with
+linked answers, there will be negative marks only for wrong answer to the first question, i.e. for Q.76,
+Q.78 , Q.80, Q.82 and Q.84, 0.5 mark will be deducted for each wrong answer. There is no negative
+marking for Q.77, Q.79, Q.81, Q.83 and Q.85.
+10. Calculator without data connectivity is allowed in the examination hall.
+11. Charts, graph sheets and tables are NOT allowed in the examination hall.
+12. Rough work can be done on the question paper itself. Additional blank pages are given at the end of
+the question paper for rough work.
+MA 12202008
+MAIN PAPER - MA
+Notations and Definitions used in the paper
+The empty set
+{xe X:x¢Y}
+The set of all positive integers
+The set of all integers
+The set of all integers modulo n
+The set of all real numbers
+{(1,--5%,) 2x, ER for 1<i <n}
+The set of all complex numbers
+The polynomial ring in the variables ,,...,.x, with coefficients in Z
+The derivative of the function x
+The Lebesgue measure on R
+The p-norm for 1 < p < «0
+The set of all real-valued continuous functions on (0, 1]
+The set of all real-valued continuously differentiable functions on [0, 1]
+The set of all real-valued infinitely differentiable functions on [0, 1]
+x The transpose of the vector x
+M‘ The transpose of the matrix M
+N(m,o°) The normal distribution with mean m and variance 0”
+MA
+27202008
+MAIN PAPER —
+MA
+Q. 1-Q. 20 carry one mark each.
+Q.1
+Consider the subspace W = {[a,]: a,=0 if i is even} of all 10x10 real matrices. Then the
+dimension of W is
+(A) 25 (B) 50 (C) 75 (D) 100
+Q.2
+Let S be the open unit disk and f : S — C be a real-valued analytic function with (0) = 1. Then
+the set {ze S: f(z) #]} is
+(A) empty (B) nonempty finite
+(C) countably infinite (D) uncountable
+Q.3
+Let E={(x,y)eR’ SxS) 0<y<x}. Then [e+ dedy is equal to
+E
+1
+(A) 1 (B) 0 (C) a (D) 1
+Q.4
+For (x,y) €R’, let
+> if (xy) 4(0,0),
+f(sy)=sx ty
+0 if (x,y)=(0,0).
+Then
+(A) f.and f, exist at (0,0), and f is continuous at (0,0)
+(B) f, and f, exist at (0,0), and f is discontinuous at (0,0)
+(C) f, and Ty do not exist at (0,0), and f is continuous at (0,0)
+(D) f, and f, do not exist at (0,0), and f is discontinuous at (0,0)
+Qs
+Let y be a solution of y’ =e” —1 on [0,1] which satisfies y(0) =0. Then
+(A) y(x)>0 forx>0 (B) y(x)<0 forx>0
+(C) y changes sign in [0,1] (D) y=0 forx>0
+Q.6
+For the equation x(x—1)y" +sin(x) y’+2x(x-1)y =0, consider the following statements
+P: x=0 isaregular singular point. Q: x=1 isa regular singular point.
+Then
+(A) both P and Q are true (B) P is false but Q is true
+(C) P is true but Q is false (D) both P and Q are false
+Q.7
+Let G = R\{0} and H ={-1, 1} be groups under multiplication. Then the map
+9: G + H defined by 9(x) = ~ is
+I+
+(A) not a homomorphism
+(B) a one-one homomorphism, which is not onto
+(C) an onto homomorphism, which is not one-one
+(D) an isomorphism
+MA
+3/20MAIN PAPER — MA
+2008
+Q8 — The number of maximal ideals in Z,, is
+(A) 0 (B) 1 (C) 2 (D) 3
+Q.9 For 1< p<o, let || |, denote the p-norm on R’. If || I, satisfies the parallelogram law, then p
+is equal to
+(A) 1 (B) 2 cy 3 (D)
+Q.10 ae dy am,
+Consider the initial value problem k = f(x,y), ¥(%) = Yo. The aim is to compute the value of
+y, =y(x,), where x,=x,+h(h>0). At x=x,, if the value of y, is equated to the
+corresponding value of the straight line passing through (x), Yo) and having the slope equal to the
+slope of the curve y(x) at x = x), then the method is called
+(A) Euler’s method (B) Improved Euler’s method
+(C) Backward Euler’s method (D) Taylor series method of order 2
+Q.11 The solution of xu, + yu, =0 is of the form
+(A) f(y/x) (B) f(x+y) (C) f(x-») (D) f(xy)
+Q.12 Ifthe partial differential equation (x—-1)*u,, —(y—2)°u,, + 2xu, + 2yu, +2xyu =0 is parabolic
+in SCR? but not in R*\S, then Sis
+(A) {(x,y)€R?:x=1 or y=2} (B) {(x, y)€R?:x=1 and y=2}
+© {(%y)eR?:x=1} (D) {(x,y) eR? :y =2}
+Q.13 Let E bea connected subset of R with at least two elements. Then the number of elements in E is
+(A) exactly two (B) more than two but finite
+(C) countably infinite (D) uncountable
+Q.14 Let Xbea non-empty set. Let 3, and 3, be two topologies on X such that 5, is strictly contained
+1 2 1
+in 3,. If 1:(X,3,) > (X,53,) is the identity map, then
+(A) both Jand J” are continuous (B) both J and J ~ are not continuous
+(C) J is continuous but J ~ isnotcontinuous (D) / is not continuous but J ~ is continuous
+Q.15 Let X;,X),...,Xjo be a random sample from N (80,37) distribution. Define
+10 10 Ss 2
+S=)U, and T=)/U,-—],
+i=l ml 10
+X,-80 . :
+where U,=— 7 i=1,2,...,10. Then the value of E(ST) is equal to
+80
+(A) 0 (B) 1 (C) 10 (D) aa
+MA 4/202008
+MAIN PAPER ~ MA
+Q.16
+Two (distinguishable) fair coins are tossed simultaneously. Given that ONE of them lands up head,
+the probability of the OTHER to land up tail is equal to
+1 1 2 3
+A= B) — C:— by =
+A); ®)> O% al
+Q.17
+Let c, >2 be the cost of the (i, J)” cell of an assignment problem. If a new cost matrix is
+<4
+generated by the elements ¢,, = > c, +1, then
+(A) optimal assignment plan remains unchanged and cost of assignment decreases
+(B) optimal assignment plan changes and cost of assignment decreases
+(C) optimal assignment plan remains unchanged and cost of assignment increases
+(D) optimal assignment plan changes and cost of assignment increases
+Q.18
+Let a primal linear programming problem admit an optimal solution. Then the corresponding dual
+problem
+(A) does not have a feasible solution
+(B) has a feasible solution but does not have any optimal solution
+(C) does not have a convex feasible region
+(D) has an optimal solution
+Q.19
+In any system of particles, suppose we do not assume that the internal forces come in pairs. Then
+the fact that the sum of internal forces is zero follows from
+(A) Newton’s second law
+(B) conservation of angular momentum
+(C) conservation of energy
+(D) principle of virtual displacement
+Q.20
+Let 4,,92,"**,q,, be the generalized coordinates and g,,q,,-+-,q,, be the generalized velocities in a
+conservative force field. If under a transformation @ , the new coordinate system has the
+generalized coordinates O,,Q,,---,Q, and velocities 2,,0;,°*-,0, . Then the equation
+hee = ea takes the form
+@q, at \ 04,
+OL d{ aL OL ai ab
+A) ere eee Bo = — | —
+© 2b 2p ff wy 2b 4 { ab.
+YL
+a0, * at\ 00, a0, at 00,
+Q. 21 to Q.75 carry two marks each.
+Q.21 Let 7:R* — R°* be the linear map satisfying
+T(e,)=e,, T(e,)=e,, T(e,)=0, T(e,)=e,,
+where {e, e,, @; e,} is the standard basis of R*. Then
+(A) T is idempotent (B) T is invertible
+(C) Rank T =3 (D) T is nilpotent
+MA 3720MAIN PAPER - MA
+2008
+Q.22 Je aa
+Let M=|0 1 1] and V= {Mx as = R’} . Then an orthonormal basis for V is
+0.23
+{a0 5°J5) \Ve' Ve’ V6
+Prens gag Y
+B) 4(1,0,0)', (+5)
+ee!
+: { y, €: v3 4 6’ V6’ V6
+(C) 4(1,0,0 siete (ee)
+| gchar l-nd
+(D) {(,0,0)', (0,0,0'}
+Q.23 For any nEN, let P, denote the vector space of all polynomials with real coefficients and of
+degree at most n. Define T:P, > P,,, by
+T(px)=p'(x) - | pat .
+0
+Then the dimension of the null space of 7 is
+(A) 0 (B) 1 (C) a (D) n+l
+Q.24 = 70) 0
+Let M=|0 cos@ -sin@|, where 0< 6 < 5 bev = {weR’ :Mu' = u'}. Then the
+0 sind cosé
+dimension of V is
+(A) 0 (B) 1 @ic2z (D) 3
+Q.25 2 225007 0
+; ; : co 2 Lent 07.
+The number of linearly independent eigenvectors of the matrix ‘aoee8 is
+001 4
+(A) 1 (B) 2 (C) 3 (D) 4
+Q.26 Let be a bilinear transformation that maps —I to 1, ito 00 and —i to 0. Then F(A) is equal to
+w 2 Qa (©) i (D) -i
+MA 6/20MAIN PAPER - MA
+2008
+Which one of the following does NOT hold for all continuous functions f :[—7,7]—> C?
+Q.27
+(A) If f(-t) = f(t) foreach te [—z, z], then [rea =2 pode
+= 0
+(B) If f(-t) = —f(t) foreach te [—z, z], then [rw@ar=o
+(c) J f(-ode=- | fat
+(D) There is an @ with -z<a<msuch that f (dt =27f(a)
+-"
+Let S be the positively oriented circle given by lz - Bile? Then the value of ISS is
+Q.28
+52+
+—H a -ix ix
+(A) — @) — CC — DD)...
+) 2 ) > ( 2 (D) 2
+Let T be the closed unit disk and OT be the unit circle. Then which one of the following holds for
+Q.29
+every analytic function f:T—>C.
+(A) | f | attains its minimum and its maximum on 0T
+(B) | tf | attains its minimum on 67 but need not attain its maximum on 6T
+(C) | ta | attains its maximum on @T but need not attain its minimum on 0T
+(D) | iF | need not attain its maximum on ar and also it need not attain its minimum on 0T
+Q.30
+Let S be the disk |2| <3 inthe complex plane and let f :S —> C be an analytic function such that
+i! + 2) = 2 for each natural number n. Then f(v2) is equal to
+v2
+n n
+(A) 3-2V2 (B) 3+22 (C) 2-3V2 (D) 2+3V2
+Q.31 Which one of the following statements holds?
+(A) The series yx converges for each x e[-1.1]
+n=0
+(B) The series ve" converges uniformly in (1,1)
+n=O
+(C) The series >= converges for each x e{-1,1]
+n=l
+(D) The series 5. converges uniformly in (-1,1)
+n=l
+MA 7202008
+MAIN PAPER — MA
+Q.32
+For x e[-z,z], let
+f(x) =(z+x)(z-x) and ata={é Wh =
+cos(I/x) if x#0,
+Consider the statements
+P: The Fourier series of f converges uniformly to f on [-2,7].
+Q: The Fourier series of g converges uniformly to g on [-z,z].
+Then
+(A) P and Q are true (B) P is true but Q is false
+(C) P is false but Q is true (D) both P and Q are false
+Q33 Let W ={(x,y,z)€R i1sx?+y? +2? <4} and F :W—>R? be defined by
+F(x, y,z)= i aa for (x,y,z) €W. If @W denotes the boundary of W oriented by
+[x +y +2°]
+ytz
+the outward normal to W , then {fF -nd§ is equal to
+ow
+(A) 0 (B) 42 (CQ) 82 (D) 122
+Q.34 : 1
+For each n EN, let f, :[0,1] — R bea measurable function such that f,(t)| < sri for all
+t
+te(0,1]. Let f :[0,1] > R be defined by f(t)=1 if f is irrational and f(t) =—1 if ¢ is
+rational. Assume that f,(t) > f(t) as n—>co forall t€ [0,1]. Then
+(A) / is not measurable .
+(B) /f is measurable and J f,durian>o
+(0,1)
+(C) f is measurable and J fide >O0Oasn>o
+(0.1)
+(D) /f is measurable and f f,du—>-lasn>o
+(0,1)
+Q35 Let y, and y, be two linearly independent solutions of
+y"+(sinx)y, O<x<l.
+Let g(x) = W(),, y,)(x) be the Wronskian of y, and y,. Then
+(A) g'>0 on [0,1]
+(B) g’<0 on [0,1]
+(C) g' vanishes at only one point of [0,1]
+(D) g’ vanishes at all points of [0,1]
+Q.36 One particular solution of y"” — y" — y' + y =—e* is aconstant multiple of
+(A) xe™* (B) xe" © xe~ (D) xe"
+MA 3/202008
+MAIN PAPER ~ MA
+Q.37
+Let a,b € R. Let y =()4,y,)' bea solution of the system of equations
+yy ial 2 & Vy, = ay, + by, 5
+Every solution y(x) > 0 as x > » if
+(A) a<0,b<0 (B) a<0,b>0
+(C) a>0,b>0 (D) a>0,b<0
+Q.38
+Let G be a group of order 45. Let H be a 3-Sylow subgroup of G and K be a 5-Sylow subgroup of
+G. Then
+(A) both H and K are normal in G
+(B) H is normal in G but K is not normal in G
+(C) H is not normal in G but K is normal in G
+(D) both H and K are not normal in G
+The ring z[V-11 | is
+Q.39
+(A) a Euclidean Domain
+(B) a Principal Ideal Domain, but not a Euclidean Domain
+(C) a Unique Factorization Domain, but not a Principal Ideal Domain
+(D) not a Unique Factorization Domain
+Q.40
+Let R be a Principal Ideal Domain and a, b any two non-unit elements of R. Then the ideal
+generated by a and 5 is also generated by
+(A) a+b (B) ab (C) ged(a,b) (D) Icm(a,b)
+Q.41
+Consider the action of S,, the symmetric group of order 4, on (AR ee | given by
+Op ee ere SOT in Seneca tacet foro € S,.
+Let H CS, denote the cyclic subgroup generated by (1423). Then the cardinality of the orbit
+O,, (x,x; +X,x,) of H on the polynomial x,x, +x,x, is
+(A) 1 (B) 2 (C) 3 (D) 4
+Q.42
+no
+Let f: > R be defined by Oxy) = Lt for (x,,X,,-:)€ @. Then fll is equal to
+n/2
+nel
+(A) 4 (B) | (C) 2 (D)
+1
+5 = gael
+Q.43
+Consider R?* with norm | I , and the linear transformation 7: R* — R° defined by the 3x3
+Ae “h4-£3
+matrix | 2 2 2 |. Then the operator norm \z7 | of T is equal to
+1-333
+(A) 6 (B) 7 (©) 8 (D) 42
+MA
+9/20MAIN PAPER — MA
+2008
+Consider R? with norm || ||, and let ¥Y ={(),,¥) €R*: y, +, =0}. If g: Y— Ris defined
+Q.44
+by 8(),,¥2) =, for (¥,,¥2) €Y , then
+(A) ghas no Hahn-Banach extension to R?
+(B) g has a unique Hahn-Banach extension to R?
+(C) every linear functional f :R?—>R satisfying f(—1,1) = 1 isa Hahn-Banach extension of g
+to R?
+(D) the functionals f,, f,:IR? > R given by f,(x,,x,)=x, and f,(x,,x,)=—x, are both Hahn-
+Banach extensions of gto R?
+Let _X be a Banach space and Y be a normed linear space. Consider a sequence (F,,) of bounded
+Q.45
+linear maps from X to ¥ such that for each fixed xe X , the sequence (F,, (x)) is bounded in Y. Then
+(A) for each fixed x € X, the sequence (F,, (x)) is convergent in Y
+(B) for each fixed n € N, the set { F, (x) : x € X } is bounded in Y
+(C) the sequence (Fl) is bounded in R
+(D) the sequence (F,,) is uniformly bounded on X
+Q.46
+LetH= LV ((0.z]) with the usual inner product. For n € N, let
+u(t) = sin nt, (0,21, and E={u,:neN}.
+va
+Then
+(A) Eis nota linearly independent subset of H.
+(B) Eisa linearly independent subset of H, but is not an orthonormal subset of H.
+(C) Eis an orthonormal subset of H, but is not an orthonormal basis for H.
+(D) £ is an orthonormal basis for H.
+Let X=R and let’S3 = {Uc X:X-U is finite}U{¢, X}. The sequence
+Q.47
+11
+= -— in (X,3)
+L,=y>5+
+22%
+n
+(A) converges to 0 and not to any other point of X
+(B) does not converge to 0
+(C) converges to each point of ¥
+(D) is not convergent in X
+Q.48
+Let E={(x,y)eR’:|x|s L|yls 1} . Define f: ER by fay).
+l+x°+y
+Then the range of f isa
+(A) connected open set (B) connected closed set
+(C) bounded open set (D) closed and unbounded set
+10/20
+MA2008
+MAIN PAPER —- MA
+Q.49
+Let X ={1,2,3} and 3={9,{1},{2} »{1,2},{2,3}, {1,2,3}}.. The topological space (X,3) is
+said to have the property P if for any two proper disjoint closed subsets Y and Z of X, there
+exist disjoint open sets U,V such that Y CU and Z CV. Then the topological space (X,3)
+(A) is 7, and satisfies P
+(B) is 7; and does not satisfy P
+(C) isnot T, and satisfies P
+(D) isnot 7; and does not satisfy P
+Q.50
+Which one of the following subsets of R (with the usual metric) is NOT complete?
+(A) U1, 2] U [3, 4] (B) [0, 2)
+(C) [0, 1) (D) {0} U {4 ine n}
+Q.51
+Consider the function
+k(x-[x]), O<x<2
+0, otherwise,
+where [x] is the integral part of x. The value of k for which the above function is a probability
+density function of some random variable is
+1 1
+A) = B) — D) 2
+a a a (C) 1 (D)
+Q.52
+For two random variables X and Y, the regression lines are given by Y = 5X —15 and
+Y =10X —35. Then the regression coefficient of Y on Y is
+(A) 0.1 (B) 0.2 (C) 5 (D) 10
+Q.53
+In an examination there are 80 questions each having four choices. Exactly one of these four
+choices is correct and the other three are wrong. A student is awarded 1 mark for each correct
+answer, and — 0.25 for each wrong answer. If a student ticks the answer of each question
+randomly, then the expected value of his/her total marks in the examination is
+(A) -15 (B) 0 (Cc) 5 (D) 20
+Q.54
+Let X,,X,,...,X, be a random sample from uniform distribution on [0,6]. Then the maximum
+likelihood estimator (MLE) of @ based on the above random sample is
+2 i
+(A) => Xx, (B) —>X,
+nia nia
+(©) Min {X,,X,,...,X,} (D) Max {X,,X,,...,X,}
+MA
+11/20MAIN PAPER ~ MA
+2008
+Q.55 The cost matrix of a transportation problem is given by
+1121314
+4|3|2|0
+0{2}2]1
+The following are the values of variables in a feasible solution.
+Xp = 6, Xpy = 2, Nyy = 6, X3, = 4, 3 = 6
+Then which of the following is correct?
+(A) The solution is degenerate and basic (B) The solution is non-degenerate and basic
+(C) The solution is degenerate and non-basic — (D) The solution is non-degenerate and non-basic
+Q.56 The maximum value of z=3x,—X, subjectto 2x,—x, <1, x, <3 and x, x, 2 0 is
+(A)0 (B) 4 (C)6 (D) 9
+Q.57 Consider the problem of maximizing z = 2x, +3x, —4x, +x, subject to
+x +X) +X; = 2,
+HAex = 2,
+2x, +3x, +2x,—-x, = 0,
+Mah Koha Xa 24 0.
+Then
+(A) (1,0,1,4) is a basic feasible solution but (2,0,0,4) is not
+(B) (1,0,1,4) is not a basic feasible solution but (2,0,0,4) is
+(C) neither (1,0,1,4) nor (2,0,0,4) is a basic feasible solution
+(D) both of (1,0,1,4) and (2,0,0,4) are basic feasible solutions
+Q.58 Inthe closed system of a simple harmonic motion of a pendulum, let denote the Hamiltonian and
+E be the total energy. Then
+(A) His a constant and H = E (B) H is a constant but H # E
+(C) His not constant but H = E (D) H is not constant and H # E
+Q.59 The possible values of @ for which the variational problem
+1
+Jty@ = (3y? +2x'y')dx, y(@)=1
+0
+has extremals are
+(A) -1,0 (B) 0,1 (C)-1,1 (D) -1, 0, 1
+Q.60 1
+The functional {i yr +x Jax , given y(1) =1, achieves its
+0
+(A) weak maximum on all its extremals
+(B) weak minimum on all its extremals
+(C) weak maximum on some, but not on all of its extremals
+(D) weak minimum on some, but not on all of its extremals
+12/20
+MA2008
+MAIN PAPER ~ MA
+Q.61
+The integral equation
+x(t) =sint+A (se +e") x(s)ds, 0<1<1, AER, A#0
+0
+has a solution for
+(A) all non-zero values of 2
+(B) no value of 2
+(C) only countably many positive values of 2
+(D) only countably many negative values of 2
+Q.62
+1
+The integral equation x(t) — Jlcose secs x(s)]ds =sinht, 0<¢<1, has
+0
+(A) no solution
+(B) a unique solution
+(C) more than one but finitely many solution
+(D) infinitely many solutions
+Q.63
+If y=); +ho(f,x,,¥,,h), i=1,2,---, where
+AS, x,¥,h) = af (x, y)+bf(x+h, y¥+hf(x, y)), is a second order accurate scheme to solve the
+initial value problem oa = f(x,y), V(X) = Yo, then a and b, respectively, are
+N|>
+h Id
+(A) (D) h, -h
+Se 1, -l Cc) =, -
+7 (B) (C) 22
+Q.64
+If a quadrature formula 3-3) +«1(F} 470. that approximates [f@dar, is found to
+Sie alec i eal f
+=f
+be exact for quadratic polynomials, then the value of K is
+(A) 2 (B) 1 (C) 0 (D) -1
+Q.65
+1 4 3 HEtOe OSes. 14,
+If |}2 7 9/=|L, 4, OO 1 u,, |, then the value of a is
+5 8-a}) \h, 4, -53)(0 0 1
+(A) —2 (B) -1 (C) 1 (D) 2
+Q.66
+Using the least squares method, ifa curve y =ax*+bx+c is fitted to the collinear data points
+(-1, -3), (1, 1), (3, 5) and (7, 13), then the triplet (a, b, c) is equal to
+(A) (-1, 2,0) (B) (0,2, -1) (C) (2, -1, 0) (D) (0, =1, 2)
+Q.67
+A quadratic polynomial p(x) is constructed by interpolating the data points (0,1), (1, e) and
+(2,e7) . If ve is approximated by using P(x), then its approximate value is
+(A) =(3+6e-c") (B) =(3-6e+26")
+(©) =(3-6e-e') (D) 5(3+6e-26")
+13/20MAIN PAPER ~- MA
+2008
+The characteristic curve of 2 yu, + (2x+ yu, =0 passing through (0, 0) is
+Q.68
+(A) y? =2(e'+x-1) (B) y’ =2(e'-x+1)
+(©) y’ =2(e*-x-1) (D) y? =2(e'+x+1)
+The initial value problem wu, +u, = 1, u(s,s)=sins, OSs <1, has
+Q.69
+(A) two solutions (B) a unique solution
+(C) no solution (D) infinitely many solutions
+Q.70
+Let u(x,t) be the solution of u,, —u,, =1, x€ R,t > 0, with
+u(x,0)=0, u,(x,0)=0, xR. Then u(1/2, 1/2) is equal to
+1 1 1
+A) - B)i-— Cc) - 3) ees
+A) ®)-3 Oz (D)
+Common Data Questions
+Common Data for Questions 71, 72, 73:
+Let X =C((0,1]) with sup norm || |,.
+Let S= {xe XxX: Kel. < 1} . Then
+Q.71
+(A) Sis convex and compact
+(B) Sis not convex but compact
+(C) Sis convex but not compact
+(D) Sis neither convex nor compact
+Which one of the following is true?
+Q.72
+(A) C* ([0,1]) is dense in X
+(B) Xis dense in L* ([0,1])
+(C) Xhas a countable basis
+(D) There is a sequence in X which is uniformly Cauchy on [0, 1] but does not converge uniformly
+on [0, 1]
+Let J = {x © X : x(0) = 0}. Then
+Q.73
+(A) J is not an ideal of X
+(B) J is an ideal, but not a prime ideal of X
+(C) J isa prime ideal, but not a maximal ideal of X
+(D) J is a maximal ideal of X
+Common Data for Questions 74, 75:
+Let X = C'([0,1]) and ¥ = C({0,1]), both with the sup norm. Define F: XY by F(x)=x+x'
+and f(x)=x(l) + x'(l) for xeX.
+Then
+Q.74
+(A) F and f are continuous (B) F is continuous and f is discontinuous
+(C) F is discontinuous and f is continuous — (D) F and f are discontinuous
+14/20
+MA2008 MAIN PAPER ~ MA
+Q.75 Then
+(A) F and /f are closed maps
+(B) F isa closed map and f is not a closed map
+(C) F is not a closed map and / is a closed map
+(D) neither F nor Ff isa closed map
+Linked Answer Questions: Q.76 to Q.85 carry two marks each.
+Statement for Linked Answer Questions 76 & 77s
+3/5 -4/5 0
+Let N=/4/5 3/5 0}.
+0 0 1
+Q.76 Then Nis
+(A) non-invertible (B) skew-symmetric
+(C) symmetric (D) orthogonal
+Q.77 IEMs any 3x3 real matrix, then trace( NMN') is equal to
+(A) [trace(V)P trace(A/) (B) 2trace(N)+trace(M)
+(C) trace(M) (D) [trace(N)P + trace(M7)
+Statement for Linked Answer Questions 78 & 79:
+Let f(z) =cosz—S2 for non-zero zeC and F(0)=0. Also, let &(z)=sinhz forzeC.
+2
+Q.78 Then F(z) has a zero at z =0 of order
+(A) 0 (B) 1 mw) 2 (D) _ greater than 2
+Q.79 on £02)
+has a pole at z =0 of order
+f(z)
+(A) 1 (B) 2 (C) 3 (D) - greater than 3
+Statement for Linked Answer Questions 80 & 81:
+Let n > 3 bean integer. Let y be the polynomial solution of (Ix?) y" ~ 2xy' + n(n-ly = 0
+satisfying y(1) = 1,
+Q.80 Then the degree of y is
+(A) n (B) n-1 (C) less than n—] (D) greater than n+]
+Q.81 Il y
+Mg e= forex" dx and J = free" dx , then
+-1 =!
+(A) 1#0,J 40 (B) 140, 7 =0
+(C) J=0,7 +0 (D) J=0,7 =0
+MA 15/202008 MAIN PAPER ~- MA
+Statement for Linked Answer Questions 82 & 83:
+Consider the boundary value problem
+u,, tu,, =0, xe (0,7), ye (0,z),
+u(x, 0) =u(x,z) = u(0, y) = 0.
+Q.82 Any solution of this boundary value problem is of the form
+(A) » a, sinh nx sin ny (B) da, cosh nx sin ny
+n=l n=l
+(C) a sinh nx cos ny (D) ya, cosh nx cos ny
+n=l n=l
+Q.83 If an additional boundary condition w, (7, ») = sin y is satisfied, then u (x,2/2) is equal to
+(a) Z(t -e*)(e +e") a(e' +e")
+8): ————=
+(e* -e*
+© si. Si, (D) Fle" +e" )(e +e")
+(e" +e *)
+Statement for Linked Answer Questions 84 & 85:
+Let a random variable X follow the exponential distribution with mean 2. Define
+Y=[X-2|X>2].
+Q.84 The value of P(Y2> t) is
+1 “t -t
+nil—-
+(AY 2°" (B) e* © Fe “ (D) -e
+Q.85 The value of E(Y) is equal to
+1 1
+A) — B) = cy D) 2
+A) 7 ®) 5 (C) (D)
+END OF THE QUESTION PAPER
+MA 16/20

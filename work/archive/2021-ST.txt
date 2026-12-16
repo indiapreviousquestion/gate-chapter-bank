@@ -1,0 +1,827 @@
+(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Statistics (ST)
+General Aptitude (GA)
+Q.1 — Q.5 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: — 1/3).
+Q.1 The current population of a city is 11,02,500. If it has been increasing at the
+rate of 5% per annum, what was its population 2 years ago?
+(A) | 9,92,500
+(B) | 9,95,006
+(C) | 10,00,000
+(D) | 12,51,506
+ae p and q are positive integers and as ae
+then, as + ca =
+P
+(A) | 3
+(B)|7
+(C) | 9
+(D) | 11
+ST - Copyright © GATE 2021 Page 1 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+The least number of squares that must be added so that the line P-Q
+becomes the line of symmetry is
+(A)
+4
+(B)
+3
+©)
+()
+Q.4
+Nostalgia is to anticipation as is to
+Which one of the following options maintains a similar logical relation in the
+above sentence?
+(A)
+Present, past
+(B)
+Future, past
+(©)
+Past, future
+(D)
+Future, present
+ST - Copyright © GATE 2021 Page 2 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.5 Consider the following sentences:
+@ I woke up from sleep.
+(ij) — I woked up from sleep.
+(iii) | I was woken up from sleep.
+(iv) | I was wokened up from sleep.
+Which of the above sentences are grammatically CORRECT?
+(A) | (i) and (ii)
+(B) | (i) and (iii)
+(©) | Gi and (iii)
+(D) | (i) and (iv)
+ST - Copyright © GATE 2021 Page 3 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q. 6-Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer: — 2/3).
+Q.6
+Given below are two statements and two conclusions.
+Statement 1: All purple are green.
+Statement 2: All black are green.
+Conclusion I: Some black are purple.
+Conclusion II: No black is purple.
+Based on the above statements and conclusions, which one of the following
+options is logically CORRECT?
+(A)
+Only conclusion I is correct.
+(B)
+Only conclusion II is correct.
+Either conclusion I or II is correct.
+(©
+Both conclusion I and II are correct.
+)
+ST - Copyright © GATE 2021 Page 4 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.7
+Computers are ubiquitous. They are used to improve efficiency in almost all
+fields from agriculture to space exploration. Artificial intelligence (AI) is
+currently a hot topic. AI enables computers to learn, given enough training
+data. For humans, sitting in front of a computer for long hours can lead to
+health issues.
+Which of the following can be deduced from the above passage?
+(i) Nowadays, computers are present in almost all places.
+(ii) | Computers cannot be used for solving problems in engineering.
+(iii) For humans, there are both positive and negative effects of using
+computers.
+(iv) Artificial intelligence can be done without data.
+(A)
+(ii) and (iii)
+(B)
+(ii) and (iv)
+(©)
+(i), (iii) and (iv)
+(i) and (iii)
+(D)
+Qs
+Consider a square sheet of side 1 unit. In the first step, it is cut along the
+main diagonal to get two triangles. In the next step, one of the cut triangles
+is revolved about its short edge to form a solid cone. The volume of the
+resulting cone, in cubic units, is
+ole [oly [o"
+(A)
+(B)
+(©)
+(D)
+ST - Copyright © GATE 2021 Page 5 of 27(cy. =a Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Q.9
+Sunday P
+Saturday
+Friday
+Thursday
+Wednesday F
+Tuesday
+Monday
+80
+The number of minutes spent by two students, X and Y, exercising every day
+in a given week are shown in the bar chart above.
+The number of days in the given week in which one of the students spent a
+minimum of 10% more than the other student, on a given day, is
+(A) | 4
+(B) | 5
+(C) | 6
+(D) | 7
+ST - Copyright © GATE 2021 Page 6 of 27E Graduate Aptitude Test in Engineering 2021
+1 Organising Institute - IIT Bombay
+Statistics (ST)
+Q.10
+Corners are cut from an equilateral triangle to produce a regular convex
+hexagon as shown in the figure above.
+The ratio of the area of the regular convex hexagon to the area of the original
+equilateral triangle is
+(A)
+Zi2
+(B)
+3:4
+(©
+()
+5:6
+ST - Copyright © GATE 2021 Page 7 of 27(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Statistics (ST)
+Statistics (ST)
+Q.1 — Q.9 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: — 1/3).
+Q.1 Let X be a non-constant positive random variable such that E(X) = 9.
+Then which one of the following statements is true?
+(A) E(=) > 0.1 and P(X > 10) <0.9
+B)\ Ee (=) <0.1 and P(X > 10) <0.9
+X+1
+(C) E(=) > 0.1 and P(X > 10) >0.9
+X+1
+)]£ (=) <0.1 and P(X > 10) >0.9
+Q.2 Let {W(t)},::9 be a standard Brownian motion. Then the variance of
+W(1)W(2) equals
+(A)| 1
+(B)| 2
+(C)| 3
+(D)| 4
+ST - Copyright © GATE 2021 Page 8 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.3 Let X,,X2,...,X, bea random sample of size n (> 2) froma distribution
+having the probability density function
+ae
+fesa=)9° "7 *7%
+0, otherwise,
+where @ € (0,00). Then the method of moments estimator of @ equals
+A} i i
+i=1
+®)|2<
+25x,
+er
+©}iX
+15°,
+et
+(D)}_”
+wr Xi
+Q.4 Let {x4,%X2,...,Xn} bea realization of a random sample of size n (> 2)
+froma N(u,07) distribution, where —co < pf < oo and o > 0. Which of
+the following statements is/are true?
+P : 95% confidence interval of 4p based on {x1,X2,...,Xn,} is unique when
+o is known.
+Q: 95% confidence interval of 4 based on {x1,x2,...,Xn} is NOT unique
+when o is unknown.
+(A) | P only
+(B) | Q only
+(C) | Both P and Q
+(D) | Neither P nor Q
+ST - Copyright © GATE 2021 Page 9 of 27E Graduate Aptitude Test in Engineering 2021
+1
+Organising Institute - IIT Bombay
+Statistics (ST)
+Let X4,Xz,...,Xn be a random sample of size n(>2) froma N(0,07)
+distribution. For a given o > 0,let f,, denote the joint probability density
+function of (X1,X2,...,X,) and S={f,:0> 0}. Let T, =)" ,X? and
+2
+Tz = (=r7.1%:) - For any positive integer v and any a@ € (0,1), let 72,
+denote the (1 — @)-th quantile of the central chi-square distribution with v
+degrees of freedom. Consider testing Hp:0 = 1 against H,:0 > 1 at level
+a. Then which one of the following statements is true?
+S has a monotone likelihood ratio in T, and Ho is rejected if T, > x20
+(A)
+S has a monotone likelihood ratio in T; and Ho is rejected if T, > x24-a
+(B)
+S has a monotone likelihood ratio in Tz and Ho is rejected if T> > ¥2@
+(©)
+S has a monotone likelihood ratio in Tz and Ho is rejected if T> > x24-a
+()
+ST - Copyright © GATE 2021 Page 10 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.6
+Let X and Y be two random variables such that p44 + P19 + Pos + Poo =
+1, where pj = P(X =i,Y =j), i,j = 0,1. Suppose that a realization of a
+random sample of size 60 from the joint distribution of (X,Y) gives
+N41 = 10, Myo = 20, Ng, = 20 and nop = 10,
+where nj denotes the frequency of (i,j) for i,j = 0,1. If the chi-square
+test of independence is used to test
+Ho: pi = pip; for i,j = 0,1 against H,: pj + pip; for at least one pair
+GS),
+where pj. = Pio + Pir and p.j = Poj + P1;, then which one of the following
+statements is true?
+(A)
+Under Hp, the test statistic follows central chi-square distribution with one
+degree of freedom and the observed value of the test statistic is >
+(B)
+Under Hp, the test statistic follows central chi-square distribution with three
+degrees of freedom and the observed value of the test statistic is =
+Under Hp, the test statistic follows central chi-square distribution with one
+(©)
+degree of freedom aud the observed value of the test statistic is =
+()
+Under Hp, the test statistic follows central chi-square distribution with three
+degrees of freedom and the observed value of the test statistic is =
+Let the joint distribution of (X,Y) be bivariate normal with mean vector
+Q.7
+(3) and variance-covariance matrix G ‘), where —1<p <1. Let
+®,(0,0) = P(X < 0,Y < 0). Then the Kendall’s t coefficient between X
+and Y equals
+(A)
+4@,(0,0) —1
+@®)
+4@, (0,0)
+()
+4@,(0,0) +1
+)
+©,(0,0)
+ST - Copyright © GATE 2021 Page 11 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.8
+Consider the simple linear regression model
+Y;=Bot+ Bix, +6, i=1,2,..,n (n=3),
+where By and #, are unknown parameters and €;’s are independent and
+identically distributed random variables with mean zero and finite variance
+o” > 0. Suppose that Bo and B, are the ordinary least squares estimators
+of By and f,, respectively. Define X = “rR, x;, 8, =X" ,(x;—X)* and
+Sz = X71, yi(x; —%), where y; is the observed value of Y;, i= 1,2,...,n.
+Then for a real constant c, the variance of By +c is
+y 1 2
+(A)
+id n So
+o G+)
+x"
+®)
+2[ = 6
+()
+0)
+Q.9
+X; follows N,(, Yi) distribution for i = 1,2,3, and Y; follows N,(0,2)
+distribution for j= 1,2,3,4, where 2, and 2, are positive definite
+matrices. Further, let
+Z =, *XX7 YL, *% +2; “VY E,”,
+where X = [X1 X2 Xs] isa 4X3 matrix, Y = [¥1 Y2 ¥s Ya] isa 4x4
+matrix and X? and Y7 denote transposes of X and _ Y, respectively. If
+W,,(n,Z) denotes a Wishart distribution of order m with n degrees of
+freedom and variance-covariance matrix = and I, denotes the nxn
+identity matrix, then which one of the following statements is true?
+Z follows W,(7,1,) distribution
+(A)
+Z follows W,(4,1,) distribution
+@®)
+Z follows W;(4,1,) distribution
+(©
+0)
+Z follows W;(7,17) distribution
+ST - Copyright © GATE 2021 Page 12 of 27(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Statistics (ST)
+Q.10 — Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative
+marks).
+Q.10 =
+. n Ne 2h 2n-ncost
+lim { 2” + 2” sin* = nm
+n—-0o v4
+equals
+Q.11 Let
+1 x
+=4 i i ———_. dy dx
+2 2
+i wat y
+Then the value of e!+7 ri (round off to 2 decimal
+places).
+Q.12 001
+Let A=]1 O O| and I, bethe 3 x3 identity matrix. Then the
+010
+nullity of SA(Iz + A+ A”) equals
+Q.13 Let A bethe 2 x2 real matrix having eigenvalues 1 and — 1, with
+=
+2 2
+corresponding eigenvectors and at respectively. If A?°24 =
+1 3
+2 De
+a b
+then a+ b+c+d equals (round off to 2 decimal
+cd
+places).
+Q.44 Let A and B be two events such that P(B) = -— ~ and P(AUB‘) = >
+If A and B are independent, then P(A) equals (round off to
+2 decimal places).
+ST - Copyright © GATE 2021 Page 13 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.15 A fair die is rolled twice independently. Let X and Y denote the outcomes
+of the first and second roll, respectively. Then E(X +Y | (X — Y)? = 1)
+equals
+Q.16 Let X bea random variable having distribution function
+0, x<1,
+a
+2’ 1<x<zZ,
+F(x)=4¢
+Pr x<
+=> 2< 3,
+1, x>3,
+where a and c are appropriate constants. Let A, = [4 +r -, 3 -* ,n=
+1,and A=U%,4;.If P(X < 1) => and E(X) =, then P(X € A)
+equals (round off to 2 decimal places).
+Q.17 If the marginal probability density function of the k‘" order statistic of a
+random sample of size 8 from a uniform distribution on [0,2] is
+r/
+f(x) = ee x) O<x<2
+=> —x), <2,
+0, otherwise,
+then k equals
+Q.18 For a > 0, let {x} 35 be a sequence of independent random variables
+such that
+gb Soren A a =1- P(x? = 0).
+Let S={a>0: x@ converges to 0 almost surely as n — o}. Then
+the infimum of S equals (round off to 2 decimal places).
+ST - Copyright © GATE 2021 Page 14 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.19 Let {X,}n21 be a sequence of independent and identically distributed
+random variables each having uniform distribution on [0,2]. For n> 1,
+let
+ale
+Zn = —log, (Le = x)
+i=1
+Then, as n > ©, the sequence {Z,},>1 converges almost surely to
+(round off to 2 decimal places).
+Q.20 Let {Xn}nzo be a time-homogeneous discrete time Markov chain with state
+space {0,1} and transition probability matrix
+: 25 0.7 i
+0.75 0.25
+If P(Xp = 0) = P(X = 1) = 0.5, then
+100
+YF")
+k=1
+equals
+Q.21 Let {0,2} be a realization of a random sample of size 2 from a binomial
+distribution with parameters 2 and p, where p € (0,1). To test Hg: p = ;
+against H,:p + > the observed value of the likelihood ratio test statistic
+equals (round off to 2 decimal places).
+Q.22 Let X bea random variable having the probability density function
+3
+f(x) = Ba —x)\(9—-x), O<x<1,
+0, otherwise.
+Then SE [X(X? — 15X + 27)] equals (round off to 2
+decimal places).
+ST - Copyright © GATE 2021 Page 15 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+5
+Q.23
+Let (Y,X,,X2) be a random vector with mean vector (2) and variance-
+0.
+10 0.5 —0.5
+covariance matrix 0.5 7 1.5
+. Then the value of the multiple
+—0.5 15 2
+correlation coefficient between Y and its best linear predictor on X, and
+Xz equals (round off to 2 decimal places).
+Let X,, Xz and X3 _ be a random sample from a bivariate normal
+Q.24
+distribution with unknown mean vector pm and unknown variance-
+covariance matrix Y, which is a positive definite matrix. The p-value
+corresponding to the likelihood ratio test for testing Ho: B= 0 against
+av. 1 4 —5
+Wy: h+O based on the realization {(5) (4). 0 ) of the random
+sample equals (round off to 2 decimal places).
+Q.25
+Let Y¥; =a+ Bx; + €;, i= 1,2,3, where x;’s are fixed covariates, a and
+B are unknown parameters and €;’s are independent and identically
+distributed random variables with mean zero and finite variance. Let @ and
+B be the ordinary least squares estimators of a and £, respectively. Given
+the following observations
+Vi 8.62 26.86 54.02
+Xj 3.29 21.53 48.69
+the value of @ + B equals (round off to 2 decimal places).
+ST - Copyright © GATE 2021 Page 16 of 27(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Statistics (ST)
+Q.26 — Q.43 Multiple Choice Question (MCQ), carry TWO mark each (for each wrong
+answer: — 2/3).
+Let f: R-> R be defined by
+Q.26
+x? sin x, x = 0 or xis irrational,
+fo) = = x=£,peZ\{0},q€ Nand ged(p,q) = 1,
+where R denotes the set of all real numbers, Z denotes the set of all integers,
+N denotes the set of all positive integers and gcd(p,q) denotes the greatest
+common divisor of p and q. Then which one of the following statements is
+true?
+(A)
+f isnot continuous at 0
+@®)
+f isnot differentiable at 0
+©
+f is differentiable at 0 and the derivative of f at 0 equals 0
+)
+f is differentiable at 0 and the derivative of f at 0 equals 1
+Q.27
+Let f:[0,0c) > R bea function, where R denotes the set of all real
+numbers. Then which one of the following statements is true?
+(A)
+If f is bounded and continuous, then f is uniformly continuous
+®)
+If f is uniformly continuous, then lim f(x) exists
+x00
+(©)
+If f is uniformly continuous, then the function g(x) = f(x) sinx is also
+uniformly continuous
+)
+If f is continuous and lim f(x) is finite, then f is uniformly continuous
+x0
+ST - Copyright © GATE 2021 Page 17 of 27(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Statistics (ST)
+Q.28 Let f:R—R_ be a differentiable function such that f(0)=0O and
+f'(x) + 2f(x) > 0 for all x € R, where f’ denotes the derivative of f and
+R_ denotes the set of all real numbers. Then which one of the following
+statements is true?
+(A) | f(x) > 0, for all x > 0 and f(x) < 0, forall x <0
+(B) | f(x) < 0, forall x #0
+(C) | f(x) > 0, forall x #0
+(D) | f(x) < 0, forall x >0 and f(x) > 0, forall x<0
+Q.29 Let M be the collection of all 3 x 3 real symmetric positive definite
+matrices. Consider the set
+s={acm: a —=a* —o},
+1
+where 0 denotes the 3 x 3 zero matrix. Then the number of elements in
+S equals
+(ay| 0
+()| 1
+(C)| 8
+(D)}
+Q.30 Let A bea 3X3 real matrix such that J3;+A_ is invertible and let
+B = (Iz + A)"1(13 — A), where I, denotes the 3 x 3 identity matrix. Then
+which one of the following statements is true?
+(A) | If B is orthogonal, then A is invertible
+(B) | If B is orthogonal, then all the eigenvalues of A are real
+(C) | If B is skew-symmetric, then A is orthogonal
+(D) | If B is skew-symmetric, then the determinant of A equals —1
+ST - Copyright © GATE 2021 Page 18 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.31 Let X _ be a random variable having Poisson distribution such that
+E(X?) = 110. Then which one of the following statements is NOT true?
+(A) | E(X™) = 10 E[(X +1)""4], for all n = 1,2,3,...
+(B) | P(X is even) =F + e720)
+(C)| P(X =k) < P(X =k +1), for k = 0,1,...,8
+(D)| P(X =k) > P(X =k +1), for k = 10,11,...
+Q.32 Let X be a random variable having uniform distribution on |- = =|.
+Then which one of the following statements is NOT true?
+(A) | Y = cotX follows standard Cauchy distribution
+(B) | Y =tanX follows standard Cauchy distribution
+© |y=- log, (5 + =) has moment generating function M(t) = = t<1
+)| y =-2 log. ( ; + =) follows central chi-square distribution with one degree of
+freedom
+Q.33 Let 0 = {1,2,3,...} represent the collection of all possible outcomes of a
+random experiment with probabilities P({n}) = a, for n € Q. Then which
+one of the following statements is NOT true?
+(A) | lim a, =0
+n-o
+(B) | y@_,,/a, converges
+(C) | For any positive integer k, there exist k disjoint events A,,A2,...,A, such
+that P(UE, Aj) < 0.001
+(D) | There exists a sequence {A;};>; of strictly increasing events such that
+P(U2,A;) < 0.001
+ST - Copyright © GATE 2021 Page 19 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.34 Let (X,Y) have the joint probability density function
+z x>1y>1
+fav) = \@rye *7 07>”
+0, otherwise.
+Then which one of the following statements is NOT true?
+(A) | The probability density function of X + Y is
+4
+fxsv(Z) = 323 2) -
+—(z-—2), 2,
+0, otherwise.
+3
+®) PX+Y>4)=2
+(C) | EX +Y) = 4log, 2
+(D) | E(Y |X =2) =4
+Q.35 Let X,, Xz and X;3 be three uncorrelated random variables with common
+variance o7 <o. Let Y= 2X,+X2+X3, Yo =X,+2X2+X3 and
+Y3 = X, + X2 + 2X3. Then which of the following statements is/are true?
+P : The sum of eigenvalues of the variance covariance matrix of
+(¥1,¥2,¥3)
+is 1807.
+Q: The correlation coefficient between Y, and Y, equals that between
+Y, and ¥3.
+(A) | P only
+(B) | Q only
+(C) | Both P and Q
+(D) | Neither P nor Q
+ST - Copyright © GATE 2021 Page 20 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.36
+Let {X,}n20 be a time-homogeneous discrete time Markov chain with either
+finite or countable state space S. Then which one of the following statements
+is true?
+(A)
+There is at least one recurrent state
+(B)
+If there is an absorbing state, then there exists at least one stationary distribution
+©
+If all the states are positive recurrent, then there exists a unique stationary
+distribution
+()
+If {X,}nzo is reducible, S = {1,2} and [7 7] isa stationary distribution,
+then lim P(X, =i|X) =i) =7; for i= 1,2
+no
+Q.37
+Let customers arrive at a departmental store according to a Poisson process
+with rate 10. Further, suppose that each arriving customer is either a male
+or a female with probability ; each, independent of all other arrivals. Let
+N(t) denote the total number of customers who have arrived by time t.
+Then which one of the following statements is NOT true?
+If Sz denotes the time of arrival of the second female customer, then
+(A)
+P(Sp < 1) = 25 f, se**ds
+If M(t) denotes the number of male customers who have arrived by time t,
+@)
+then P(M (=) =0|M() =1) =:
+1) _ _4\_1
+E|(v@)'| = 1000? + 10¢
+©
+E[N(t)N(2t)] = 200t? + 10t
+()
+ST - Copyright © GATE 2021 Page 21 of 27(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Statistics (ST)
+Q.38 | Let Xi) < X(2) < Xa) < X(4) < X(g)_be the order statistics corresponding
+to a random sample of size 5 from a uniform distribution on [0,0], where
+6 € (0,00). Then which of the following statements is/are true?
+P : 3X2) is an unbiased estimator of 0.
+Q: The variance of E [2x (3) | X «| is less than or equal to the variance
+of 2X().
+(A) | P only
+(B) | Q only
+(C) | Both P and Q
+(D) | Neither P nor Q
+Q.39 | Let X,, Xz,..., X, be a random sample of size n (> 2) froma
+distribution having the probability density function
+1 x
+—e 6, x>0,
+f(% 8) =)e
+0, otherwise,
+where 6 € (0,00). Let X(q) = min{X,, X2,..., X,} and T = YP, X;.
+Then E(X()|T) equals
+(A)| 7
+n
+@)| fT
+n
+(C)| @+1)T
+2n
+(D)| (vn +1)?T
+An?
+ST - Copyright © GATE 2021 Page 22 of 27(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Statistics (ST)
+Q.40 | Let X,, X2,..., X, be a random sample of size n(> 2) froma uniform
+distribution on [—0,6], where @ € (0,00). Let X(4) = min{X,, X2,..., Xn}
+and Xn) = max{X,, X2,...,X,}. Then which of the following statements
+is/are true?
+P: (Xq, Xq@) is a complete statistic.
+Q: Xm —X cay is an ancillary statistic.
+(A) | P only
+(B) | Q only
+(C) | Both P and Q
+(D) | Neither P nor Q
+Q.41 | Let {X,}n21 be a sequence of independent and identically distributed
+random variables having common distribution function F(-). Let a < b be
+two real numbers such that F(x) = 0 for all x < a, 0 < F(x) <1 for all
+a<x<b and F(x)=1 for all x>b. Let S,(x) be the empirical
+distribution function at x based on X,,X2,...,Xn,m => 1. Then which one
+of the following statements is NOT true?
+(A) P}lim sup |S,(x) — F(x)| = 0| =1
+NO _qw<x<00
+(B) | For fixed x € (a,b) and t € (— ,o),
+p| MEI FOI | pz cp,
+S; F
+Sn(x)(1 — Sn(x))
+where Z is the standard normal random variable
+(C) | The covariance between S,(x) and S,(y) equals iF (x)(1 — F(y)) for all
+n
+n => 2 and for fixed —o < x,y <
+If ¥, = sup (S,(x) —F (x))’, then {4n Y,},>1 converges in distribution to
+(D)
+—0<x<00
+a central chi-square random variable with 2 degrees of freedom
+ST - Copyright © GATE 2021 Page 23 of 27(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Statistics (ST)
+Q.42 Let the joint distribution of random variables X,,X2,X3 and X4 be
+Na(H,), where
+1 1 02 0 0
+_[0 _|0.2 2 0 0
+H=\o] amd =) 0 2 ot
+1 0 0 02 1
+Then which one of the following statements is true?
+5
+(A) D [(X, + Xp)? + (X3 +X, —1)?] follows a central chi-square
+distribution with 2 degrees of freedom
+@) 51% + X3—1)? + (X, +X, —1)?] follows a central chi-square
+distribution with 2 degrees of freedom
+(C 2
+q E| | Att | is NOT finite
+X3+X4-1
+(D) [ Xi +X2+X34+Xq—-2 | ;
+E X,+X,-X,-X, is NOT finite
+Q.43 | Let Y follow Ng(0,/g) distribution, where I, isthe 8 x 8 identity matrix.
+Let Y7Z,Y and Y7E,Y be independent and follow central chi-square
+distributions with 3 and 4 degrees of freedom, respectively, where X, and
+x2 are 8X8 matrices and Y? denotes transpose of Y. Then which of the
+following statements is/are true?
+P: XY, and XY, are idempotent.
+Q: rz, =0, where 0 is the 8x8 zero matrix.
+(A) | P only
+(B) | Q only
+(C) | Both P and Q
+(D) | Neither P nor Q
+ST - Copyright © GATE 2021 Page 24 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.44 - Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative marks).
+Q.44
+Let (X,Y) have a bivariate normal distribution with the joint probability
+density function
+1 (3
+fry%y) =—el29 R29), co cay <u
+Then 8 E(XY) equals
+Let f:R x R- R be defined by f(x,y) = 8x? — 2y, where R denotes the
+set of all real numbers. If M and m denote the maximum and minimum
+values of f, respectively, on the set {(x,y) € Rx R: x? + y? = 1}, then
+M—m equals (round off to 2 decimal places).
+Let A= [a uy, uz U3], B= ([b uy uz uz] and C = [uz uz uy a+b] be
+Q.46
+three 4 x 4 real matrices, where a, b,u,,uz and uz are 4 X 1 real column
+vectors. Let det(A), det(B) and det(C) denote the determinants of the
+matrices A, B and C, respectively. If det(A) = 6 and det(B) = 2, then
+det(A + B) — det(C) equals
+Q.47
+Let X be a random variable having the moment generating function
+ef-1
+MO = Tq"
+t<1.
+Then P(X > 1) equals (round off to 2 decimal places).
+Let {Xjy}nz1 be a sequence of independent and identically distributed
+Q.48
+random variables each having uniform distribution on [0,3]. Let Y bea
+random variable, independent of {X,,}n>1, having probability mass function
+1
+PY =k) = {ep BOP
+0, otherwise.
+Then P(max{X,,X2,...,Xy} <1) equals (round off to 2
+decimal places).
+ST - Copyright © GATE 2021 Page 25 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.49
+Let {X,}nz1 be a sequence of independent and identically distributed
+random variables each having probability density function
+f@)= { 0, otherwise.
+_ler* x>0,
+Let X(,) = max{X,,X>,...,X,} for n>1.If Z is the random variable to
+which {Xn —log, n} , converges in distribution, as m— oo, then the
+median of
+Z equals (round off to 2 decimal places).
+Consider an amusement park where visitors are arriving according to a
+Poisson process with rate 1. Upon arrival, a visitor spends a random amount
+of time in the park and then departs. The time spent by the visitors are
+independent of one another, as well as of the arrival process, and have
+common probability density function
+f(x) = Vi x>0,
+0, otherwise.
+If at a given time point, there are 10 visitors in the park and p is the
+probability that there will be exactly two more arrivals before the next
+departure, then
+E copals
+? q'
+Let {0.90,0.50,0.01,0.95} be a realization of a random sample of size 4
+from the probability density function
+px) = (page, o<x<t,
+0, otherwise,
+where 0.5 < 6 < 1. Then the maximum likelihood estimate of 6 based on
+the observed sample equals (round off to 2 decimal places).
+Let a random sample of size 100 from a normal population with unknown
+mean f and variance 9 give the sample mean 5.608. Let ®(-) denote
+the distribution function of the standard normal random variable.
+If &(1.96) = 0.975, &(1.64) = 0.95 and the uniformly most powerful
+unbiased test based on sample mean is used to test Hg: 4 = 5.02 against
+H,: 1 + 5.02, then the p-value equals (round off to 3 decimal
+places).
+ST - Copyright © GATE 2021 Page 26 of 27Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Statistics (ST)
+Q.53 Let X be a discrete random variable with probability mass function p €
+{Po, P1}, where
+x 4 8 9 10
+pi(x) | 0.69 | 0.10 | 0.16 | 0.05
+Po(x) | 0.90 | 0.05 | 0.04 | 0.01
+To test Ho: p = Po against H,:p = p,, the power of the most powerful test
+of size 0.05, based on X, equals (round off to 2 decimal
+places).
+Q.54 Let X,, X2,...,X49 be a random sample from a probability density function
+fo(x) = f(x- 9), AO <X <0,
+where —0o <@<oo and f(—x)=f(x) for —o<x<o. For testing
+Ho:9=1.2 against H,:0 41.2, let T* denote the Wilcoxson Signed-
+rank test statistic. If 1 denotes the probability of the event {T* < 50} under
+Ho, then 32 9 equals (round off to 2 decimal places).
+Q.55 Consider the multiple linear regression model
+Y; = Bo + ByX1; + BoX25 +++ + Bo2X22i + & i= 1,2,...,123,
+where, for j = 0,1, 2,...,22, B;’s are unknown parameters and €;’s are
+independent and identically distributed N(0,07), 0 >0, random
+variables.
+If the sum of squares due to regression is 338.92, the total sum of squares
+is 522.30 and R7q; denotes the value of adjusted R?, then 100 R24;
+equals (round off to 2 decimal places).
+END OF THE QUESTION PAPER
+ST - Copyright © GATE 2021 Page 27 of 27GATE 2019 Answer Key for Statistics (ST)
+Graduate Aptitude Test in Engineering (GATE 2021)
+Answer Keys and Marks for Subject/Paper: Statistics (ST)
+Q. No. | Session Gerais = nasal Marks ny
+1 4 McQ, GA c 1 1/3
+2 4 Mca, GA B 1 a
+3 4 McQ GA c 1 nig
+4 4 McQ GA Cc 1 ae
+5 a McQ GA B 1 as
+5 n McQ GA Cc 2 2/3
+7 4 McQ GA D 2 =e
+8 a McQ GA A 2 2/3
+; 4 mca GA c 2 2/3
+10 4 McQ GA A Z 2/3
+1 4 McQ sT A 1 V3
+2 a McQ ST c 1 1/3
+3 4 MCQ ST A 1 13
+4 4 MCQ ST B 1 v3
+5 4 McQ ST A 1 V3
+: 4 McQ ST A 1 1/3
+7 4 McQ ST A 1 V3
+8 a McQ, ST B 1 V3
+9 a McQ, ST A 1 ¥3
+10 4 NAT ST 2to2 1 0GATE 2019 Answer Key for Statistics (ST)
+11 4 NAT ST 33.50 to 34.50 1. fe)
+12 4 NAT ST 2to2 4 0
+13 4 NAT ST 1.70 to 1.75 4. 0
+14 4 NAT ST 0.32 to 0.35 1 0
+15 4 NAT ST Tto7 1 0
+16 4 NAT ST 0.32 to 0.35 1 0
+17 4 NAT ST Tto7 1 0
+18 4 NAT ST 0.50 to 0.50 ds 0
+19 4 NAT ST 0.27 to 0.35 1 0
+20 4 NAT ST 50 to 50 1 0
+21 4 NAT ST 0.98 to 1.00 1 0
+22 4 NAT ST 8.60 to 8.75 1 0
+23 4 NAT ST 0.14 to 0.18 1 0
+24 4 NAT ST 1.00 to 1.00 1 0
+25 4 NAT ST 6.31 to 6.35 1 0
+26 4 MCQ ST c 2 2/3
+27 4 MCQ ST D 2 2/3
+28 4 McQ ST A 2 2/3
+29 4 McQ ST B 2 2/3
+30 4 McQ ST c 2 2/3
+31 4 McQ ST B 2 2/3
+32 4 McQ ST D 2 2/3
+33 4 McQ ST B 2 2/3GATE 2019 Answer Key for Statistics (ST)
+34 4 MCQ ST Cc 2 2/3
+35 4 McQ ST Cc 2 2/3
+36 4 McQ ST B 2 2/3
+37 4 McQ ST B 2 2/3
+38 4 MCQ ST Cc 2 2/3
+39 4 McQ ST A 2 2/3
+40 4 McQ ST D 2 2/3
+41 4 McQ ST Cc 2 2/3
+42 4 MCQ ST D 2 2/3
+43 4 McQ Si c 2 2/3
+44 4 NAT ST 3 to 3 2 0
+45 4 NAT ST 10.10 to 10.15 2 0
+46 4 NAT ST 72 to 72 2 0
+47 4 NAT ST 0.60 to 0.66 2 0
+48 4 NAT ST 0.20 to 0.26 2 0
+49 4 NAT ST 0.32 to 0.42 2 0
+50 4 NAT ST 143 to 143 2 ie}
+51 4 NAT ST 0.50 to 0.50 2 te)
+52 4 NAT ST 0.045 to 0.055 2 (0)
+53 4 NAT ST 0.20 to 0.22 2 0
+54 4 NAT ST 31.60 to 31.80 2 0
+55 4 NAT ST 57.00 to 57.40 2 ie}

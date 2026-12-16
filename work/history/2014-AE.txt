@@ -1,0 +1,1121 @@
+               GATE 2014: General Instructions during Examination
+
+   1. Total duration of the GATE examination is 180 minutes.
+   2. The clock will be set at the server. The countdown timer at the top right corner of
+      screen will display the remaining time available for you to complete the examination.
+      When the timer reaches zero, the examination will end by itself. You need not
+      terminate the examination or submit your paper.
+   3. Any useful data required for your paper can be viewed by clicking on the Useful
+      Common Data button that appears on the screen.
+   4. Use the scribble pad provided to you for any rough work. Submit the scribble pad at
+      the end of the examination.
+   5. You are allowed to use a non-programmable type calculator, however, sharing of
+      calculators is not allowed.
+   6. The Question Palette displayed on the right side of screen will show the status of
+      each question using one of the following symbols:
+
+
+
+
+The Marked for Review status for a question simply indicates that you would like to look at
+that question again. If a question is answered, but marked for review, then the answer will
+be considered for evaluation unless the status is modified by the candidate.
+
+Navigating to a Question :
+
+   7. To answer a question, do the following:
+         a. Click on the question number in the Question Palette to go to that question
+            directly.
+         b. Select an answer for a multiple choice type question by clicking on the bubble
+            placed before the 4 choices, namely A, B, C and D. Use the virtual numeric
+            keypad to enter a number as answer for a numerical type question.
+         c. Click on Save & Next to save your answer for the current question and then go
+            to the next question.
+         d. Click on Mark for Review & Next to save your answer for the current question
+            and also mark it for review, and then go to the next question.
+Caution: Note that your answer for the current question will not be saved, if you navigate
+to another question directly by clicking on a question number without saving the answer to
+the previous question.
+
+You can view all the questions by clicking on the Question Paper button. This feature is
+provided, so that if you want you can just see the entire question paper at a glance.
+
+Answering a Question :
+
+   8. Procedure for answering a multiple choice (MCQ) type question:
+         a. Choose one answer from the 4 options (A,B,C,D) given below the question,
+            click on the bubble placed before the chosen option.
+         b. To deselect your chosen answer, click on the bubble of the chosen option again
+            or click on the Clear Response button.
+         c. To change your chosen answer, click on the bubble of another option.
+         d. To save your answer, you MUST click on the Save & Next button.
+
+   9. Procedure for answering a numerical answer type question:
+         a. To enter a number as your answer, use the virtual numerical keypad.
+         b. A fraction (e.g. -0.3 or -.3) can be entered as an answer with or without '0'
+             before the decimal point. As many as four decimal points, e.g. 12.5435 or
+             0.003 or -932.6711 or 12.82 can be entered.
+         c. To clear your answer, click on the Clear Response button.
+         d. To save your answer, you MUST click on the Save & Next button
+   10. To mark a question for review, click on the Mark for Review & Next button. If an
+      answer is selected (for MCQ) or entered (for numerical answer type) for a question
+      that is Marked for Review, that answer will be considered in the evaluation unless
+      the status is modified by the candidate.
+
+   11. To change your answer to a question that has already been answered, first select
+      that question for answering and then follow the procedure for answering that type of
+      question.
+   12. Note that ONLY Questions for which answers are saved or marked for review after
+      answering will be considered for evaluation.
+
+
+      Choosing a Section :
+
+   13. Sections in this question paper are displayed on the top bar of the screen. Questions
+      in a Section can be viewed by clicking on the name of that Section. The Section you
+      are currently viewing will be highlighted.
+   14. A checkbox is displayed for every optional Section, if any, in the Question Paper. To
+      select the optional Section for answering, click on the checkbox for that Section.
+   15. If the checkbox for an optional Section is not selected, the Save & Next button and
+      the Mark for Review & Next button will NOT be enabled for that Section. You will
+      only be able to see questions in this Section, but you will not be able to answer
+      questions in the Section.
+   16. After clicking the Save & Next button for the last question in a Section, you will
+      automatically be taken to the first question of the next Section in sequence.
+   17. You can move the mouse cursor over the name of a Section to view the answering
+      status for that Section.
+
+
+Changing the Optional Section :
+
+   18. After answering the chosen optional Section, partially or completely, you can change
+      the optional Section by selecting the checkbox for a new Section that you want to
+      attempt. A warning message will appear along with a table showing the number of
+      questions answered in each of the previously chosen optional Sections and a
+      checkbox against each of these Sections. Click on a checkbox against a Section that
+      you want to reset and then click on the RESET button. Note that RESETTING a Section
+      will DELETE all the answers for questions in that Section. Hence, if you think that you
+      may want to select this Section again later, you will have to note down your answers
+      for questions in that Section. If you do not want to reset the Section and want to
+      continue answering the previously chosen optional Section, then click on the BACK
+      button.
+
+   19. If you deselect the checkbox for an optional Section in the top bar, the following
+      warning message will appear: "Deselecting the checkbox will DELETE all the answers
+      for questions in this Section. Do you want to deselect this Section?” If you want to
+      deselect, click on the RESET button. If you do not want to deselect, click on the BACK
+      button.
+
+   20. You can shuffle between different Sections or change the optional Sections any
+      number of times.
+                                       GATE 2014 Examination
+                                      AE: Aerospace Engineering
+Duration: 180 minutes                                                                        Maximum Marks: 100
+
+Read the following instructions carefully.
+
+    1. To login, enter your Registration Number and password provided to you. Kindly go through the various
+       symbols used in the test and understand their meaning before you start the examination.
+    2. Once you login and after the start of the examination, you can view all the questions in the question
+       paper, by clicking on the View All Questions button in the screen.
+    3. This question paper consists of 2 sections, General Aptitude (GA) for 15 marks and the subject
+       specific GATE paper for 85 marks. Both these sections are compulsory.
+       The GA section consists of 10 questions. Question numbers 1 to 5 are of 1-mark each, while question
+       numbers 6 to 10 are of 2-mark each.
+       The subject specific GATE paper section consists of 55 questions, out of which question numbers 1 to
+       25 are of 1-mark each, while question numbers 26 to 55 are of 2-mark each.
+    4. Depending upon the GATE paper, there may be useful common data that may be required for
+       answering the questions. If the paper has such useful data, the same can be viewed by clicking on the
+       Useful Common Data button that appears at the top, right hand side of the screen.
+    5. The computer allotted to you at the examination center runs specialized software that permits only one
+        answer to be selected for multiple-choice questions using a mouse and to enter a suitable number for
+        the numerical answer type questions using the virtual keyboard and mouse.
+    6. Your answers shall be updated and saved on a server periodically and also at the end of the
+        examination. The examination will stop automatically at the end of 180 minutes.
+    7. In each paper a candidate can answer a total of 65 questions carrying 100 marks.
+    8. The question paper may consist of questions of multiple choice type (MCQ) and numerical answer
+        type.
+    9. Multiple choice type questions will have four choices against A, B, C, D, out of which only ONE is the
+        correct answer. The candidate has to choose the correct answer by clicking on the bubble (⃝) placed
+        before the choice.
+    10. For numerical answer type questions, each question will have a numerical answer and there will not be
+        any choices. For these questions, the answer should be enteredby using the virtual keyboard that
+        appears on the monitor and the mouse.
+    11. All questions that are not attempted will result in zero marks. However, wrong answers for multiple
+        choice type questions (MCQ) will result in NEGATIVE marks. For all MCQ questions a wrong
+        answer will result in deduction of⅓ marks for a 1-mark question and ⅔ marks for a 2-mark question.
+    12. There is NO NEGATIVE MARKING for questions of NUMERICAL ANSWER TYPE.
+    13. Non-programmable type Calculator is allowed. Charts, graph sheets, and mathematical tables are NOT
+        allowed in the Examination Hall. You must use the Scribble pad provided to you at the examination
+        centre for all your rough work. The Scribble Pad has to be returned at the end of the examination.
+
+    Declaration by the candidate:
+
+    “I have read and understood all the above instructions. I have also read and understood clearly the
+    instructions given on the admit card and shall follow the same. I also understand that in case I am found to
+    violate any of these instructions, my candidature is liable to be cancelled. I also confirm that at the start of
+    the examination all the computer hardware allotted to me are in proper working condition”.
+GATE 2014             SET- 1                                                         General Aptitude -GA
+
+Q. 1 – Q. 5 carry one mark each.
+Q.1    A student is required to demonstrate a high level of comprehension of the subject, especially in the
+       social sciences.
+
+       The word closest in meaning to comprehension is
+      (A) understanding          (B) meaning              (C) concentration       (D) stability
+
+Q.2    Choose the most appropriate word from the options given below to complete the following
+       sentence.
+
+       One of his biggest ______ was his ability to forgive.
+      (A) vice                   (B) virtues              (C) choices             (D) strength
+
+
+
+
+                                           20
+Q.3    Rajan was not happy that Sajan decided to do the project on his own. On observing his
+       unhappiness, Sajan explained to Rajan that he preferred to work independently.
+
+       Which one of the statements below is logically valid and can be inferred from the above sentences?
+
+
+
+
+Q.4
+                                             14
+      (A) Rajan has decided to work only in a group.
+      (B) Rajan and Sajan were formed into a group against their wishes.
+      (C) Sajan had decided to give in to Rajan’s request to work with him.
+      (D) Rajan had believed that Sajan and he would be working together.
+
+       If y = 5x2 + 3, then the tangent at x = 0, y = 3
+      (A) passes through x = 0, y = 0
+      (C) is parallel to the x-axis
+                                                          (B) has a slope of +1
+                                                          (D) has a slope of −1
+
+Q.5    A foundry has a fixed daily cost of Rs 50,000 whenever it operates and a variable cost of Rs 800Q,
+
+                          E
+       where Q is the daily production in tonnes. What is the cost of production in Rs per tonne for a daily
+       production of 100 tonnes?
+
+
+
+
+G
+Q. 6 – Q. 10 carry two marks each.
+
+
+
+
+ AT
+Q.6
+
+
+
+Q.7
+       Find the odd one in the following group: ALRVX, EPVZB, ITZDF, OYEIK
+      (A) ALRVX                  (B) EPVZB                (C) ITZDF               (D) OYEIK
+
+       Anuj, Bhola, Chandan, Dilip, Eswar and Faisal live on different floors in a six-storeyed building
+       (the ground floor is numbered 1, the floor above it 2, and so on). Anuj lives on an even-numbered
+       floor. Bhola does not live on an odd numbered floor. Chandan does not live on any of the floors
+       below Faisal’s floor. Dilip does not live on floor number 2. Eswar does not live on a floor
+       immediately above or immediately below Bhola. Faisal lives three floors above Dilip. Which of the
+       following floor-person combinations is correct?
+
+                          Anuj          Bhola        Chandan         Dilip        Eswar           Faisal
+           (A)             6              2             5             1             3               4
+           (B)             2              6             5             1             3               4
+           (C)             4              2             6             3             1               5
+           (D)             2              4             6             1             3               5
+
+
+
+
+GA                                                                                                         1/2
+GATE 2014              SET- 1                                                        General Aptitude -GA
+Q.8    The smallest angle of a triangle is equal to two thirds of the smallest angle of a quadrilateral. The
+       ratio between the angles of the quadrilateral is 3:4:5:6. The largest angle of the triangle is twice its
+       smallest angle. What is the sum, in degrees, of the second largest angle of the triangle and the
+       largest angle of the quadrilateral?
+
+Q.9    One percent of the people of country X are taller than 6 ft. Two percent of the people of country Y
+       are taller than 6 ft. There are thrice as many people in country X as in country Y. Taking both
+       countries together, what is the percentage of people taller than 6 ft?
+       (A) 3.0                  (B) 2.5                  (C) 1.5                  (D) 1.25
+
+Q.10   The monthly rainfall chart based on 50 years of rainfall in Agra is shown in the following figure.
+       Which of the following are true? (k percentile is the value such that k percent of the data fall below
+       that value)
+
+
+
+
+                                          2014
+                            E
+       (i) On average, it rains more in July than in December
+       (ii) Every year, the amount of rainfall in August is more than that in January
+       (iii) July rainfall can be estimated with better confidence than February rainfall
+
+
+
+
+GAT
+       (iv) In August, there is at least 500 mm of rainfall
+       (A) (i) and (ii)
+       (C) (ii) and (iii)
+
+
+
+
+                             END OF THE QUESTION PAPER
+                                                         (B) (i) and (iii)
+                                                         (D) (iii) and (iv)
+
+
+
+
+GA                                                                                                            2/2
+GATE 2014                                           AEROSPACE– AE
+
+
+Q. 1 – Q. 25 carry one mark each.
+ Q.1        For a real symmetric matrix [A], which of the following statements is true:
+            (A) The matrix is always diagonalizable and invertible.
+            (B) The matrix is always invertible but not necessarily diagonalizable.
+            (C) The matrix is always diagonalizable but not necessarily invertible.
+            (D) The matrix is always neither diagonalizable nor invertible.
+
+ Q.2                          ∞
+                                  m2
+                             ∑ 3m (x − 2) converges for all x with x − 2 ≤ R given by
+                                         m
+            The series s =
+                             m =1
+
+        (A) R = 0                     (B) R = 3               (C) R = ∞                    (D) R = 1 / 3
+
+ Q.3
+            The function given by f(x) = 0,
+
+        (A) Unbounded everywhere
+                                            {
+                                                sin(1 / x ), x ≠ 0
+                                                             x=0 is           14)
+                                                              (B) Bounded and continuous everywhere
+        (C) Bounded but not continuous at x = 0               (D) Continuous and differentiable everywhere
+
+ Q.4
+            Given the boundary-value problem
+                                               d  dy 
+                                                             20
+                                                   x  + ky = 0, 0 < x < 1 , with y (0) = y (1) = 0 . Then the
+                                               dx  dx 
+            solutions of the boundary-value problem for k = 1 (given by y1 ) and k = 5 (given by y5 ) satisfy:
+                1                                                       dy1 dy5
+               ∫ y y dx = 0
+        (A)
+
+        (C)
+                0
+
+                1
+                    1 5
+
+
+
+               ∫ y y dx ≠ 0
+                                                  E           (B)
+                                                                    1
+                                                                    ∫ dx dx dx = 0
+                                                                    0
+
+                                                                    1
+                                                                    ∫
+                                                              (D) ( y1 y5 +
+                                                                                  dy1 dy5
+                                                                                          )dx = 0
+
+ Q.5
+                0
+                    1 5
+
+
+
+
+            The value of I =
+
+        (A) 200
+                                  1   AT                            0             dx dx
+
+
+                               ∫ 1000 x dx , obtained by using Simpson’s rule with 2 equally spaced intervals is,
+                                  0
+                                        4
+
+
+
+                                      (B) 400                 (C) 180                      (D) 208
+
+ Q.6
+                    (G
+            For a NACA 5-digit airfoil of chord c, the designed lift coefficient and location of maximum
+            camber along the chord from the leading edge are denoted by CL and Xm respectively. For
+            NACA12018 airfoil, which combination of CL and Xm given below are correct?
+        (A)CL =0.15 and Xm = 0.1c                             (B)CL =0.12 and Xm = 0.2c
+
+
+AE
+ Q.7
+        (C)CL=0.12 and Xm = 0.18c                             (D)CL =0.15 and Xm = 0.2c
+
+            For inviscid, supersonic flow over a diamond shaped airfoil, shown in the figure, which statement is
+            correct among the following?
+
+
+
+
+        (A) The airfoil will experience zero lift and positive drag force
+        (B) The airfoil will experience positive lift and zero drag force
+        (C) The airfoil will experience negative lift and zero drag force
+        (D) The airfoil will experience positive lift and positive drag force
+
+
+AE                                                                                                             1/11
+GATE 2014                                              AEROSPACE– AE
+
+
+
+
+ Q.8        Consider supersonic flow near a corner (at an angle θfrom the horizontal) with an attached oblique
+            shock (at an angle β with horizontal) as shown in figure. If Mach number M decreases gradually
+            from a high supersonic value, which of the following statements is correct?
+
+
+
+
+        (A)β will decrease if the shock is a weak shock
+        (B)β will decrease if the shock is a strong shock
+        (C)β will increase for both weak and strong shocks
+        (D)β remains unchanged for both weak and strong shocks
+
+ Q.9
+                                                                                 14
+            The streamlines of a potential line vortex is concentric circles with respect to the vortex center as
+
+
+                                                                                   )
+            shown in figure. Velocity along these streamlines, outside the core of the vortex can be written as,
+            𝑣𝑣𝜃𝜃 =
+                      Γ
+                     2𝜋𝜋𝜋𝜋
+                           , where strength of the vortex is
+            along the curve shown in the figure is:
+                                                              Γ
+                                                             2𝜋𝜋
+                                                                 and r is radial direction. The value of circulation
+
+
+
+
+                                                                  20
+                                                     E
+ Q.10
+        (A) Γ
+                                   AT   (B) −2Γ                   (C) 2Γ                    (D) 0
+
+            To observe unsteady separated flow in a diverging channel, bubbles are injected at each 10ms
+            interval at point A as shown in figure. These bubblesact as tracer particles and follow the flow
+
+
+                     (G
+            faithfully. The curved line AB shown at any instant represents:
+
+
+
+
+AE      (A) Streamline, streakline and pathline
+        (C) Only a pathline
+                                                                  (B) Streamline and pathline
+                                                                  (D) Only a streakline
+
+ Q.11       It is desired to measure the Young’s modulus and the Poisson’s ratio of a given homogeneous,
+            isotropic material. A bar of length 20cm and square cross-section (10mm× 10mm) of this material is
+            subjected to a tensile load of 40kN. Under this load, length increases to 20.1cm while the cross-
+            section reduces to 9.98mm× 9.98mm. Young’s modulus and Poisson’s ratio of the material are:
+        (A) 80GPa& 0.4 respectively                               (B) 40GPa& -0.4 respectively
+        (C) 80GPa& -0.2 respectively                              (D) 40GPa& 0.2 respectively
+
+
+
+
+AE                                                                                                                     2/11
+GATE 2014                                         AEROSPACE– AE
+
+
+
+
+ Q.12       In general, for any given solid subjected to arbitrary loading, which of the following statements is
+            always true:
+        (A) Volume does not vary with loading                (B) Mass does not vary with loading
+        (C) Density does not vary with loading               (D) Volume, mass and density vary with loading
+
+ Q.13       Which one of the following objects with inclined face at 45𝑜𝑜 , subjected to the given stresses, are in
+            static equilibrium:
+
+
+
+
+        (A)                                                  (B)
+                                                                             14)
+        (C)
+                                                             20
+                                                             (D)
+                                                                                          a
+
+
+
+
+ Q.14       A damped single degree of freedom system whose undamped natural frequency,𝝎𝝎𝒏𝒏=10Hz, is
+
+
+            _______.
+                                                 E
+            subjected to sinusoidal external force. Power is half of the maximumfor the two frequencies of
+            60.9469 rad/s and 64.7168 rad/s. The damping factor associated with the vibrating system (in %) is
+
+
+
+ Q.15                           AT
+            The boundary conditions for a rod with circular cross-section, under torsional vibration,are changed
+            from fixed-free to fixed-fixed. The fundamental natural frequency of the fixed-fixed rod is k times
+            that of fixed-free rod. The value of k is
+
+
+
+ Q.16
+        (A) 1.5
+
+                  (G                (B) π                    (C) 2.0                     (D) 0.5
+
+            Match the appropriate engine (in right column) with the corresponding aircraft (in left column) for
+            most efficient performance of the engine.
+        a. Low speed transport aircraft                      i. Ramjet
+
+
+
+AE      b. High subsonic civilian aircraft
+        c. Supersonic fighter aircraft
+        d. Hypersonic aircraft
+
+        (A) a – iv, b – iii, c – i, d – ii
+        (C) a – i, b – ii, c – iv, d – iii
+                                                             ii. Turboprop
+                                                             iii. Turbojet
+                                                             iv. Turbofan
+
+                                                             (B) a – ii, b – i, c – iii, d – iv
+                                                             (D) a – ii, b – iv, c – iii, d – i
+
+ Q.17       For a given fuel flow rate and thermal efficiency, the take-off thrust for a gas turbine engine
+            burning aviation turbine fuel (considering fuel-air ratiof<<1) is
+        (A) Directly proportional to exhaust velocity
+        (B) Inversely proportional to exhaust velocity
+        (C) Independent of exhaust velocity
+        (D) Directly proportional to the square of the exhaust velocity
+
+
+
+
+AE                                                                                                                 3/11
+GATE 2014                                          AEROSPACE– AE
+
+ Q.18       For a fifty percent reaction axial compressor stage, following statements are given:
+            I. Velocity triangles at the entry and exit of the rotor are symmetrical
+            II. The whirl or swirl component of absolute velocity at the entry of rotor and entry of stator are
+            same.
+            Which of the following options are correct?
+         (A) Both I and II are correct statements             (B) I is correct but II is incorrect
+         (C) I is incorrect but II is correct                 (D) Both I and II are incorrect
+
+ Q.19       A small rocket having a specific impulse of 200s produces a total thrust of 98kN, out of which 10kN
+            is the pressure thrust. Considering the acceleration due to gravity to be 9.8m/s2, the propellant mass
+            flow rate in kg/s is
+         (A) 55.1                    (B) 44.9                 (C) 50                    (D) 60.2
+
+ Q.20       The thrust produced by a turbojet engine
+         (A) Increases with increasing compressor pressure ratio
+         (B) Decreases with increasing compressor pressure ratio
+         (C) Remains constant with increasing compressor pressure ratio
+                                                                            14)
+         (D) First increases and then decreases with increasing compressor pressure ratio
+
+ Q.21
+
+
+
+
+ Q.22
+                                                             20
+            The moment coefficient measured about the centre of gravity and about aerodynamic centre of a
+            given wing-body combination are 0.0065 and -0.0235 respectively. The aerodynamic centre lies
+            0.06 chord lengths ahead of the centre of gravity. The lift coefficient for this wing-body is _____.
+
+            The vertical ground load factor on a stationary aircraft parked in its hangar is:
+
+
+
+ Q.23
+         (A) 0                       (B) -1
+                                                 E            (C) Not defined
+
+            Under what conditionshould a glider be operated to ensure minimum sink rate?
+                                                                                        (D) 1
+
+
+
+
+ Q.24
+         (A) Maximum CL/CD
+         (C) Maximum CD/CL3/2   AT                            (B) Minimum CL/CD
+                                                              (D) Minimum CD/CL3/2
+
+            In most airplanes, the Dutch roll mode can be excited by applying
+
+
+
+
+ Q.25
+                  (G
+         (A) a step input to the elevators
+         (C) a sinusoidal input to the aileron
+                                                              (B) a step input to the rudder
+                                                              (D) an impulse input to the elevators
+
+            Considering R as the radius of the moon, the ratio of the velocities of two spacecraft orbiting moon
+            in circular orbit at altitudes R and 2R above the surface of the moon is ________.
+
+
+
+AE
+Q. 26 – Q. 55 carry two marks each.
+
+
+                   3 −3
+                            . Then det (− [ A] + 7[ A] − 3[ I ]) is
+Q.26
+        If [A] =                              2
+
+                    − 3 4 
+        (A) 0                      (B) -324                 (C) 324                    (D) 6
+
+
+
+
+AE                                                                                                                 4/11
+GATE 2014                                                  AEROSPACE– AE
+
+ Q.27                                                              −2,         −π < x<0
+            For the periodic function given by f ( x ) =        { 2,            0< x<π with f ( x + 2π ) = f ( x) , using
+                                                    1 1 1
+            Fourier series, the sum s = 1 −          + − +  converges to
+                                                    3 5 7
+                                            π                              π                          π
+        (A) 1                         (B)                           (C)                         (D)
+                                            3                              4                          5
+
+ Q.28       Let Γ be the boundary of the closed circular region A given by x 2 + y 2 ≤ 1 . Then
+                    (          )
+            I = ∫ 3 x 3 − 9 xy 2 ds (where ds means integration along the bounding curve) is
+                Γ
+
+        (A) π                         (B) − π                       (C) 1                       (D) 0
+
+ Q.29       Solution to the boundary-value problem
+               d 2u
+            − 9 2 + u = 5 x, 0 < x < 3 with u (0) = 0,
+               dx
+                                                       du
+                                                       dx x =3
+                                                               = 0 is
+                                                                                         14)
+                               (
+                      15e − x / 3
+                                                )                                         (
+                                                                                  15e − x / 3
+                                                                                                          )
+        (A) u ( x) =
+                     1 + e2
+        (C) u ( x) = −
+                             e      − e x / 3 + 5x
+                       15 sin( x / 3)
+                          cos(1)
+                                      + 5x
+                                                                   20
+                                                                    (B) u ( x) =
+                                                                                 1 + e2
+                                                                    (D) u ( x) = −
+                                                                                        e       + e x / 3 + 5x
+                                                                                   15 sin( x / 3) 5 3
+                                                                                      cos(1)
+                                                                                                  −
+                                                                                                     54
+                                                                                                          x
+
+
+ Q.30                                                                                            d 2u
+                                                       E
+            The Laplace transform L(u(t))=U(s), for the solution u(t) of the problem
+                                                           .
+                                                                                                 dt 2
+                                                                                                         du
+                                                                                                      + 2 + u = 1, t > 0
+                                                                                                         dt
+
+
+
+
+        (A)
+                ( s + 1) 2
+                                   AT
+            with initial conditions u (0) = 0,
+
+                    6
+                                      (B)
+                                               du (0)
+                                                dt
+                                              5s + 1
+                                                      = 5 is given by:
+
+
+                                            s ( s + 1) 2
+                                                                    (C)
+                                                                            1 − 5s
+                                                                          s ( s + 1) 2
+                                                                                                (D)
+                                                                                                     5s 2 + 1
+                                                                                                    s ( s + 1) 2
+
+ Q.31
+                    (G
+            For a steady, incompressible two-dimensional flow, represented in Cartesian co-ordinates (𝑥𝑥, 𝑦𝑦), a
+            student correctly writes the equation of pathline of any arbitrary particle as,
+                                                                -1
+                                                                                           𝑑𝑑𝑑𝑑
+                                                                                            𝑑𝑑𝑑𝑑
+                                                                                                 = 𝑎𝑎𝑎𝑎 and
+            wherea and bare constants having unit of (second) . If value of a is 5, the value of b is _____.
+                                                                                                            𝑑𝑑𝑑𝑑
+                                                                                                            𝑑𝑑𝑑𝑑
+                                                                                                                 = 𝑏𝑏𝑏𝑏,
+
+
+
+
+AE
+
+AE                                                                                                                          5/11
+GATE 2014                                           AEROSPACE– AE
+
+ Q.32       Figures (a) - (d) below show four objects. Dimensions and surface conditions of the objects are
+            shown in the respective figures. All four objects are placed independently in a steady, uniform flow
+            of same velocity and the direction of flow is from left to right as shown in (a). The flow field can be
+            considered as 2-D, viscous and incompressible. Following statements are made regarding the drag
+            that these objects experience.
+
+
+
+
+                (i) Drag of object (a) is more than the drag of object (d)
+                (ii) Drag of object (a) is less than the drag of object (d)
+                (iii) Drag of object (b) is more than the drag of object (c)
+                (iv) Drag of object (c) is more than the drag of object (b)
+                (v) Drag of object (a) is more than the drag of object (b)
+                                                                            14)
+            Choose the correct combination of statements from the options given above:
+
+
+
+ Q.33
+        (A) (i), (iii), (v)         (B) (ii), (iv), (v)
+                                                             20
+                                                             (C) (i), (iv), (v)       (D) (i), (iii)
+
+            A student needs to find velocity across a stationary normal shock. He measures density and
+            pressure across the shock as shown in the figure below. 1bar = 105 Pa. (No shock table is needed
+            for the calculations). The value of u1 in m/s is ____.
+
+
+                                                 E
+ Q.34
+                                AT
+            For inviscid, compressible flow past a thin airfoil, shown in the figure, free-stream Mach number
+
+
+                 (G
+            and pressure are denoted by 𝑴𝑴∞ and 𝒑𝒑∞ respectively. Ratio of pressure at point A and 𝒑𝒑∞ is 0.8
+            and specific heat ratio is 1.4. If the Mach number at point A is 1.0 and rest of the flow field is
+            subsonic, the value of 𝑴𝑴∞ is
+
+
+
+
+AE      (A) 2.95                    (B) 0.79                 (C) 1.18                 (D) 0.64
+
+
+
+
+AE                                                                                                               6/11
+GATE 2014                                                      AEROSPACE– AE
+
+ Q.35       A student can measure free-stream velocity of a low-speed wind tunnel using a
+               i.  Pitot tube alone aligned with the flow direction.
+              ii.  Pitot tube aligned with the flow direction with static pressure measurement at an
+                   appropriate position on the tunnel wall.
+             iii.  Pitot tube aligned with the flow direction along with barometer pressure reading of the
+                   outside ambient.
+             iv.   Pitot static tube alone aligned with the flow direction.
+
+            Considering the above statements, which of the following options is correct?
+        (A) (i) only                          (B) (i) & (ii)            (C) (ii) & (iv)                  (D) (i), (iii) & (iv)
+
+ Q.36       Induced velocity w at a point 𝑧𝑧 = 𝑧𝑧1 along the lifting line can be calculated using the formula
+                            1 𝑠𝑠 𝑑𝑑Γ 1
+            𝑤𝑤(𝑧𝑧1 ) = −                        𝑑𝑑𝑑𝑑.
+                           4𝜋𝜋 ∫−𝑠𝑠 𝑑𝑑𝑑𝑑 𝑧𝑧−𝑧𝑧1
+                  Γ2
+            Given 2 +
+                  Γ 𝑜𝑜
+                           𝑧𝑧 2
+                           𝑠𝑠 2
+                                  = 1, where𝑧𝑧, Γ𝑜𝑜 and sare given in figure below.     14)
+            For theabove semi-elliptic distribution of circulation, Γ, the downwash velocity at any point 𝑧𝑧1, for
+            symmetric flight can be obtained as, 𝑤𝑤(𝑧𝑧1 ) =
+                                                                       Γ𝑜𝑜                                 𝑠𝑠
+                                                                            [𝜋𝜋 + 𝑧𝑧1 𝐼𝐼], where 𝐼𝐼 = 𝑧𝑧1 ∫−𝑠𝑠 2
+                                                                                                                    𝑑𝑑𝑑𝑑
+                                                                                                                               .
+                                                                      4𝜋𝜋𝜋𝜋                                   �𝑠𝑠 −𝑧𝑧2 �𝑧𝑧−𝑧𝑧 �
+                                                                                                                             1
+
+
+
+                                                                       20
+            Which of the following options is correct if the induced drag is 𝐷𝐷𝑖𝑖 (given ∫
+                                                                                                           𝑠𝑠
+                                                                                                           −𝑠𝑠
+                                                                                                               � 1 −
+                                                                                                                     𝑧𝑧 2
+                                                                                                                     𝑠𝑠 2
+                                                                                                                                𝜋𝜋𝜋𝜋
+                                                                                                                          𝑑𝑑𝑑𝑑 = )
+                                                                                                                                 2
+
+
+
+
+                                                           E
+        (A)I=0 and 𝐷𝐷𝑖𝑖 = 𝜋𝜋 𝑜𝑜
+                                      AT
+                                   8𝜌𝜌Γ2
+
+                                   𝜋𝜋𝜋𝜋Γ2𝑜𝑜
+                                                                                              8𝜌𝜌Γ2
+                                                                        (B)I= 1 and 𝐷𝐷𝑖𝑖 = 𝜋𝜋 𝑜𝑜
+                                                                                              𝜋𝜋𝜋𝜋Γ2𝑜𝑜
+        (C)I=0 and 𝐷𝐷𝑖𝑖 =                                               (D)I= 1 and 𝐷𝐷𝑖𝑖 =
+
+ Q.37             (G                  8                                                          8
+
+            Two overflowing water reservoirs are connected with a100m long pipe of circular cross-section (of
+            radius, R = 0.02m), such that height difference h remains constant as shown in the figure below.
+            The centerline velocity in the pipe is 10m/s. The velocity profile inside the pipe over the entire
+                                2
+                              𝑅𝑅 𝑑𝑑𝑑𝑑        𝑟𝑟2           𝑑𝑑𝑑𝑑
+            length is 𝑢𝑢 = −           �1 − 2 �, where,         is a constant pressure gradient along the pipe length,
+
+
+AE                            4𝜇𝜇 𝑑𝑑𝑑𝑑      𝑅𝑅             𝑑𝑑𝑑𝑑
+            x is measured from theleft end of the pipe along its central axis and r is radial location inside the
+            pipe with respect to its axis.(Given data: Density and kinematic viscosity of water are 1000kg/m3
+            and 1x10-6m2/srespectively; acceleration due to gravity is 10m/s2).
+            If all other losses except the frictional losses at the pipe wall are neglected, the value of h in meter
+            is ____.
+
+
+
+
+AE                                                                                                                                 7/11
+GATE 2014                                         AEROSPACE– AE
+
+
+
+
+ Q.38       A 1.8m long steel beam of rectangular cross section (10mm× 6mm) is simply supported with a
+            length of 1.2m between the supports and an overhang of 0.3m on either side. Young’s modulus for
+            the material of the beam is 200GPa. For a 50N load applied at the center of the beam, magnitude of
+            the slopeof the beam at tip S is _______.
+
+
+
+
+ Q.39
+                                                                           14
+            There are 2 designs proposed for a shaft of length l, with a torque carrying capacity of T.Design I is
+            a solid circular cross-section shaft of diameter30mm. Design II is a thin-walled circular shaft of
+
+                                                                             )
+            average diameter 40mm. Thickness of the wall in Design II has to be determined such that
+            maximum shear stress is the same in both the designs for the given torque T(so that same material
+            can be used for manufacturing both the shafts). Ratio of mass of shaft using Design Ito the mass of
+            shaft using Design II is
+
+                                                             20
+                                                 E
+        (A) 2.68
+                                AT  (B) 5.36                 (C) 1.79                 (D) 3.58
+
+ Q.40
+                  (G
+            A structural member of rectangular cross-section 10mm× 6mm and length 1m is made of steel
+            (Young’s modulus is 200GPa and coefficient of thermal expansion is 12 × 10−6 / 𝑜𝑜 𝐶𝐶 ). It is rigidly
+            fixed at both the ends and then subjected to a gradual increase in temperature. Ignoring the three
+            dimensional effects, the structural member will buckle if the temperature is increased by ∆𝑇𝑇 𝑜𝑜 𝐶𝐶
+            which is
+
+
+AE
+        (A) 19.74                   (B) 9.87                 (C) 78.96                (D) 39.48
+
+ Q.41       A gas cylinder (closed thin-walled cylindrical pressure vessel) of diameter 30cm and wall thickness
+            1mm is subjected to a design maximum internal pressure of 5bar (0.5MPa). The material used for
+            manufacturing this cylinder has a failure stress of 260MPa. Assuming von Mises failure criterion,
+            the factor of safety (with respect to maximum allowable stress) for this cylinder is
+        (A) 2.8                     (B) 2.0                  (C) 6.9                  (D) 4.0
+
+
+
+AE                                                                                                                  8/11
+GATE 2014                                                    AEROSPACE– AE
+
+ Q.42       A cantilevered beam is subjected to a parabolic distribution of shear traction at the right edge while
+            the top and bottom surfaces are traction free. To solve this problem, following Airy’s stress
+            function is proposed: 𝜙𝜙 = 𝐶𝐶1 𝑥𝑥𝑥𝑥 + 𝐶𝐶2 𝑥𝑥𝑦𝑦 3 + 𝐶𝐶3 𝑥𝑥 2 𝑦𝑦 2 + 𝐶𝐶4 𝑥𝑥 3 𝑦𝑦. This is an admissible Airy’s
+            function that would satisfy the bi-harmonic equation as well as the boundary conditions if and only
+            if
+
+
+
+
+                                                   𝜆𝜆                                      𝜆𝜆
+        (A)𝐶𝐶1 = 0,𝐶𝐶2 = 𝜆𝜆, 𝐶𝐶3 = 0, 𝐶𝐶4 =             2             (B)𝐶𝐶1 = 𝜆𝜆,𝐶𝐶2 =         2 , 𝐶𝐶3 = 0, 𝐶𝐶4 = 0
+                                                  3𝑑𝑑                                     3𝑑𝑑
+                                                        𝜆𝜆                                       𝜆𝜆
+        (C)𝐶𝐶1 = 0,𝐶𝐶2 = 0, 𝐶𝐶3 = 𝜆𝜆,𝐶𝐶4 = −                 2        (D)𝐶𝐶1 = 𝜆𝜆,𝐶𝐶2 = −             2 , 𝐶𝐶3 = 0,𝐶𝐶4 = 0
+                                                   3𝑑𝑑                                          3𝑑𝑑
+
+ Q.43
+
+                                                                                     14
+        1kg mass is hanging from a spring of stiffness 500N/m attached to a massless,symmetric beam of
+        length 0.6m, moment of inertia about the bending axis𝐼𝐼 = 8.33 × 10−10 𝑚𝑚4 and Young’s modulus
+
+
+                                                                                       )
+        E=210GPa as shown in the figure. The fundamental natural frequency (in rad/s) of the system is
+
+
+
+
+                                                                     20
+        (A) 3.24                      (B) 20.36                       (C) 22.36                         (D) 3.56
+
+ Q.44                                               E
+            A single degree of freedom system is vibrating with initial (first cycle) amplitude of 5cm. The
+            viscous damping factor associated with the vibrating system is 2%. Vibration amplitude of the fifth
+
+
+
+
+ Q.45
+            cycle (in cm) is
+        (A) 1.65                 AT   (B) 4.41                        (C) 2.67                          (D) 3.02
+
+            A cruise missile with an ideal ramjet engine is flying at Mach 4.0 at an altitude where the ambient
+            temperature is 100K. Considerratio of specific heatsγ = 1.4 and specific gas constant R = 287J/kgK.
+
+
+
+
+ Q.46
+                  (G
+            If the stagnation temperature in the combustion chamber is equal to 2310K, the speed of the exhaust
+            gases (in m/s) is _____________.
+
+        A gas turbine engine is operating under the following conditions:
+
+
+
+AE      Stagnation temperature at turbine inlet
+        Stagnation pressure at the turbine inlet
+        Static temperature at turbine exit
+        Velocity at turbine exit
+        Total-to-total efficiency of turbine
+        γ (ratio of specific heats)
+                                                                      1350 K
+                                                                      10 bar
+                                                                      800 K
+                                                                      200 m/s
+                                                                      0.96
+                                                                      1.33
+        CP(specific heat at constant pressure)                        1.147 kJ/kgK
+
+        The stagnation pressure (in bar) in the nozzle (considering isentropic nozzle) is equal to _______.
+
+
+
+
+AE                                                                                                                          9/11
+GATE 2014                                         AEROSPACE– AE
+
+ Q.47   Air at a stagnation temperature of 300K (ratio of specific heats, γ = 1.4 and specific gas constant R
+        = 287 J/kgK) enters the impeller of a centrifugal compressor in axial direction. The stagnation
+        pressure ratio between the diffuser outlet and impeller inlet is 4.0. The impeller blade radius is 0.3
+        m and it is rotating at 15000 rev/min. If the slip factor σs (Ratio of tangential component of air
+        velocity at the blade tip to the blade tip speed) is 0.88, the overall efficiency (total-to-total) of the
+        compressor (in %) is ___________.
+
+
+ Q.48       A stationary two stage rocket with initial mass of 16000kg, carrying a payload of 1000kg, is fired in
+            a vertical trajectory from the surface of the earth. Both the stages of the rocket have same specific
+            impulse, Isp, of 300s and same structural coefficient of 0.14. The acceleration due to gravity is
+            9.8m/s2. Neglecting drag and gravity effects and considering both the stages with same payload
+            ratio, the terminal velocity attained by the payload in m/s is __________________.
+
+ Q.49
+                                                                           14
+        An aircraft is flying at Mach 3.0 at an altitude where the ambient pressure and temperature are 50
+        kPa and 200 K respectively. If the converging-diverging diffuser of the engine (considered
+
+
+                                                                             )
+        isentropic with ratio of specific heats, γ = 1.4 and specific gas constant R = 287 J/kgK) has a throat
+        area of 0.05 m2, the mass flow rate through the engine in kg/s is
+        (A) 197                     (B) 232                  (C) 790                  (D) 157
+
+ Q.50
+                                                             20
+            A cryogenic rocket has a specific impulse of 455s and characteristic velocity of 2386 m/s. The
+            value of thrust coefficient for this rocket is
+        (A) 1.78                    (B) 1.73                 (C) 1.87                 (D) 1.95
+
+ Q.51       For a given airplane with a given wing loading executing a turn in the vertical plane, under what
+
+                                                E
+            conditions will the turn radius be minimum and the turn rate be maximum?
+        (A) Highest possible CLand lowest possible load factor
+
+
+
+
+ Q.52
+                                AT
+        (B) Lowest possible CLand lowest possible load factor
+        (C) Lowest possible CLand highest possible load factor
+        (D) Highest possible CLand highest possible load factor
+
+            Lift-off distance for a given aircraft of weight W is SLO. If the take-off weight is reduced by 10%,
+            then the magnitude of percentage change in the lift-off distance (assume all other parameters to
+
+ Q.53            (G
+            remain constant) is _______.
+            Which of the following design parameters influence the maximum rate-of-climb for a jet-propelled
+            airplane?
+
+            P. Wing loading
+
+
+
+AE          Q. Maximum thrust-to-weight ratio
+            R. Zero-lift drag coefficient
+            S. Maximum lift-to-drag ratio
+        (A) P and Q alone           (B) P, Q, R and S        (C) P, Q and S alone     (D) Q, R, and S alone
+
+
+
+
+AE                                                                                                                 10/11
+GATE 2014                                         AEROSPACE– AE
+
+ Q.54       Consider the following four statements regarding aircraft longitudinal stability:
+
+            P. CM,cg at zero lift must be positive
+            Q. ∂CM,cg/∂αa must be negative (αa is absolute angle of attack)
+            R. CM,cg at zero lift must be negative
+            S. Slope of CL versus αa must be negative
+
+            Which of the following combination is the necessary criterion for stick fixed longitudinal balance
+            and static stability?
+        (A) Q and R only            (B) Q, R, and S only     (C) P and Q only         (D) Q and S only
+
+ Q.55       Data for a light, single-engine, propeller driven aircraft in steady level flight at sea-level is as
+            follows: velocity V∞ = 40m/s, weight W = 13000N, lift coefficient CL = 0.65, drag coefficient CD =
+
+            under the given conditions (in m/s) is                         14
+            0.025 + 0.04CL2 and power available Pav = 100,000J/s. The rate of climb possible for this aircraft
+
+
+        (A) 7.20                    (B) 5.11                 (C) 6.32
+                                                                             )        (D) 4.23
+
+
+                                  END OF THE QUESTION PAPER
+                                                            20
+                                                E
+                                AT
+                 (G
+AE
+
+AE                                                                                                            11/11
+                                 GATE 2014
+                  Answer Keys for AE ‐ Aerospace Engineering
+Section Q. No.   Key / Range Marks         Section Q. No.    Key / Range Marks
+  GA       1           A      1              AE      26           A        2
+  GA       2           B      1              AE      27           C        2
+  GA       3           D      1              AE      28           D        2
+  GA       4           C      1              AE      29           A        2
+  GA       5     1300 to 1300 1              AE      30           B        2
+  GA       6           D      2              AE      31     ‐5.01 to ‐4.99 2
+  GA       7           B      2              AE      32           C        2
+  GA       8      180 to 180  2              AE      33     1705 to 1720   2
+  GA       9           D      2              AE      34           B        2
+  GA      10           B      2              AE      35           C        2
+  AE       1           C      1              AE      36           C        2
+  AE       2           B      1              AE      37      0.99 to 1.01  2
+  AE       3           C      1              AE      38      0.12 to 0.13  2
+  AE       4           A      1              AE      39           A        2
+  AE       5           D      1              AE      40           B        2
+  AE       6           A      1              AE      41           D        2
+  AE       7           D      1              AE      42           D        2
+  AE       8           B      1              AE      43           B        2
+  AE       9           D      1              AE      44           D        2
+  AE      10           D      1              AE      45     1880 to 1881   2
+  AE      11           A      1              AE      46      1.10 to 1.25  2
+  AE      12           B      1              AE      47        74 to 76    2
+  AE      13           B      1              AE      48     6050 to 6250   2
+  AE      14     2.95 to 3.05 1              AE      49           D        2
+  AE      15           C      1              AE      50           C        2
+  AE      16           D      1              AE      51           D        2
+  AE      17           B      1              AE      52        18 to 20    2
+  AE      18           B      1              AE      53           B        2
+  AE      19           C      1              AE      54           C        2
+  AE      20           D      1              AE      55           B        2
+  AE      21     0.45 to 0.55 1
+  AE      22           D      1
+  AE      23           D      1
+  AE      24           B      1
+  AE      25      1.2 to 1.25 1
+

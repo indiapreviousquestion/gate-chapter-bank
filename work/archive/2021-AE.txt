@@ -1,0 +1,785 @@
+Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+General Aptitude (GA)
+Q.1 — Q.5 Multiple Choice Question (MCQ), carry ONE mark each (for each wrong
+answer: — 1/3).
+Q.1 (i) Arun and Aparna are here.
+(ii) Arun and Aparna is here.
+(iii) Arun’s families is here.
+(iv) Arun’s family is here.
+Which of the above sentences are grammatically CORRECT?
+(A) | @ and (ii)
+(®) | @ and Gv)
+(C)_ | Gi and Gv)
+(D) _| Gii) and (iv)
+AE - Copyright © GATE 2021 Page 1 of 32(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.2
+PHYLAXIS
+X
+The mirror image of the above text about the x-axis is
+” 7 PHATYXI2
+® | bHATYXl2
+® | dHATVXl2
+® T KHATWXIS
+AE - Copyright © GATE 2021 Page 2 of 32(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.3
+Two identical cube shaped dice each with faces numbered 1 to 6 are rolled
+simultaneously. The probability that an even number is rolled out on each
+dice is:
+(ay Ja
+36
+@) | 1
+12
+(C) |i
+8
+@) |1
+4
+Q.4 @ and © are two operators on numbers p and q such that
+POqQ=Pp-—4,and p@q= pxq
+Then, (9 © (6 @ 7)) O(7 ® (6 O5))=
+(A) 40
+(B) -26
+(C) -33
+(D) -40
+Q.5 Four persons P, Q, R and S are to be seated in a row. R should not be seated
+at the second position from the left end of the row. The number of distinct
+seating arrangements possible is:
+(A) 6
+(B) 9
+(C) 18
+(D) | 24
+AE - Copyright © GATE 2021 Page 3 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q. 6-Q. 10 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer: — 2/3).
+Q.6 On a planar field, you travelled 3 units East from a point O. Next you
+travelled 4 units South to arrive at point P. Then you travelled from P in the
+North-East direction such that you arrive at a point that is 6 units East of
+point O. Next, you travelled in the North-West direction, so that you arrive
+at point Q that is 8 units North of point P.
+The distance of point Q to point O, in the same units, should be
+(A) 13
+(B) |4
+() |5
+@) |6
+Q.7 The author said, “Musicians rehearse before their concerts. Actors rehearse
+their roles before the opening of a new play. On the other hand, I find it
+strange that many public speakers think they can just walk on to the stage
+and start speaking. In my opinion, it is no less important for public speakers
+to rehearse their talks.”
+Based on the above passage, which one of the following is TRUE?
+(A) The author is of the opinion that rehearsing is important for musicians, actors
+and public speakers.
+(B) The author is of the opinion that rehearsing is less important for public speakers
+than for musicians and actors.
+(C) The author is of the opinion that rehearsing is more important only for
+musicians than public speakers.
+(D) The author is of the opinion that rehearsal is more important for actors than
+musicians.
+AE - Copyright © GATE 2021 Page 4 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.8 1. Some football players play cricket.
+2. All cricket players play hockey.
+Among the options given below, the statement that logically follows from
+the two statements 1 and 2 above, is:
+(A) No football player plays hockey.
+(B) Some football players play hockey.
+(C) All football players play hockey.
+(D) All hockey players play football.
+Q.9
+S - R
+In the figure shown above, PQRS is a square. The shaded portion is formed
+by the intersection of sectors of circles with radius equal to the side of the
+square and centers at S and Q.
+The probability that any point picked randomly within the square falls in the
+shaded area is
+(A) JE
+- 2
+@) {1
+2
+© |z_
+5 1
+() |Z
+4
+AE - Copyright © GATE 2021 Page 5 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.10 | In an equilateral triangle PQR, side PQ is divided into four equal parts, side
+QR is divided into six equal parts and side PR is divided into eight equal parts.
+The length of each subdivided part in cm is an integer.
+The minimum area of the triangle PQR possible, in cm/, is
+(A) | 18
+(B) | 24
+(©) | 48v3
+(D) | 144v3
+AE - Copyright © GATE 2021 Page 6 of 32(e7- 8 —ae Graduate Aptitude Test in Engineering 2021
+2821 Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Aerospace Engineering (AE)
+Q. 1-Q. 13 Multiple Choice Question (MCQ), carry ONE marks each (for each wrong
+answer: — 1/3).
+os Consider the differential equation aay +8 a +16y=0 and the boundary
+conditions )(0) =1and o (0) = 0. The solution to this equation is:
+(A) y=(1+2x)e™
+(B) | y=(-4x)e*
+(©) y=(1+8x)e*
+() | y=(1+4x)e*
+a u(x, y) is governed by the following equation ou as a + ot = Gt 2y.
+The nature of this equation is:
+(A) linear
+(B) elliptic
+(C) hyperbolic
+(D) parabolic
+Q.3 Consider the velocity field 7 = (2x +3y)i +(3x+2y)j. The field V is
+(A) divergence-free and curl-free
+(B) curl-free but not divergence-free
+(Cc) divergence-free but not curl-free
+(D) neither divergence-free nor curl-free
+AE - Copyright © GATE 2021 Page 7 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.4 The figure shows schematics of wave patterns at the exit of nozzles A and B
+operating at different pressure ratios.
+OBLIQUE SHOCK
+Sie ESPANSION EAN
+Py FLOW.
+To
+Nozle-A ft
+NOZZLE EXIT
+EXPANSION FAN
+2
+To
+Nozzle-B ff 77> n=---2 LS
+NOZZLE EXIT 7
+Nozzles A and B, respectively, are said to be operating in:
+(A) over-expanded mode and under-expanded mode
+(B) under-expanded mode and perfectly expanded mode
+(C) perfectly expanded mode and under-expanded mode
+(D) under-expanded mode and over-expanded mode
+Q.5 The combustion process in a turbo-shaft engine during ideal operation is:
+(A) isentropic
+(B) isobaric
+(C) isochoric
+(D) isothermal
+AE - Copyright © GATE 2021
+Page 8 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.6 How does the specific thrust of a turbojet engine change for a given flight
+speed with increase in flight altitude?
+(A) Increases monotonically
+(B) Decreases monotonically
+(C) Remains constant
+(D) First increases and then decreases
+Q.7 How does the propulsion efficiency of a turbofan engine, operating at a
+given Mach number and a given altitude, change with increase in
+compressor pressure ratio?
+(A) Remains constant
+(B) Increases monotonically
+(C) Decreases monotonically
+(D) First decreases and then increases
+Q.8 A solid propellant rocket producing 25 MN thrust is fired for 150 seconds.
+The specific impulse of the rocket is 2980 Ns/kg. How much propellant is
+burned during the rocket operation?
+(A) | 8390 kg
+(B) | 82300kg
+(C) | 1.26x 10%kg
+(D) | 112x 10%kg
+AE - Copyright © GATE 2021 Page 9 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.9 The shape of a supersonic diffuser that slows down a supersonic flow to
+subsonic flow is
+(A) converging
+(B) | diverging
+(Cc) diverging—converging
+(D) converging—diverging
+Q.10 | Uniaxial tension test (see the figure) is conducted on two different samples
+prepared with homogeneous, isotropic materials. One of the materials is
+brittle, whereas the other is ductile.
+%
++— t ae
+x
+Assuming that there is no stress concentration at loading points, the failure
+would initiate:
+(A) along X-X in both materials
+(B) along x-x in brittle material and along y-y in ductile material
+(C) along y-y in brittle material and along x-x in ductile material
+(D) along y-y in both materials
+AE - Copyright © GATE 2021 Page 10 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.11 For the state of stress as shown in the figure, what is the orientation of the
+plane with maximum shear stress with respect to the X-axis?
+20 MPa
+30 MPa «—*——
+y+
+«— 80 MPa
+nha
+(A) | 45°
+(B) | -45°
+(Cc) | 225°
+(D) | -22.5°
+Q.12 __| Let Vras be the true airspeed of an aircraft flying at a certain altitude
+where the density of air is p, and Vz4s be the equivalent airspeed. If po is
+: a V,
+the density of air at sea-level, what is the ratio —“S equal to?
+EAS
+(A) p
+Po
+(B) | m%
+p
+(C) fp
+p
+©) ia
+Po
+AE - Copyright © GATE 2021 Page 11 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.13 Cy — & variation for a certain aircraft is shown in the figure. Which one of
+the following statements is true for this aircraft?
+ia |
+v
+YY a
+4
+(A) The aircraft can trim at a positive a and it is stable.
+(B) The aircraft can trim at a positive a, but it is unstable.
+(C) The aircraft can trim at a negative a and it is stable.
+(D) The aircraft can trim at a negative @, but it is unstable.
+AE - Copyright © GATE 2021 Page 12 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.14 — Q.16 Multiple Select Question (MSQ), carry ONE mark each (no negative
+marks).
+Q.14 Which of the following statement(s) is/are true across an oblique shock (in
+adiabatic conditions) over a wedge shown below?
+(A) Total pressure decreases
+(B) Mach number based on velocity tangential to the shock decreases
+(C) Total temperature remains constant
+(D) Mach number based on velocity tangential to the shock remains the same and
+that based on velocity normal to the shock decreases
+Q.15 Which of the following statement(s) is/are true with regards to Kutta
+condition for flow past airfoils?
+(A) It is utilized to determine the circulation on an airfoil.
+(B) It is applicable only to airfoils with sharp trailing edge.
+(C) The trailing edge of an airfoil is a stagnation point.
+(D) The flow leaves the trailing edge smoothly.
+AE - Copyright © GATE 2021 Page 13 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.16 | According to the thin airfoil theory, which of the following statement(s)
+is/are true for a cambered airfoil?
+(A) The lift coefficient for an airfoil is directly proportional to the absolute angle of
+attack.
+(B) The aerodynamic center lies at quarter chord point.
+(C) The center of pressure lies at quarter chord point.
+(D) Drag coefficient is proportional to the square of lift coefficient.
+AE - Copyright © GATE 2021 Page 14 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.17 — Q.25 Numerical Answer Type (NAT), carry ONE mark each (no negative
+marks).
+Q.17
+lar)
+(round off to nearest integer).
+x0\ sinx x
+Q.18
+Given that ¢ is the unit circle in the counter-clockwise direction with its
+3
+center at origin, the integral §.dz= (round off to three decimal
+ie Az
+place).
+Q.19
+A single degree of freedom spring-mass-damper system is designed to
+ensure that the system returns to its original undisturbed position in
+minimum possible time without overshooting. If the mass of the system is
+10 kg, spring stiffness is 17400 N/m and the natural frequency is 13.2
+rad/s, the coefficient of damping of the system in Ns/m is (round
+off to nearest integer).
+Q.20
+Two cantilever beams (Beam 1 and Beam 2) are made of same
+homogenous material and have identical cross sections. Beam 1 has length
+/ and Beam 2 has length 2/. Ratio of the first natural frequency of Beam 1
+to that of Beam 2 is (round off to nearest integer).
+AE - Copyright © GATE 2021 Page 15 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.21 A free vortex filament (oriented along Z-axis) of strength K = 5 m//s is
+placed at the origin as shown in the figure. The circulation around the
+closed loop ABCDEFA for this flow is
+Y(m)
+A(1,0) B(2,0) X (m)
+wo
+Free Vortex
+Strength = 5m?/s
+F(,-1)
+E(0,-1)
+D(0,-2)
+C(2,-2)
+Q.22 | A thin-walled cylindrical tank with closed ends, made of homogeneous and
+isotropic material, is pressurized internally. If the hoop (circumferential)
+strain developed in the material is thrice the value of the axial strain then
+the Poisson’s ratio of the material is (correct up to one decimal
+place).
+Q.23 A jet aircraft has the following specifications: wing loading = 1800 N/m?,
+wing area = 30 m2, drag polar Cp = 0.02 + 0.04C?, and Cimax = 1.6.
+Take density of air at sea level as 1.225 kg/m?.
+The speed at which the aircraft achieves maximum endurance in a steady
+and level flight at sea level is m/s (round off to two decimal places).
+AE - Copyright © GATE 2021 Page 16 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.24 | An aircraft with twin jet engines has the following specifications:
+Thrust produced (per engine) = 8000 N
+Spanwise distance between the two engines = 10 m
+Wing area = 50 m’, Wing span = 10 m
+Rudder effectiveness, C,,,. = —0.002 /deg
+Density of air at sea level = 1.225 kg/m?
+The rudder deflection, in degrees, required to maintain zero sideslip at 100
+m/s in steady and level flight at sea level with a non-functional right engine
+is (round off to two decimal places).
+Q.25 The velocity required to launch a space shuttle from the surface of the
+earth to achieve a circular orbit of 250 km altitude is (round off to
+two decimal places).
+For earth, Gm, = 398,600.4 km*/s? and surface radius Ro = 6378. 14
+km.
+AE - Copyright © GATE 2021 Page 17 of 32= fT
+Graduate Aptitude Test in Engineering 2021
+ie
+Organising Institute - IIT Bombay
+>
+ig
+|
+i
+Aerospace Engineering (AE)
+Q.26-Q.30 Multiple Choice Question (MCQ), carry TWO marks each (for each wrong
+answer: — 2/3).
+Q.26 | Arigid massless rod pinned at one end has a mass m attached to its other
+end. The rod is supported by a linear spring of stiffness k as shown in the
+figure.
+The natural frequency of this system is:
+(A) 1 AL
+2x \ 4m(L +H’)
+(B) 1 KC
+22 \ m(L +H’)
+©) 1 AKL.
+22 \m(L +H’)
+oY | ee +H?)
+2a 4mP
+AE - Copyright © GATE 2021 Page 18 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.27 | The figure shows three glasses P, Q and R with water and floating ice cube.
+Glass P has a solid ice cube, glass Q has an ice cube with a small solid steel
+ball embedded in it and glass R has an ice cube with an air bubble. After
+the ice cube melts, the level of water in glasses P, Q and R, respectively:
+ICE CUBE WITH SOLID ICE CUBE WITH
+STEEL BALL AIR BUBBLE
+WATER
+P Q R
+(A) remains same, increases, and decreases
+(B) increases, decreases, and increases
+(C) remains same, decreases, and decreases
+(D) remains same, decreases, and increases
+Q.28 | To estimate aerodynamic loads on an aircraft flying at 100 km/h at
+standard sea-level conditions, a one-fifth scale model is tested in a variable-
+density wind tunnel ensuring similarity of inertial and viscous forces. The
+pressure used in the wind tunnel is 10 times the atmospheric pressure.
+Assuming ideal gas law to hold and the same temperature conditions in
+model and prototype, the velocity needed in the wind tunnel test-section is
+(A) 25 knv/h
+(B) 50 knv/h
+(C) 100 knv/h
+(D) 20 knv/h
+AE - Copyright © GATE 2021 Page 19 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.29 | The figure shows schematic of a set-up for visualization of non-uniform
+density field in the test section of a supersonic wind tunnel. This technique
+of visualization of high speed flows is known as:
+Test Section | [> Window
+{ a
+pee | Lighter
+rt area
+LIGHT eat, ||
+SOURCE
+Brighter
+arca
+FLOW
+Lens
+SCREEN
+(A) schlieren
+(B) interferometry
+(C) shadowgraph
+(D) holography
+Q.30 For a conventional fixed-wing aircraft in a 360° inverted vertical loop
+maneuver, what is the load factor () at the topmost point of the loop?
+Assume the flight to be steady at the topmost point.
+(A) | n=l
+(B) | n<1
+(C) | n=-1
+(D) | n>-1
+AE - Copyright © GATE 2021 Page 20 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.31 — Q.36 Multiple Select Question (MSQ), carry TWO mark each (no negative
+marks).
+Q.31 Which of the following statement(s) is/are true about the function defined
+as f(x)=e™~*|cosx| for x>0?
+- Differentiable at x = .
+A
+(B) Differentiable at x =
+© Differentiable at x = *
+Cc
+(D) Continuous at x =27
+Q.32 A two degree of freedom spring-mass system undergoing free vibration
+with generalized coordinates x, and x, has natural frequencies @,=233.9
+rad/s and @, =324.5 rad/s, respectively. The corresponding mode shapes
+are ¢, -| 3 | and ¢, = ; 6 If the system is disturbed with certain
+1 1
+deflections and zero initial velocities, then which of the following
+statement(s) is/are true?
+(A) An initial deflection of x,(0) = 6.32 cm and x,(0) =—3.16 cm would make the
+system oscillate with only the second natural frequency.
+(B) An initial deflection of x,(0) = 2cm and x,(0) =—6.32 cm would make the
+system oscillate with only the first natural frequency.
+(C) An initial deflection of x,(0) = 2cm and x,(0) =—2 cm would make the system
+oscillate with a linear combination of first and second natural frequencies.
+(D) An initial deflection of x,(0) =1cem and x,(0) =—6.32 cm would make the
+system oscillate with only the first natural frequency.
+AE - Copyright © GATE 2021 Page 21 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.33 | A shock moving into a stationary gas can be transformed to a stationary
+shock by a change in reference frame, as shown in the figure. Which of the
+following is/are true relating the flow properties in the two reference
+frames?
+Shock Speed, V.
+=
+'
+Pi P2 Pi P's
+T, i, TRANSFORMED TO T', — Vs _, 7)
+' y
+p; : o >) ; p>
+' '
+' '
+Po Po2 Po Po
+To ; To. T 01 : T 02
+" "
+Moving Stationary
+Normal Shock Normal Shock
+MOVING SHOCK PROBLEM STATIONARY SHOCK PROBLEM
+(A) Ty > 71, To1 > To1, Por > Por, P2 > Pi
+(B) Ti =T,, Tz <To1, Poi > Por P2 = P2
+(C) Ti <T1, Pi > Pi, Por > Por, P2 > Pr
+(D) Ti =Ty, p2 > Por, To1 > To1; Por > Por
+Q.34 For a conventional fixed-wing aircraft, which of the following statements
+are true?
+(A) Making C,,,, more negative leads to an increase in the frequency of its short-
+period mode.
+(B) Making Cing more negative leads to a decreased damping of the short-period
+mode.
+(C) The primary contribution towards C, lp is from the aircraft wing.
+(D) Increasing the size of the vertical fin leads to a higher yaw damping.
+AE - Copyright © GATE 2021 Page 22 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.35 | Which of the following statement(s) is/are true?
+(A) Service ceiling is higher than absolute ceiling for a piston-propeller aircraft.
+(B) For a given aircraft, the stall speed increases with increase in altitude.
+(C) Everything else remaining the same, a tailwind increases the range of an
+aircraft.
+(D) For a jet aircraft constrained to fly at constant altitude, there exists an altitude
+where its range is maximum.
+Q.36 A conventional fixed-wing aircraft, with a horizontal tail and vertical fin,
+in steady and level flight is subjected to small perturbations. Which of the
+following statement(s) is/are true?
+(A) Vertical fin has a stabilizing effect on the lateral stability of the aircraft.
+(B) Vertical fin has a destabilizing effect on the directional stability of the aircraft.
+(C) Presence of wing anhedral increases the lateral stability of the aircraft.
+(D) Horizontal tail has a stabilizing effect on the longitudinal static stability of the
+aircraft.
+AE - Copyright © GATE 2021 Page 23 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.37 — Q.55 Numerical Answer Type (NAT), carry TWO mark each (no negative
+marks).
+Q.37 | The ratio of the product of eigenvalues to the sum of the eigenvalues of the
+given matrix
+3° Se" 22.
+2-3 =1)|is (round off to nearest integer).
+1. 26 1
+Q.38 ho
+The definite integral J x°dx is evaluated using four equal intervals by two
+1
+methods — first by the trapezoidal rule and then by the Simpson’s one-
+third rule. The absolute value of the difference between the two
+calculations is (round off to two decimal places).
+Q.39 The deflection y of a certain beam of length / and uniform weight per
+unit length w, is given as y= ue (2x* —3ix° +1 *x) , where x is the distance
+“  48ET
+from the point of support and £7 is a constant. The non-dimensional
+%
+location 7 , where the deflection of the beam is maximum, is (round
+off to two decimal places).
+AE - Copyright © GATE 2021 Page 24 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.40 _ | A large water tank is fixed on a cart with wheels and a vane (see figure).
+The wheels of the cart provide negligible resistance for rolling on the fixed
+support. The cart is tied to the fixed support with a thin horizontal rope.
+There is a hole of diameter 5 cm on the side of the tank through which a
+jet of constant velocity of 10 m/s emerges. The jet of water is deflected by
+the attached vane by 60° (see figure). Assume that the jet velocity remains
+constant at 10 m/s after emerging from the vane. Take density of water to
+be 1000 kg/m*. The tension in the connecting rope is N (round off to
+one decimal place).
+10 nvs
+CART
+Q.41 A finite wing of elliptic planform with aspect ratio 10, whose section is a
+symmetric airfoil, is placed in a uniform flow at 5 degrees angle of attack.
+The induced drag coefficient for the wing is (round off to three
+decimal places).
+AE - Copyright © GATE 2021 Page 25 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.42
+Consider a model of a boundary layer with the following velocity profile:
+2
+.
+1 y>d
+The shape factor, defined as the ratio of the displacement thickness to
+momentum thickness, for this profile is (round off to 2 decimal
+places).
+Q.43
+An aircraft with a turbojet engine is flying at 270 m/s. The enthalpy of the
+incoming air at the intake is 260 kJ/kg and the enthalpy of the exhaust
+gases at the nozzle exit is 912 kJ/kg. The ratio of mass flow rates of fuel
+and air is equal to 0.019. The chemical energy (heating value) of fuel is
+44.5 MJ/kg and the combustion process is ideal. The total loss of heat from
+the engine to the ambient is 25 kJ per kg of air. The velocity of the exhaust
+jet is m/s (round off to two decimal places).
+Hot gases are generated at a temperature of 2100 K and a pressure of 14
+Q.44
+MPa in a rocket chamber. The hot gases are expanded ideally to the
+ambient pressure of 0.1 MPa in a convergent-divergent nozzle having a
+throat area of 0.1 m?. The molecular mass of the gas is 22 kg/kmol. The
+ratio of specific heats (y) of the gas is 1.32. The value of the universal gas
+constant (Ro) is 8314 J/kmol-K. The acceleration due to gravity, g, is 9.8
+ny/s*. The specific impulse of the rocket is seconds (round off to
+two decimal places).
+AE - Copyright © GATE 2021 Page 26 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.45 __| A twin-spool turbofan engine is operated at sea level (P. = 1 bar, Ta = 288
+k). The engine has separate cold and hot nozzles. During static thrust test
+at sea level, the overall mass flow rate of air through the engine and the
+cold exhaust temperature are measured to be 100 kg/s and 288 K,
+respectively. The parameters for the engine are:
+Fan pressure ratio = 1.6
+Overall pressure ratio = 20
+Bypass ratio = 3.0
+Turbine entry temperature = 1800 K.
+The specific heat at constant pressure (C,) is 1.005 kJ/kg-K and the ratio of
+specific heats (7) is 1.4 for air.
+Assuming ideal fan and ideal expansion in the nozzle, the sea-level static
+thrust from the cold nozzle is KN (round off to two decimal
+places).
+Q.46 At the design conditions, the velocity triangle at the mean radius of a single
+stage axial compressor is such that the blade angle at the rotor exit is equal
+to 30°. The absolute velocities at the rotor inlet and exit are equal to 140
+m/s and 240 m/s, respectively. The flow velocities relative to the rotor at
+inlet and exit of the rotor are equal to 240 m/s and 140 m/s, respectively.
+W2
+30°
+Q W: U
+G
+The blade speed (U) at the mean radius of the rotor is m/s
+(round off to two decimal places).
+AE - Copyright © GATE 2021 Page 27 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.47 __| Asingle stage axial turbine has a mean blade speed of 340 m/s at design
+condition with blade angles at inlet and exit of the rotor being 21° and 55°,
+respectively. The degree of reaction at the mean radius of the rotor is
+equal to 0.4. The annulus area at the rotor inlet is 0.08 m? and the density
+of gas at the rotor inlet is 0.9 kg/m?. The flow rate through the turbine at
+these conditions is kg/s (round off to two decimal places).
+Q.48 __| The air flow rate through the gas generator of a turboprop engine is 100
+kg/s. The stagnation temperatures at inlet and exit of the combustor are
+600 K and 1200 K, respectively. The burner efficiency is 90% and the
+heating value of the fuel is 40 MJ/kg. The specific heats at constant
+pressure (C,) for air and burned gases are 1000 J/kg-K and 1200 J/kg-K,
+respectively. The flow rate of the fuel being used is kg/s
+(round off to two decimal places).
+(Note: Do not neglect the fuel flow rate with respect to the air flow rate)
+AE - Copyright © GATE 2021 Page 28 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.49 | Arigid horizontal bar ABC, with roller support at A, is pinned to the
+columns BD and CE at points B and C, respectively as shown in figure.
+The other end of the column BD is fixed at D, whereas the column CE is
+pinned at E. A vertical load P is applied on the bar at a distance ‘a’ from
+point B.
+The two columns are made of steel with elastic modulus 200 GPa and have
+across section of 1.5 cm X 1.5 cm. The value of ‘a’ for which both columns
+buckle simultaneously, is cm (round off to one decimal
+place).
+A B: c
+| lop = re) O-}--4---
+100 cm
+75cm
+125 cm
+D
+E =
+o-
+AE - Copyright © GATE 2021 Page 29 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.50
+A two-cell wing box is shown in the figure. The cell walls are 1.5 mm thick
+and the shear modulus G = 27 GPa. If the structure is subjected to a
+torque of 12 kNm, then the wall AD will experience a shear stress of
+magnitude MPa (round off to one decimal place).
+12 kNm
+a ae
+A B
+300 mm
+200 mm 300 mm c
+Q.51
+Two cantilever beams AB and DC are in contact with each other at their
+free ends through a roller as shown in the figure. Both beams have a
+square cross section of 50 mm X 50 mm, and the elastic modulus E = 70
+GPa. If beam AB is subjected to a uniformly distributed load of 20 kKN/m,
+then the compressive force experienced by the roller is kN
+(round off to one decimal place).
+20 kKN/m
+oO
+io)
+400 mm 250 mm
+AE - Copyright © GATE 2021 Page 30 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.52 | A3mxX1m signboard is supported by a vertical hollow pole that is fixed
+to the ground. The pole has a square cross section with outer dimension
+250 mm. The yield strength of the pole material is 240 MPa. To sustain a
+wind pressure of 7.5 kPa, the dimension d of the pole is mm
+(round off to nearest integer).
+(Neglect the effect of transverse shear and load due to wind pressure
+acting on the pole)
+1.5m _i 1.5m
+5.5m
+Q.53 An airplane weighing 5500 kg is in a steady level flight with a speed of 225
+n/s. The pilot initiates a steady pull-up maneuver with a radius of
+curvature of 775 m. The location of center of gravity (CG), center of
+pressure on wing (CP) and point of action (1) of tail force are marked in
+the figure. Use g = 9.81 m/s”. Neglect drag on the tail and assume that tail
+force is vertical. Assuming the engine thrust and drag to be equal, opposite
+and collinear, the tail force is KN (round off to one decimal
+place).
+AE - Copyright © GATE 2021 Page 31 of 32Graduate Aptitude Test in Engineering 2021
+Organising Institute - IIT Bombay
+Aerospace Engineering (AE)
+Q.54 | A jet aircraft weighing 10,000 kg has an elliptic wing with a span of 10 m
+and area 30 m’. The C, Do for the aircraft is 0.025. The maximum speed of
+the aircraft in steady and level flight at sea level is 100 m/s. The density of
+air at sea level is 1.225 kg/m’, and take g = 10 m/s*. The maximum thrust
+developed by the engine at sea level is N (round off to two decimal
+places).
+Q.55 Consider a jet transport airplane with the following specifications:
+ac
+Lift curve slope for wing-body Se = 0.1 /deg
+‘wi
+Lift curve slope for tail = 0.068 /deg
+a
+t
+Tail area S, = 80 m2
+Wing area S = 350 nr’
+Distance between mean aerodynamic centers of tail and wing-body
+1,=28m
+Mean aerodynamic chord ¢c = 9m
+Downwash € = 0.4a
+Axial location of the wing-body mean aerodynamic center Xg-/C = 0.25
+Axial location of the center of gravity x,,/¢ = 0.3
+All axial locations are with respect to the leading edge of the root chord
+and along the body x-axis. Ignore propulsive effects.
+The pitching-moment-coefficient curve slope (C,,,,) is /deg
+(round off to three decimal places).
+END OF THE QUESTION PAPER
+AE - Copyright © GATE 2021 Page 32 of 32GATE 2021 Answer Keys for Aerospace Engineering (AE)
+Graduate Aptitude Test in Engineering (GATE 2021)
+Answer Keys and Marks for Subject/Paper: Aerospace Engineering (AE)
+1 2 McQ GA B 1 1/3
+2 2 McQ GA B 1 1/3
+= 2 McQ GA D 1 1/3
+: 2 McQ GA D 1 1/3
+z 2 McQ GA c 1 1/3
+6 2 McQ GA c 2 2/3
+7 2 McQ GA A 2 2/3
+- 2 McQ GA B 2 2/3
+9 2 McQ GA c 2 2/3
+10 2 McQ GA D ; 2/3
+1 2 McQ AE D 1 1/3
+2 2 McQ AE B 1 1/3
+3 2 mca AE 8 1 1/3
+4 2 McQ AE A 1 1/3
+> 2 Mca AE B 1 1/3
+: 2 McQ AE A 1 3
+7 2 McQ AE D 1 1/3
+8 2 MCQ AE c 1 1/3
+: 2 McQ AE D 1 1/3
+10 2 McQ AE B 1 13GATE 2021 Answer Keys for Aerospace Engineering (AE)
+11 2 McQ AE D 1 1/3
+12 2 McQ AE c 1 1/3
+13 2 McQ AE B 1 1/3
+14 2 MsQ AE A;B;C 1 0
+15 2 MsQ AE A; B;D 1 0
+16 2 MsQ AE A:B 1 0
+17 2 NAT AE 0 to0 1 0
+18 2 NAT AE 0.02 to 0.03 1 0
+19 2 NAT AE Piet toass 1 )
+20 2 NAT AE Ato 1 0
+21 2 NAT AE 0to0 1 0
+22 2 NAT AE 0.2 to 0.2 1 0
+23 2 NAT AE | 64.30 to 64.60 1 0
+24 2 NAT AE 6.50 to 6.60 1 0
+7.75 to 7.77 OR
+25 2 NAT AE 7750.00 to 1 f)
+7770.00
+26 2 McQ AE A 2 2/3
+27 2 McQ AE c 2 2/3
+28 2 McQ AE B 2 2/3
+29 2 McQ AE c 2 2/3
+30 2 McQ AE D 2 2/3
+31 2 MsQ AE B;D 2 0
+32 2 MsQ AE B;C 2 0GATE 2021 Answer Keys for Aerospace Engineering (AE)
+33 2 MSQ AE D 2 0
+34 2 MSQ AE A; C;D 2 0
+35 2 MSQ AE B;C;D 2 (e)
+36 2 MSQ AE A;D 2 0
+37 2 NAT AE 8to8 2 0
+38 2 NAT AE 0.66 to 0.68 2 ie)
+39 2 NAT AE 0.41 to 0.43 2 0
+40 2 NAT AE 98.0 to 98.5 2 0
+41 2 NAT AE 0.005 to 0.009 2 0
+42 2 NAT AE 4.8 to 5.2 2 0
+43 2 NAT AE 605 to 607 2 0
+44 2 NAT AE 216 to 220 2 0
+45 2 NAT AE 20 to 22 2 0
+46 2 NAT AE 274 to 282 2 0
+47 2 NAT AE 18.0 to 19.5 2 0
+48 2 NAT AE 2.35 to 2.50 2 0
+49 2 NAT AE 14.0 to 16.0 2 0
+50 2 NAT AE 2.1 to 2.5 2 ie}
+51 2 NAT AE 2.2 to 2.6 2 0
+52 2 NAT AE 232 to 238 2 0
+53 2 NAT AE 14.8 to 15.2 2 0
+54 2 NAT AE 9735 to 9797 2 0
+55 2 NAT AE -0.025 to -0.023 2 0

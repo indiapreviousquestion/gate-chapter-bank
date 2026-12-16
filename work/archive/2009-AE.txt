@@ -1,0 +1,461 @@
+2009
+AE : AEROSPACE ENGINEERING
+Duration : Three Hours Maximum Marks :100
+Read the following instructions carefully.
+This question paper contains 16 printed pages including pages for rough work. Please check all pages and
+report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified locations
+on the right half of the Optical Response Sheet (ORS).
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All questions in this paper are of objective type.
+Questions must be answered on Optical Response Sheet (ORS) by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number on the left hand side of the ORS. Each
+question has only one correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+There are a t 60 questions ing 100 marks. Questions 1 through 20 are 1-mark questions,
+questions 21 through 60 are 2-mark questions.
+Questions 51 through 56 (3 pairs) are common data questions and question pairs (57, 58) and (59, 60) are
+linked answer questions. The answer to the second question of the above 2 pairs depends on the answer
+to the first question of the pair. If the first question in the linked pair is wrongly answered or is
+un-attempted, then the answer to the second question in the pair will not be evaluated.
+Un-attempted questions will carry zero marks.
+Wrong answers will carry NEGATIVE marks. For Q.1 to Q.20, % mark will be deducted for each wrong
+answer. For Q. 21 to Q.56, % mark will be deducted for each wrong answer. The question pairs
+(Q.57, Q.58), and (Q.59, Q.60) are questions with linked answers. There will be negative marks only for
+wrong answer to the first question of the linked answer question pair i.e. for Q.57 and Q.59, % mark will
+be deducted for each wrong answer. There is no negative marking for Q.58 and Q.60.
+Calculator (without data connectivity) is allowed in the examination hall.
+10.
+Charts, graph sheets or tables are NOT allowed in the examination hall.
+Le:
+Rough work can be done on the question paper itself. Additionally, blank pages are given at the end of
+12.
+the question paper for rough work.
+1/16
+AE2009
+AE
+Q. 1-Q. 20 carry one mark each.
+Q.1 Fora flow through a Prandtl-Meyer expansion wave
+(A) Mach number stays constant. (B) Entropy stays constant.
+(C) Temperature stays constant. (D) Density stays constant.
+Q.2 For two-dimensional irrotational and incompressible flows
+(A) Both potential and stream functions satisfy the Laplace equation.
+(B) Potential function must satisfy the Laplace equation but the stream function need not.
+(C) Stream function must satisfy the Laplace equation but the potential function need not.
+(D) Neither the stream function nor the potential function need to satisfy the Laplace equation.
+Q.3 A trailing edge plain flap deflected downward increases the lift coefficient of an airfoil by
+(A) Increasing the effective camber of the airfoil.
+(B) Delaying the separation of the flow from the airfoil surface.
+(C) Increasing the local airspeed near the trailing edge.
+(D) Controlling the growth of the boundary layer thickness along the airfoil surface.
+di
+Q.4 Thin airfoil theory predicts that the lift slope is Ss = 27 for
+a
+(A) Symmetric airfoils only. (B) Cambered airfoils only.
+(C) Any airfoil shape. (D) Joukowski airfoils only,
+Py
+Q.5 The ordinary differential equation gat ky = 0 where k is real and positive
+(A) is non-linear
+(B) has a characteristic equation with one real and one complex root
+(C) has a characteristic equation with two real roots
+(D) has a complementary function that is simple harmonic
+Q.6 Anon-trivial solution to the (nxn) system of equations [A] {x} = {0}, where {0} is the null vector
+(A) can never be found
+(B) may be found only if [A] is not singular
+(C) may be found only if [A] is an orthogonal matrix
+(D) may be found only if [A] has at least one eigenvalue equal to zero
+Q.7 Fora plane strain problem, the stresses satisfy the condition
+(A) Ty, =Ty, =O, =0
+(B) T,, =Ty, =0,0, =v(o, EGF)
+(C) T,, =T,, =0,0, =Vee
+(D) T,, =Ty, =0,0, =v(o, +oy)+(1-v)r,,
+AE 2/16AE
+Q.8 The propulsive efficiency of a turbo-jet engine moving at velocity U,, and having exhaust velocity U,
+with respect to the engine is given by
+2 U., 2U..U 2U,,
+4S i= (C) Se OS
+U,,/U, +1 U, U;+UZ U,+U..
+Q.9 An aircraft is flying at M = 2 where the ambient temperature around the aircraft is 250 K. If the
+specific heat ratio for air y = 1.4, the stagnation temperature on the surface of the aircraft is
+(A) 200 K (B) 450 K (C) 350K (D) 1450 K
+Q.10 The division of feed air to an aircraft gas-turbine combustor into primary and secondary streams serves
+which of the following purposes ?
+P. a flammable mixture can be formed
+Q. cooling of combustor liner and flame tube can be accomplished
+R. specific fuel consumption can be reduced
+(A) PandR (B) QandR (C) PandQ (D) P, QandR
+Q.11 Classify the following propellants as: cryogenic (C) , semi-cryogenic (SC), compressed gas (CG) and
+earth storable (ES)
+N20,-UDMH (nitrogen tetra oxide and unsymmetrical di-methyl hydrazine)
+LOX-RP!1 (liquid oxygen and kerosene)
+LOX-LH; (liquid oxygen and liquid hydrogen)
+N2 (nitrogen gas)
+(A) N20,-UDMH (ES), LOX-RP1(C), LOX-LH2(C), N>(C)
+(B) N,0,-UDMH (SC), LOX-RP1 (SC), LOX-LH2(C), N2(C)
+(C) N.04-UDMH (ES), LOX-RP1 (SC), LOX-LH2(C), N2(CG)
+(D) N.0,-UDMH (ES), LOX-RP1(C), LOX-LH2(C), N2 (CG)
+Q.12 Aconventional altimeter is a
+(A) Pressure transducer (B) Temperature transducer
+(C) Density transducer (D) Velocity transducer
+Q.13 _ The relation between an airplane’s true airs Vras and equivalent airspeed V4, in terms of the
+TAS EAS
+density ratio (o = = ), where (pis the air density at sea-level and is the air density at the altitude
+Po
+at which the airplane is flying, is given by the formula:
+V, V,
+(A) 4S =o (B) AS = 6?
+Vras Vras
+V, V, 1
+(C) “AS = Jo (D) 4S. =
+Vras Vras Vo
+AE 3/16Q.14
+An unswept fixed-winged aircraft has a large roll stability if the wing is placed
+(A) low on the fuselage and has negative dihedral angle
+(B) low on the fuselage and has positive dihedral angle
+(C) high on the fuselage and has negative dihedral angle
+(D) high on the fuselage and has positive dihedral angle
+Q.15
+Thrust available from a turbojet engine
+(A) increases as altitude increases
+(B) increases up to the tropopause and then decreases
+(C) remains constant at all altitudes
+(D) decreases as altitude increases
+If Cree is the pitching moment coefficient about the center of gravity of an aircraft, and @ is the angle
+Q.16
+McG
+of attack, then is
+da
+(A) a stability derivative which represents stiffness in pitch
+(B) a stability derivative which represents damping in pitch
+(C) a control derivative in pitch
+(D) positive for an aircraft that is stable in pitch
+Q.17
+The life of a geo-stationary communications satellite is limited by
+(A) the working life of the on-board electronic circuitry
+(B) the time it takes for its orbit to decay due to atmospheric drag
+(C) the quantity of on-board fuel available for station-keeping
+(D) the number of meteorite impacts that the satellite structure can withstand before breaking up
+Q.18
+For a critically damped single degree of freedom spring — mass — damper system with a damping
+constant c of 4 Ns/m and spring constant k of 16 N/m, the system mass m is
+(A) 0.5 kg (B) 0.25 kg
+(C) 2kg (D) 4kg
+Q.19
+In a thin walled rectangular tube subjected to equal and opposite forces P as shown in the figure, the
+shear stress along leg AB is
+Ap
+Cc B
+(A) zero (B) constant non-zero
+(C) varies linearly (D) varies parabolically2009 AE
+Q.20 For the thin walled beam cross section as shown in the figure, the shear centre lies at
+E B
+A® ad “eC
+Ge
+F
+D
+(A) Mid point of AB, i.e. at point E (B) Mid point of BD, i.e. at point F
+(C) Junction point B (D) at a point G lying within the area ABC
+Q. 21 to Q. 60 carry two marks each.
+Q.21 LetMp be the total mass of a single stage rocket, Mp be the total mass of propellant, M, be the mass
+of payload carried by the rocket and M, be the mass of inert structural components. If tes is the
+specific impulse of the propulsion system (in seconds) and g is the acceleration due to gravity, then the
+maximum velocity that can be attained by the rocket vehicle in the absence of gravity and atmospheric
+drag is given by
+M M,
+A) gl,, Inj —2 Bees tof ———»—_-=1
+M M
+©) gis in} —2 D) egret) ess
+Q.22 An ideal axial compressor is driven by an ideal turbine across which the total temperature ratio is 0.667.
+If the total temperature at turbine inlet is Tp = 1500 K and specific heat of gas c, =1 kJ/kg/K,, the
+power drawn by the compressor per unit mass flow rate of air is approximately
+(A) 300 kW/kg/s (B) 1000 kW/kg/s (C) 600 kW/kg/s (D) 500 kW/kg/s
+Q.23 The performance of a solid rocket motor is improved by replacing the old propellant with a new one.
+The new propellant gives a combustion temperature 40% higher than the previous propellant without
+appreciable change in molecular weight of combustion products and other operating parameters. By
+approximately what percentage is the specific impulse of the new motor higher than the old one ?
+(A) 18% (B) 96% (C) 42% (D) 112%
+Q.24 A solid rocket motor has an end burning grain of cross-sectional area A-s = 0.4 m’, The density of
+propellant is Pa 1500 kg / m? and has linear regression rate * = 5 mm/s. If the specific impulse of the
+propulsion system is ly = 200 seconds, the thrust produced by the motor is approximately
+(A) 3 KN (B) 6 kN (C) 1.5 kN (D) 12 kN
+i AE 5/16AE
+Q.25
+An ideal ramjet is flying at an altitude of 10 km with a velocity of 1 km/s. The ambient pressure is
+Q.25 bar and temperature is 225 K. The exhaust gases from the engine are optimally expanded and
+leave the nozzle at 900 K. If the specific heat ratio (y) remains constant, the specific thrust developed
+by the engine is approximately
+(A) 1000 N-s/kg (B) 2000 N-s/kg (C) 500 N-s/kg (D) 4000 N-s/kg
+A combat aircraft engine is equipped with an afterburner followed by a variable area convergent nozzle
+Q.26
+(operating with the nozzle choked). The exhaust gas temperature is 750 K when afterburner is off and
+3000 K when it is on. When the afterburner is turned on, (assuming the total pressure remains the same,
+the mass of fuel added in the afterburner is negligible i.e., the mass flow rate remains the same, and the
+specific heat ratio (y) remains constant), approximately by what factor must the nozzle area be
+changed ?
+(A) 0.5 (B) 4 (©) 1 (D) 2
+Q.27
+An airplane flying at 100 m/s is pitching at the rate of 0.2 deg/s. Due to this pitching, the horizontal tail
+surface located 4 metres behind the centre-of-mass of the airplane will experience a change in angle of
+attack, which is
+(A) 0.01 deg (B) 0.008 deg (C) 0.04 deg (D) 0.004 deg
+Q.28
+The contribution of the horizontal tail to the pitching moment coefficient about the center of gravity
+(Cmeg ) of an aircraft is given by Cont =0.2—0.0215 @, where @ is the angle of attack of the
+aircraft. The contribution of the tail to the aircraft longitudinal stability
+(A) is stabilizing
+(B) is destabilizing
+(C) is nil
+(D) cannot be determined from the given information
+e
+Q.29
+The linearized dynamics of an aircraft (which has no large rotating components) in straight and level
+flight is governed by the equations
+dx _|[A] [8]]-
+peda A x
+at |[c] [D]
+where x =[u Wied OY Dp oF oy , LJ’ represents the transpose of a matrix, [A], [B], [C]
+and [D] are 4x4 matrices and [0] is the 4x4 null matrix. Which of the following is true ?
+(A) [4] #[0]; [8] [0]; [c]=[0]; [D] #[0]
+(B) [A]=[0]; [8] #[0]; [c] [0]; [D]=[0]
+(© [4]# [0]; [8]=[0]; [c]=[0]; [D] [0]
+(D) [4] #[0]; [8]=[0]; [c] #0}; [D]=[0]
+AE
+6/16AE
+u
+Q.30 The velocity vector of an aircraft along its body-fixed axis is given by Velyt. If V is the magnitude
+Ww
+of V , Gis the angle of attack and # is the angle of sideslip, which of the following set of relations is
+correct ?
+(A) u=Vsin Bcosa@; v=Vsin B; w=V cos Bsina
+(B) u=V cos Bcosa; v=V cos B; w=VcosBsina
+(C) u=Vcos Bcosa; v=V sin B; w=Vsin Bsing
+(D) u=V cos Bcosa; v=V sin B; w=Vcos Bsina
+Q.31 An aircraft of mass 2500 kg in straight and level flight at a constant speed of 100 m/s has available
+excess power of 1.0 x 10° W. The Steady rate of climb it can attain at that speed is
+(A) 100 m/s (B) 60 m/s (C) 40 m/s (D) 20 m/s
+Q.32 The acceleration due to gravity on the surface of Mars is 0.385 times that on earth, and the diameter of
+Mars is 0,532 times that of earth. The ratio of the escape velocity from the surface of Mars to the
+escape velocity from the surface of earth is approximately
+(A) 0.453 (B) 0.205 (C) 0.851 (D) 0.724
+Q.33 Which of the following statements are true for flow across a stationary normal shock ?
+P. Stagnation temperature stays constant.
+Q. Stagnation pressure decreases.
+R. Entropy increases.
+S. Stagnation pressure increases.
+T. Stagnation temperature increases.
+(A)P,Q,R (B)Q,R,S (C)R,S,T (D) S, T, P
+Q.34 A model airfoil in a wind tunnel that is Operating at 50 m/s develops a minimum pressure co-efficient
+of — 6.29 at some point on its upper surface. The local airspeed at that point is
+(A) 50 m/s (B) 125 m/s (C) 135 m/s (D) 150 m/s
+Q.35 A symmetrical airfoil section produces a lift coefficient of 0.53 at an angle of attack of 5 degrees
+measured from its chord line. An untwisted wing of elliptical planform and aspect ratio 6 is made of
+this airfoil. At an angle of attack of 5 degrees relative to its chordal plane, this wing would produce a
+lift coefficient of
+(A) 0.53 (B) 0.48 (C) 0.40 (D) 0.36
+AE
+7162009
+Consider an ideal flow of density 9 through a variable area duct as shown in the figure below :
+Q.36
+re
+i
+i
+i
+{
+i
+i
+i
+@)
+Let the cross-sectional areas at sections (1) and (2) be A, and A, respectively. The velocity measured
+at section (1) using a Pitot static probe is V,. Then the static pressure drop P,— P; is
+1 A 2 1 A? 2
+apc p| 1-—- IV, a) = pid ecetealV)
+( 4 | 1 (D) ma | 1
+1 Ae 1 A? 2
+C) —p| 14-4 |v? D) -—p| 14+ WV,
+Two vortices of the same strength and sign are placed a distance d apart as shown below. Assume that
+Q.37
+the vortices are free to move and the fluid is ideal.
+Le 1
+-s >,
+OF tp =
+1 2
+———
+d
+Which of the following statements is true ?
+i to finally merge and form one
+(A) Vortices 1 and 2 spiral inwards with an initial angular speed
+md?
+vortex of twice the strength.
+(B) Vortices 1 and 2 spiral inwards with an initial angular speed =a to finally merge and form one
+t
+vortex of twice the strength.
+d
+(C) Vortices 1 and 2 perpetually revolve about the midpoint P with radius of revolution 2 and angular
+eed ————.
+2nd?
+(D) Vortices 1 and 2 perpetually revolve about the midpoint P with radius of revolution 5 and angular
+speed a !
+nd
+The laminar boundary layer over a large flat plate held parallel to the flow is 7.2 mm thick at a point
+Q.38
+0.33 m downstream of the leading edge. If the free stream speed is increased by 50%, then the new
+boundary layer thickness at this location will be approximately
+(A) 10.8 mm (B) 8.8 mm (C) 5.9 mm (D) 4.8 mm
+AE2009 AE
+Q.39 Consider a simply supported beam of length 2L with an overhang of length L, loaded by an end
+moment M, as shown below.
+—)
+\\ Wy L
+q ZL
+The bending moment distribution for this beam is
+(A)
+(B)
+(C)
+ee.
+(D)
+a
+Q.40 For the spring-mass system shown below, the natural frequencies are
+k
+m, AAA, my,
+7 LFF ff
+(A) 0 and k(m +m) (B) 0 and ‘K(m +m)
+mm, 2mm
+(©) Oand |-_*& _ (D) O and |——* _
+(m, +my) 2(m, +m)
+Q.41 The buckling load for a simply supported column of rectangular cross section of dimensions
+1 cmx1.5 cmand length 0.5 m made of steel (E =210x10° N/m?) is approximately
+(A) 10 kN (B) 4kN (C) 23 kN (D) 46 kN
+AE 9/62009 AE
+Q.42 A wing root cross section is idealized using lumped areas (booms) as shown below.
+lcm lem?
+chord line >y
+0.025 mp
+lem? lcm
+mm ——
+0.5m
+The wing root bending moment in steady level flight is M, = 10 N-m. If the airplane flies at a load
+factor n = 3.5, the maximum bending stress at the root is
+(A) 1x10° N/m? (B) 3.5x10° N/m?
+(C) 7x10° N/m? (D) 0.286%10° N/m?
+Q.43 A uniform rigid bar of mass m = 1 kg and length L = 1 mis pivoted at A. It is supported by a spring of
+A
+stiffness k = 1 N/m and a viscous damper of damping constant C = 1 N-s/m, with a= }
+mL
+shown below. The moment of inertia of the rigid bar is Vi *
+3
+The system is
+(A) overdamped
+(B) underdamped with natural frequency @, =1 rad/s
+(C) critically damped
+(D) underdamped with natural frequency @, = 2 rad/s
+Q.44 A 2-celled tube with wall thickness 0.5 mm is subjected to a torque of 10 N-m. The resulting shear
+flows in the two cells are q; and q2 as shown below.
+40 mm.
+fig | 50mm
+La 50 mm
+The torque balance equation (Bredt-Batho formula) for this section leads to
+(A) q,— 42 = 2000 N/m (B) g, + 2q, = 2000 N/m
+(C) q, + gq = 2000 N/m (D) 2g, + 9, = 2000 N/m
+AE aAE
+nu
+Q.45 The value of the integral f . evaluated using the trapezoidal rule with two equal intervals is
+‘ 1+x+sinx
+approximately
+(A) 1.27 (B) 1.81 (C) 1.41 (D) 0.71
+ZaTeat
+Q.46 The product of the eigenvalues of the matrix] 1 3 1 | is
+1 14
+(A) 20 (B) 24 (C) 9 (D) 17
+Q.47 In the interval 1< x <2, the function f(x) = e"* +sin zx is
+(A) maximum at x = 1 (B) maximum at x = 2
+(C) maximum at x = 1.5 (D) monotonically decreasing
+Q.48 The inverse Laplace transform of F As) = ab is
+1
+(s+ 4)(s —3)
+(A) 3. Ming 3 3t (B) 3-4 4 3
+pe a
+a 7 7 ¥
+(C) See +o6% (D) 3M + oem
+7 7 7 7
+{ ; 1 2 3
+Q.49 The linear system of equations Ax = b where A = 24 and b= 3 has
+(A) no solution (B) infinitely many solutions
+i 1 i j 0.5
+(C) a unique solution x = 1 (D) a unique solution x = 0.5
+Q.50 The correct iterative scheme for finding the square root of a Positive real number R using the Newton
+Raphson method is
+(A) Xn = VR (B) Xn41 35 ay
+1 R
+2 he
+1 1
+() Xn41 =5 (Vin + Va) (D) X41 =5(VR+>,)
+AE2009
+Common Data Questions
+Common Data for Questions 51 and 52:
+The roots of the characteristic equation for the longitudinal dynamics of a certain aircraft are
+A, =-0.02 +0.2i; Ay =-0.02-0.2i; A, =-2.5+2.6i; Ay =-2.5-2.6i, where i=V-1.
+Q.51 The pair of eigenvalues that represent the phugoid mode is
+(A) A, and A; (B) A, and Ay (C) A; and A, (D) A, and A,
+Q.52 The short period damped frequency is
+(A) 2.6 rad/s (B) 0.2 rad/s (C) 2.5 rad/s (D) 0.02 rad/s
+Common Data for Questions 53 and 54:
+Consider the vector field A = ¢ y + Oy +(x + D)I+(Xe? + yk defined over the unit sphere
+x + y’ +27 =1.
+Q.53 _ The surface integral (taken over the unit sphere) of the component of A normal to the surface is
+(A) 2 (B) 1 (C) 0 (D) 42
+The magnitude of the component of A’ normal to the spherical surface at the point ( : is
+Let
+Q.54
+3 v3 v3
+sf 4
+1 2
+A) = B) =
+C) = D) =
+As ®) 3
+O35 O)
+Common Data for Questions 55 and 56:
+The partial differential equation for the torsional vibration of a shaft of length L, torsional rigidity GJ, and mass
+an _ 00 0°60 , :
+polar moment of inertia per unit length J, is 7 a =GJ ae , where @ is the twist.
+t Ix
+Q.55 If the shaft is fixed at both ends, the boundary conditions are:
+a 29! <0 ana 29] <0 (B) 6(0) =0 and @(L) =0
+=0 and 6(L)=
+ox x=0 ox x=L
+(C) oe =0 and 6(L)=0 (D) 6(0) =0 and i =0
+ax x=0 XN x=L,
+AE
+——2009 AE
+Q.56 Ifthe n™ mode shape of torsional vibration of the above shaft is sn( cal then the n™ natural
+frequency of vibration, i.e., ®,,, is given by
+nz |GJ (2n+1)x [Gs
+ate EVI @) 2L I
+A =—_,/—_— B =—_—_—_ _ /—
+_nt {GJ _ (n+l [G7
+C1 ee F si er ae
+Linked Answer Questions
+Statement for Linked Answer Questions 57 and 58:
+Air enters the combustor of a gas-turbine engine at a total temperature 7, of 500 K. The air stream is split into
+two parts: primary and secondary streams. The Primary stream reacts with fuel supplied at a fuel-air ratio of
+Q.5 The resulting combustion Products are then mixed with the Secondary air stream to obtain gas with total
+temperature of 1550 K at the turbine inlet. The fuel has a heating value of 42 MiJ/kg. The Specific heats of air
+and combustion products are taken asc, =1 kI/kg/K .
+Q.57 If the sensible enthalpy of fuel is neglected, the temperature of combustion Products from the reaction
+of primary air stream with fuel is approximately
+(A) 2100 K (B) 3200 K (C) 2600 K (D) 1800 K
+Q.58 The approximate ratio of mass flow Tates of the primary air stream to the secondary air stream required
+to achieve the turbine inlet total temperature of 1550 Kis
+(A) 2:1 (B) 1:2 (C) 1:1.5 (D) 1:1
+Statement for Linked Answer Questions 59 and 60:
+A piston compresses | kg of air inside a cylinder as shown
+Air =a
+The rate at which the piston does work on the air is 3000 W. At the same time, heat is being lost through the
+walls of the cylinder at a tate of 847.5 W.
+Q.59 After 10 seconds, the change in Specific internal energy of the air is
+(A) 21,525 I/kg (B) —21,525 kg (C) 30,000 I/kg (D) —8,475 I/kg
+Q.60 Given that the specific heats of air at constant Pressure and volume are Cp = 1004.5 I/kg-K and
+Cy =717.5 I/kg-K Tespectively, the Corresponding change in the temperature of the air is
+(A) 21.4K (B) -21.4K (C) 30K (D) -30K
+END OF THE QUESTION PAPER
+AE 13/16

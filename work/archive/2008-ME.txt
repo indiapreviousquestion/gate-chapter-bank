@@ -1,0 +1,730 @@
+2008
+MAIN PAPER — ME
+ME : MECHANICAL ENGINEERING
+Duration : Three Hours Maximum Marks :150
+Read the following instructions carefully
+This question paper contains 24 printed pages including pages for rough work. Please check all pages
+1.
+and report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified
+locations on the right half of the ORS.
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All the questions in this question paper are of objective type.
+Questions must be answered on Objective Response Sheet (ORS) by darkening the appropriate
+bubble (marked A, B, C, D) using HB pencil against the question number on the left hand side of the
+ORS. Each question has only one correct answer. In case you wish to change an answer, erase the
+old answer completely. More than one answer bubbled against a question will be treated as a wrong
+answer.
+Questions | through 20 are 1-mark questions and questions 21 through 85 are 2-mark questions.
+Questions 71 through 73 is one set of common data questions, questions 74 and 75 is another pair of
+common data questions. The question pairs (76, 77), (78, 79), (80, 81), (82, 83) and (84, 85) are
+questions with linked answers. The answer to the second question of the above pairs will depend on
+the answer to the first question of the pair. If the first question in the linked pair is wrongly answered
+or is un-attempted, then the answer to the second question in the pair will not be evaluated.
+Un-attempted questions will carry zero marks.
+NEGATIVE MARKING: For Q.1 to Q.20, 0.25 mark will be deducted for each wrong answer. For
+Q.21 to Q.75, 0.5 mark will be deducted for each wrong answer. For the pairs of questions with
+linked answers, there will be negative marks only for wrong answer to the first question, i.e. for Q.76,
+Q.78 , Q.80, Q.82 and Q.84, 0.5 mark will be deducted for each wrong answer. There is no negative
+marking for Q.77, Q.79, Q.81, Q.83 and Q.85.
+10.
+Calculator without data connectivity is allowed in the examination hall.
+Pi.
+Charts, graph sheets and tables are NOT allowed in the examination hall.
+12.
+Rough work can be done on the question paper itself. Additional blank pages are given at the end of
+the question paper for rough work.
+ME
+1/242008
+MAIN PAPER - ME
+Q. 1-Q. 20 carry one mark each.
+Q.1 inthe Taylor series expansion of e* about x = 2, the coefficient of (x — ay is
+(A) % B) 2%) © 0)
+4 2 4
+Q.2 Given that ¥+3x=0, and x(0)=1, x(0) =0, what is x (1)?
+(A) -0.99 (B) —0.16 (C) 0.16 (D) 0.99
+Q.3 Uae
+The value of lim a is
+x98 ( x- 8)
+1 1 1 1
+(A) 16 (B) 1D (C) 8 (D) rn
+A) — B) — Cc) - D) -—
+Q.4 Acoin is tossed 4 times. What is the probability of getting heads exactly 3 times?
+1 3 1 3
+A) = B) — (Cc) = D) —
+(A) 4 (B) 8 ) > (D) 4
+Q.5 9g) 14
+The matrix |3 0 6 | has one eigenvalue equal to 3. The sum of the other two eigenvalues is
+Ie in Np
+(A) p (B) p-l (C) p=2 (D) p-3
+Q.6 The divergence of the vector field (x-y)i+(y—x)j+(x+ yt z)k is
+(A)0 (B) 1 (C) 2 (D) 3
+Q.7 The transverse shear stress acting in a beam of rectangular cross-section, subjected to a transverse
+shear load, is
+(A) variable with maximum at the bottom of the beam
+(B) variable with maximum at the top of the beam
+(C) uniform
+(D) variable with maximum on the neutral axis
+Q.8 A rod of length ZL and diameter D is subjected to a tensile load P. Which of the following is
+sufficient to calculate the resulting change in diameter?
+(A) Young’s modulus
+(B) Shear modulus
+(C) Poisson’s ratio
+(D) Both Young’s modulus and shear modulus
+ME 2/242008
+MAIN PAPER ~ ME
+Q.9 A straight rod of length L(t), hinged at one end and freely extensible at the other end, rotates
+through an angle O(t) about the hinge. At time ¢, L(t)=1 m, L(t)=1 ms, A(t) =“ rad and
+A(t) =I rad/s. The magnitude of the velocity at the other end of the rod is
+(A) Im/s (B) V2 m/s (C)v3 ms (D) 2m/s
+Q.10 A cantilever type gate hinged at Q is shown in the figure. P and R are the centers of gravity of the
+cantilever part and the counterweight respectively. The mass of the cantilever part is 75 kg. The
+mass of the counterweight, for static balance, is
+eR °Q ep
+0.5m 2.0m
+(A) 75 kg (B) 150 kg (C) 225 kg (D) 300 kg
+Q.11 A planar mechanism has 8 links and 10 rotary joints. The number of degrees of freedom of the
+mechanism, using Gruebler’s criterion, is
+(A) 0 (B) 1 (C) 2 (D) 3
+Q.12 An axial residual compressive stress due to a manufacturing process is present on the outer surface
+of a rotating shaft subjected to bending. Under a given bending load, the fatigue life of the shaft in
+the presence of the residual compressive stress is
+(A) decreased
+(B) increased or decreased, depending on the external bending load
+(C) neither decreased nor increased
+(D) increased
+Q.13 2 moles of oxygen are mixed adiabatically with another 2 moles of oxygen in a mixing chamber, so
+that the final total pressure and temperature of the mixture become same as those of the individual
+constituents at their initial states. The universal gas constant is given as R. The change in entropy
+due to mixing, per mole of oxygen, is given by
+(A) -R In2 (B) 0 (C) Rin2 (D) R In4
+Q.14 For flow of fluid over a heated plate, the following fluid properties are known:
+viscosity = 0.001 Pa.s ; specific heat at constant pressure = 1kJ/kg.K ;
+thermal conductivity = 1 W/m.K.
+The hydrodynamic boundary layer thickness at a specified location on the plate is 1 mm. The
+thermal boundary layer thickness at the same location is
+(A) 0.001 mm (B) 0.01 mm (C) 1mm (D) 1000 mm
+ME
+3/242008
+MAIN PAPER ~ ME_
+Q.15
+For the continuity equation given by V-/ =0 to be valid, where V is the velocity vector, which
+one of the following is a necessary condition?
+(A) steady flow
+(B) irrotational flow
+(C) inviscid flow
+(D) incompressible flow
+Q.16
+Which one of the following is NOT a necessary assumption for the air-standard Otto cycle?
+(A) All processes are both internally as well as externally reversible.
+(B) Intake and exhaust processes are constant volume heat rejection processes.
+(C) The combustion process is a constant volume heat addition process.
+(D) The working fluid is an ideal gas with constant specific heats.
+Q.17
+In an M/M/I1 queuing system, the number of arrivals in an interval of length 7 is a Poisson random
+aT n
+variable (i.e. the probability of there being n arrivals in an interval of length 7 is sry" ). The
+n!
+probability density function f(z) of the inter-arrival time is given by
+-44; “At
+27-A ee =dj Dy) —_
+(A) A*(e*") (B) re (C) Ae (D) 7
+A set of 5 jobs is to be processed on a single machine. The processing time (in days) is given in the
+Q.18
+table below. The holding cost for each job is Rs. K per day.
+~
+ob Processing time
+AAD ov
+eH lrfolrolu
+A schedule that minimizes the total inventory cost is
+(A) T-S-Q-R-P (B) P-R-S-Q-T
+(C) T-R-S-Q-P (D) P-Q-R-S-T
+Q.19
+For generating a Coon’s surface we require
+g
+(A) a set of grid points on the surface
+(B) a set of grid control points
+(C) four bounding curves defining the surface
+(D) two bounding curves and a set of grid control points
+Q.20
+Internal gear cutting operation can be performed by
+(A) milling
+(B) shaping with rack cutter
+(C) shaping with pinion cutter
+(D) hobbing
+ME
+4/24MAIN PAPER — ME
+2008
+Q. 21 to Q.75 carry two marks each.
+Q.21 Consider the shaded triangular region P shown in the figure. What is || xydxdy ?
+iy
+P
+=e
+x
+1 z 7
+(A) 6 (B) 9 (C) 16 (D)
+A) = B) = ‘C)*— D) 1
+Q.22 The directional derivative of the scalar function f (x,y,z) =x" +2y’ + zat the point p=(1,1,2) in
+the direction of the vector @ = 3 —47 is
+(A) -4 (B) -2 (C) -1 (D) 1
+Q.23 For what value of @, if any, will the following system of equations in x, y and z have a solution?
+2x+3y=4
+x+ty+z=4
+x+2y-z=a
+(A) Any real number (B) 0 (C) 1 (D) There is no such value
+Q.24 Which of the following integrals is unbounded?
+ala e 1 o 1 1
+(A) J tan xdx (B) f dx (C) fre dx (D) [—a&
+; cae | if iors
+Q.25 : om cosz.
+The integral g f (2)dz evaluated around the unit circle on the complex plane for f(z) = is
+(A) 227i (B) 4zi (C) -2zi (D) 0
+Q The length of the curve yaa between x =Oand x=lis
+.26
+(A) 0.27 (B) 0.67 (Cc) 1 (D) 1.22
+Q.27 ~ tas 2 > he 1 1 .
+The eigenvectors of the matrix 02 are written in the form and b\" What is a+b?
+a
+1
+(A)0 (B) 3 (C) 1 (D) 2
+5/24
+MEMAIN PAPER ~ ME
+2008
+Q.28 af
+Let f = y'.What is at x=2,y=1?
+ox
+1
+(A) 0 (B) In 2 (C) 1 ©) ==
+In2
+Q.29 jtis given that y"+2y'+ y=0, (0) = 0, y(1) =0. What is y(0.5)?
+(C) 0.62 (D) 1.13
+(A) 0 (B) 0.37
+Q.30 The strain energy stored in the beam with flexural rigidity E7 and loaded as shown in the figure is
+L f
+ae ee ee
+PL 2P°L 4P°0C SPL
+SET @) SEI SEI ©) SEI
+A) —— B) —— o— D) ——
+Q.31 For the component loaded with a force F as shown in the figure, the axial stress at the corner point
+Pis
+:
+2b
+2b
+F(BL-b) F(3L+b) F(3L—4b) F(3L-2b)
+” 4b ® 4b° ms 4b _ 4b
+mm is subjected to an axial stress of 50 MPa. It is further
+Q.32 _ A solid circular shaft
+of diameter 100
+al stress experienced on the shaft is closest
+£10 KNm. The maximum princip:
+subjected to a torque 0:
+to
+(B) 82 MPa (C) 164 MPa (D) 204 MPa
+(A) 41 MPa
+6/24
+ME2008 MAIN PAPER — ME
+Q.33 A circular disk of radius R rolls without slipping at a velocity v. The magnitude of the velocity at
+point P (see figure) is :
+SIIDTIT IA.
+(A) V3v (B) V3v/2 (C) v/2 (D) 2v/V3
+Q.34 Consider a truss PQR loaded at P with a force F as shown in the figure.
+F
+4
+45° 30°
+2
+The tension in the member QR is
+(A) 0.5 F (B) 0.63 F (C) 0.73 F (D) 0.87 F
+Q.35 The natural frequency of the spring mass system shown in the figure is closest to
+m= 1.4kg
+k, = 4000 N/m k, = 1600 Nim
+(A) 8 Hz (B) 10 Hz (C) 12 Hz (D) 14 Hz
+ME 7/242008 MAIN PAPER — ME
+Q.36 The rod PQ of length Z and with flexural rigidity EJ is hinged at both ends. For what minimum
+force F is it expected to buckle?
+m El V27° El mwEl m El
+(A) 3 (B) “5 © 3 ©)
+y) B) ——_ °¢?) —=— D) ——-
+Q37 z —— F a h 70
+In a cam design, the rise motion is given by a simple harmonic motion (SHM) s = 3 ore
+where / is total rise, @ is camshaft angle, f is the total angle of the rise interval. The jerk is given
+by
+(A) a —cos a) (B) A in (=)
+2 B p2 \B
+(C) = hoo( (D) 2 hsin(
+2 3
+p 2 B p 2 B
+Q.38 A uniform rigid rod of mass m = 1 kg and length L = 1 m is hinged at its centre and laterally
+supported at one end by a spring of spring constant k = 300 N/m. The natural frequency ©, in rad/s
+is
+(A) 10 (B) 20 (C) 30 (D) 40
+Q.39 A compression spring is made of music wire of 2 mm diameter having a shear strength and shear
+modulus of 800 MPa and 80 GPa respectively. The mean coil diameter is 20 mm, free length is
+40 mm and the number of active coils is 10. If the mean coil diameter is reduced to 10 mm, the
+stiffness of the spring is approximately
+(A) decreased by 8 times (B) decreased by 2 times
+(C) increased by 2 times. (D) increased by 8 times.
+Q.40 A journal bearing has a shaft diameter of 40 mm and a length of 40 mm. The shaft is rotating at
+20 rad/s and the viscosity of the lubricant is 20 mPa.s. The clearance is 0.020 mm. The loss of
+torque due to the viscosity of the lubricant is approximately
+(A) 0.040 Nm (B) 0.252 Nm (C) 0.400 Nm (D) 0.652 Nm
+Q.41 A clutch has outer and inner diameters 100 mm and 40 mm respectively. Assuming a uniform
+pressure of 2 MPa and coefficient of friction of liner material 0.4, the torque carrying capacity of
+the clutch is
+(A) 148 Nm (B) 196 Nm (C) 372 Nm (D) 490 Nm
+ME 8/242008
+MAIN PAPER — ME
+A spur gear has a module of 3 mm, number of teeth 16, a face width of 36 mm and a pressure angle
+Q.42
+of 20°. It is transmitting a power of 3 kW at 20 rev/s. Taking a velocity factor of 1.5, and a form
+factor of 0.3, the stress in the gear tooth is about
+(A) 32 MPa (B) 46 MPa (C) 58 MPa (D) 70 MPa
+Q.43
+Match the type of gears with their most appropriate description.
+Type of gear Description
+Helical Axes non parallel and non intersecting
+iwi l—
+alzlo|s
+Spiral Bevel Axes parallel and teeth are inclined to the axis
+Hypoid Axes parallel and teeth are parallel to the axis
+Rack and pinion Axes are perpendicular and intersecting, and teeth are
+inclined to the axis
+wn
+Axes are perpendicular and used for large speed reduction
+a
+Axes parallel and one of the gears has infinite radius
+(A) P-2, Q- 4, R- 1, S- 6 (B) P-1, Q- 4, R- 5, S- 6
+(C) P-2, Q- 6, R- 4, S- 2 (D) P-6, Q- 3, R- 1, S-5
+A gas expands in a frictionless piston-cylinder arrangement. The expansion process is very slow,
+Q.44
+and is resisted by an ambient pressure of 100 kPa. During the expansion process, the pressure of the
+system (gas) remains constant at 300 kPa. The change in volume of the gas is 0.01 m’. The
+maximum amount of work that could be utilized from the above process is
+(A) 0 kJ (B) 1 kJ (C) 2kJ (D) 3 kJ
+Q.45
+The logarithmic mean temperature difference (LMTD) of a counterflow heat exchanger is 20°C.
+The cold fluid enters at 20°C and the hot fluid enters at 100°C. Mass flow rate of the cold fluid is
+twice that of the hot fluid. Specific heat at constant pressure of the hot fluid is twice that of the cold
+fluid. The exit temperature of the cold fluid
+(A) is 40°C (B) is 60°C (C) is 80°C (D) cannot be determined
+Q.46
+A two dimensional fluid element rotates like a rigid body. At a point within the element, the
+pressure is 1 unit. Radius of the Mohr’s circle, characterizing the state of stress at that point, is
+(A) 0.5 unit (B) 0 unit (C) 1 unit (D) 2 units
+ME
+9/24MAIN PAPER — ME
+2008
+Q.47 A cyclic device operates between three thermal reservoirs, as shown in the figure. Heat is
+transferred to/from the cyclic device. It is assumed that heat transfer between each thermal reservoir
+and the cyclic device takes place across negligible temperature difference. Interactions between the
+cyclic device and the respective thermal reservoirs that are shown in the figure are all in the form of
+heat transfer.
+1000 K 500 K 300 K
+The cyclic device can be
+(A) a reversible heat engine
+(B) a reversible heat pump or a reversible refrigerator
+(C) an irreversible heat engine
+(D) an irreversible heat pump or an irreversible refrigerator
+Q.48 A balloon containing an ideal gas is initially kept in an evacuated and insulated room. The balloon
+ruptures and the gas fills up the entire room. Which one of the following statements is TRUE at the
+end of above process?
+(A) The internal energy of the gas decreases from its initial value, but the enthalpy remains constant
+(B) The internal energy of the gas increases from its initial value, but the enthalpy remains constant
+(C) Both internal energy and enthalpy of the gas remain constant
+(D) Both internal energy and enthalpy of the gas increase
+Q.49 A rigid, insulated tank is initially evacuated. The tank is connected with a supply line through
+which air (assumed to be ideal gas with constant specific heats) passes at | MPa, 350°C. A valve
+connected with the supply line is opened and the tank is charged with air until the final pressure
+inside the tank reaches 1 MPa. The final temperature inside the tank
+Air supply
+line
+Valve
+Tank
+(A) is greater than 350°C
+(B) is less than 350°C
+(C) is equal to 350°C
+(D) may be greater than, less than, or equal to 350°C, depending on the volume of the tank
+ME 10/242008
+MAIN PAPER ~ ME
+Q.50
+For the three-dimensional object shown in the figure below, five faces are insulated. The sixth face
+(PQRS), which is not insulated, interacts thermally with the ambient, with a convective heat
+transfer coefficient of 10 W/m’.K. The ambient temperature is 30°C. Heat is uniformly generated
+inside the object at the rate of 100 W/m*. Assuming the face PQRS to be at uniform temperature, its
+steady state temperature is
+Q F
+Pp
+r 4 |
+Ss
+(A) 10°C (B) 20°C (C) 30°C (D) 40°C
+Water, having a density of 1000 kg/m’, issues from a nozzle with a velocity of 10 m/s and the jet
+Q.51
+strikes a bucket mounted on a Pelton wheel. The wheel rotates at 10 rad/s. The mean diameter of
+the wheel is 1 m. The jet is split into two equal streams by the bucket, such that each stream is
+deflected by 120°, as shown in the figure, Friction in the bucket may be neglected. Magnitude of the
+torque exerted by the water on the wheel, per unit mass flow rate of the incoming jet, is
+Deflected jet
+120°
+Incoming jet
+420°
+Deflected jet
+(A) 0 (N.m)/(kg/s) (B) 1.25 (N.m)kg/s)  (C) 2.5 (N.m)kg/s)_——(D) 3.75 (N.m)/(kg/s)
+Q.52
+A thermal power plant operates on a regenerative cycle with a single open feedwater heater, as
+shown in the figure. For the state points shown, the specific enthalpies are: 4; = 2800 kJ/kg and
+hz = 200 kJ/kg. The bleed to the feedwater heater is 20% of the boiler steam generation rate. The
+specific enthalpy at state 3 is
+Boiler Boiler
+feed pump
+) Condenser a
+Open feedwater Condensate
+heater extraction
+pump
+(A) 720 kJ/kg (B) 2280 ki/kg (C) 1500 kI/kg (D) 3000 kJ/kg
+ME
+11/24MAIN PAPER ~ ME
+Moist air at a pressure of 100 kPa is compressed to 500 kPa and then cooled to 35°C in an
+Q.53
+aftercooler. The air at the entry to the aftercooler is unsaturated and becomes just saturated at the
+exit of the aftercooler. The saturation pressure of water at 35°C is 5.628 kPa. The partial pressure
+of water vapour (in kPa) in the moist air entering the compressor is closest to
+(A) 0.57 (B) 1.13 (C) 2.26 (D) 4.52
+A hollow enclosure is formed between two infinitely long concentric cylinders of radii 1 m and
+Q.54
+2 m, respectively. Radiative heat exchange takes place between the inner surface of the larger
+cylinder (surface-2) and the outer surface of the smaller cylinder (surface-1). The radiating
+surfaces are diffuse and the medium in the enclosure is non-participating. The fraction of the
+thermal radiation leaving the larger surface and striking itself is
+Surface-1
+Surface-2
+(A) 0.25 (B) 0.5 (C) 0.75 (D) 1
+Air (at atmospheric pressure) at a dry bulb temperature of 40°C and wet bulb temperature of 20°C is
+Q.55
+humidified in an air washer operating with continuous water recirculation. The wet bulb depression
+(i.e. the difference between the dry and wet bulb temperatures) at the exit is 25% of that at the inlet.
+The dry bulb temperature at the exit of the air washer is closest to
+(A) 10°C (B) 20°C (C) 25°C (D) 30°C
+Steady two-dimensional heat conduction takes place in the body shown in the figure below. The
+Q.56
+normal temperature gradients over surfaces P and Q can be considered to be uniform. The
+temperature gradient wa surface Q is equal to 10 K/m. Surfaces P and Q are maintained at
+T
+x
+constant temperatures as shown in the figure, while the remaining part of the boundary is insulated.
+oT oT
+The body has a constant thermal conductivity of 0.1 W/m.K. The values of — and —— at surface
+Ox
+P are
+y
+Surface Q, 0°C
+Surface P, 100°C
+x
+(a) = 20 Kim, SE 0. Kin ey 0 Kim, oF .10'Kin
+ox oy ox
+© oe =10 Kim, of AoGin wy oe =0K/m, oT 20 Kim
+Ox oy Ox oy
+12/24
+MEMAIN PAPER ~ ME
+2008
+In a steady state steady flow process taking place in a device with a single inlet and a single outlet,
+Q.57
+outlet
+the work done per unit mass flow rate is given by w=— J vdp , where v is the specific volume
+inlet
+and p is the pressure. The expression for w given above
+(A) is valid only if the process is both reversible and adiabatic
+(B) is valid only if the process is both reversible and isothermal
+(C) is valid for any reversible process
+outlet
+(D) is incorrect; it must be w= j pdv
+inlet
+For the standard transportation linear programme with mm sources and n destinations and total supply
+Q.58
+equaling total demand, an optimal solution (lowest cost) with the smallest number of non-zero
+x, values (amounts from source to destination /) is desired. The best upper bound for this number
+1s
+(A) mn (B) 2(m+n) (C) m+n (D) m+n-1
+Q.59
+A moving average system is used for forecasting weekly demand. F,(t) and F,(¢) are sequences
+of forecasts with parameters m, and m,, respectively, where m, and m, (m,>m,) denote the
+numbers of weeks over which the moving averages are taken. The actual demand shows a step
+increase from d, to d, ata certaintime. Subsequently,
+(A) neither F,(t) nor F,(t) will catch up with the value d,
+(B) both sequences F,(t)and F(t) will reach d, in the same period
+(C) F,(t) will attain the value d, before F,(t)
+(D) F,(t) will attain the value d, before F,(¢)
+For the network below, the objective is to find the length of the shortest path from node P to node
+Q.60
+G. Let dj be the length of directed arc from node i to node j.
+Let s,be the length of the shortest path from P to node j. Which of the following equations can be
+used to find s, ?
+(A) 54 = Min{so,5,}
+(B) 5g = Min{sy —dog.5p —dec}
+(C) 8g = Min{sg +dog,52 + ac}
+(D) 5, = Min{dg¢.dac}
+13/24
+ME2008
+MAIN PAPER - ME-
+Q.61 The product structure of an assembly P is shown in the figure.
+P
+Assembly
+Q R
+Sub-assembly
+s R
+Estimated demand for end product P is as follows:
+Week 1 2 3 4 5 6
+Demand | 1000 1000 1000 1000 1200 1200
+Ignore lead times for assembly and sub-assembly. Production capacity (per week) for component R
+is the bottleneck operation. Starting with zero inventory, the smallest capacity that will ensure a
+feasible production plan up to week 6 is
+(A) 1000 (B) 1200 (C) 2200 (D) 2400
+Q.62 One tooth of a gear having 4 module and 32 teeth is shown in the figure. Assume that the gear tooth
+and the corresponding tooth space make equal intercepts on the pitch circumference. The
+dimensions ‘a’ and ‘bh’, respectively, are closest to
+a
+Pitch Patton. b
+(A) 6.08 mm, 4 mm (B) 6.48 mm, 4.2 mm
+(C) 6.28 mm, 4.3 mm (D) 6.28 mm, 4.1 mm
+Q.63 While cooling, a cubical casting of side 40 mm undergoes 3%, 4% and 5% volume shrinkage
+during the liquid state, phase transition and solid State, respectively. The volume of metal
+compensated from the riser is
+(A) 2% (B) 7% (C) 8% (D) 9%
+Q.64 Ina single point turning tool, the side rake angle and orthogonal rake angle are equal. @ is the
+principal cutting edge angle and its range is 0° < @ < 90°. The chip flows in the orthogonal plane.
+The value of g is closest to
+(A) 0° (B) 45° (C) 60° (D) 90°
+Q.65 A researcher conducts electrochemical machining (ECM) on a binary alloy (density 6000 kg/m’) of
+iron (atomic weight 56, valency 2) and metal P (atomic weight 24, valency 4), Faraday’s constant =
+96500 coulomb/mole. Volumetric material removal rate of the alloy is 50 mm*/s at a current of
+2000 A. The percentage of the metal P in the alloy is closest to
+(A) 40 (B) 25 (C) 15 (D) 79
+ME
+14/242008
+MAIN PAPER ~ ME
+Q.66
+In a single pass rolling operation, a 20 mm thick plate with plate width of 100 mm, is reduced to 18
+mm. The roller radius is 250 mm and rotational speed is 10 rpm. The average flow stress for the
+plate material is 300 MPa. The power required for the rolling operation in kW is closest to
+(A) 15.2 (B) 18.2 (C) 30.4 (D) 45.6
+Q.67
+In arc welding of a butt joint, the welding speed is to be selected such that highest cooling rate is
+achieved. Melting efficiency and heat transfer efficiency are 0.5 and 0.7, respectively. The area of
+the weld cross section is 5 mm/ and the unit energy required to melt the metal is 10 J/mm’. If the
+welding power is 2 kW, the welding speed in mnvs is closest to
+(A) 4 (B) 14 (C) 24 (D) 34
+Q.68
+In the deep drawing of cups, blanks show a tendency to wrinkle up around the periphery (flange).
+The most likely cause and remedy of the phenomenon are, respectively,
+(A) Buckling due to circumferential compression; Increase blank holder pressure
+(B) High blank holder pressure and high friction; Reduce blank holder pressure and apply lubricant
+(C) High temperature causing increase in circumferential length; Apply coolant to blank
+(D) Buckling due to circumferential compression; decrease blank holder pressure
+Q.69
+The figure shows an incomplete schematic of a conventional lathe to be used for cutting threads
+with different pitches. The speed gear box U, is shown and the feed gear box U, is to be placed. P,
+Q, R and S denote locations and have no other significance. Changes in U, should NOT affect the
+pitch of the thread being cut and changes in U, should NOT affect the cutting speed.
+Spindle
+Te Leal. Workpiece | __
+Poe wt) Ro aS
+E © EAN ~ Fda —Lead screw
+The correct connections and the correct placement of U, are given by
+(A) Q and E are connected. U, is placed between P and Q.
+(B) S and E are connected. U, is placed between R and S.
+(C) Qand E are connected. U, is placed between Q and E.
+(D) S and E are connected. U, is placed between S and E.
+ME
+15/24MAIN PAPER — ME
+2008
+Q.70 A displacement sensor (a dial indicator) measures the lateral displacement of a mandrel mounted on
+the taper hole inside a drill spindle. The mandrel axis is an extension of the drill spindle taper hole
+axis and the protruding portion of the mandrel surface is perfectly cylindrical. Measurements are
+taken with the sensor placed at two positions P and Q as shown in the figure. The readings are
+recorded as Ry = maximum deflection minus minimum deflection, corresponding to sensor position
+at X, over one rotation.
+drill
+spindle a
+mandrel ——> ;
+drill table |
+TITTITTITTITIT7
+IfR, = Rg > 0, which one of the following would be consistent with the observation?
+(A) The drill spindle rotational axis is coincident with the drill spindle taper hole axis
+(B) The drill spindle rotational axis intersects the drill spindle taper hole axis at point P
+(C) The drill spindle rotational axis is parallel to the drill spindle taper hole axis
+(D) The drill spindle rotational axis intersects the drill spindle taper hole axis at point Q
+ME2008
+MAIN PAPER ~ ME
+Common Data Questions
+Common Data for Questions 71, 72 and 73:
+In the figure shown, the system is a pure substance kept in a piston-cylinder arrangement. The system is
+initially a two-phase mixture containing 1 kg of liquid and 0.03 kg of vapour at a pressure of 100 kPa.
+Initially, the piston rests on a set of stops, as shown in the figure. A pressure of 200 kPa is required to
+exactly balance the weight of the piston and the outside atmospheric pressure. Heat transfer takes place into
+the system until its volume increases by 50%. Heat transfer to the system occurs in such a manner that the
+piston, when allowed to move, does so in a very slow (quasi-static / quasi-equilibrium) process. The
+thermal reservoir from which heat is transferred to the system has a temperature of 400°C. Average
+temperature of the system boundary can be taken as 175°C. The heat transfer to the system is 1 kJ, during
+which its entropy increases by 10 J/K.
+|
+Atmospheric
+pressure
+Piston
+Stop
+Specific volumes of liquid (v,) and vapour ( v, ) phases, as well as values of saturation temperatures, are
+given in the table below.
+Pressure (kPa) Saturation vy (m*/kg) v, (m’/kg)
+temperature,
+f ME fat ©)
+100 100 0.001 0.1
+200 200 0.0015 0.002
+Q.71 At the end of the process, which one of the following situations will be true?
+(A) superheated vapour will be left in the system
+(B) no vapour will be left in the system
+(C) a liquid + vapour mixture will be left in the system
+(D) the mixture will exist at a dry saturated vapour state
+Q.72 _ The work done by the system during the process is
+(A) 0.1 kJ
+(B) 0.2 kJ (C) 0.3 kJ (D) 0.4 kJ
+Q.73 The net entropy generation (considering the system and the thermal reservoir together) during the
+process is closest to
+(A) 7.5K
+(B) 7.7 WK
+(C) 8.5 JK
+(D) 10J/K
+ME
+17/242008
+MAIN PAPER ~ ME
+Common Data for Questions 74 and 75
+Consider the Linear Programme (LP)
+Max 4x+6y
+subject to
+3x+2y <6
+2x+3y <6
+x,y20
+Q.74 After introducing slack variables s and t, the initial basic feasible solution is represented by the
+tableau below (basic variables are s = 6 and ¢=6, and the objective function value is 0).
+4 -6 0 0 [0
+Ss 3 2 1 0 [6
+t 2 3 0 1 6
+x y 8 t RHS
+After some simplex iterations, the following tableau is obtained
+0 0 0 2 12
+5 5/3 0 1 -1/3_ | 2
+2/3 1 0 1/3 2
+x y s t RHS
+From this, one can conclude that
+(A) the LP has a unique optimal solution
+(B) the LP has an optimal solution that is not unique
+(C) the LP is infeasible
+(D) the LP is unbounded
+Q.75
+The dual for the LP in Q 74 is
+(A) Min 6u+6v (B) Max 6u +6v
+subject to subject to
+3u+2v>4 3u+2v<4
+2u+3v>6 2u+3v <6
+u,v>0 u,v>0
+(C) Max 4u+6y (D) Min 4u +6y
+subject to subject to
+3u+2v>6 3u+2v<6
+2u+3v>6 2u+3v <6
+u,v>0 u,v>0
+ME
+18/242008 MAIN PAPER ~- ME
+Linked Answer Questions: Q.76 to Q.85 carry two marks each.
+Statement for Linked Answer Questions 76 and 77:
+A cylindrical container of radius R = 1 m, wall thickness 1 mm is filled with water up to a depth of 2 m and
+suspended along its upper rim. The density of water is 1000 kg/m’ and acceleration due to gravity is
+10 m/s*. The self-weight of the cylinder is negligible. The formula for hoop stress in a thin-walled cylinder
+can be used at all points along the height of the cylindrical container.
+Ww ON br ed
+1mm
+x
+1m
+Yv
+'
+|— 2k» —4
+Q.76 The axial and circumferential stress (o, ,@,) experienced by the cylinder wall at mid-depth (1 m
+as shown) are
+(A) (10, 10) MPa (B) (5, 10) MPa (C) (10, 5) MPa (D) (5, 5) MPa
+Q.77 If the Young’s modulus and Poisson’s ratio of the container material are 100 GPa and 0.3,
+respectively, the axial strain in the cylinder wall at mid-depth is
+(A) 2x10° (B) 6x107 (C) 7x10% (D) 1.2x107
+Statement for Linked Answer Questions 78 and 79:
+A steel bar of 10 x 50 mm is cantilevered with two M 12 bolts (P and Q) to support a static load of 4 KN as
+shown in the figure.
+100, 400 100, 1.7m
+| |
+in
+pS
+| i
+|
+i ee eee)
+PO ig
+Sa
+4kN
+Q.78 The primary and secondary shear loads on bolt P, respectively, are
+(A) 2 KN, 20 kN (B) 20 KN, 2 kN (C) 20 KN, 0 KN (D) 0 KN, 20 kN
+Q.79 The resultant shear stress on bolt P is closest to
+(A) 132 MPa (B) 159 MPa (C) 178 MPa (D) 195 MPa
+ME 19/242008 MAIN PAPER — ME
+Statement for Linked Answer Questions 80 and 81:
+The gap between a moving circular plate and a stationary surface is being continuously reduced, as the
+circular plate comes down at a uniform speed V towards the stationary bottom surface, as shown in the
+figure. In the process, the fluid contained between the two plates flows out radially. The fluid is assumed
+to be incompressible and inviscid.
+R Moving
+ae circular plate
+& Lp
++ :
+V
+wy
+ALLL SIR
+Stationary
+surface
+Q.80 The radial velocity v, at any radius r, when the gap width is h, is
+Vr Vr 2Vh Vh
+4, B) v, => Ov.2— @) ¥, ==
+A) v, =— B) v, =— ~ (iv. — D) v, =—
+Q.81 The radial component of the fluid acceleration at r = R is
+3V°R VPR V?R Vrh
+“ 2h?
+A
+> B Cc) — D =
+4h? " 4h? ©) ®) 4R°
+Statement for Linked Answer Questions 82 and 83:
+Orthogonal turning is performed on a cylindrical workpiece with shear strength of 250 MPa. The
+following conditions are used: cutting velocity is 180 m/min, feed is 0.20 mm/rev, depth of cut is 3 mm,
+chip thickness ratio = 0.5. The orthogonal rake angle is 7°. Apply Merchant’s theory for analysis.
+Q.82 The shear plane angle (in degrees) and the Shear force respectively are
+(A) 52 ; 320 N (B) 52 ; 400 N (C) 28 ; 400 N (D) 28 ; 320N
+Q.83 The cutting and frictional forces, respectively, are
+(A) 568 N ; 387 N (B) 565N ; 381 N (C) 440N; 342N (D) 480 N; 356N
+ME : 20/242008 MAIN PAPER — ME
+Statement for Linked Answer Questions 84 and 85:
+In the feed drive of a Point-to-Point open loop CNC drive, a stepper motor rotating at 200 steps/rev drives
+a table through a gear box and lead screw-nut mechanism (pitch = 4 mm, number of starts = 1). The gear
+) is given byU ir The stepper motor (driven by voltage pulses
+man. |e Output rotational speed
+1
+Input rotational speed
+from a pulse generator) executes 1 step/pulse of the pulse generator. The frequency of the pulse train from
+the pulse generator is f= 10,000 pulses per minute.
+i= Table if
+Pulse
+ms peng pr em ties AIS fs —_
+(Generator
+Lead screw
+Q.84 The Basic Length Unit (BLU), i.e., the table movement corresponding to 1 pulse of the pulse
+generator, is
+(A) 0.5 microns (B) 5 microns (C) 50 microns (D) 500 microns
+Q.85 A customer insists on a modification to change the BLU of the CNC drive to 10 microns without
+changing the table speed. The modification can be accomplished by
+1 :
+(A) changing U to 3 and reducing f to 4
+1
+(B) changing U to 3 and increasing f to 2f
+(C) changing U to ; and keeping f unchanged
+(D) keeping U unchanged and increasing f to 2f
+END OF THE QUESTION PAPER
+ME 21/24

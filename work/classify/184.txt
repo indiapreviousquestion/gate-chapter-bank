@@ -1,0 +1,1270 @@
+GATE 2022 General Aptitude (GA)
+Q.1 – Q.5 Carry ONE mark each.
+
+
+Q.1        Inhaling the smoke from a burning _________ could _________ you quickly.
+
+
+      (A) tire / tier
+
+
+      (B) tire / tyre
+
+
+      (C) tyre / tire
+
+
+      (D) tyre / tier
+
+
+
+
+Q.2        A sphere of radius 𝑟 cm is packed in a box of cubical shape.
+
+           What should be the minimum volume (in cm3 ) of the box that can enclose the
+           sphere?
+
+
+      (A) 𝑟
+          8
+
+
+      (B) 𝑟
+
+
+      (C) 2𝑟
+
+
+      (D) 8𝑟
+
+
+
+
+                                                                     Page 1
+Q.3       Pipes P and Q can fill a storage tank in full with water in 10 and 6 minutes,
+          respectively. Pipe R draws the water out from the storage tank at a rate of 34
+          litres per minute. P, Q and R operate at a constant rate.
+
+          If it takes one hour to completely empty a full storage tank with all the pipes
+          operating simultaneously, what is the capacity of the storage tank (in litres)?
+
+
+      (A) 26.8
+
+
+      (B) 60.0
+
+
+      (C) 120.0
+
+
+      (D) 127.5
+
+
+
+
+                                                                      Page 2
+Q.4       Six persons P, Q, R, S, T and U are sitting around a circular table facing the
+          center not necessarily in the same order. Consider the following statements:
+
+             P sits next to S and T.
+             Q sits diametrically opposite to P.
+             The shortest distance between S and R is equal to the shortest distance
+              between T and U.
+
+          Based on the above statements, Q is a neighbor of
+
+
+      (A) U and S
+
+
+      (B) R and T
+
+
+      (C) R and U
+
+
+      (D) P and S
+
+
+
+
+                                                                      Page 3
+Q.5       A building has several rooms and doors as shown in the top view of the building
+          given below. The doors are closed initially.
+
+          What is the minimum number of doors that need to be opened in order to go
+          from the point P to the point Q?
+
+
+
+
+      (A) 4
+
+
+      (B) 3
+
+
+      (C) 2
+
+
+      (D) 1
+
+
+
+
+                                                                   Page 4
+Q. 6 – Q. 10 Carry TWO marks each.
+
+
+
+
+Q.6        Rice, a versatile and inexpensive source of carbohydrate, is a critical component
+           of diet worldwide. Climate change, causing extreme weather, poses a threat to
+           sustained availability of rice. Scientists are working on developing Green Super
+           Rice (GSR), which is resilient under extreme weather conditions yet gives higher
+           yields sustainably.
+
+           Which one of the following is the CORRECT logical inference based on the
+           information given in the above passage?
+
+
+      (A) GSR is an alternative to regular rice, but it grows only in an extreme weather
+
+
+      (B) GSR may be used in future in response to adverse effects of climate change
+
+
+      (C) GSR grows in an extreme weather, but the quantity of produce is lesser than
+           regular rice
+
+
+      (D) Regular rice will continue to provide good yields even in extreme weather
+
+
+
+
+                                                                      Page 5
+            A game consists of spinning an arrow around a stationary disk as shown below.
+Q.7
+            When the arrow comes to rest, there are eight equally likely outcomes. It could
+            come to rest in any one of the sectors numbered 1, 2, 3, 4, 5, 6, 7 or 8 as shown.
+
+            Two such disks are used in a game where their arrows are independently spun.
+
+            What is the probability that the sum of the numbers on the resulting sectors upon
+            spinning the two disks is equal to 8 after the arrows come to rest?
+
+
+
+
+      (A)    1
+            16
+
+
+      (B)    5
+            64
+
+
+      (C)    3
+            32
+
+
+      (D)    7
+            64
+
+
+                                                                         Page 6
+Q.8       Consider the following inequalities.
+
+             (i)      3𝑝 − 𝑞 < 4
+             (ii)     3𝑞 − 𝑝 < 12
+
+          Which one of the following expressions below satisfies the above two
+          inequalities?
+
+
+      (A) 𝑝 + 𝑞 < 8
+
+
+      (B) 𝑝 + 𝑞 = 8
+
+
+      (C) 8 ≤ 𝑝 + 𝑞 < 16
+
+
+      (D) 𝑝 + 𝑞 ≥ 16
+
+
+
+
+                                                                   Page 7
+Q.9        Given below are three statements and four conclusions drawn based on the
+           statements.
+
+           Statement 1: Some engineers are writers.
+
+           Statement 2: No writer is an actor.
+
+           Statement 3: All actors are engineers.
+
+
+
+
+           Conclusion I: Some writers are engineers.
+
+           Conclusion II: All engineers are actors.
+
+           Conclusion III: No actor is a writer.
+
+           Conclusion IV: Some actors are writers.
+
+           Which one of the following options can be logically inferred?
+
+
+      (A) Only conclusion I is correct
+
+
+      (B) Only conclusion II and conclusion III are correct
+
+
+      (C) Only conclusion I and conclusion III are correct
+
+
+      (D) Either conclusion III or conclusion IV is correct
+
+
+
+
+                                                                     Page 8
+Q.10         Which one of the following sets of pieces can be assembled to form a square
+             with a single round hole near the center? Pieces cannot overlap.
+
+
+       (A)
+
+
+
+
+       (B)
+
+
+
+
+       (C)
+
+
+
+
+       (D)
+
+
+
+
+                                                                       Page 9
+GATE 2022 Instrumentation Engineering (IN)
+Q.11 – Q.35 Carry ONE mark Each
+MCQ
+
+Q.11    The input 𝑥(𝑡) to a system is related to its output 𝑦(𝑡) as
+
+                                𝑑𝑦(𝑡)
+                                      + 𝑦(𝑡) = 3𝑥(𝑡 − 3)𝑢(𝑡 − 3)
+                                 𝑑𝑡
+        Here 𝑢(𝑡) represents a unit-step function.
+        The transfer function of this system is ________
+
+
+(A)     𝑒
+        𝑠+3
+
+(B)     3𝑒
+        𝑠+1
+
+(C)     3𝑒 ( ⁄ )
+         𝑠+1
+
+(D)     𝑒 (⁄ )
+         𝑠+3
+
+
+
+
+Q.12    A pneumatic nozzle-flapper system is conventionally used to convert ________
+
+
+(A)     Small changes in flapper’s velocity to large changes in output temperature
+
+
+(B)     Small changes in flapper’s displacement to large changes in output temperature
+
+
+(C)     Small changes in flapper’s velocity to large changes in output pressure
+
+
+(D)     Small changes in flapper’s displacement to large changes in output pressure
+
+
+
+
+                                          Page 10
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.13   A periodic function 𝑓(𝑥), with period 2, is defined as
+
+                 −1 − 𝑥    −1 ≤ 𝑥 < 0
+       𝑓(𝑥) =
+                 1−𝑥        0<𝑥≤1
+       The Fourier series of this function contains ________
+
+
+(A)    Both cos (𝑛𝜋𝑥) and sin (𝑛𝜋𝑥) where 𝑛 = 1, 2, 3, …
+
+
+(B)    Only sin (𝑛𝜋𝑥) where 𝑛 = 1, 2, 3, …
+
+
+(C)    Only cos (𝑛𝜋𝑥) where 𝑛 = 1, 2, 3, …
+
+
+(D)    Only cos (2𝑛𝜋𝑥) where 𝑛 = 1, 2, 3, …
+
+
+
+
+Q.14   The output of a system 𝑦(𝑡) is related to its input 𝑥(𝑡) according to the relation
+       𝑦(𝑡) = 𝑥(𝑡) sin(2𝜋𝑡). This system is ________
+
+
+(A)    Linear and time-variant
+
+
+(B)    Non-linear and time-invariant
+
+
+(C)    Linear and time-invariant
+
+
+(D)    Non-linear and time-variant
+
+
+
+
+                                          Page 11
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.15   A unity-gain negative-feedback control system has a loop-gain 𝐿(𝑠) given by
+
+                                       𝐿(𝑠) =
+                                                   (    )
+
+       The closed-loop system is ________
+
+
+(A)    Causal and stable
+
+
+(B)    Causal and unstable
+
+
+(C)    Non-causal and stable
+
+
+(D)    Non-causal and unstable
+
+
+
+
+Q.16   A sinusoidal carrier wave with amplitude 𝐴 and frequency 𝑓 is amplitude
+       modulated with a message signal 𝑚(𝑡) having frequency 0 < 𝑓 ≪ 𝑓 to generate
+       the modulated wave 𝑠(𝑡) given by
+
+                                 𝑠(𝑡) = 𝐴 [1 + 𝑚(𝑡)]cos (2𝜋𝑓 𝑡)
+
+       The message signal that can be retrieved completely using
+       envelope detection is ________
+
+
+(A)    𝑚(𝑡) = 0.5 cos(2𝜋𝑓 𝑡)
+
+
+(B)    𝑚(𝑡) = 1.5 sin(2𝜋𝑓 𝑡)
+
+
+(C)    𝑚(𝑡) = 2 sin(4𝜋𝑓 𝑡)
+
+
+(D)    𝑚(𝑡) = 2 cos (4𝜋𝑓 𝑡)
+
+
+
+
+                                         Page 12
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.17   A Hall sensor is based on the principle of ________
+
+
+(A)    Photoelectric effect
+
+
+(B)    Seebeck effect
+
+
+(C)    Piezoelectric effect
+
+
+(D)    Lorentz force
+
+
+
+
+Q.18   A signal 𝑥(𝑡) is band-limited between 100 Hz and 200 Hz.
+       A signal 𝑦(𝑡) is related to 𝑥(𝑡) as follows:
+
+                                       𝑦(𝑡) = 𝑥(2𝑡 − 5)
+
+       The statement that is always true is________
+
+
+(A)    𝑦(𝑡) is band-limited between 50 Hz and 100 Hz
+
+
+(B)    𝑦(𝑡) is band-limited between 100 Hz and 200 Hz
+
+
+(C)    𝑦(𝑡) is band-limited between 200 Hz and 400 Hz
+
+
+(D)    𝑦(𝑡) is not band-limited
+
+
+
+
+                                        Page 13
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.19   The figure shows a Chromel-Alumel thermocouple, where the junction A is held at
+       temperature 𝑇 , and a thermal emf 𝐸 is measured using an ideal voltmeter between
+       the open ends B1 and B2, both held at temperature 𝑇 . Two identical copper wires
+       are introduced between B1-C1 and B2-C2 as shown in the figure. When C1 and C2
+       are held at temperature 𝑇 , the voltmeter reads a thermal emf 𝐸 . Then, ________
+
+
+
+
+(A)    E1 < E2
+
+
+(B)    E1 > E2
+
+
+(C)    E1 = 2E2
+
+
+(D)    E1 = E2
+
+
+
+
+                                        Page 14
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.20   The resistance of a pure copper wire of length 10 cm and diameter 1 mm is to be
+       measured. The most suitable method from amongst the choices given below is
+       ________
+
+
+(A)    Two wire method
+
+
+(B)    Three wire method
+
+
+(C)    Four wire method
+
+
+(D)    Ellipsometry
+
+
+
+
+                                        Page 15
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.21   The logic block shown has an output 𝐹 given by ________
+
+
+
+
+(A)    𝐴+𝐵
+
+(B)    𝐴. 𝐵
+
+(C)    𝐴+𝐵
+
+(D)    𝐵
+
+
+
+
+                                       Page 16
+GATE 2022 Instrumentation Engineering (IN)
+MSQ (1-mark)
+
+Q. 22   In which of the following bridge(s) is the balancing condition
+        frequency-independent?
+
+
+(A)     Maxwell bridge
+
+
+(B)     Wien bridge
+
+
+(C)     Schering bridge
+
+
+(D)     Wheatstone bridge
+
+
+
+
+Q.23    The output F of the digital circuit shown can be written in the form(s) ________
+
+
+
+
+(A)     𝐴. 𝐵
+
+(B)     𝐴̅ + 𝐵
+
+(C)     𝐴+𝐵
+
+(D)     𝐴̅. 𝐵
+
+
+
+
+                                         Page 17
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.24              2 3 7
+        Given M = 6 4 7 , which of the following statement(s) is/are correct?
+                  4 6 14
+
+(A)     The rank of M is 2
+
+
+(B)     The rank of M is 3
+
+
+(C)     The rows of M are linearly independent
+
+
+(D)     The determinant of M is 0
+
+
+
+
+NAT (1-mark)
+
+Q. 25   An analog-to-digital converter with resolution 0.01 V converts analog signals
+        between 0 V to +10 V to an unsigned binary output. The minimum number of bits
+        (in integer) in the output is ________
+
+
+
+
+Q.26    Consider 24 voice signals being transmitted without latency using time-division
+        multiplexing. If each signal is sampled at 12 kHz and represented by an 8-bit
+        word, the bit-duration (in microseconds) is ________ (round off to two decimal
+        places)
+
+
+
+
+Q.27    A photodiode is made of a semiconductor with a bandgap of 1.42 eV. Given that
+        Planck’s constant is 6.626 × 10    Js, the speed of light in vacuum
+        is 3 × 10 m/s, and 1 eV = 1.6 × 10       J, the cut-off wavelength (in nanometers)
+        of the photodiode is ________ (round off to one decimal place)
+
+
+
+
+                                         Page 18
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.28    The global minimum of 𝑥 𝑒 | | for 𝑥 ∈ (−∞, ∞) occurs at 𝑥 = ________
+        (round off to one decimal place)
+
+
+
+
+Q.29    A 440 V, 8 kW, 4-pole, 50 Hz, star-connected induction motor has a full load slip
+        of 0.04. The rotor speed (in rpm) at full load is _________
+        (round off to one decimal place)
+
+
+
+
+Q.30    The transfer function of a system is:
+
+                                      (𝑠 + 1)(𝑠 + 3)
+                                  (𝑠 + 5)(𝑠 + 7)(𝑠 + 9)
+        In the state-space representation of the system, the minimum number of state
+        variables (in integer) necessary is ________
+
+
+
+
+Q.31    A Zener diode is used as a 4 V voltage regulator in the circuit shown. Given that
+        the diode requires a minimum current of 4 mA for voltage regulation, the
+        maximum current (in milliamperes) permitted to flow through the load 𝑅
+        is ________ (round off to one decimal place)
+
+
+
+
+Q.32    A bag contains six red balls and four blue balls. If three balls are drawn in
+        succession without replacement, the probability that the second and third balls
+        drawn are red is ________ (round off to two decimal places)
+
+
+                                          Page 19
+GATE 2022 Instrumentation Engineering (IN)
+
+
+
+
+Q.33    In the bandpass filter circuit shown, 𝑅 = 50 Ω, 𝐿 = 1 mH, 𝐶 = 10 nF.
+        The Q factor of the filter is ________ (round off to two decimal places)
+
+
+
+
+        The Newton-Raphson method is applied to determine the solution
+Q.34    of 𝑓(𝑥) = 0 where 𝑓(𝑥) = 𝑥 − cos (𝑥). If the initial guess of the solution
+        is 𝑥 = 0, the value of the next approximation 𝑥 is ________
+        (round off to two decimal places)
+
+
+
+
+Q.35    An OPAMP has a gain of 10 , an input impedance of 10 M and an output
+        impedance of 100 . The OPAMP is used in unity-gain feedback configuration in
+        a voltage buffer circuit. The closed-loop output impedance of the OPAMP (in
+        milliohms) in the circuit is ________ (round off to one decimal place)
+
+
+
+
+                                         Page 20
+GATE 2022 Instrumentation Engineering (IN)
+Q.36 – Q.65 Carry TWO marks Each
+MCQ (2 marks)
+
+
+
+
+Q.36    A signal 𝑉 (𝑡) shown is applied from 𝑡 = 0 ms to 𝑡 = 6 ms to the circuit shown.
+        Given the initial voltage across the capacitor is 0.3 V, and that the diode is ideal,
+        the open circuit voltage 𝑉 (𝑡) at 𝑡 = 5 ms is ________
+
+
+
+
+(A)     0.3 V
+
+
+(B)     0.6 V
+
+
+(C)     0.7 V
+
+
+(D)     1.0 V
+
+
+
+
+                                          Page 21
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.37    The signal flow graph of a system is shown.
+        The expression for 𝑌(𝑠)/𝑋(𝑠) is ________
+
+
+
+
+(A)                               2𝐺 (𝑠)𝐺 (𝑠) + 2𝐺 (𝑠)𝐺 (𝑠)
+                                      1 + 𝐺 (𝑠)+𝐺 (𝑠)
+
+
+(B)                                                      𝐺 (𝑠)
+                                2 + 𝐺 (𝑠) + 𝐺 (𝑠) +
+                                                       1 + 𝐺 (𝑠)
+
+
+(C)                                                     𝐺 (𝑠)
+                                  𝐺 (𝑠) + 𝐺 (𝑠) −
+                                                      2 + 𝐺 (𝑠)
+
+
+(D)                          2𝐺 (𝑠)𝐺 (𝑠) + 2𝐺 (𝑠)𝐺 (𝑠) − 𝐺 (𝑠)
+                                     1 + 𝐺 (𝑠)+𝐺 (𝑠)
+
+
+
+
+                                        Page 22
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.38    Consider the transfer function
+
+                                                        1
+                                        𝐻 (𝑠) =
+                                                  (𝑠 + 1)(𝑠 + 3)
+
+        Bilinear transformation with a sampling period of 0.1 s is employed to obtain the
+        discrete-time transfer function 𝐻 (𝑧). Then 𝐻 (𝑧) is ________
+
+
+(A)            (1 + 𝑧 )
+        (19 − 21𝑧 )(23 − 17𝑧        )
+
+
+(B)            (1 − 𝑧 )
+        (21 − 19𝑧 )(17 − 23𝑧        )
+
+
+(C)            (1 + 𝑧 )
+        (21 − 19𝑧 )(23 − 17𝑧        )
+
+
+(D)            (1 + 𝑧 )
+        (21 − 19𝑧 )(17 − 23𝑧        )
+
+
+
+
+Q.39    A car is moving collinearly with a laser beam emitted by a transceiver. A laser
+        pulse emitted at 𝑡 = 0 s is received back by the transceiver 100 ns (nanoseconds)
+        later after reflection from the car. A second pulse emitted at 𝑡 = 0.1 s is received
+        back 90 ns later. Given the speed of light is 3 × 10 m/s, the average speed of the
+        car in this interval is ________
+
+
+(A)     54 kmph, moving towards the transceiver
+
+
+(B)     108 kmph, moving towards the transceiver
+
+
+(C)     54 kmph, moving away from the transceiver
+
+
+(D)     108 kmph, moving away from the transceiver
+
+
+
+
+                                           Page 23
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.40    The signal 𝑥(𝑡) = (𝑡 − 1) 𝑢(𝑡 − 1), where 𝑢(𝑡) is the unit-step function, has the
+        Laplace transform 𝑋(𝑠). The value of 𝑋(1) is________
+
+
+(A)     1
+        𝑒
+
+(B)     2
+        𝑒
+
+(C)     2𝑒
+
+
+(D)     𝑒
+
+
+
+
+Q.41    A proportional-integral-derivative (PID) controller is employed to stably control a
+        plant with transfer function
+
+                                                    1
+                                     𝑃(𝑠) =
+                                              (𝑠 + 1)(𝑠 + 2)
+        Now, the proportional gain is increased by a factor of 2, the integral gain is
+        increased by a factor of 3, and the derivative gain is left unchanged. Given that the
+        closed-loop system continues to remain stable with the new gains, the steady-state
+        error in tracking a ramp reference signal ________
+
+
+(A)     Remains unchanged
+
+
+(B)     Decreases by a factor of 2
+
+
+(C)     Decreases by a factor of 3
+
+
+(D)     Decreases by a factor of 5
+
+
+
+
+                                          Page 24
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.42    A resistor ladder digital-to-analog converter (DAC) receives a digital input that
+        results in the circuit having the state as shown in the figure. For this digital input,
+        the Thevenin voltage, 𝑉 , and Thevenin resistance, 𝑅 , as seen at the output
+        node are ________
+
+
+
+
+(A)     𝑉 = 0.5 V, 𝑅 = 1 k
+
+
+(B)     𝑉 = 0.5 V, 𝑅 = 2 k
+
+
+(C)     𝑉 = 1 V, 𝑅 = 1 k
+
+
+(D)     𝑉 = 1 V, 𝑅 = 2 k
+
+
+
+
+                                           Page 25
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.43    The Nyquist plot of a stable open-loop system 𝐺(𝑗𝜔) is plotted in the frequency
+        range 0 ≤ 𝜔 < ∞ as shown. It is found to intersect a unit circle with center at the
+        origin at the point 𝑃 = −0.77 − 0.64𝑗 . The points 𝑄 and 𝑅 lie on 𝐺(𝑗𝜔) and
+        assume values 𝑄 = 14.40 + 0.00𝑗 and 𝑅 = −0.21 + 0.00𝑗. The phase margin
+        (PM) and the gain margin (GM) of the system are ________
+
+
+
+
+                                           Unit circle
+                                      1
+                                                             =0
+                            R                            Q
+
+                       P
+
+
+
+
+(A)     PM = 39.7° and GM = 4.76
+
+
+(B)     PM = 39.7° and GM = 0.07
+
+
+(C)     PM = ‒39.7° and GM = 4.76
+
+
+(D)     PM = ‒39.7° and GM = 0.07
+
+
+
+
+                                          Page 26
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.44    In the small signal circuit shown, the enhancement mode n-channel MOSFET is
+        biased in saturation with transconductance 𝑔 . If channel length modulation is
+        ignored, the small signal impedance looking into the node P is given by ________
+
+
+
+
+(A)     𝑅 || 𝑅 || 𝑔
+
+
+(B)     𝑅 ||𝑔
+
+
+(C)     (𝑅 + 𝑅 )||𝑔
+
+
+(D)      𝑅 𝑔
+              (𝑅 ||𝑔 )
+        1+𝑅 𝑔
+
+
+
+
+Q.45    Consider the differential equation
+
+             + 𝑦 ln(𝑦) = 0
+
+        If 𝑦(0) = 𝑒, then 𝑦(1) is ________
+
+
+(A)     𝑒
+
+
+(B)     𝑒
+
+
+(C)     𝑒( / )
+
+
+(D)     𝑒(   / )
+
+
+
+
+                                         Page 27
+GATE 2022 Instrumentation Engineering (IN)
+
+
+
+
+Q.46    The digital circuit shown ________
+
+
+
+
+(A)     is a divide-by-5 counter
+
+
+(B)     is a divide-by-7 counter
+
+
+(C)     is a divide-by-8 counter
+
+
+(D)     does not function as a counter due to disjoint cycles of states
+
+
+
+
+                                          Page 28
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.47    In the small signal circuit shown, the enhancement mode n-channel MOSFET is
+        biased in saturation with a transconductance 𝑔 . A small signal low-frequency
+        voltage 𝑣 injected at the supply terminal results in a small signal voltage
+        fluctuation 𝑣 at the output. If the channel length modulation of the MOSFET is
+        ignored, the small signal gain 𝑣 /𝑣 is given by ________
+
+
+
+
+(A)      −𝑔 𝑅
+        1+𝑔 𝑅
+
+
+(B)     (𝑔 𝑅 + 1)
+
+
+(C)       −𝑔 𝑅
+        1 + 2𝑔 𝑅
+
+
+(D)      𝑔 𝑅   3
+             +
+          2    2
+
+
+
+
+                                        Page 29
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.48    𝐴 = 𝑎 𝑎 and 𝐵 = 𝑏 𝑏 are two 2-bit unsigned binary numbers.
+        If 𝐹(𝑎 , 𝑎 , 𝑏 , 𝑏 ) is a Boolean function such that 𝐹 = 1 only when 𝐴 > 𝐵,
+        and 𝐹 = 0 otherwise, then 𝐹 can be minimized to the form ________
+
+
+(A)     𝑎 𝑏 +𝑎 𝑎 𝑏
+
+
+(B)     𝑎 𝑏 +𝑎 𝑎 𝑏 +𝑎 𝑏 𝑏
+
+
+(C)     𝑎 𝑎 𝑏 +𝑎 𝑏 𝑏
+
+
+(D)     𝑎 𝑏 +𝑎 𝑎 𝑏 +𝑎 𝑏 𝑏
+
+
+
+
+MSQ (2 marks)
+
+Q.49    The matrix 𝐴 =
+                        4 3
+                                   has eigenvalues −5 and 7.
+                        9 −2
+        The eigenvector(s) is/are ________
+
+
+(A)      1
+         1
+
+(B)      3
+         4
+
+
+(C)      2
+         −6
+
+
+(D)      2
+         8
+
+
+
+
+                                         Page 30
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.50
+        For the complex number 𝑧 =            , where 𝑎 > 0 and 𝑏 > 0.
+
+        Which of the following statement(s) is/are true?
+
+
+(A)     The phase is 2 tan
+
+
+(B)     The phase is tan
+
+
+(C)     The magnitude is 1
+
+
+(D)
+        The magnitude is
+
+
+
+
+                                         Page 31
+GATE 2022 Instrumentation Engineering (IN)
+
+
+
+NAT
+
+Q.51    Monochromatic light of wavelength 532 nm is used to measure the absorption
+        coefficient of a material in a UV-Visible Spectrophotometer. The measured light
+        intensity after transmission through a 1 cm thick sample of the material is
+        0.414 mW/cm2. For a sample of thickness 2 cm, the measured light intensity is
+        0.186 mW/cm2. The absorption coefficient (in cm ) of the material is ________
+        (round off to two decimal places)
+
+
+
+
+Q.52    In the circuit shown, the load is driven by a sinusoidal ac voltage source
+        𝑉 = 100 ∠0 V at 50 Hz. Given 𝑅 = 20 Ω, 𝐶 =                   µF, 𝐿 =       mH
+        and 𝑅 = 4 Ω, the power factor is ________ (round off to one decimal place)
+
+
+
+
+Q.53    In a unity-gain feedback control system, the plant
+
+                                               0.001
+                             𝑃(𝑠) =
+                                        𝑠(2𝑠 + 1)(0.01𝑠 + 1)
+        is controlled by a lag compensator
+
+                                                   𝑠 + 10
+                                       𝐶 (𝑠) =
+                                                   𝑠 + 0.1
+        The slope (in dB/decade) of the asymptotic Bode magnitude plot of the loop gain
+        at 𝜔 = 3 rad/s is ________ (in integer)
+
+
+                                         Page 32
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.54    Given Circuit A with currents 𝐼 and 𝐼 as shown, the current 𝐼 in Circuit B (in
+        amperes), is ________(round off to one decimal place)
+
+
+
+
+        In the balanced three-phase circuit shown, 𝐶 = 8.2 μF and the line-to-line r.m.s.
+Q.55    voltage is 440 V at 50 Hz. The reading on the wattmeter (in watts) is _______
+        (round off to two decimal places)
+
+
+
+
+                                         Page 33
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.56    The circuit shown is driven by a sinusoidal input voltage, 𝑉 , resulting in the
+        output voltage, 𝑉 . The frequency (in kilohertz) at which the voltage gain is 0
+        dB is ________ (round off to two decimal places)
+
+
+
+
+Q.57    A conducting semi-circular loop of radius 𝑅 = 0.1 m, with its diameter centered at
+        the origin, rotates in the x-y plane about the origin with a constant angular
+        velocity, 𝜔 = 20 rad/s, as shown. A magnetic field of magnitude 𝐵 = 2 T and
+        normal to x-y plane exists in the region 𝑥 ≥ 0 as shown. If the loop has a
+        resistance of 2 , and negligible inductance, the peak-to-peak current
+        (in milliamperes) in the loop is __________ (round off to one decimal place)
+
+
+
+
+                                         Page 34
+GATE 2022 Instrumentation Engineering (IN)
+       In the circuit shown, 𝑅 =100 kΩ and 𝑅 =1 kΩ. If the base-to-emitter voltage of
+ Q.58  the npn BJT is 0.7 V and the collector-to-emitter voltage is 5.2 V,
+       the 𝛽 (current gain) of the BJT is ________ (round off to two decimal places)
+
+
+
+
+         A capacitor is constructed using two concentric spheres and air as the dielectric
+ Q.59    medium (permittivity of air = 8.854 × 10-12 F/m). The radii of the inner and outer
+         spheres are 𝑎 =10 cm and 𝑏=15 cm, respectively. The capacitance (in picofarads)
+         is ________ (round off to 2 decimal places)
+
+
+
+
+         A 1 kHz sine-wave generator having an internal resistance of 50 Ω generates an
+ Q.60    open-circuit voltage of 10 Vp-p. When a capacitor is connected across the output
+         terminals, the voltage drops to 8 Vp-p. The capacitance of the capacitor (in
+         microfarads) is _______ (round off to two decimal places)
+
+
+
+
+                                             1
+         Consider the function 𝑓(𝑧) = (𝑧+1)(𝑧+2)(𝑧+3). The residue of 𝑓(𝑧) at 𝑧 = −1,
+ Q.61
+         is ________
+
+
+
+
+                                          Page 35
+GATE 2022 Instrumentation Engineering (IN)
+       In the circuit shown, the capacitance 𝐶 = 10 μF and inductance 𝐿 = 1 mH and
+ Q.62  the diode is ideal. The capacitor is initially charged to 10 V and the current in the
+       inductor is initially zero. If the switch is closed at 𝑡 = 0 s, the voltage 𝑉 (𝑡) (in
+       volts) across the capacitor at 𝑡 = 0.5 s is ______ (round off to one decimal place)
+
+
+
+
+          The bridge shown is balanced when 𝑅 = 100 Ω, 𝑅 = 210 Ω, 𝐶 = 2.9 μF,
+ Q.63     and 𝑅 = 50 Ω. The 2 kHz sine-wave generator supplies a voltage of 10 Vp-p.
+          The value of 𝐿 (in millihenry) is _______ (round off to two decimal places)
+
+
+
+
+                                           Page 36
+GATE 2022 Instrumentation Engineering (IN)
+       In the circuit shown, the switch is initially closed. It is opened at 𝑡 = 0 s and
+ Q.64  remains open thereafter. The time (in milliseconds) at which the output voltage
+       𝑉 becomes LOW is ________ (round off to three decimal places)
+
+
+
+
+                                          Page 37
+GATE 2022 Instrumentation Engineering (IN)
+
+Q.65    In the Wheatstone bridge circuit shown, 𝑅 = 1.5 kΩ and
+        𝑅 = 𝑅 = 𝑅 = 1 kΩ. The switch is initially open and the voltage between the
+        points C and D is 𝑉 . Upon closing the switch at 𝑡 = 0, the resistance in
+        the arm AD changes by an amount 𝛿𝑅 , and the voltage between C and D
+        changes by 𝛿𝑉 . The sensitivity of the bridge (in volt/kiloohm), defined as
+         𝛿𝑉𝐶𝐷
+          𝛿𝑅1
+               , is ________ (round off to two decimal places)
+
+
+
+
+                                       Page 38
+Q. No.   Session Question   Subject   Key/Range          Mark
+                 Type       Name
+1        4       MCQ        GA        C                  1
+2        4       MCQ        GA        D                  1
+3        4       MCQ        GA        C                  1
+4        4       MCQ        GA        C                  1
+5        4       MCQ        GA        C                  1
+6        4       MCQ        GA        B                  2
+7        4       MCQ        GA        D                  2
+8        4       MCQ        GA        A                  2
+9        4       MCQ        GA        C                  2
+10       4       MCQ        GA        C                  2
+11       4       MCQ        IN        B                  1
+12       4       MCQ        IN        D                  1
+13       4       MCQ        IN        B                  1
+14       4       MCQ        IN        A                  1
+15       4       MCQ        IN        B                  1
+16       4       MCQ        IN        A                  1
+17       4       MCQ        IN        D                  1
+18       4       MCQ        IN        C                  1
+19       4       MCQ        IN        D                  1
+20       4       MCQ        IN        C                  1
+21       4       MCQ        IN        D                  1
+22       4       MSQ        IN        A, C, D            1
+23       4       MSQ        IN        A, B               1
+24       4       MSQ        IN        A, D               1
+25       4       NAT        IN        10 to 10           1
+26       4       NAT        IN        0.42 to 0.44       1
+27       4       NAT        IN        870.0 to 880.0     1
+28       4       NAT        IN        -3.0 to -3.0       1
+29       4       NAT        IN        1440.0 to 1440.0   1
+30       4       NAT        IN        3 to 3             1
+31       4       NAT        IN        6.0 to 6.0         1
+32       4       NAT        IN        0.32 to 0.34       1
+33       4       NAT        IN        6.22 to 6.42       1
+34       4       NAT        IN        0.99 to 1.01       1
+35       4       NAT        IN        9.9 to 10.0        1
+36       4       MCQ        IN        D                  2
+37       4       MCQ        IN        A                  2
+38       4       MCQ        IN        C                  2
+39       4       MCQ        IN        A                  2
+40       4       MCQ        IN        B                  2
+41       4       MCQ        IN        C                  2
+42       4       MCQ        IN        C                  2
+43       4       MCQ        IN        A                  2
+44       4       MCQ        IN        B                  2
+45   4   MCQ   IN   C                  2
+46   4   MCQ   IN   A                  2
+47   4   MCQ   IN   D                  2
+48   4   MCQ   IN   B                  2
+49   4   MSQ   IN   A, C               2
+50   4   MSQ   IN   A, C               2
+51   4   NAT   IN   0.75 to 0.85       2
+52   4   NAT   IN   0.8 to 0.8         2
+53   4   NAT   IN   -60 to -60         2
+54   4   NAT   IN   0.0 to 0.0         2
+55   4   NAT   IN   141.80 to 146.20   2
+56   4   NAT   IN   15.80 to 16.00     2
+57   4   NAT   IN   200.0 to 200.0     2
+58   4   NAT   IN   148.00 to 152.00   2
+59   4   NAT   IN   32.8 to 33.9       2
+60   4   NAT   IN   2.35 to 2.43       2
+61   4   NAT   IN   0.49 to 0.51       2
+62   4   NAT   IN   -10.1 to -9.9      2
+63   4   NAT   IN   14.40 to 14.60     2
+64   4   NAT   IN   0.365 to 0.369     2
+65   4   NAT   IN   1.62 to 1.72       2
+

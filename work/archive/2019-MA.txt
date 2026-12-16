@@ -1,0 +1,630 @@
+GATE 2019 General Aptitude (GA) Set-8
+Q. 1-Q.5 carry one mark each.
+Q.1 The fishermen, the flood victims owed their lives, were rewarded by the
+government.
+(A) whom (B) to which (C) to whom (D) that
+Q.2 Some students were not involved in the strike.
+If the above statement is true, which of the following conclusions is/are logically
+necessary?
+1. Some who were involved in the strike were students.
+2. No student was involved in the strike.
+3. Atleast one student was involved in the strike.
+4. Some who were not involved in the strike were students.
+(A) 1 and 2 (B) 3 (C) 4 (D) 2 and3
+Q.3 The radius as well as the height of a circular cone increases by 10%. The percentage
+increase in its volume is
+(A) 17.1 (B) 21.0 (C) 33.1 (D) 72.8
+Q.4 Five numbers 10, 7, 5, 4 and 2 are to be arranged in a sequence from left to right following
+the directions given below:
+1. No two odd or even numbers are next to each other.
+2. The second number from the left is exactly half of the left-most number.
+3. The middle number is exactly twice the right-most number.
+Which is the second number from the right?
+(A) 2 (B)4 (7 (D) 10
+Q.5 Until Iran came along, India had never been in kabaddi.
+(A) defeated (B) defeating (C) defeat (D) defeatist
+GA 13GATE 2019 General Aptitude (GA) Set-8
+Q. 6-Q. 10 carry two marks each.
+Since the last one year, after a 125 basis point reduction in repo rate by the Reserve Bank
+Q.6
+of India, banking institutions have been making a demand to reduce interest rates on small
+saving schemes. Finally, the government announced yesterday a reduction in interest rates
+on small saving schemes to bring them on par with fixed deposit interest rates.
+Which one of the following statements can be inferred from the given passage?
+(A) Whenever the Reserve Bank of India reduces the repo rate, the interest rates on small
+saving schemes are also reduced
+(B) Interest rates on small saving schemes are always maintained on par with fixed deposit
+interest rates
+(C)The government sometimes takes into consideration the demands of banking
+institutions before reducing the interest rates on small saving schemes
+(D)A reduction in interest rates on small saving schemes follow only after a reduction in
+repo rate by the Reserve Bank of India
+Q.7
+In a country of 1400 million population, 70% own mobile phones. Among the mobile
+phone owners, only 294 million access the Internet. Among these Intemet users, only half
+buy goods from e-commerce portals. What is the percentage of these buyers in the country?
+(A) 10.50 (B) 14.70 (C) 15.00 (D) 50.00
+The nomenclature of Hindustani music has changed over the centuries. Since the medieval
+Q.8
+period dhrupad styles were identified as baanis. Terms like gayaki and baaj were used to
+refer to vocal and instrumental styles, respectively. With the institutionalization of music
+education the term gharana became acceptable. Gharana originally referred to hereditary
+musicians from a particular lineage, including disciples and grand disciples.
+Which one of the following pairings is NOT correct?
+(A) dhrupad, baani
+(B) gavaki, vocal
+(C) baaj, institution
+(D) gharana, lineage
+Q.9
+Two trains started at 7AM from the same point. The first train travelled north at a speed of
+80km/h and the second train travelled south at a speed of 100 km/h. The time at which they
+were 540 km apart is AM.
+(A)9 (B) 10 (ome (D) 11.30
+GA
+28GATE 2019 General Aptitude (GA) Set-8
+Q.10 “I read somewhere that in ancient times the prestige of a kingdom depended upon the
+number of taxes that it was able to levy on its people. It was very much like the prestige of
+a head-hunter in his own community.”
+Based on the paragraph above, the prestige of a head-hunter depended upon
+(A) the prestige of the kingdom
+(B) the prestige of the heads
+(C) the number of taxes he could levy
+(D) the number of heads he could gather
+END OF THE QUESTION PAPER
+GA 3/3GATE 2019 Mathematics
+Q.1-Q. 25 carry one mark each.
+Q.1 Fora balanced transportation problem with three sources and three destinations where costs,
+availabilities and demands are all finite and positive, which one of the following statements
+is FALSE?
+(A) The transportation problem does not have unbounded solution
+(B) The number of non-basic variables of the transportation problem is 4
+(C) The dual variables of the transportation problem are unrestricted in sign
+(D) The transportation problem has at most 5 basic feasible solutions
+Q.2 Let f:[a.b]—> R (the set of all real numbers) be any function which is twice differentiable
+in (a,b) with only one root a in (a,b). Let f(x) and f"(x) denote the first and second
+order derivatives of f(x) with respect tox. If ais a simple root and is computed by the
+Newton-Raphson method, then the method converges if
+(A) [FO S'"CO|<|f'Co) . forallx €(a,.b) B) |S S'@)<|/"C). forall x (a,b)
+OF OF l<|FG). forallxe(a.b) O) |S) S"@)<|f'O), forall x (a,b)
+Q.3 Let f:C—C (the set of all complex numbers) be defined by
+f(xtiy)=x° 4+3xy° +i(¥° +3x°y), i=V-1.
+Let f'(z) denote the derivative of f with respect toz .
+Then which one of the following statements is TRUE?
+(A) f'(+i)exists and | f"(1+i|=3V5  (B) f is analytic at the origin
+(C) f is not differentiable at i (D) f is differentiable at 1
+Q.4 The partial differential equation
+(x+y 1) S442 pans
+2 2
++(x? +y -1) 4-0
+is
+(A) parabolic in the region x* + y? >2 (B) hyperbolic in the region x° + y? > 2
+(C) elliptic in the region 0<x°+y?<2  (D) hyperbolic in the region 0< x? +” <2
+MA 1/17GATE 2019
+Mathematics
+Q.5
+* 2
+u,=[e%dt, n=1,2,3,...
+1
+then which one of the following statements is TRUE?
+(A) Both the sequence {u, and the series Yu, are convergent
+n=l
+(B) Both the sequence {u,} and the series yu, are divergent
+=1
+n=l
+(C) The sequence {u, yo is convergent but the series }"w, is divergent
+n=1
+(D) limu, = 2
+n> e
+Let T={(@y.2)eR’: -l<x<L-l<y<L-l<z<I} and ¢:— IR be a function whose
+Q.6
+all second order partial derivatives exist and are continuous. If ¢ satisfies the Laplace
+equation V*¢=0 for all (x,y,z) <I’, then which one of the following statements is TRUE in
+T?
+(IR is the set of all real numbers, and R? = {(x,¥,2):x,y,2 ER} )
+(A) V¢@ is solenoidal but not irrotational
+(B) V¢ is irrotational but not solenoidal
+(C) V¢ is both solenoidal and irrotational
+(D) V¢ is neither solenoidal nor irrotational
+27GATE 2019 Mathematics
+Q.7 Let X¥={(x,%,...): x, €R and only finitely many x/s are non-zero} and d: XxX >R
+be a metric on X defined by
+d(x,y)= sup|x, —y,| for x=(24,%,--), ¥ =O4,Yy>---) nX.
+(R is the set of all real numbers and _N is the set of all natural numbers)
+Consider the following statements:
+P:(X,d) is a complete metric space.
+Q: The set {xe X :d(0,x) <1} is compact, where 0 is the zero clement of X.
+Which of the above statements is/are TRUE?
+(A) BothPandQ  (B)Ponly (C) OQ only (D) Neither P nor 0
+Q.8 Consider the following statements:
+I. The set QxZ is uncountable.
+IL. The set {f: fis afunction from N to {0, 1}} is uncountable.
+Ill. The set tp : p isaprime number} is uncountable.
+IV. For any infinite set, there exists a bijection from the set to one of its proper subsets.
+(Qis the set of all rational numbers, Z is the set of all integers and N is the set of all natural
+numbers)
+Which of the above statements are TRUE?
+(A)IandIVonly (B)IandIVonly (C)IandIlonly (D)I,IandIV only
+Q.9 Let f:R? > be defined by
+S(x,y) =x° 2x’ p—xtyt2y’.
+(R is the set of all real numbers and R? = {(x,v):x,veR})
+Which one of the following statements is TRUE?
+(A) f has a local maximum at origin
+(B) f has a local minimum at origin
+(C) f has a saddle point at origin
+(D) The origin is not a critical point of f
+MA 3/17GATE 2019
+Mathematics
+Q.10
+Let {a,}" be any sequence of real numbers such that Yla,? <. If the radius of
+n=0
+~
+convergence of Ya,x" is r, then which one of the following statements is necessarily
+n=0
+TRUE?
+(A) r>lor ris infinite
+(B) r<l
+©) r=S a
+Let T, be the co-countable topology on I (the set of real numbers) and T, be the co-finite
+Q.11
+topology on R.
+Consider the following statements:
+I. In (R,7)), the sequence {| converges to 0.
+N) nor
+~
+II. In (R,7,), the sequence {7} converges to 0.
+n=l
+Il. In (R,7Z)), there is no sequence of rational numbers which converges to NB. .
+IV. In (R,7,), there is no sequence of rational numbers which converges to NB. .
+Which of the above statements are TRUE?
+(A) Land II only (B) Il and III only
+(C) I and IV only (D) Land IV only
+Let X and Y be normed linear spaces, and let J: X + Y be any bijective linear map with
+Q.12
+closed graph. Then which one of the following statements is TRUE?
+(A) The graph of Tis equal to Xx Y (B) T™ is continuous
+(C) The graph of Tis closed (D) T is continuous
+4/17GATE 2019
+Mathematics
+Let g: IR? — R* bea function defined by g(x, y) =(e* cosy, e* sin y) and (a,b) = a(1.2}.
+Q.13
+(RR is the set of all real numbers and R? = {(x, y):x,y eR} )
+Which one of the following statements is TRUE?
+(A) gis injective
+(B) If ’ is the continuous inverse of g, defined in some neighbourhood of (a,b) € R?, such
+that h(a,b) = (2), then the Jacobian of h at (a,b) is e*
+(C) If A is the continuous inverse of g, defined in some neighbourhood of (a,b) € IR’, such
+that h(a,b) = (2), then the Jacobian of h at (a,b) is e*
+(D) gis surjective
+Q.14
+Let
+ni
+u,, =—————,, néEN (the set of all natural numbers).
+1.3.5...(2n—1)
+Then limu, is equal to
+If the differential equation
+Qs
+ay A ge
+—=,/x +y°, p(I)=2
+amNY ty WD
+is solved using the Euler’s method with step-size h=0.1, then (1.2) is equal to
+(round off to 2 places of decimal).
+Q.16
+Let f be any polynomial function of degree at most 2 over Ri (the set of all real numbers).
+If the constants a and b are such that
+ff. af (x)+2f(x+1)+b f(x+2), for all x eR,
+x
+then 4a + 3d is equal to (round off to 2 places of decimal).
+SATGATE 2019
+Mathematics
+Q.17
+Let Ldenote the value of the line integral Gx-4x? y)dx+(4xy" +2y)dy, where C, a
+circle of radius 2 with centre at origin of the xy-plane, is traversed once in the anti-clockwise
+direction. Then — is equal to
+va
+Q.18
+The temperature 7’: IR? \{(0,0,0)} > R at any point P(x,y,z) is inversely proportional to
+the square of the distance of P from the origin. If the value of the temperature 7 at the point
+R(O,0,1) is V3, then the rate of change of 7 at the point O(1,1,2) in the direction of OR is
+equalto _ (round off to 2 places of decimal).
+(IR is the set of all real numbers, R’ ={(x, y,z):x,y,z €R} and R*\{(0,0,0)} denotes R?
+excluding the origin)
+Q.19
+Let f bea continuous function defined on [0,2] such that f(x) 20 for all x [0,2]. If the
+area bounded by y= f(x), x=0,y=0 and x=b is 34h ~3, where b€(0,2], then
+Ff (I) is equal to (round off to 1 place of decimal).
+If the characteristic polynomial and minimal polynomial of a square matrix 4 are
+Q.20
+(A-1)(A+1)*(A-2)° and (A—1)(A+1)(A—2), respectively, then the rank of the matrix
+A+I is , where / is the identity matrix of appropriate order.
+Let @ be a primitive complex cube root of unity and i =J-1 . Then the degree of the field
+Q.21
+extension Q(i, 3. ; o) over Q (the field of rational numbers) is
+6/17GATE 2019 Mathematics
+Q.22 Let
+ae & , C:cost+isint, 0<t<27,i=V_1.
+227-5742”
+Then the greatest ae less than or equal to |a| is
+Q.23 Consider the system:
+3x, + xX, +2x, -—xX,=a,
+X, +X) +x, —2x,=3,
+X,5X5%3,X, 20.
+If x, =1, x, =b, x, =0, x, =cis a basic feasible solution of the above system (where a, b
+and c are real constants), then a+b+c is equal to
+Q.24 Let f:C—>C bea function defined by f(z) =z° —5z*+10. Then the number of zeros of
+fin {2€C:|2|<2} is
+(C is the set of all complex numbers)
+Q.25 Let
+={x=(%,%,..):x,EC, Dx, ? <o}
+i=l
+be a normed linear space with the norm
+2 4\i
+bh =[ZisFf
+Let g:(° +C be the bounded linear functional defined by
+g(x) = Ye for all x=(x,,x,,...)e0’.
+nal 3
+Then (sup {| g(x): |x], < ih) is equal to (round off to 3 places of decimal).
+(C is the set of all complex numbers).
+MA TATGATE 2019 Mathematics
+Q. 26 -—Q. 55 carry two marks each.
+Q.26 For the linear programming problem (LPP):
+Maximize Z=2 x, +4x,
+subject to —x,+2x, <4,
+3x,+ Bx, <6,
+x,,x,20, BER,
+(R is the set of all real numbers)
+consider the following statements:
+I. The LPP always has a finite optimal value for any 220.
+II. The dual of the LPP may be infeasible for some £20.
+Ill. If for some £, the point (1,2) is feasible to the dual of the LPP, then Z < 16, for any
+feasible solution (x,,x,) of the LPP.
+IV. If for some f, x, and x, are the basic variables in the optimal table of the LPP with
+1 . .
+x “3 , then the optimal value of dual of the LPP is 10.
+Then which of the above statements are TRUE?
+(A) I and III only (B) I, I and IV only
+(C) I and IV only (D) I and IV only
+Q.27 Let f:R* > R be defined by
+fx.) = (x? ys 1 if (x, vy) + (0,0)
+0, if (x, v) =(0,0).
+Consider the following statements:
+I. The partial derivatives g, gf exist at (0, 0) but are unbounded in any neighbourhood of
+of 6
+oy
+(0, 0).
+IL. f is continuous but not differentiable at (0, 0).
+Il. f is not continuous at (0, 0).
+IV. f is differentiable at (0, 0).
+(RR is the set of all real numbers and R? = {(x,y):x,y € R} )
+Which of the above statements is/are TRUE?
+(A) Land II only (B)IandIVonly (C)IVonly (D) III only
+MA 8/17GATE 2019
+Mathematics
+Q.28
+Let K= [k,, a be an infinite matrix over C (the set of all complex numbers) such that
+(i) for each i < N (the set of all natural numbers), the i” row (4,14,
+) of K isin (* and
+n2e
+(ii) for every x=(x,,%5,...) el", Diky x, is summable for all ie N, and (3, 9,,..)e0',
+j=l
+where y, =k, Bye
+j=l
+Let the set of all rows of K be denoted by £ . Consider the following statements:
+P: Eis a bounded set in (*.
+Q: Lisa dense set in (*.
+G = {(%.%),..) 2x, €C, )] x, |< oo}
+i=l
+[« = {(4.%5,...) x, €C, sup|3,| <<}
+icN
+Which of the above statements is/are TRUE?
+(A) Both P and Q (B) P only (C) Q only (D) Neither P nor Q
+Consider the following heat conduction problem for a finite rod
+Q.29
+ou Ce
+Sage xe 2, t>0, O<x<z,
+with the boundary conditions w(0,))=—-?°, u(z,f))=—ze'-?, t>0 and the initial
+condition w(x,0)=sinx—sin’?x—x, 0<x<z. If w(x,t) =u(x,t)+xe' +f’, then which one
+of the following is CORRECT?
+(A) vex.) =2(e" sinxt+e™ sin3x)
+(B) vox.t)=— (Te sinx—-e* sin3x)
+(C) vexst)=5(e" sinx+e™ sin 3x)
+ly, 4. 34
+(D) ver.)=(3e sinx—e sin3x)
+9/7GATE 2019 Mathematics
+Q.30 Let f:C—C be non-zero and analytic at all points in Z.
+If F(z)=2 f(z)cot(zz) for ze C\Z, then the residue of F at ne Z is
+(Cis the set of all complex numbers, Z is the set of all integers and C\Z denotes the set of
+all complex numbers excluding integers)
+(A) zf(n) ) fm) © £0 - ( #)
+Q.31 Let the general integral of the partial differential equation
+Oz 2\ OZ
+Qu-)— ( ) ey (x—yz)
+2xy-I—+(2-2x° \— =2(x-yz
+be given by F(u,v)=0, where F : R* > R is a continuously differentiable function.
+(RR is the set of all real numbers and RR? = {(x,v):x,v¢R} )
+Then which one of the following is TRUE?
+(A) u=x° +? +2, vexz+y (B) u=x° +’ —2z, v=xz-y
+(C) u=x° -y? +z, v=yztx (D) w=x° +? -z, vayz—x
+Q.32 Consider the following statements:
+I. If Q denotes the additive group of rational numbers and f:Q-—Q is a non-trivial
+homomorphism, then f is an isomorphism.
+IL Any quotient group of a cyclic group is cyclic.
+II. If every subgroup of a group G is a normal subgroup, then G is abelian.
+IV. Every group of order 33 is cyclic.
+Which of the above statements are TRUE?
+(A) IL and IV only (B) I and III only
+(C) I, ILand IV only (D) I, I and IV only
+MA 10/17GATE 2019
+Mathematics
+Q.33
+A solution of the Dirichlet problem
+Vu(r,0)=0, O<r<l, -7<O<z,
+u(1,6)=|6], ~m<O<za,
+is given by
+(A) u(r, o-£3]0) y =] r” cos(n@)
+n=1
+(B) Hray-23! 1) | r” cos(nO)
+‘e ea n+l
+n
+n=1
+(C) u(r, F025) 1) =| r” cos(n0)
+n=l
+23/0 a Ft] r” cos(nO)
+aS
+SIA
+(D) u(r,0)=
+n=1
+Q.34
+Consider the subspace Y = {(x,x):x €C} of the normed linear space (c
+If ¢ is a bounded linear functional on Y, defined by ¢(x,x)=x, then which one of the
+following sets is equal to
+{wa 0): yw is a norm preserving extension of ¢ to (c’, Wl. ).
+(Cis the set of all complex numbers, C’ = {(x, y):x,y ¢C} and
+(42% Ve= sup {[x,|.|x,]} )
+(A) {1} B) E 3| (© [L~) () [0,1]
+Q.35
+Consider the following statements:
+L. The ring Z[J—1] is a unique factorization domain.
+IL. The ring ZIN-S ] is a principal ideal domain.
+II. In the polynomial ring Z,[x], the ideal generated by x° +x+1 is a maximal ideal.
+IV. In the polynomial ring Z,,[x], the ideal generated by x° +1 is a prime ideal.
+(Z denotes the set of all integers, Z, denotes the set of all integers modulo n, for any
+positive integer 7)
+Which of the above statements are TRUE?
+(A) I, II and II only (B) I and III only
+(C) L Land IV only (D) and II only
+11/17GATE 2019 Mathematics
+Q.36 Let M bea 3x3 real symmetric matrix with eigenvalues 0,2 and a with the respective
+eigenvectors u=(4,b,c)’, v=(—1,2,0)' and w=(1,1,1)’.
+Consider the following statements:
+lL a+b—c=10.
+za)
+IL. The vector x-(03.2] satisfies Mx=v+w.
+Il. For any d €span{u,v, w} , Mx=d has a solution.
+IV. The trace of the matrix M* + 2M is 8.
+(y” denotes the transpose of the vector y)
+Which of the above statements are TRUE?
+(A) L Il and III only (B) Iand II only
+(C) ILand IV only (D) II and IV only
+Q.37 Consider the region
+a={xsiy: -1<x<2, Feyshh, i=J-1
+in the complex plane. The transformation x+iy +> e“*”” maps the region onto the region
+S <C (the set of all complex numbers). Then the area of the region S is equal to
+(a) Z(e-e*) (B) 4 (et +e")
+(©) F(e-e*) (D) =(e*-e*)
+Q.38
+Consider the sequence {g, yh of functions, where g, (x) = xeER.neéN and g'(x)
+73
+l+nx
+is the derivative of g,(x) with respect to x.
+(R is the set of all real numbers, N is the set of all natural numbers).
+Then which one of the following statements is TRUE?
+(A) { Sih does NOT converge uniformly on R
+(B){gi}", converges uniformly on any closed interval which does NOT contain 1
+(O)f{ git converges point-wise to a continuous function on R
+(D) { gi} converges uniformly on any closed interval which does NOT contain 0
+MA 12/17GATE 2019
+Mathematics
+Q.39
+Consider the boundary value problem (BVP)
+d’y
++a y(x)=0, a EIR (the set of all real numbers),
+dx
+with the boundary conditions (0)=0, y()=k (k is a non-zero real number).
+Then which one of the following statements is TRUE?
+(A) For a=1, the BVP has infinitely many solutions
+(B) For a@=1, the BVP has a unique solution
+(C) For a=-1, k <0, the BVP has a solution y(x) such that y(x) > 0 for allx € (0,7)
+(D) For a@=—1, k>0, the BVP has a solution (x) such that y(x) > 0 for all x € (0, z)
+Q.40
+Consider the ordered square J; , the set [0,1]x[0,1] with the dictionary order topology. Let
+the general element of J be denoted by xx y, where x, y €[0,1]. Then the closure of the
+subset
+s-{s x ; : o<a<x<bai} in 2
+is
+(A) SU((a,6]{0}) U([a, 5) x {1}) (B) SU([a,d)x {0})U((a,2]« {1})
+(C) SU((a,d)x {0} )U((a,4) x {1}) (D) SU((a,1x{0} )
+Let P, be the vector space of all polynomials of degree at most 2 over R (the set of real
+Q.41
+numbers). Let a linear transformation T :P, > P, be defined by
+T(a+bx+cx”)=(a+b)+(b—c)x+(atc)x’.
+Consider the following statements:
+I. The null space of T is {a(-l+x+2’): ae R} .
+IL. The range space of T is spanned by the set {1 4x7 14 x} .
+I. 7(701+x))=14+2’.
+IV. If 7 is the matrix representation of T with respect to the standard basis {L x; x} of
+P, ,then the trace of the matrix M is 3.
+Which of the above statements are TRUE?
+(A) Land II only (B) L, I and IV only
+(C) I ILand IV only (D) I and IV only
+13/17GATE 2019
+Mathematics
+Let 7, and T, be two topologies defined on N (the set of all natural numbers), where 7, is
+Q.42
+the topology generated by B = { {2n—1,2n}: ne N} and 7, is the discrete topology on N .
+Consider the following statements :
+I. In (N,7Z), every infinite subset has a limit point.
+IL. The function f:(N,7,)>(N,Z,) defined by
+no...
+—, if mis even
+S(n)=
+, if n isodd
+is a continuous function.
+Which of the above statements is/are TRUE?
+(A) Both I and II (B) I only
+(C) only (D) Neither I nor II
+Q.43
+Let 1< p<q<.Consider the following statements:
+L’cf!
+IL. L?[0,1]< Z%f0,1],
+where (? = {(x,,x,,...):x, ER, )'| x, ? <o} and
+i=l
+P?[0,1J= Ff :[0,1] > IR : f is z-measurable, j | f P du<oo, where yw is the Lebesgue ner}
+(0.1)
+(R is the set of all real numbers)
+Which of the above statements is/are TRUE?
+(A) Both I and IT (B) I only (C) Il only (D) Neither I nor IT
+14/17GATE 2019 Mathematics
+Q.44 Consider the differential equation
+73
+122 2% sty m0, t>0, yor=1, (2%) =o.
+dt dt . ie
+If Y(s) is the Laplace transform of y(t), then the value of Y(1) is (round off to 2
+places of decimal).
+(Here, the inverse trigonometric functions assume principal values only)
+Q.45 Let Rbe the regio in the x-plane bounded by _ the curves
+y=x, y=4x’, xy=land x=5.
+2
+Then the value of the integral y= dy dx is equal to .
+ig. —_
+Q.46 Let be the vector space of all 3x3 matrices with complex entries over the real field. If
+W={A4 eV :d=A"} and W,={AceV: trace of A=0},
+then the dimension of W, + W, is equal to .
+(A’ denotes the conjugate transpose of A)
+Q.47 The number of elements of order 15 in the additive group Zo x Zs is
+(Z,, denotes the group of integers modulo n, under the operation of addition modulo n,
+for any positive integer 7)
+Q.48 Consider the following cost matrix of assigning four jobs to four persons:
+Jobs
+Ji | Jo | Js | Ja
+Pi | 5 {8 {6 | 10
+Persons | P2 | 2 |5 [4 |8
+P3 | 6 17 [6 19
+Pa |6 [9 |8 | 10
+Then the minimum cost of the assignment problem subject to the constraint that job J4 is
+assigned to person Po, is
+MA 15/17GATE 2019 Mathematics
+Q.49 Let y:[-1, 1] > with (1)=1 satisfy the Legendre differential equation
+(-v) 2-28 +6y=0 for |x|<1.
+1
+Then the value of J »@)(x+ x )dx is equal to (round off to 2 places of decimal).
+“1
+Q.50 Let Z,,, be the ring of integers modulo 125 under the operations of addition modulo 125
+and multiplication modulo 125. If m is the number of maximal ideals of Z,,, and n is the
+number of non-units of Z,,;, then m +7 is equal to
+Q.51 The maximum value of the error term of the composite Trapezoidal rule when it is used to
+evaluate the definite integral
+1
+=
+(sinx—log, x)dx
+ec
+is
+with 12 sub-intervals of equal length, is equal to (round off to 3 places of decimal).
+Q.52 By the Simplex method, the optimal table of the linear programming problem:
+Maximize Z=a@ x, +3x,
+subjectto Bx, + x, +x, =8,
+25, tm
+Ks se, %, 20,
+where a, f, y are real constants, is
+C3 a/3]0]0
+Basic variable | x, | x, | x; | x, | Solution
+LE] Oo} 2 [51 6
+oO} 1)-1] 1 2
+z,-¢, 0/0;2)]1 =
+Then the value of a+ B+y is
+MA 16/17GATE 2019 Mathematics
+Q.53 Consider the inner product space P, of all polynomials of degree at most 2 over the field of
+1
+real numbers with the inner product (f,g) =| S(t) g(t)dt for f,geB..
+0
+Let {f,,f,.f;} be an orthogonal set in P,, where f,=1, f=tt+o,fp=C +e fit+e,and
+C,,€,€, are real constants. Then the value of 2¢, +c, +3c, is equal to
+Q.54 Consider the system of linear differential equations
+dx,
+— = 5x, -2x,,
+dt 1 2
+ay — Xz,
+dt
+with the initial conditions x,(0) =0, x,(0)=1.
+Then log, (x,(2)—x,(2)) is equal to :
+Q.55 Consider the differential equation
+x(1+ 2s ge +7y=0
+. “de de
+The sum of the roots of the indicial equation of the Frobenius series solution for the above
+differential equation in a neighborhood of x = 0 is equal to
+END OF THE QUESTION PAPER
+MA 17/17Q.No. Type Section Key Marks
+1 McQ GA C 1
+2 MCQ GA Cc 1
+3 McQ GA Cc 1
+4 McQ GA Cc 1
+5 MCQ GA A 1
+6 McQ GA Cc 2
+7 MCQ GA A 2
+8 McQ GA Cc 2
+9 McQ GA B 2
+10 MCQ GA D 2
+1 MCQ MA D 1
+2 MCQ MA A 1
+3 McQ MA D 1
+4 MCQ MA D 1
+5 MCQ MA Cc 1
+6 MCQ MA Cc 1
+7 MCQ MA D 1
+8 McQ MA B 1
+9 MCQ MA Cc 1
+10 McQ MA A 1
+11 McQ MA B 1
+12 MCQ MA Cc 1
+13 MCQ MA Cc 1Q.No. Type Section Key Marks
+14 NAT MA O0toOd 1
+15 NAT MA 2.40 to 2.50 1
+16 NAT MA -7.5to-7.5 1
+17 NAT MA 31.90 to 32.10 1
+18 NAT MA 0.21 to 0.23 1
+19 NAT MA 0.5 to 0.5 1
+20 NAT MA 6to6 1
+21 NAT MA 4to4 1
+22 NAT MA 2to2 1
+23 NAT MA 7to7 1
+24 NAT MA 4to4 1
+25 NAT MA 0.125 to 0.125 1
+26 McQ MA B 2
+27 MCQ MA B 2
+28 MCQ MA B 2
+29 MCQ MA A 2
+30 MCQ MA B 2
+31 McQ MA A 2
+32 MCQ MA Cc 2
+33 McQ MA Cc 2
+34 McQ MA D 2
+35 MCQ MA B 2
+36 MCQ MA B 2Q.No. Type Section Key Marks
+37 McQ MA A 2
+38 McQ MA D 2
+39 McQ MA D 2
+40 MCQ MA A 2
+41 McQ MA Cc 2
+42 McQ MA A 2
+43 MCQ MA B 2
+44 NAT MA 0.76 to 0.83 2
+45 NAT MA 12 to 12 2
+46 NAT MA 17 to 17 2
+47 NAT MA 48 to 48 2
+48 NAT MA 27 to 27 2
+49 NAT MA 0.25 to 0.30 2
+50 NAT MA 26 to 26 2
+51 NAT MA 0.022 to 0.028 2
+52 NAT MA 14.0 to 16.0 OR 17.0 to 18.5 2
+53 NAT MA -3 to -3 2
+54 NAT MA 1.95 to 2.05 2
+55 NAT MA 10 to 10 2

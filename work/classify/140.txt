@@ -1,0 +1,1914 @@
+                                                               Geomatics Engineering (GE)
+
+
+General Aptitude (GA)
+Q.1 – Q.5 Carry ONE mark Each
+
+ Q.1       If ‘→’ denotes increasing order of intensity, then the meaning of the words
+
+           [smile → giggle → laugh] is analogous to [disapprove → ________ → chide].
+
+           Which one of the given options is appropriate to fill the blank?
+
+
+
+
+ (A)       reprove
+
+
+ (B)       praise
+
+
+ (C)       reprise
+
+
+ (D)       grieve
+
+
+
+
+ Q.2       Find the odd one out in the set: {19, 37, 21, 17, 23, 29, 31, 11}
+
+
+
+
+ (A)       21
+
+
+ (B)       29
+
+
+ (C)       37
+
+
+ (D)       23
+
+
+
+
+                                           Page 1 of 44
+Organizing Institute: IISc Bengaluru
+                                                                Geomatics Engineering (GE)
+
+
+
+ Q.3       In the following series, identify the number that needs to be changed to form the
+           Fibonacci series.
+
+           1, 1, 2, 3, 6, 8, 13, 21,…
+
+
+
+
+ (A)       8
+
+
+ (B)       21
+
+
+ (C)       6
+
+
+ (D)       13
+
+
+
+
+ Q.4       The real variables 𝑥, 𝑦, 𝑧, and the real constants 𝑝, 𝑞, 𝑟 satisfy
+                                         𝑥           𝑦           𝑧
+                                             2
+                                               =         2
+                                                           =
+                                     𝑝𝑞 − 𝑟      𝑞𝑟 − 𝑝      𝑟𝑝 − 𝑞 2
+
+           Given that the denominators are non-zero, the value of 𝑝𝑥 + 𝑞𝑦 + 𝑟𝑧 is
+
+
+
+
+ (A)       0
+
+
+ (B)       1
+
+
+ (C)       𝑝𝑞𝑟
+
+
+ (D)       𝑝2 + 𝑞 2 + 𝑟 2
+
+
+
+
+                                            Page 2 of 44
+Organizing Institute: IISc Bengaluru
+                                                              Geomatics Engineering (GE)
+
+
+
+ Q.5       Take two long dice (rectangular parallelepiped), each having four rectangular faces
+           labelled as 2, 3, 5, and 7. If thrown, the long dice cannot land on the square faces
+           and has 1/4 probability of landing on any of the four rectangular faces. The label on
+           the top face of the dice is the score of the throw.
+
+           If thrown together, what is the probability of getting the sum of the two long dice
+           scores greater than 11?
+
+
+
+
+ (A)       3/8
+
+
+ (B)       1/8
+
+
+ (C)       1/16
+
+
+ (D)       3/16
+
+
+
+
+                                           Page 3 of 44
+Organizing Institute: IISc Bengaluru
+                                                                 Geomatics Engineering (GE)
+
+
+Q.6 – Q.10 Carry TWO marks Each
+
+ Q.6       In the given text, the blanks are numbered (i)−(iv). Select the best match for all the
+           blanks.
+
+                         (i)                                                   (ii)
+           Prof. P             merely a man who narrated funny stories.               in his blackest
+           moments he was capable of self-deprecating humor.
+
+                       (iii)                                                  (iv)
+           Prof. Q             a man who hardly narrated funny stories.               in his blackest
+           moments was he able to find humor.
+
+
+
+
+ (A)        (i) was            (ii) Only      (iii) wasn’t     (iv) Even
+
+
+ (B)        (i) wasn’t         (ii) Even      (iii) was        (iv) Only
+
+
+ (C)        (i) was            (ii) Even      (iii) wasn’t     (iv) Only
+
+
+ (D)        (i) wasn’t         (ii) Only      (iii) was        (iv) Even
+
+
+
+
+ Q.7       How many combinations of non-null sets A, B, C are possible from the subsets of
+           {2, 3, 5} satisfying the conditions: (i) A is a subset of B, and (ii) B is a subset of C?
+
+
+
+
+ (A)       28
+
+
+ (B)       27
+
+
+ (C)       18
+
+
+ (D)       19
+
+
+
+                                            Page 4 of 44
+Organizing Institute: IISc Bengaluru
+                                                                        Geomatics Engineering (GE)
+
+
+
+
+ Q.8       The bar chart gives the batting averages of VK and RS for 11 calendar years from
+           2012 to 2022. Considering that 2015 and 2019 are world cup years, which one of
+           the following options is true?
+
+                               140
+                               120
+
+
+
+
+             Batting Average
+                               100           VK       RS
+                               80
+                               60
+                               40
+                               20
+                                0
+                                     2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022
+
+                                                        Calendar Year
+
+
+
+
+ (A)       RS has a higher yearly batting average than that of VK in every world cup year.
+
+
+ (B)       VK has a higher yearly batting average than that of RS in every world cup year.
+
+
+ (C)       VK’s yearly batting average is consistently higher than that of RS between the two
+           world cup years.
+
+
+ (D)       RS’s yearly batting average is consistently higher than that of VK in the last three
+           years.
+
+
+
+
+                                                       Page 5 of 44
+Organizing Institute: IISc Bengaluru
+                                                              Geomatics Engineering (GE)
+
+
+
+ Q.9       A planar rectangular paper has two V-shaped pieces attached as shown below.
+
+
+
+
+           This piece of paper is folded to make the following closed three-dimensional object.
+
+
+
+
+           The number of folds required to form the above object is
+
+
+
+
+ (A)       9
+
+
+ (B)       7
+
+
+ (C)       11
+
+
+ (D)       8
+
+
+
+
+                                          Page 6 of 44
+Organizing Institute: IISc Bengaluru
+                                                              Geomatics Engineering (GE)
+
+
+
+ Q.10      Four equilateral triangles are used to form a regular closed three-dimensional object
+           by joining along the edges. The angle between any two faces is
+
+
+
+
+ (A)       30°
+
+
+ (B)       60°
+
+
+ (C)       45°
+
+
+ (D)       90°
+
+
+
+
+                                           Page 7 of 44
+Organizing Institute: IISc Bengaluru
+                                                            Geomatics Engineering (GE)
+
+
+PART A: Common FOR ALL CANDIDATES
+Q.11 – Q.27 Carry ONE mark Each
+
+ Q.11       Which of the following options best describes the “uncertainty” in a
+            measurement?
+
+
+
+
+ (A)        It includes both random and gross errors
+
+
+ (B)        It includes only systematic errors
+
+
+ (C)        It includes both systematic and gross errors
+
+
+ (D)        It includes both random and systematic errors
+
+
+
+
+ Q.12       A distance was measured as 200 m ± 0.1 m. The relative precision of this
+            measurement is
+
+
+
+
+ (A)        1:20
+
+
+ (B)        1:200
+
+
+ (C)        1:2000
+
+
+ (D)        1:20000
+
+
+
+
+                                          Page 8 of 44
+Organizing Institute: IISc Bengaluru
+                                                            Geomatics Engineering (GE)
+
+
+
+
+ Q.13       Which of the following options describes the CORRECT relationship for a
+            Gaussian distributed random error?
+
+
+
+
+ (A)        Probable error < Average error < Standard error < 90% error
+
+
+ (B)        Standard error < Average error < Probable error < 90% error
+
+
+ (C)        Average error < Probable error < 90% error < Standard error
+
+
+ (D)        Probable error < 90% error < Average error < Standard error
+
+
+
+
+ Q.14       The Chi-square distribution is used for comparing the
+
+
+
+
+ (A)        population variance with the sample variance for a given degree of freedom
+
+
+ (B)        population mean with the sample mean for a given degree of freedom
+
+
+ (C)        population median with the sample median for a given degree of freedom
+
+
+ (D)        population mean and standard deviation with the sample mean and standard
+            deviation for a given degree of freedom
+
+
+
+
+                                         Page 9 of 44
+Organizing Institute: IISc Bengaluru
+                                                            Geomatics Engineering (GE)
+
+
+
+ Q.15       Water bodies appear in dark tone in Near Infrared (NIR) image, because water
+            ________ most of the NIR radiations incident on it.
+
+
+
+
+ (A)        absorbs
+
+
+ (B)        emits
+
+
+ (C)        reflects
+
+
+ (D)        scatters
+
+
+
+
+ Q.16       The approximate altitude (above earth surface) of polar sun-synchronous orbits of
+            ISRO’s remote sensing satellites is
+
+
+
+
+ (A)        < 90 km
+
+
+ (B)        90 km to 200 km
+
+
+ (C)        200 km to 400 km
+
+
+ (D)        > 400 km
+
+
+
+
+                                         Page 10 of 44
+Organizing Institute: IISc Bengaluru
+                                                               Geomatics Engineering (GE)
+
+
+ Q.17       Hyperspectral sensor consists of
+
+
+
+
+ (A)        large number of wide and discrete bands
+
+
+ (B)        small number of wide and contiguous bands
+
+
+ (C)        large number of narrow and contiguous bands
+
+
+ (D)        small number of narrow and discrete bands
+
+
+
+
+ Q.18       Part of the solar radiation incident on the water surface gets refracted as per
+
+
+
+
+ (A)        Rayleigh’s law
+
+
+ (B)        Snell’s law
+
+
+ (C)        Moore’s law
+
+
+ (D)        Newton’s law
+
+
+
+
+                                          Page 11 of 44
+Organizing Institute: IISc Bengaluru
+                                                           Geomatics Engineering (GE)
+
+
+
+ Q.19       Which of the following mathematical principles is applied for finding a
+            geographic position on Earth’s surface using GPS?
+
+
+
+
+ (A)        Triangulation
+
+
+ (B)        Analytical traversing
+
+
+ (C)        Trilateration
+
+
+ (D)        Analytical leveling
+
+
+
+
+ Q.20       Which of the following is NOT a segment of GPS to determine position and time?
+
+
+
+
+ (A)        Space segment
+
+
+ (B)        Control segment
+
+
+ (C)        Launch segment
+
+
+ (D)        User segment
+
+
+
+
+                                       Page 12 of 44
+Organizing Institute: IISc Bengaluru
+                                                           Geomatics Engineering (GE)
+
+
+
+ Q.21       Dilution of Precision (DOP) in GPS based survey is primarily used to assess the
+            quality of
+
+
+
+
+ (A)        satellite’s altitude
+
+
+ (B)        satellite’s geometry
+
+
+ (C)        satellite’s atomic clocks
+
+
+ (D)        satellite’s velocity
+
+
+
+
+ Q.22       How many NAVSTAR GPS satellites in standard constellation are operational
+            and provide uninterrupted service?
+
+
+
+
+ (A)        4
+
+
+ (B)        12
+
+
+ (C)        24
+
+
+ (D)        36
+
+
+
+
+                                        Page 13 of 44
+Organizing Institute: IISc Bengaluru
+                                                               Geomatics Engineering (GE)
+
+
+
+ Q.23       Identify the type of digitizing error in the following figure.
+
+
+
+
+ (A)        Dangling arc
+
+
+ (B)        Overshoot
+
+
+ (C)        Undershoot
+
+
+ (D)        Missing label
+
+
+
+
+ Q.24       Which of the following is NOT a derivative of digital elevation model (DEM)?
+
+
+
+
+ (A)        Slope
+
+
+ (B)        Aspect
+
+
+ (C)        Contour
+
+
+ (D)        Emissivity
+
+
+
+
+                                          Page 14 of 44
+Organizing Institute: IISc Bengaluru
+                                                            Geomatics Engineering (GE)
+
+
+
+ Q.25       Which of the following is a core vector GIS operation?
+
+
+
+
+ (A)        Overlaying
+
+
+ (B)        Contrast stretching
+
+
+ (C)        Histogram equalization
+
+
+ (D)        Band ratioing
+
+
+
+
+ Q.26       The wavelength at which maximum energy is radiated or emitted from the forest
+            fire at temperature of 700 °C is ______ µm (rounded off to one decimal place).
+
+
+
+
+ Q.27       The standard error of a unit weight for a set of angle observations is 10″.
+            The minimum number of observations required to reduce the standard error of the
+            mean for this set of observations to 2″ is ______ (in integer).
+
+
+
+
+                                        Page 15 of 44
+Organizing Institute: IISc Bengaluru
+                                                              Geomatics Engineering (GE)
+
+
+Q.28 – Q.46 Carry TWO marks Each
+
+ Q.28       An angle is observed independently twice, and the values are as follows:
+
+            60°30′10′′ ± 10′′
+
+            60°30′20′′ ± 20′′
+
+            The most probable value (MPV) of the angle is
+
+
+
+
+ (A)        60°30′12′′
+
+
+ (B)        60°30′15′′
+
+
+ (C)        60°30′18′′
+
+
+ (D)        60°30′14′′
+
+
+
+
+ Q.29       In the figure, d1, d2, d3 are three independently measured distances for estimating
+            the unknown distances x and y. The correlation coefficient between the unknown
+            estimates approximately equals to
+
+
+             d1 = 100 m  1 cm
+             d 2 = 150 m  2 cm
+             d3 = 175 m  3 cm
+
+
+
+
+ (A)        + 0.325
+
+
+ (B)        − 0.496
+
+
+ (C)        + 0.755
+
+
+ (D)        − 0.592
+
+
+                                         Page 16 of 44
+Organizing Institute: IISc Bengaluru
+                                                           Geomatics Engineering (GE)
+
+
+
+
+ Q.30       Independent angles AOB, BOC and AOC were observed as shown in figure. The
+            standard error of all observations is same. The adjusted values of these angles
+            using the least squares adjustment are
+
+
+            AOB = 300020
+
+            BOC = 300005
+
+            AOC = 600010
+
+
+
+
+ (A)        AOB = 300015, BOC = 300000, AOC = 600015
+
+
+ (B)        AOB = 300010, BOC = 300005, AOC = 600015
+
+
+ (C)        AOB = 300005, BOC = 300010, AOC = 600015
+
+
+ (D)        AOB = 300010, BOC = 300010, AOC = 600020
+
+
+
+
+                                        Page 17 of 44
+Organizing Institute: IISc Bengaluru
+                                                             Geomatics Engineering (GE)
+
+
+
+
+ Q.31       To reduce the slope distance (S) to an equivalent horizontal distance (H) as shown
+            in the figure given below, the following independent observations were taken.
+
+            𝑆 = 29.95 m ± 0.01 m; 𝜃 = 430′ ± 10'
+
+            The required precision of computed horizontal distance is ± 0.005 m. Assume a
+            “balanced accuracy” where the contribution to precision of the horizontal distance
+            comes equally from the slope distance and angle measurements. The minimum
+            number of angle observations to achieve the desired precision is
+
+            (Given 1 radian = 206265 seconds)
+
+
+
+
+ (A)         1
+
+
+ (B)         2
+
+
+ (C)         3
+
+
+ (D)         4
+
+
+
+
+                                         Page 18 of 44
+Organizing Institute: IISc Bengaluru
+                                                                Geomatics Engineering (GE)
+
+
+
+
+ Q.32       Find the best match between remote sensing sensors (Column A) with their
+            characteristics (Column B)
+
+
+
+                                   Column A                       Column B
+                       (P)     IRS LISS-III               (1)    36 bands
+                       (Q)     Landsat TM                 (2)    along track scanner
+                       (R)     MODIS                      (3)    across track scanner
+                       (S)     Hyperion                   (4)    18 bands
+                                                          (5)    242 bands
+
+
+
+ (A)        P−1, Q−5, R−2, S−3
+
+
+ (B)        P−3, Q−2 , R−4, S−1
+
+
+ (C)        P−2, Q−3, R−1, S−5
+
+
+ (D)        P−1, Q−3, R−4, S−5
+
+
+
+
+                                          Page 19 of 44
+Organizing Institute: IISc Bengaluru
+                                                                   Geomatics Engineering (GE)
+
+
+
+
+ Q.33       Find the best match between Column A and Column B
+
+
+
+                                   Column A                          Column B
+                       (P)     Radiant flux                  (1)    Dimensionless
+                       (Q)     Radiant energy                (2)    Watts
+                       (R)     Radiant Exitance              (3)    Joules
+                       (S)     Reflectance                   (4)    Watts m−2
+                                                             (5)    Watts m−2 s−1
+
+
+ (A)        P−5, Q−4, R−3, S−1
+
+
+ (B)        P−5, Q−4, R−2, S−3
+
+
+ (C)        P−3, Q−1, R−2, S−4
+
+
+ (D)        P−2, Q−3, R−4, S−1
+
+
+
+
+ Q.34       Which of the following factors is/are responsible for ionospheric delay in GNSS
+            observations?
+
+
+
+
+ (A)        Total electron count in the ionosphere
+
+
+ (B)        Carrier signal frequency
+
+
+ (C)        Size of GPS receivers
+
+
+ (D)        Size and accuracy of atomic clocks
+
+
+
+
+                                             Page 20 of 44
+Organizing Institute: IISc Bengaluru
+                                                            Geomatics Engineering (GE)
+
+
+
+
+ Q.35       Which of the following statements is/are CORRECT in the context of GPS data
+            collection methods?
+
+
+
+
+ (A)        CORS (Continuously Operating Reference Station) can be used as a reference
+            (base) GPS receiver
+
+
+ (B)        Reference (base) receiver should record the observations for longer period as
+            compared to remote (rover) GPS receiver for applying corrections
+
+
+ (C)        Remote (rover) GPS receiver must always be placed on a known location for
+            applying the corrections of reference (base) GPS receiver
+
+
+ (D)        Reference (base) and remote (rover) GPS receivers must be placed on top of each
+            other for applying corrections
+
+
+
+
+ Q.36       Which of the following errors is/are corrected in Differential GPS (DGPS)?
+
+
+
+
+ (A)        Tropospheric delays
+
+
+ (B)        Orbital errors
+
+
+ (C)        Ionospheric delays
+
+
+ (D)        Ambiguity in atomic clocks
+
+
+
+
+                                         Page 21 of 44
+Organizing Institute: IISc Bengaluru
+                                                               Geomatics Engineering (GE)
+
+
+
+
+ Q.37       Which of the following statements is/are CORRECT?
+
+
+
+
+ (A)        Network analysis can be done with vector data.
+
+
+ (B)        Linear features are clearly identified as discrete features in vector database.
+
+
+ (C)        Satellite images are in vector format.
+
+
+ (D)        Digital elevation model is in raster format.
+
+
+
+
+ Q.38       In GIS, buffer is a zone with a specified width surrounding a spatial feature. Which
+            of the following statements regarding buffer is/are CORRECT?
+
+
+
+
+ (A)        For a point feature, buffer is an ellipse with minor and major axes as buffer
+            distances
+
+
+ (B)        For a line feature, buffer is a band with a specified distance created around the line
+            conforming to the line’s curve
+
+
+ (C)        Buffer zones are polylines
+
+
+ (D)        For a polygon feature, buffer is a belt of a specified distance from the edge of the
+            polygon and conforming to its shape
+
+
+
+
+                                          Page 22 of 44
+Organizing Institute: IISc Bengaluru
+                                                              Geomatics Engineering (GE)
+
+
+
+ Q.39       Which of the following statements about the Triangulated Irregular Network
+            (TIN) model is/are INCORRECT?
+
+
+
+
+ (A)        TIN contains irregularly spaced sampled points.
+
+
+ (B)        Triangulation is performed to form network of triangles.
+
+
+ (C)        In the TIN model, the edges represent features such as peaks and depression.
+
+
+ (D)        In the TIN model, the vertices represent features such as peaks and depression.
+
+
+
+
+ Q.40       Which of the following statements is/are INCORRECT in the context of GIS?
+
+
+
+
+ (A)        CLIP erases a part of one of the input layers.
+
+
+ (B)        SPLIT overlays polygons and keeps all areas in both layers.
+
+
+ (C)        INTERSECT overlays polygons and keeps only the common portions of both
+            layers.
+
+
+ (D)        UNION overlays polygons and keeps all areas in both layers.
+
+
+
+
+                                         Page 23 of 44
+Organizing Institute: IISc Bengaluru
+                                                           Geomatics Engineering (GE)
+
+
+
+ Q.41       Which of the following is/are method(s) used for compact storage of raster GIS
+            data?
+
+
+
+
+ (A)        Chain code
+
+
+ (B)        Run-length code
+
+
+ (C)        Quadtree
+
+
+ (D)        Decision-tree
+
+
+
+
+ Q.42       Which of the following statements is/are CORRECT?
+
+
+
+
+ (A)        CARTOSAT-1 satellite can acquire across-track stereoscopic pairs of images of a
+            geographical region on the same day.
+
+
+ (B)        CARTOSAT-1 satellite can acquire across-track stereoscopic pairs of images of a
+            geographical region on successive days.
+
+
+ (C)        CARTOSAT-1 satellite can acquire along-track stereoscopic pairs of images of a
+            geographical region on the same day.
+
+
+ (D)        CARTOSAT-1 satellite can acquire along-track stereoscopic pairs of images of a
+            geographical region on successive days.
+
+
+
+
+                                        Page 24 of 44
+Organizing Institute: IISc Bengaluru
+                                                            Geomatics Engineering (GE)
+
+
+
+ Q.43       Which of the following statements is/are CORRECT for satellite image
+            interpretation?
+
+
+
+
+ (A)        SWIR band is sensitive to moisture in soil and vegetation
+
+
+ (B)        Blue band is not useful to discriminate between water and snow
+
+
+ (C)        NIR band is useful to discriminate between land and water
+
+
+ (D)        Green band is useful to discriminate between cloud and snow
+
+
+
+
+ Q.44       Which of the following CANNOT be used as visual interpretation key(s) for
+            satellite images?
+
+
+
+
+ (A)        Texture
+
+
+ (B)        Projection
+
+
+ (C)        Pattern
+
+
+ (D)        Association
+
+
+
+
+                                        Page 25 of 44
+Organizing Institute: IISc Bengaluru
+                                                              Geomatics Engineering (GE)
+
+
+
+ Q.45       Which of the following parts of the electromagnetic spectrum is/are used in
+            satellite remote sensing for earth observation?
+
+
+
+
+ (A)        Visible wavelengths
+
+
+ (B)        Thermal Infrared wavelengths
+
+
+ (C)        Radio wavelengths
+
+
+ (D)        Gamma wavelengths
+
+
+
+
+ Q.46       Using the following data, the spatial resolution of a push-broom sensor
+            is ______ m (in integer).
+
+                     Data:
+
+                     Orbital altitude (above earth surface) = 1000 km
+
+                     Number of spectral bands = 5
+
+                     Number of detectors/CCDs (charged coupled devices) in a row = 4000
+
+                     Ground swath = 20 km
+
+
+
+
+                                          Page 26 of 44
+Organizing Institute: IISc Bengaluru
+                                                              Geomatics Engineering (GE)
+
+
+PART B1: FOR Surveying and Mapping CANDIDATES ONLY
+Q.47 – Q.54 Carry ONE mark Each
+
+ Q.47      If the plotting accuracy of a map is 0.25 mm and the scale of the same map is
+           1:100000, what will be the minimum ground distance that can be plotted on the
+           map?
+
+
+
+
+ (A)       2.5 m
+
+
+ (B)       25 m
+
+
+ (C)       250 m
+
+
+ (D)       2500 m
+
+
+
+
+ Q.48                                                𝐷
+           The Survey of India toposheet number 43       covers ground area of
+                                                     6
+
+
+
+
+ (A)       1° by 1°
+
+
+ (B)       25′ by 25′
+
+
+ (C)       15′ by 15′
+
+
+ (D)       7.5′ by 7.5′
+
+
+
+
+                                       Page 27 of 44
+Organizing Institute: IISc Bengaluru
+                                                             Geomatics Engineering (GE)
+
+
+
+ Q.49      Universal Transverse Mercator (UTM) is a
+
+
+
+
+ (A)       conical projection
+
+
+ (B)       azimuthal projection
+
+
+ (C)       polyconic projection
+
+
+ (D)       cylindrical projection
+
+
+
+
+ Q.50      Change Point (CP) in levelling refers to a location where
+
+
+
+
+ (A)       only backsight reading is taken
+
+
+ (B)       both backsight and foresight readings are taken
+
+
+ (C)       survey work ends
+
+
+ (D)       staff reading is taken on a benchmark
+
+
+
+
+                                         Page 28 of 44
+Organizing Institute: IISc Bengaluru
+                                                                  Geomatics Engineering (GE)
+
+
+
+ Q.51      At a fixed instrument location in levelling, if the backsight reading at a point P is
+           more than the foresight reading at a point Q, then
+
+
+
+
+ (A)       point P has lower elevation than point Q
+
+
+ (B)       point P has higher elevation than point Q
+
+
+ (C)       the elevation difference between P and Q depends on height of the instrument
+
+
+ (D)       the elevation difference between P and Q depends on benchmark elevation
+
+
+
+
+ Q.52      “Transit the telescope” of a theodolite involves
+
+
+
+
+ (A)       rotating the theodolite about its vertical axis
+
+
+ (B)       rotating the telescope about its trunnion axis
+
+
+ (C)       rotating the telescope about its line of collimation
+
+
+ (D)       rotating the theodolite by 90° in horizontal plane
+
+
+
+
+                                           Page 29 of 44
+Organizing Institute: IISc Bengaluru
+                                                                Geomatics Engineering (GE)
+
+
+
+ Q.53      Scale of a vertical aerial photograph of an undulating terrain is
+
+
+
+
+ (A)       directly proportional to the height of terrain
+
+
+ (B)       inversely proportional to the focal length of camera lens
+
+
+ (C)       directly proportional to the flying height of aircraft
+
+
+ (D)       uniform throughout the photograph
+
+
+
+
+ Q.54      Isocentre of a tilted photograph is
+
+
+
+
+ (A)       intersection of the optical axis of the aerial camera with the plane of the photograph
+
+
+ (B)       the point of aerial photograph where a plumb line dropped from exposure station
+           pierces the photograph
+
+
+ (C)       angle of tilt of the photograph
+
+
+ (D)       the point on the photograph where the bisector of the angle of tilt meets the
+           photograph
+
+
+
+
+                                             Page 30 of 44
+Organizing Institute: IISc Bengaluru
+                                                             Geomatics Engineering (GE)
+
+
+Q.55– Q.65 Carry TWO marks Each
+
+ Q.55      The magnetic bearing of a line in the year 1990 was found to be N 40°30′ W and
+           magnetic declination was 3°30′ E. If the present magnetic declination is 2°10′ W,
+           the magnetic bearing now (in reduced bearing system) would be
+
+
+
+
+ (A)       S 30°50′ W
+
+
+ (B)       N 30°50′ W
+
+
+ (C)       S 34°50′ W
+
+
+ (D)       N 34°50′ W
+
+
+
+
+ Q.56      Map (A) represents all the roads, street lights, trees and buildings of a campus of
+           5 km2. Another map (B) represents the forest and agricultural area of a district of
+           10000 km2. Considering the physical size of both the maps (A) & (B) same, which
+           of the following statements is/are CORRECT?
+
+
+
+
+ (A)       Map (A) is at relatively large scale
+
+
+ (B)       Map (B) is at relatively large scale
+
+
+ (C)       Both maps are at same scale
+
+
+ (D)       Both maps are not at same scale
+
+
+
+
+                                          Page 31 of 44
+Organizing Institute: IISc Bengaluru
+                                                               Geomatics Engineering (GE)
+
+
+
+ Q.57      Which of the following statements is/are CORRECT?
+
+
+
+
+ (A)       Triangulation is preferred in plain areas, whereas trilateration is preferred in hilly
+           areas
+
+
+ (B)       Triangulation is preferred in hilly areas, whereas trilateration is preferred in plain
+           areas
+
+
+ (C)       In triangulation, the angles are measured with greater accuracy, while in
+           trilateration, sides are measured with greater accuracy
+
+
+ (D)       In trilateration, the angles are measured with greater accuracy, while in
+           triangulation, sides of triangles are measured with greater accuracy
+
+
+
+
+ Q.58      Which of the following statements is/are CORRECT?
+
+
+
+
+ (A)       Bowditch rule in traverse adjustment is particularly useful, where angular and linear
+           measurements are equally precise
+
+
+ (B)       Transit rule in traverse adjustment is particularly useful, where angular
+           measurements are more precise than linear measurements
+
+
+ (C)       In Bowditch rule, the traverse adjustment is done using arithmetic sum of latitudes
+           or departures of the traverse
+
+
+ (D)       In Transit rule, the traverse adjustment is done using perimeter of the traverse
+
+
+
+
+                                          Page 32 of 44
+Organizing Institute: IISc Bengaluru
+                                                              Geomatics Engineering (GE)
+
+
+
+ Q.59      Consider a point A on the surface of Earth, its elevation with respect to EGM2008
+           (geoid) is 95.5 m. The geoidal undulation at point A is 4.5 m. The orthometric height
+           of point A is ______ m (rounded off to one decimal place).
+
+
+
+
+ Q.60      If the longitudinal overlap in aerial photographs is kept as 65%, the common overlap
+           (superlap) between three successive photographs is ________ % (in integer).
+
+
+
+
+ Q.61      The Representative Fraction (RF) of the graphical scale given below is 1/X, where
+           X is ______ (in integer).
+
+
+
+
+ Q.62      The combined correction for curvature of Earth and refraction in levelling for a
+           distance of 6 km would be ______ m (rounded off to two decimal places).
+
+
+           Assume the radius of earth is 6370 km.
+
+
+
+
+ Q.63      In tangential method of tacheometry, two vanes in a staff were fixed at a distance
+           of 1.0 m with the bottom vane fixed at 1.0 m. The levelling staff was held vertical
+           at a point P and the vertical angles of the vanes observed were 5°30′ and 3°15′,
+           respectively. The vertical distance between the instrument axis and the bottom vane
+           would be _____ m (rounded off to two decimal places).
+
+
+
+
+                                          Page 33 of 44
+Organizing Institute: IISc Bengaluru
+                                                             Geomatics Engineering (GE)
+
+
+
+ Q.64      A line measures 15 cm on an aerial photograph, while it measures 5 cm on a map
+           at 1:24000 scale. The photograph was taken using a camera lens of 20 cm focal
+           length. Average elevation of terrain is 240 m above mean sea level. The flying
+           height of the aircraft above mean sea level is______ m (in integer).
+
+
+
+
+ Q.65      A high tower appeared on an aerial photograph taken at 1000 m above mean sea
+           level with a camera lens of 15 cm focal length. The radial distances of the top and
+           bottom images of the tower from principal point of photograph are 92.6 mm and
+           78.3 mm, respectively. If the average elevation of terrain is 300 m above mean sea
+           level, then the height of the tower above ground is ______ m (rounded off to the
+           nearest integer).
+
+
+
+
+                                         Page 34 of 44
+Organizing Institute: IISc Bengaluru
+                                                              Geomatics Engineering (GE)
+
+
+PART B2: FOR Image Processing and Analysis CANDIDATES ONLY
+Q.66 – Q.73 Carry ONE mark Each
+           A four-band multispectral image of size 64 × 64 pixels has 560 header bytes. The
+ Q.66      per pixel depth of the image is 2 bytes. The total number of bytes required to store
+           this image on the disk in the Band Interleaved by Line (BIL) format will be
+
+
+
+
+ (A)       33328
+
+
+ (B)       32338
+
+
+ (C)       33823
+
+
+ (D)       33283
+
+
+
+
+                                                    1
+ Q.67      A one-dimensional normalized kernel        1 2 1 is convolved with an image to
+                                                    4
+           produce an intermediate result. The intermediate image of this operation is again
+           convolved with the same kernel to produce a final result. The equivalent kernel to
+           achieve the same final result in one step from the original image is given as
+
+
+
+
+ (A)        1
+              1 4 6 4 1
+           16
+
+
+ (B)        1
+              1 2 1 2 1
+           16
+
+
+ (C)       1
+             1 2 4 2 1
+           8
+
+
+ (D)        1
+              1 2 4 2 1
+           10
+
+
+
+                                          Page 35 of 44
+Organizing Institute: IISc Bengaluru
+                                                             Geomatics Engineering (GE)
+
+
+
+
+           The histogram equalization applied to a digital image generally DOES NOT yield
+ Q.68      a truly uniform histogram of the transformed image due to
+
+
+
+
+ (A)       discrete nature of pixel values
+
+
+ (B)       poor contrast of the original image
+
+
+ (C)       low frequency image information
+
+
+ (D)       presence of edges
+
+
+
+
+                                             Page 36 of 44
+Organizing Institute: IISc Bengaluru
+                                                             Geomatics Engineering (GE)
+
+
+
+ Q.69      Which type of contrast stretching is represented by the following figure?
+
+
+
+
+ (A)       Linear contrast stretch
+
+
+ (B)       Multiple linear stretch
+
+
+ (C)       Logarithmic stretch
+
+
+ (D)       Gaussian stretch
+
+
+
+
+ Q.70      Contrast enhancement is a type of ______ enhancement.
+
+
+
+
+ (A)       spectral
+
+
+ (B)       spatial
+
+
+ (C)       radiometric
+
+
+ (D)       temporal
+
+
+
+
+                                         Page 37 of 44
+Organizing Institute: IISc Bengaluru
+                                                               Geomatics Engineering (GE)
+
+
+
+
+ Q.71      ______ is a raster image resampling technique that DOES NOT alter any of the
+           output cell values from the input raster dataset.
+
+
+
+
+ (A)       Nearest neighbor
+
+
+ (B)       Cubic convolution
+
+
+ (C)       Bilinear
+
+
+ (D)       Kriging
+
+
+
+
+ Q.72      De-stripping in radiometric correction is used to correct a type of
+
+
+
+
+ (A)       sensor defect
+
+
+ (B)       atmospheric effect
+
+
+ (C)       path radiance
+
+
+ (D)       geometric error
+
+
+
+
+                                          Page 38 of 44
+Organizing Institute: IISc Bengaluru
+                                                           Geomatics Engineering (GE)
+
+
+
+ Q.73      The figure given below shows the Fourier spectrum obtained by applying filter on
+           a remote sensing image in frequency domain. Zone A represents the location of
+           ______ components.
+
+
+
+
+ (A)       low frequency
+
+
+ (B)       mid frequency
+
+
+ (C)       mid to high frequency
+
+
+ (D)       high frequency
+
+
+
+
+                                        Page 39 of 44
+Organizing Institute: IISc Bengaluru
+                                                            Geomatics Engineering (GE)
+
+
+Q.74– Q.84 Carry TWO marks Each
+
+ Q.74     For the following covariance matrix (∑) of a multispectral image, which of the
+          statements is/are INCORRECT?
+
+
+                       band-1   band-2   band-3
+               band-1 34.14  46.71 40.68 
+                     
+           = band-2  46.71 68.83 69.59 
+              band-3  40.68 69.59 248.40 
+
+
+
+ (A)      band-1 and band-2 have maximum correlation
+
+
+ (B)      band-2 and band-3 are least correlated
+
+
+ (C)      band-3 conveys the maximum information content
+
+
+ (D)      band-1 conveys the minimum information content
+
+
+
+
+          Which of the following statistical measures CANNOT be computed from the
+ Q 75     multispectral image histograms?
+
+
+
+
+ (A)      Mean, skewness, kurtosis
+
+
+ (B)      Covariance matrix
+
+
+ (C)      Co-occurrence matrix
+
+
+ (D)      Correlation matrix
+
+
+
+
+                                            Page 40 of 44
+Organizing Institute: IISc Bengaluru
+                                                            Geomatics Engineering (GE)
+
+
+
+ Q.76     Which of the following statements about Principal Component Analysis (PCA)
+          is/are CORRECT?
+
+
+
+
+ (A)      A two-dimensional data set can have up to four principal components.
+
+
+ (B)      The first principal component accounts for the majority of conceivable data
+          variation.
+
+
+ (C)      The second principal component attempts to encapsulate the mode of the data.
+
+
+ (D)      The transformed principal components are linear combinations of the original
+          variables and are orthogonal.
+
+
+
+
+ Q.77     In the context of satellite image classification, which of the following statements
+          is/are CORRECT?
+
+
+
+
+ (A)      Both ANN and Fuzzy C-means clustering are parametric classifiers
+
+
+ (B)      Both ANN and Fuzzy C-means clustering are non-parametric classifiers
+
+
+ (C)      ANN can be both supervised and unsupervised classification method
+
+
+ (D)      Fuzzy C-means clustering is a supervised classification method
+
+
+
+
+                                         Page 41 of 44
+Organizing Institute: IISc Bengaluru
+                                                            Geomatics Engineering (GE)
+
+
+
+ Q.78     Which of the following filters can be used to suppress the low frequency component
+          of a raster image?
+
+
+
+
+ (A)      (i)
+
+
+ (B)      (ii)
+
+
+ (C)      (iii)
+
+
+ (D)      (iv)
+
+
+
+
+                                        Page 42 of 44
+Organizing Institute: IISc Bengaluru
+                                                               Geomatics Engineering (GE)
+
+
+
+ Q.79     Which of the following statements about image ratio is/are CORRECT?
+
+
+
+
+ (A)      It cannot be used to suppress the effects of topography
+
+
+ (B)      It cannot be used to suppress the effects of differential sun-illumination
+
+
+ (C)      It helps in suppressing the effects of differential sun-illumination
+
+
+ (D)      It helps in suppressing the effects of topography
+
+
+
+
+ Q.80     Which of the following statistical classification algorithms is/are represented by the
+          figure given below?
+
+
+
+
+ (A)      Minimum distance to mean classification
+
+
+ (B)      Parallelepiped classification
+
+
+ (C)      Maximum likelihood classification
+
+
+ (D)      k-means clustering
+
+
+                                          Page 43 of 44
+Organizing Institute: IISc Bengaluru
+                                                              Geomatics Engineering (GE)
+
+
+
+
+ Q.81     Using the given 3 × 3 pixel kernel and original image and applying the concept of
+          convolution, the value of central pixel of the output image is ______ (in integer).
+
+
+
+
+ Q.82     A four-band multispectral image with pixel size of 50 m × 50 m covers a ground
+          area of 20 km × 20 km. If the radiometric resolution of the satellite data is 8 bits,
+          then the uncompressed satellite image contains ______ kilobytes (kB) of data (in
+          integer).
+
+
+
+
+ Q.83     In spatial interpolation using coordinate transformations for image-to-map
+          rectification, the minimum number of ground control points (GCPs) required to
+          perform a third-order transformation is ______ (in integer).
+
+
+
+
+ Q.84     In an image with 6-bit quantization level, the pixel values of a scene are between 25
+          and 55. A linear contrast stretch is applied to the image covering the full dynamic
+          range. A pixel value 40 in the original image will be mapped to ______ (rounded
+          off to nearest integer) in the stretched image.
+
+
+
+
+                                         Page 44 of 44
+Organizing Institute: IISc Bengaluru
+

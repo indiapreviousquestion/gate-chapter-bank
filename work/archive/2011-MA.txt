@@ -1,0 +1,612 @@
+2011 MA
+MA : MATHEMATICS
+Duration: Three Hours Maximum Marks: 100
+Read the following instructions carefully.
+1. Write your name and registration number in the space provided at the bottom of this page.
+2. Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal.
+3. Do not open the seal of the Question Booklet until you are asked to do so by the invigilator.
+4. Write your registration number, your name and name of the examination centre at the specified
+locations on the right half of the ORS. Also, using HB pencil, darken the appropriate bubble under
+each digit of your registration number and the letters corresponding to your test paper code (MA).
+5. This Question Booklet contains 20 pages including blank pages for rough work. After opening the
+seal at the specified time, please check all pages and report discrepancy, if any.
+6. There are a total of 65 questions carrying 100 marks. All these questions are of objective type.
+Questions must be answered on the left hand side of the ORS by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number. For each question darken the
+bubble of the correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+7. Questions Q.1 — Q.25 carry 1-mark each, and questions Q.26 — Q.55 carry 2-marks each.
+8. Questions Q.48 — Q.51 (2 pairs) are common data questions and question pairs (Q.52, Q.53) and
+(Q.54, Q.55) are linked answer questions. The answer to the second question of the linked answer
+questions depends on the answer to the first question of the pair. If the first question in the linked pair
+is wrongly answered or is unattempted, then the answer to the second question in the pair will not be
+evaluated. :
+9. Questions Q.56 — Q.65 belong to General Aptitude (GA). Questions Q.56 — Q.60 carry 1-mark each,
+and questions Q.61 — Q.65 carry 2-marks each. The GA questions begin on a fresh page starting from
+page 14.
+10. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.
+For Q.1 - Q.25 and Q.56 — Q.60, % mark will be deducted for each wrong answer. For Q.26 ~ Q.51
+and Q.61 — Q.65, % mark will be deducted for each wrong answer. The question pairs (Q.52, Q.53),
+and (Q.54, Q.55) are questions with linked answers. There will be negative marks only for wrong
+answer to the first question of the linked answer question pair, i.e. for Q.52 and Q.54, % mark will be
+deducted for each wrong answer. There is no negative marking for Q.53 and Q.55.
+11. Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall.
+12. Rough work can be done on the question paper itself. Additionally, blank pages are provided at the
+end of the question paper for rough work.
+Name
+Registration Number | MA
+MA 1/202011
+MA
+Notations and Symbols used
+R The set of all real numbers
+Zz The set of all integers
+Cc The set of all complex numbers
+R" {Q4,--..%,):4) ER for isin}
+o P
+P The vector space of all scalar sequences { x,} such that yx <o, lS p<co
+. isl
+Coo Set of all sequences x ={ x, } with finitely many non-zero terms
+x The transpose of the vector x
+N(u,0’) The normal distribution with mean {4 and variance 07
+nu Chi-square distribution with n degrees of freedom
+P(E) Probability of an event E
+P(E|F) Conditional probability of E given F
+E( XxX ) Expectation of a random variable X
+E(X|Y=y) Conditional expectation of X given ¥ = y
+exp(x) Exponential of x (that is e*)
+(x, y) Inner product of x and y
+y’ %
+dx
+MA 2720MA
+2011
+Q. 1 - Q. 25 carry one mark each.
+The distinct eigenvalues of the matrix
+Qi
+1 10
+1 1 0
+0 0 0
+are
+(A) 0 and 1 (B) 1 and -1 (C) Land 2 (D) 0 and 2
+The minimal polynomial of the matrix
+Q.2
+3 3 0
+3 3 0
+0 0 6
+is
+(A) x(x-D(x-6) — (B) x(x 3) (C) (4-3)(x- 6) (D) x(x~-6)
+Which of the following is the imaginary part of a possible value of Ini )?
+Q.3
+1 a x
+A) @ B) > Cc) — D) =
+Let f:¢ Cc be analytic except for a simple pole at z= Oand let g:C + C _ be analytic.
+Q.4
+Res { f(z) g(z)}
+Then, the value of }~=?*
+Res f(z)
+is .
+(A) g(0) (B) g(0) (Cc) limz f@ (D) lim z f(z) az)
+Let [= $2 x? + y*)dx+e* dy, where C is the boundary (oriented anticlockwise) of the region in
+Q.5
+c
+the first quadrant bounded by y =0, x° + y? =land x =0. The value of J is
+2 2
+A) -l B) -—~ C= D)1
+(A) (B) 3 ( 5 (D)
+The series yx", x >0, is convergent on the interval
+Q.6
+m=)
+(A) (0, I/e) (B) (I/e, e) (C) (0, e) (D) (1, e)
+While solving the equation x* —3x+1=0 using the Newton-Raphson method with the initial
+Q.7
+guess of a root as J, the value of the root after one iteration is
+(A) 1.5 (B) 1 (C) 0.5 (D) 0
+3/20
+MA2011 MA
+Q.8 Consider the system of equations
+5 2 1|lx 13
+—2 5 2f) x, |=|-22)}.
+-l 2 8]/ x, 14
+With the initial guess of the solution [x Ox, oy ={1, 1 1’, the approximate value of the
+solution [x”, x, xy after one iteration by the Gauss-Seidel method is
+(A) [2, -4.4, 1.625] (B) (2, -4, -3]"
+(C){2, 4.4, 1.625]! (D) [2, -4, 3)
+Q.9 Let y be the solution of the initial value problem
+ad 2
+ae Ot KOHL
+Using Taylor series method of order 2 with the step size h = 0.1, the approximate value of y(0.1)
+is
+(A) 1.315 (B) 1.415 (C) 1.115 (D) 1.215
+Q.10 The partial differential equation
+poz 2 yy 9% sy ~ Sex dz yen -0
+22
+ax? dxdy dy” “OK dy
+is hyperbolic in a region in the XY - plane if
+(A) x#O0and y=1 (B) x=Oand y4#1 . (C) x#O0andy¥1 (D) x=Oand y=1
+Q.11 Which of the following functions is a probability density function of a random variable X ?
+(4) £0) {a elsewhere 8) £@) {a elsewhere
+x(2—x),0<x<2 x(l-x), O<x<I1
+A x)= B x)=
+Qxe™, -l<x<l 2xe , x>0
+(C) f(x) = (@) f=
+, elsewhere 0, elsewhere
+Q.12 Let X,,X,,X, and X,,be independent standard normal random variables. The distribution of
+1 2
+Ww =s(% ~X,) +(X,-X,)}
+is
+(A) NOD (B) N(,2) © “4 (D) X%
+Q.13 For #21, let {X a} be a sequence of independent random variables with
+1
+P(X, =n) = P(X, =-n)=—, P(X, =0)=1--.
+2n° n
+Then, which of the following statements is TRUE for the sequence{ X,, } ?
+(A) Weak Law of Large Numbers holds but Strong Law of Large Numbers does not hold
+(B) Weak Law of Large Numbers does not hold but Strong Law of Large Numbers holds
+(C) Both Weak Law of Large Numbers and Strong Law of Large Numbers hold
+(D) Both Weak Law of Large Numbers and Strong Law of Large Numbers do not hold
+MA
+4/20MA
+2011
+The Linear Programming Problem:
+Q.14
+Maximize Z=X +X,
+subject to
+x, +2x, £20
+x +x, S15
+x, 56
+xX, 20
+(A) has exactly one optimum solution (B) has more than one optimum solutions
+(C) has unbounded solution (D) has no solution
+Consider the Primal Linear Programming Problem:
+Q.15
+Maximize z=c¢,X,+C,X,+°"'+C,X,
+subject to
+1% +X, +7 +.a,,%, SB,
+P: Ay) X + Ay Xy $7 + Ay, X, SD,
+yy Xy Fy aXy $0 F Ay XS b,,
+x, 20, jeh..m
+>0, j=
+The Dual of P is
+Minimize 2’ = ),w,+b,w,+-+++b,,,
+subject to
+GW, FW, +0 +2, 2
+D: AyyW, + GyyWy $07 + Ay Wy 2 Cp
+AW, + Gy, Wy HF Ay Wy Z Cy
+mn" m
+w, 20,i=1,...,m.
+Which of the following statements is FALSE?
+(A) If P has an optimal solution, then D also has an optimal solution
+(B) The dual of the dual problem is a primal problem
+(C) If P has an unbounded solution, then D has no feasible solution
+(D) If P has no feasible solution, then D has a feasible solution
+The number of irreducible quadratic polynomials over the field of two elements F, is
+Q.16
+(A) 0 (B) | (C) 2 (D)3
+The number of elements in the conjugacy class of the 3-cycle (2 3 4) in the symmetric group Sg is
+Q.17
+(A) 20 (B) 40 (C) 120 (D) 216
+The initial value problem
+Q.18
+dy 2
+mf y(0)
+x—-=ytx,x>0; y(0)=0,
+has
+(A) infinitely many solutions (B) exactly two solutions
+(C) a unique solution (D) no solution
+5/20
+MA2011
+MA
+The subspace P={(x,y,z)E R?:za=x°+y? 4+] is
+Q.19
+(A) compact and connected (B) compact but not connected
+(C) not compact but connected (D) neither compact nor connected
+Let P=(0,1); Q=[0,1); U =(0,1]; S =[0,1], T=R andA= {P,0,U,S,T}. The equivalence
+Q.20
+relation ‘homeomorphism’ induces which one of the following as the partition of A?
+(A) {P,Q,U,S}, {T} (B) {P,7}, {Q},{U}, {S}
+(C) {P,T}, {0,U,S} (D) {P,T}, {Q,U}, {S}
+Let x=(x,x,,...)€1*, x#0. For which one of the following values of p, the series x,
+Q.21
+isl
+converges for every y =(y,, y,,...)€ 1"?
+(A)! (B)2 (C)3 (D) 4
+LetH be a complex Hilbert space and H™ be its dual. The mapping @: H — H defined by
+Q.22
+9(y) = f, where f,Q) = (x, y) is
+(A) not linear but onto (B) both linear and onto
+(C) linear but not onto (D) neither linear nor onto
+A horizontal lever is in static equilibrium under the application of vertical forces F, ata distance J,
+Q.23
+from the fulcrum and F; at a distance J, from the fulcrum. The equilibrium for the above quantities
+can be obtained if
+(A) Fl, =2F,, (B) 2F i, = Fil, (©) Fl, = Fil, (D) Fl, < Fl,
+Assume F to be a twice continuously differentiable function. Let J (y) be a functional of the form
+Q.24
+1
+J Pony as, O<x<l
+0
+defined on the set of all continuously differentiable functions y on [0, L] satisfying y(0)=a,
+y(1) =. For some arbitrary constant c,a necessary condition for y to be an extremum of J is
+OF OF OF OF
+(A) see Barre Oare @) =
+A) = B) >= C) =e bD) —=0
+The eigenvalue A of the following Fredholm integral equation
+Q.25
+L
+v(x) =Af xt y(tde,
+0
+is
+(A) -2 (B) 2 (C) 4 (D)-4
+MA
+6/20MA
+2011
+Q. 26 to Q. 55 carry two marks each.
+The application of Gram-Schmidt process of orthonormalization to
+Q.26
+u, = (11,0), wu, =(1,0,0), u, =C,1b1) yields
+V2 V2 % z
+1 1
+(A) —=(1,1,0). (1,0, 0) , (0,0, 1) (B) (11,0), =(,-1,0), = (LLD
+(C) (0,1,0),(1,0,0). (0,0, 1) (D) (11,0), 4,-1.0), (0,0,1)
+1
+V2 v2
+% % 7 HZ,
+Let T:C* > C? be defined by T| z,!=| iz, +z, |. Then, the adjoint T of T is given
+Q.27
+2, 2, +2, +12;
+ca
+by T Z |=
+ey
+y Fiz, % 1k, + 2 % ~ lay t 2; iZ +2,
+(A)| iz, +2, (B) | iz, +z,4+2,] (©) | iz +a+% (D)| zi,
+z+ 2, iz, i25 iz; 2 — 2, Hs
+Let f(z) be an entire function such that | f(z)|<K|z],VzeC , for some K > 0. If fd) =i,
+Q.28
+the value of f(i) is
+(A) 1 (B) -1 (C)i (D) -i
+Let y be the solution of the initial value problem
+Q.29
+2
+CP + y= 6082+, y(0)=3, y'(O)=1.
+Let the Laplace transform of y be F(s). Then, the value of F'(1) is
+17 13 ll 9
+(A) 5 (B) 5 (C) 5 ( 5
+A) = B) — Cc) — D) =
+For 0< x<1, let
+Q.30
+n
+if x is irrational
+f,@Oe= Ttn’
+0, if x is rational
+and f(x)=lim f, (x). Then, on the interval [0, 1]
+(A) f is measurable and Riemann integrable
+(B) f is measurable and Lebesgue integrable
+(C) f is not measurable
+(D) f is not Lebesgue integrable
+7/20
+MA2011
+MA
+If x, y and Zare positive real numbers, then the minimum value of
+Q.31
+2 2 2 1 i o1
+X+8y°+27z° where. —+—+—=1
+X y Zz
+is
+(A) 108 (B) 216 (C) 405 (D) 1048
+Let T:R* > RB *be defined by
+Q.32
+T(x, y,Z,w) =(x+ yt 5w,xt+2y+w,—7+2w,5x+ yt 2z).
+The dimension of the eigenspace of T is
+(A) 1 (B)2 (C)3 (D) 4
+Q.33
+Let _y be a polynomial solution of the differential equation
+(l-x*)y"—2xy'+ 6y =0.
+1
+If y(1) = 2, then the value of the integral f y’ dx is
+a
+1
+2 4 8
+A) = B) = Cc) = D) =
+A 5 ®) = Os OS
+Q.34
+The value of the integral
+L
+T= fexp(x*)de
+-I
+using a rectangular rule is approximated as 2. Then, the approximation error |1-2| lies in the
+interval
+(A) (2e,3e] (B) (2/3, 2e] (©) (e/8, 2/3] (D) (0, e/8]
+Q.35
+The integral surface for the Cauchy problem
+a + a =1,
+ox dy
+which passes through the circle z=0, x7 + y’ =Lis
+(A) x? + y? +227 +2ex-2yz-1=0
+(B) x° + y? +227 + 2ev+2yz-1=0
+(C) x? + y? +227 -2zx-2yz-1=0
+(D) x7 + y? +227 +2ex42yzt+1=0
+Q.36
+The vertical displacement u(x,t) of an infinitely long elastic string is governed by the initial value
+problem
+Oy 42m
+» Te<cx<co, (>0,
+or” ox"
+u(x, 0)=-x and (2,0) =0.
+The value of u(x,t) at x=2and 1 =2 is equal to
+(A) 2 (B) 4 (C) -2 (D) -4
+MA
+8/20MA
+2011
+We have to assign four jobs I, IL, Hl, IV to four workers A, B, Cand D. The time taken by different
+Q.37
+workers (in hours) in completing different jobs is given below:
+i 0 Wm Iv
+A 5 3 2 8
+Workers B 7 9 2 6
+Cc 64 5 7
+D5 77 #8
+The optimal assignment is as follows:
+Job II to worker A; Job IV to worker B; Job II to worker C and Job I to worker D and hence
+the time taken by different workers in completing different jobs is now changed as:
+I 0 WM Iv
+A 5 3 2 5
+Workers B 7 9 2 3
+Cc 42 3 2
+D577 =5
+Then the minimum time (in hours) taken by the workers to complete all the jobs is
+(A) 10 (B) 12 (C) 15 (D) 17
+The following table shows the information on the availability of supply to each warehouse, the
+Q.38
+requirement of each market and unit transportation cost (in rupees) from each warehouse to each
+market. ;
+Market
+M, M, M, M, Supply
+Ww 6 3 5 4 22
+Warehouse W, 5 9 2 7 15
+Ww, 5 7 8 #6 8
+Requirement 7 12 17: «9
+The present transportation schedule is as follows:
+W, to Mz: 12 units; W, to M3: 1 unit; W, to Mg: 9 units; W, to M3: 15 units; W3 to M,: 7 units and
+W; to M3: 1 unit. Then the minimum total transportation cost (in rupees) is
+(A) 150 (B) 149 (C) 148 (D) 147
+If Z[i] is the ring of Gaussian integers, the quotient Z [i]/(3 — i) is isomorphic to
+Q.39
+(A) Z (B) Z/3Z (C) Z/4Z (D) Z/10Z
+Ril. ye Rb]. ye Ri]
+For the rings L=
+Q.40
+Geaxth) Ge 4x4)’ ~ (x 2x41)’
+which one of the following is TRUE?
+(A) Lis isomorphic to M; L is not isomorphic to N; M is not isomorphic to N
+(B) M is isomorphic to N; M is not isomorphic to L; N is not isomorphic to L
+(C) Lis isomorphic to M; M is isomorphic to N
+(D) L is not isomorphic to M; L is not isomorphic to N; M is not isomorphic to N
+9/20
+MA2011
+MA
+Q.41
+The time to failure (in hours) of a component is a continuous random variable T with the probability
+density function
+t
+—e 10
+» %$t>0,
+f(t) =440
+0, t<o.
+Ten of these components are installed in a system and they work independently. Then, the
+probability that NONE of these fail before ten hours, is
+(A) e (B) l-e? (C) 10e (D) 1-10e""
+Q.42
+Let X be the real normed linear space of all real sequences with finitely many non-zero terms, with
+supremum norm and T: X — X bea one to one and onto linear operator defined by
+T(%,,4%35%3--.) (i. . 1.
+x, Xx,
+Then, which of the following is TRUE?
+(A) T is bounded but T7' is not bounded (B) T is not bounded but T™! is bounded
+(C) Both T and T™ are bounded (D) Neither T nor 7 is bounded
+Q.43
+Let ¢, =(0,...,0,1, 0,...) (ie, e, is the vector with 1 at the i‘ place and 0 elsewhere) for
+i=1,2,....
+Consider the statements:
+P: { fle yt converges for every continuous linear functional on 77.
+Q: {e,} converges in /*.
+Then, which of the following holds?
+(A) Both P and Q are TRUE (B) P is TRUE but Q is not TRUE
+(C) P is not TRUE but Q is TRUE (D) Neither P nor Q is TRUE
+Q.44
+For which subspace X CR with the usual topology and with {0,1} Cc X, will a continuous
+function f: X —> {0,1} satisfying f(0)=0 and fC) =1 exist?
+(A) X =[0,1] (B) X=[-L]] (C) X=R (D) [0,1] az xX
+Q.45
+Suppose X is a finite set with more than five elements. Which of the following is TRUE?
+(A) There is a topology on X which is T3
+(B) There is a topology on X which is T> but not T;
+(C) There is a topology on X which is T, but not T>
+(D) There is no topology on X which is T,
+MA
+10/202011 MA
+Q.46 A massless wire is bent in the form of a parabola z= r’ and a bead slides on it smoothly. The wire
+is rotated about z-axis with a constant angular acceleration @. Assume that m is the mass of the
+bead, @ is the initial angular velocity and g is the acceleration due to gravity. Then, the Lagrangian
+at any time f is
+- ay -
+(Ay 2 }[ | a44r7) 4+? (wt at) +2gr
+r 2
+2|\ at
+m| (dr Y 3 > 5 >
+(B) —|| — | dt+4r°)-r'(@taty +2gr°
+2 L dt
+m lar’) ]
+(C) =|| =} +4r7)-r? (w+ at)’ -2er?
+2\\ dt
+m| (dry 1
+(D) —|| — } (+47?) +r? (w+ aty -2gr?
+2|\ dt
+Q.47 On the interval [0, 1], let y be a twice continuously differentiable function which is an extremal of
+the functional
+1
+14+2y"
+0
+with y(0) =1, y(L) = 2. Then, for some arbitrary constant c, y satisfies
+(A) y2(2-C' x)= 07x" . (B) yP(24ExX)=CX
+(C) yPU-O xr) =x? (D) yPdtex*)= 07x?
+11/20
+MA2011
+MA
+Common Data Questions
+Common Data for Questions 48 and 49:
+Let X and Y be two continuous random variables with the joint probability density function
+fQuy) = |
+2, O<xty<I, x>0, y>0,
+0, elsewhere.
+Q.48 o(xsr<4] is
+1 1 3
+A) — B) — Q=
+Az Bs OF
+(D) 1
+Q.49 a(x ly -i) is
+! 1
+A) — B) —
+(AZ ®)> (C1
+(D) 2
+Common Data for Questions 50 and 51:
+Let fO=s> gaxtiy,
+Q.50 Res F(z) is
+1 I
+(A) = 5 B) 5 (©)
+1
+D) —
+A) - = B) — C)-=
+Os
+Q.51 The Cauchy principal value of f t(x) dx is
+(A) - a 3 (B) - a3 (©) 2X3
+(D) -2v3
+MA
+12/20MA
+2011
+Linked Answer Questions
+Statement for Linked Answer Questions 52 and 53:
+x 1
+Let =o esi) and s()= 2 f(x) for x€ [0,1].
+Q.52 The sequence {s,}
+(A) converges uniformly on [0,1]
+(B) converges pointwise on [0,1] but not uniformly
+(C) converges pointwise for x = 0 but not for x€ (0, 1]
+(D) does not converge for x [0, 1]
+L
+Q.53 _ lim [s,()dx=1
+noe
+0
+(A) by dominated convergence theorem
+(B) by Fatou’s lemma
+(C) by the fact that {s,} converges uniformly on [0, 1]
+(D) by the fact that {s,} converges pointwise on [0, 1]
+Statement for Linked Answer Questions 54 and 55:
+iii.
+The matrix A=|2 1 2| can be decomposed into the product of a lower triangular matrix L and an
+13 2
+upper triangular matrix U as A= LU where
+1 0 0 hy, Wy, My
+L=\l, 1 Of} and U=|/ 0 Uy My |.
+by ly Ll 0 0 is
+Let x,zeR and b=[l, Ll ll’.
+Q.54 The solution z=[Z,, 2, J of the system L z=b is
+(A) [-1, -1, -2/"  @B) OL -L, 27 CU -1-2% OL |b 2y
+Q.55 The solution x =[x,, %4, x;]' of the system U x= z is
+(A) (2, | -27° (B) [2, 1, 2)" (©) [-2, -L -21" @) [-2, 1, -27
+13/20
+MA2011
+MA
+General Aptitude (GA) Questions
+Q. 56 - Q. 60 carry one mark each.
+Q.56
+Choose the most appropriate word from the options given below to complete the following
+sentence:
+It was her view that the country’s problems had been —-——~——— by foreign technocrats,
+so that to invite them to come back would be counter-productive.
+(A) identified
+(B) ascertained
+(C) exacerbated
+(D) analysed
+There are two candidates P and Q in an election. During the campaign, 40% of the voters promised
+Q.57
+to vote for P, and rest for Q. However, on the day of election 15% of the voters went back on their
+promise to vote for P and instead voted for Q. 25% of the voters went back on their promise to vote
+for Q and instead voted for P. Suppose, P lost by 2 votes, then what was the total number of voters?
+(A) 100 (B) 110 (C) 90 (D) 95
+Q.58
+The question below consists of a pair of related words followed by four pairs of words. Select the
+pair that best expresses the relation in the original pair:
+Gladiator : Arena
+(A) dancer : stage
+(B) commuter : train
+(C) teacher : classroom
+(D) lawyer : courtroom
+Q.59
+Choose the most appropriate word from the options given below to complete the following
+sentence:
+Under ethical guidelines recently adopted by the Indian Medical Association, human genes
+are to be manipulated only to correct diseases for which —-—————— treatments are
+unsatisfactory.
+(A) similar
+(B) most
+(C) uncommon
+(D) available
+Q.60
+Choose the word from the options given below that is most nearly opposite in meaning to the given
+word:
+Frequency
+(A) periodicity
+(B) rarity
+(C) gradualness
+(D) persistency
+Q. 61 to Q. 65 carry two marks each.
+Q.61
+Three friends, R, S and T shared toffee from a bowl. R took 1/3" of the toffees, but returned four to
+the bowl. S took 1/4" of what was left but returned three toffees to the bowl. T took half of the
+remainder but returned two back into the bowl. If the bow! had 17 toffees left, how many toffees
+were originally there in the bowl?
+(A) 38 (B) 31 (C) 48 (D) 41
+MA
+14/202011 MA
+Q.62 The fuel consumed by a motorcycle during a journey while traveling at various speeds is indicated
+y! ig aj y g
+in the graph below.
+120
+90 |
+Qo
+es
+23 60
+83
+ss
+—
+30
+° ; r r
+() 15 30 45 60 75 90
+Speed
+(kilometres per hour)
+The distances covered during four laps of the journey are listed in the table below
+Distance Average speed
+Lap (kilometres) | (kilometres per hour)
+P 16 15
+Q 75 45
+R 40 75
+s 10 10
+From the given data, we can conclude that the fuel consumed per kilometre was least during the lap
+(A)P (B)Q (C)R (D)S
+Q.63 The horse has played a little known but very important role in the field of medicine. Horses
+were injected with toxins of diseases until their blood built up immunities. Then a serum was
+made from their blood. Serums to fight with diphtheria and tetanus were developed this way.
+It can be inferred from the passage, that horses were
+(A) given immunity to diseases
+(B) generally quite immune to diseases
+(C) given medicines to fight toxins
+(D) given diphtheria and tetanus serums
+Q.64 The sum of n terms of the series 44+44+444+.... is
+(A) (4/81) f10"*! = 9n = 1]
+(B) (4/81) [L0™!- 9n - 1]
+(C) (4/81) [10"*" - 9n - 10}
+(D) (4/81) {10"~ 9n - 10]
+Q.65 Given that f(y)=| y |/ y, and q is any non-zero real number, the value of | f(q) - f(-q) | is
+(A) 0 (B)-L (Cc) 1 (D) 2
+END OF THE QUESTION PAPER
+15/20
+MA

@@ -1,0 +1,436 @@
+ME
+ME : MECHANICAL ENGINEERING
+Duration : Three Hours Maximum Marks :100
+Read the following instructions carefully.
+This question paper contains 16 printed pages including pages for rough work. Please check all pages and
+report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified locations
+on the right half of the Optical Response Sheet (ORS).
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All questions in this paper are of objective type.
+Questions must be answered on Optical Response Sheet (ORS) by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number on the left hand side of the ORS. Each
+question has only one correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+There are a total of 60 questions carrying 100 marks. Questions 1 through 20 are 1-mark questions,
+questions 21 through 60 are 2-mark questions.
+Questions 51 through 56 (3 pairs) are common data questions and question pairs (57, 58) and (59, 60) are
+linked answer questions. The answer to the second question of the above 2 pairs depends on the answer
+to the first question of the pair. If the first question in the linked pair is wrongly answered or is
+un-attempted, then the answer to the second question in the pair will not be evaluated.
+Un-attempted questions will carry zero marks.
+Wrong answers will carry NEGATIVE marks. For Q.1 to Q.20, 4 mark will be deducted for each wrong
+answer. For Q. 21 to Q. 56, % mark will be deducted for each wrong answer. The question pairs
+(Q.57, Q.58), and (Q.59, Q.60) are questions with linked answers. There will be negative marks only for
+wrong answer to the first question of the linked answer question pair i.e. for Q.57 and Q.59, % mark will
+be deducted for each wrong answer. There is no negative marking for Q.58 and Q.60.
+10.
+Calculator (without data connectivity) is allowed in the examination hall.
+11.
+Charts, graph sheets or tables are NOT allowed in the examination hall.
+Rough work can be done on the question paper itself. Additionally, blank pages are given at the end of
+12.
+the question paper for rough work.
+1/162009
+Q. 1- Q. 20 carry one mark each.
+28
+Q.1 Fora matrix [M i 5 ; , the transpose of the matrix is equal to the inverse of the matrix,
+x =
+|
+[M]"= [M ] “| The value of x is given by
+4 3 2 4
+A) -= B) -= (C= (D) —
+(A) 5 (B) 5 ) 5 5
+Q.2 The divergence of the vector field 3xz } + 2xyf-y22 k ata point (1,1,1) is equal to
+(A) 7 (B) 4 (C) 3 (D) 0
+Q.3 The inverse Laplace transform of 7>—~ is
+(s°+s)
+(A) l+e' (B) 1-e' (C) 1-e* (D) l+e"
+Q.4 If three coins are tossed simultaneously, the probability of getting at least one head is
+(A) 1/8 (B) 3/8 (C) 1/2 (D) 7/8
+Q.5 If aclosed system is undergoing an irreversible process, the entropy of the system
+(A) must increase
+(B) always remains constant
+(C) must decrease
+(D) can increase, decrease or remain constant
+Q.6 A coolant fluid at 30 °C flows over a heated flat plate maintained at a constant temperature of 100 °C.
+The boundary layer temperature distribution at a given location on the plate may be approximated as
+T =30+70exp(—y) where y (in m) is the distance normal to the plate and T is in °C. If thermal
+conductivity of the fluid is 1.0 W/mK, the local convective heat transfer coefficient (in W/m°K) at that
+location will be
+(A) 0.2 (B) 1 (C) 5 (D) 10
+Q.7 A frictionless piston-cylinder device contains a gas initially at 0.8 MPa and 0.015 m’. It expands quasi-
+statically at constant temperature to a final volume of 0.030 m>, The work output (in kJ) during this
+process will be
+(A) 8.32 (B) 12.00 (C) 554.67 (D) 8320.00
+Q.8 Inan ideal vapour compression refrigeration cycle, the specific enthalpy of refrigerant (in kJ/kg) at the
+following states is given as :
+Inlet of condenser: . 283
+Exit of condenser : 116
+Exit of evaporator: 232
+The COP of this cycle is
+(A) 2.27 (B) 2.75 (C) 3.27 {B) 3.75
+ME 2/16ME
+2009
+Q.9 A compressor undergoes a reversible, steady flow process. The gas at inlet and outlet of the
+compressor is designated as state 1 and state 2 respectively. Potential and kinetic energy changes are to
+be ignored. The following notations are used :
+v= specific volume and P = pressure of the gas.
+The specific work required to be supplied to the compressor for this gas compression process is
+2 2
+(a) | Pav (B) {vdP ©) v,(2,-P) (D) -P,(v,-¥,)
+3 1
+Q.10 A block weighing 981 N is resting on a horizontal T
+surface. The coefficient of friction between the block i
+and the horizontal surface is 4 = 0.2.A vertical cable |
+attached to the block provides partial support as shown. |
+A man can pull horizontally with a force of 100 N. i.
+What will be the tension, T (in N) in the cable if the G one
+man is just able to move the block to the right ? dase
+Fi COLL:
+(A) 176.2 (B) 196.0 (C) 481.0 (D) 981.0
+Q.11 If the principal stresses in a plane stress problem are o; = 100 MPa, o2 = 40 MPa, the magnitude of the
+maximum shear stress (in MPa) will be
+(A) 60 (B) 50 (C) 30 (D) 20
+Q.12 A simple quick return mechanism is shown in the
+figure. The forward to return ratio of the quick return
+mechanism is 2 ; 1. If the radius of the crank O,P is
+125 mm, then the distance ‘d’ (in mm) between the
+crank centre to lever pivot centre point should be
+(A) 144.3 (B) 216.5 (C) 240.0 (D) 250.0
+Q.13 The rotor shaft of a large electric motor supported between short bearings at both the ends shows a
+deflection of 1.8 mm in the middle of the rotor. Assuming the rotor to be perfectly balanced and
+supported at knife edges at both the ends, the likely critical speed (in rpm) of the shaft is
+(A) 350 (B) 705 (C) 2810 (D) 4430
+Q.14 A solid circular shaft of diameter d is subjected to a combined bending moment M and torque, T. The
+material property to be used for designing the shaft using the relation i M?*+T? is
+(A) ultimate tensile strength (S,) (B) tensile yield strength (S,)
+(C) torsional yield strength (S.y) (D) endurance strength (S.)
+3/16
+MEQ.15
+The effective number of lattice points in the unit cell of simple cubic, body centered cubic, and face
+centered cubic space lattices, respectively, are
+(A) 1,2,2 (B) 1,2,4 (C) 2,3,4 (D) 2, 4,4
+Q.16
+Friction at the tool-chip interface can be reduced by
+(A) decreasing the rake angle (B) increasing the depth of cut
+(C) decreasing the cutting speed (D) increasing the cutting speed
+Q.17
+Two streams of liquid metal which are not hot enough to fuse properly result into a casting defect
+known as
+(A) cold shut (B) swell (C) sand wash (D) scab
+Q.18
+The expected time (1, ) of a PERT activity in terms of optimistic time (t, ), pessimistic time (f p ) and
+most likely time (f; ) is given by
+(at _t, +4, +t, (Bt tat tt
+on —
+t,+4t, +t t,+4t, +t,
+(C) SoM So agirth (D) 4. =-2—2 +
+Q.19
+Which of the following is the correct data structure for solid models ?
+(A) solid part > faces > edges > vertices
+(B) solid part > edges > faces > vertices
+(C) vertices > edges > faces > solid parts
+(D) vertices > faces > edges > solid parts
+Q.20
+Which of the following forecasting methods takes a fraction of forecast error into account for the next
+period forecast ?
+(A) simple average method (B) moving average method
+(C) weighted moving average method. (D) exponential smoothening method
+Q. 21 to Q. 60 carry two marks each.
+Q.21 An analytic function of a complex variable z = x + iy is expressed as_f (z)=u(x, y)+i v(x, y) where
+i=,/-1.If u=xy, the expression for v should be
+|
+(A) Geta oy (B) Lok (C) 2 5 +k (D) cme
+2 2 =37 2? _yy
+; dy ze a 6.
+Q.22 The solution of taut y=x with the condition Mes is
+page| 4x‘ 4 : ie
+2 aL 8) y= +S © y= YES
+(A) y=—+— B) y=>=—+— C) y=—+1 (D) y=—+1
+ME2009
+Q.23 A path AB in the form of one quarter of a circle of unit radius is Yy
+shown in the figure. Integration of (x + yy on path AB traversed in a
+counter-clockwise sense is
+B
+Se
+T oa ua
+(A) 2 (B) 7) (C) 5
+A) —-l B) —+l Cc) = (D) 1
+Q.24 The distance between the origin and the point nearest to it on the surface z*>=1+.xy is
+3 2
+(A) 1 (B) © V3 (D) 2
+Q.25 The area enclosed between the curves y? = 4x and x2 = 4y is
+16 32
+1: 9 (B) 8 {Cyc (D) 16
+3 3
+Q.26 The standard deviation of a uniformly distributed random variable between 0 and | is
+1 1 5 7
+(A) == (B) —= (C) == (D) ==
+vi2 V3 vi2 vi2
+Q.27 Consider steady, incompressible and irrotational flow through a reducer in a horizontal pipe where the
+diameter is reduced from 20 crn to 10 cm. The pressure in the 20 cm pipe just upstream of the reducer is
+150 kPa. The fluid has a vapour pressure of 50 kPa and a specific weight of 5 KN/m’. Neglecting
+frictional effects, the maximum discharge (in m*/s) that can pass through the reducer without causing
+cavitation is
+(A) 0.05 (B) 0.16 (C) 0.27 (D) 0.38
+Q.28 In a parallel flow heat exchanger operating under steady state, the heat capacity rates (product of
+specific heat at constant pressure and mass flow rate) of the hot and cold fluid are equal. The hot fluid,
+flowing at 1 kg/s with Cp = 4 kJ/kgK, enters the heat exchanger at 102 °C while the cold fluid has an
+inlet temperature of 15 °C. The overall heat transfer coefficient for the heat exchanger is estimated to be
+1 kW/m’K and the corresponding heat transfer surface area is 5 m’. Neglect heat transfer between the
+heat exchanger and the ambient. The heat exchanger is characterized by the following relation:
+2€ =1—exp(-2NTU).
+The exit temperature (in °C) for the cold fluid is
+(A) 45 (B) 55 (C) 65 (D) 75
+Q.29 In an air-standard Otto cycle, the compression ratio is 10. The condition at the beginning of the
+compression process is 100 kPa and 27 °C. Heat added at constant volume is 1500 kJ/kg, while
+700 kJ/kg of heat is rejected during the other constant volume process in the cycle. Specific gas
+constant for air = 0.287 kJ/kgK. The mean effective pressure (in kPa) of the cycle is
+(A) 103 (B) 310 (C) 515 (D) 1032
+ME 5/162009 ME
+Q.30 An irreversible heat engine extracts heat from a high temperature source at a rate of 100 kW and rejects
+heat to a sink at a rate of 50 kW. The entire work output of the heat engine is used to drive a reversible
+heat pump operating between a set of independent isothermal heat reservoirs at 17 °C and 75 °C. The
+rate (in KW) at which the heat pump delivers heat to its high temperature sink is
+(A) 50 (B) 250 (C) 300 (D) 360
+Q.31 You are asked to evaluate assorted fluid flows for their suitability in a given laboratory application.
+The following three flow choices, expressed in terms of the two-dimensional velocity fields in the
+xy-plane, are made available.
+P. u=2y,v=—-3x
+Q. u=3xy,v=0
+R. u=-2x,v=2y
+Which flow(s) should be recommended when the application requires the flow to be incompressible and
+irrotational ?
+(A) PandR (B) Q (C) QandR (D) R
+Q.32 Water at 25 °C is flowing through a 1.0 km long G.I. pipe of 200 mm diameter at the rate of 0.07 m’/s.
+If value of Darcy friction factor for this pipe is 0.02 and density of water is 1000 kg/m’, the pumping
+power (in kW) required to maintain the flow is
+(A) 1.8 (B) 17.4 (C) 20.5 (D) 41.0
+Q.33 Consider steady-state heat conduction across the thickness in ‘4
+a plane composite wall (as shown in the figure) exposed to 2
+convection conditions on both sides. Bisulon Nosrlac
+Given: h; = 20 W/m°K; h, = 50 W/m’K; T..; = 20 °C; 4 $+
+Tao = -2 °C; ki = 20 W/mK; k, = 50 W/mK; L; = 0.30 m
+and L, = 0.15 m. Assuming negligible contact resistance
+between the wall surfaces, the interface temperature, i Ll,
+T (in °C), of the two walls will be < Ac >
+(A) -0.50 (B) 2.75 (C) 3.75 (D) 4.50
+Q.34 The velocity profile of a fully developed laminar flow in a straight circular pipe, as shown in the figure,
+is given by the expression
+R(d ‘ R
+u(r)=-— kd fice UL u(r)
+4u\ dx R te I we al Amiel Hep,
+where 2 is a constant.
+dx
+The average velocity of fluid in the pipe is
+@ P(e) @ RB) ORB) ono -k(2
+2 2
+8u\ dx 4u\ dx 2u\ dx u\ dx
+6/16
+MEME
+2009
+A solid shaft of diameter, d and length, L is fixed at both the ends. A torque, To is applied at a distance,
+Q.35
+L/4 from the left end as shown in the figure given below.
+The maximum shear stress in the shaft is
+167, 127,
+4T,
+87,
+(C)
+(D)
+(A) (B)
+nmd° nd
+nd*
+nd*
+An epicyclic gear train is shown schematically in the
+Q.36
+adjacent figure.
+The sun gear 2 on the input shaft is a 20 teeth external
+gear. The planet gear 3 is a 40 teeth external gear.
+The ring gear 5 is a 100 teeth internal gear. The
+at 60 rpm ccw (ccw = counter-clockwise and (Ll)
+ring gear 5 is fixed and the gear 2 is rotating |
+cw = clockwise).
+The arm 4 attached to the output shaft will rotate at
+(A) 10 rpm cew (B) 10 rpm cw (C) 12 rpm cw (D) 12 rpm ecw
+A forged steel link with uniform diameter of 30 mm at the centre is subjected to an axial force that
+Q.37
+varies from 40 kN in compression to 160 KN in tension. The tensile (S,), yield (Sy) and corrected
+endurance (S,) strengths of the steel material are 600 MPa, 420 MPa and 240 MPa respectively. The
+factor of safety against fatigue endurance as per Soderberg’s criterion is
+(A) 1.26 (B)* E37 (C) 1.45 (D) 2.00
+An automotive engine weighing 240 kg is supported on four springs with linear characteristics. Each of
+Q.38
+the front two springs have a stiffness of 16 MN/m while the stiffness of each rear spring is 32 MN/m.
+The engine speed (in rpm), at which resonance is likely to occur, is
+(A) 6040 (B) 3020 (C) 1424 (D) 955
+A vehicle suspension system consists of a spring and a damper. The stiffness of the spring is 3.6 kKN/m
+Q.39
+and the damping constant of the damper is 400 Ns/m. If the mass is 50 kg, then the damping factor (d)
+and damped natural frequency (f,), respectively, are
+(A) 0.471 and 1.19 Hz (B) 0.471 and 7.48 Hz
+(C) 0.666 and 1.35 Hz (D) 0.666 and 8.50 Hz
+716ME
+2009
+Q.40 A frame of two arms of equal length L is shown in «@
+the adjacent figure. The flexural rigidity of each
+arm of the frame is El. The vertical deflection at
+the point of application of load Pis
+L
+P
+L
+PE 2B PL 4PL
+(Coreen ®) = (Cy = (D)
+3El 3El EI 3EI
+Q.41 _ A uniform rigid rod of mass M and length L is hinged at one end
+as shown in the adjacent figure. A force P is applied at a distance fe
+of 2L/3 from the hinge so that the rod swings to the right. The 4
+reaction at the hinge is
+2L/3
+L
+—4
+(A) -P (B) 0 (C) P/3 (D) 2P/3
+Q.42 Match the approaches given below to perform stated kinematics / dynamics analysis of machine.
+Analysis Approach
+P. Continuous relative rotation 1. D’Alembert’s principle
+Q. Velocity and acceleration 2. Grubler’s criterion
+R. Mobility 3. Grashoff’s law
+S. Dynamic-static analysis 4. Kennedy’s theorem
+(A) P-1, Q-2, R-3, S-4 (B) P-3, Q-4, R-2, S-1
+(C) P-2, Q-3, R-4, S-1 (D) P-4, Q-2, R-1, S-3
+Q.43 A company uses 2555 units of an item annually. Delivery lead time is 8 days. The reorder point
+(in number of units) to achieve optimum inventory is
+(D) 60
+(A) 7 (B) 8 (C) 56
+8/16Q.44
+Consider the following Linear Programming Problem (LPP) :
+Maximize z = 3x, + 2x,
+Subject to xy <4
+/ x, £6
+3x, +2x, $18
+x, 20,x, 20
+(A) The LPP has a unique optimal solution.
+(B) The LPP is infeasible.
+(C) The LPP is unbounded.
+(D) The LPP has multiple optimal solutions.
+Q.45
+Six jobs arrived in a sequence as given below:
+Jobs Processing Time (days)
+I 4
+I 9
+Tl 5
+IV 10
+Vv 6
+VI 8
+Average flow time (in days) for the above jobs using Shortest Processing Time rule is
+(A) 20.83 (B) 23.16 (C) 125.00 (D) 139.00
+Q.46
+Minimum shear strain in orthogonal turning with a cutting tool of zero rake angle is
+(A) 0.0 (B) 0.5 (C) 1.0 (D) 2.0
+Q.47
+Electrochemical machining is performed to remove material from an iron surface of 20 mm x 20 mm
+under the following conditions:
+Inter electrode gap =0.2 mm
+Supply voltage (DC) 212V
+Specific resistance of electrolyte = 2 Qcem
+Atomic weight of Iron = 55.85
+Valency of Iron =2
+Faraday’s constant = 96540 Coulombs
+The material removal rate (in g/s) is
+(A) 0.3471 (B) 3.471 (C) 34.71 (D) 347.1
+Q.48
+Match the following :
+NC Code Definition
+P. MOS 1. Absolute coordinate system
+Q. GOl 2. Dwell
+R. G04 3. Spindle stop
+S. G90 4. Linear interpolation
+(A) P-2,Q-3,R-4,S-1 (B) P-3,Q-4,R-1,S-2
+(C) P-3,Q-4,R-2,S-1 (D) P-4,Q-3,R-2,S-1
+9/162009 ME
+Q.49 What are the upper and lower limits of the shaft represented by 60 fg ?
+Use the following data:
+Diameter 60 lies in the diameter step of 50-80 mm.
+Fundamental tolerance unit, i, in zm= 0.45 D'® + 0.001 D, where D is the representative size in mm;
+Tolerance value for IT8 = 25i. Fundamental deviation for ‘f shaft = -5.5D°*
+(A) Lower limit = 59.924 mm, Upper Limit = 59.970 mm
+(B) Lower limit = 59.954 mm, Upper Limit = 60.000 mm
+(C) Lower limit = 59.970 mm, Upper Limit = 60.016 mm
+(D) Lower limit = 60.000 mm, Upper Limit = 60.046 mm
+Q.50 Match the items in Column I and Column IL
+Column I Column II
+P. Metallic Chills 1. Support for the core
+Q. Metallic Chaplets 2. Reservoir of the molten metal
+R. Riser 3. Control cooling of critical sections
+S. Exothermic Padding 4. Progressive solidification
+(A) P-1, Q-3, R-2, S-4 (B) P-1, Q-4, R-2, S-3
+(C) P-3, Q-4, R-2, S-1 (D) P-4, Q-1, R-2, S-3
+Common Data Questions
+Common Data for Questions 51 and 52 :
+The inlet and the outlet conditions of steam for an a tig
+aes A ied c V, = 160 m/s
+adiabatic steam turbine are as indicated in the Z,=10m figure.
+The notations are as usually followed. P; =3 MPa
+hy = 2600 kJ/kg
+V2= 100 m/s
+Z,=6m
+VY P,=70kPa
+Q.51 If mass flow rate of steam through the turbine is 20 kg/s, the power output of the turbine (in MW) is
+(A) 12.157 (B) 12.941 (C) 168.001 (D) 168.785
+Q.52 Assume the above turbine to be part of a simple Rankine cycle. The density of water at the inlet to the
+pump is 1000 kg/m’. Ignoring kinetic and potential energy effects, the specific work (in kJ/kg) supplied
+to the pump is
+(A) 0.293 (B) 0.351 (C) 2.930 (D) 3.510
+ME 10/162009 ME
+Common Data for Questions 53 and 54:
+Radiative heat transfer is intended between the inner surfaces of two very large isothermal parallel metal plates.
+While the upper plate (designated as plate 1) is a black surface and is the warmer one being maintained at
+727 °C, the lower plate (plate 2) is a diffuse and gray surface with an emissivity of 0.7 and is kept at 227 °C.
+Assume that the surfaces are sufficiently large to form a two-surface enclosure and steady-state conditions to
+exist. Stefan-Boltzmann constant is given as 5.67 x 10°° W/m°K?,
+Q.53 The irradiation (in kW/m’) for the upper plate (plate 1) is
+(A) 2.5 (B) 3.6 (C) 17.0 (D) 19.5
+Q.54 If plate 1 is also a diffuse and gray surface with an emissivity value of 0.8, the net radiation heat
+exchange (in kW/m’) between plate 1 and plate 2 is
+(A) 17.0 (B) 19.5 (C) 23.0 (D) 31.7
+Common Data for Questions 55 and 56 :
+Consider the following PERT network :
+The optimistic time, most likely time and pessimistic time of all the activities are given in the table below :
+Activity Optimistic time | Most likely time | Pessimistic time
+(days) (days) (days)
+1-2 1 7 3
+1-3 5 6 7
+1-4 3 5 7
+2-5 5 ci 9
+3-5 2 4 6
+5-6 4 5 6
+4-7 4 6 8
+6-7 e: 3 4
+Q.55 _ The critical path duration of the network (in days) is
+(A) 11 (B) 14 (C) 17 (D) 18
+Q.56 The standard deviation of the critical path is
+(A) 0.33 (B) 0.55 (C) 0.77 (D) 1.66
+ME 11/162009 ME
+Linked Answer Questions
+Statement for Linked Answer Questions 57 and 58 :
+In a machining experiment, tool life was found to vary with the cutting speed in the following manner:
+Cutting speed (m/min) Tool life (minutes)
+60 81
+90 36
+Q.57 _ The exponent (n) and constant (k) of the Taylor’s tool life equation are
+(A) n=0.5 and k = 540 (B) n= 1 and k = 4860
+(C) n=-land k=0.74 (D) n=-0.5 and k= 1.155
+Q.58 What is the percentage increase in tool life when the cutting speed is halved ?
+(A) 50% (B) 200% (C) 300% (D) 400%
+Statement for Linked Answer Questions 59 and 60 :
+A 20° full depth involute spur pinion of 4 mm module and 21 teeth is to transmit 15 kW at 960 rpm. Its face
+width is 25 mm.
+Q.59 The tangential force transmitted (in N) is
+(A) 3552 (B) 2611 (C) 1776 (D) 1305
+Q.60 Given that the tooth geometry factor is 0.32 and the combined effect of dynamic load and allied factors
+intensifying the stress is 1.5; the minimum allowable stress (in MPa) for the gear material is
+(A) 242.0 (B) 166.5 (C) 121.0 (D) 74.0
+END OF THE QUESTION PAPER
+ME 12/16

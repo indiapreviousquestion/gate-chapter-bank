@@ -1,0 +1,460 @@
+CH : CHEMICAL ENGINEERING
+Duration : Three Hours Maximum Marks :100
+Read the following instructions carefully.
+i
+This question paper contains 24 printed pages including pages for rough work. Please check all pages and
+report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified locations
+on the right half of the Optical Response Sheet (ORS).
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All questions in this paper are of objective type.
+Questions must be answered on Optical Response Sheet (ORS). by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number on the left hand side of the ORS. Each
+question has only one correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+There are a total of 60 questions carrying 100 marks. Questions 1 through 20 are 1-mark questions,
+questions 21 through 60 are 2-mark questions.
+Questions 51 through 56 (3 pairs) are common data questions and question pairs (57, 58) and (59, 60) are
+linked answer questions. The answer to the second question of the above 2 pairs depends on the answer
+to the first question of the pair. If the first question in the linked pair is wrongly answered or is
+un-attempted, then the answer to the second question in the pair will not be evaluated.
+Questions not attempted will carry zero marks.
+Wrong answers will carry NEGATIVE marks. For Q.1 to Q.20, % mark will be deducted for each wrong
+answer. For Q. 21 to Q. 56, % mark will be deducted for each wrong answer. The question pairs
+(Q.57, Q.58), and (Q.59, Q.60) are questions with linked answers. There will be negative marks only for
+wrong answer to the first question of the linked answer question pair i.e. for Q.57 and Q.59, % mark will
+be deducted for each wrong answer. There is no negative marking for Q.58 and Q.60.
+10.
+Calculator (without data connectivity) is allowed in the examination hall.
+ti.
+Charts, graph sheets or tables are NOT allowed in the examination hall.
+12.
+Rough work can be done on the question paper itself. Additionally, blank pages are given at the end of
+the question paper for rough work.2009
+Q. 1-Q. 20 carry one mark each.
+Q.1 The direction of largest increase of the function x y’— x’ at the point (1,1) is
+(A) 3i+j (B) i+3j (C) -1+3j (D) -i-3j
+l+i,
+Q.2 The modulus of the complex number ie is
+(A) = (B) 4 ©1 me)
+2 V2 (D) ¥2
+Q.3 The system of linear equations Ax =0, where A is an nXn matrix, has a non-trivial solution ONLY if
+q'
+(A) rank of A>n (B) rank of A=n
+(C) rank of A<n (D) A is an identity matrix
+Q.4 A dehumidifier (shown below) is used to completely remove water vapor from air.
+Wet air air
+Dehumidifier Dry
+—————> ———————_>
+Water
+Which ONE of the following statements is TRUE ? »
+(A) Water is the ONLY tie component
+(B) Air is the ONLY tie component
+(C) BOTH water and air are tie components
+(D) There are NO tie components
+Q.5 Dehydrogenation of ethane, CH, (g) > CoH, (g) + H2 (g), is carried out in a continuous stirred tank
+reactor (CSTR). The feed is pure ethane. If the reactor exit stream contains unconverted ethane along
+with the products, then the number of degrees of freedom for the CSTR is
+(A) 1 (B)2 (C)3 (D) 4
+Q.6 An ideal gas at temperature T; and pressure P; is compressed isothermally to pressure P; (> P;) in a
+closed system. Which ONE of the following is TRUE for internal energy (U) and Gibbs free energy
+(G) of the gas at the two states ?
+(A) U; = U2, Gi > G2 (B) U; = Un, Gi < G,
+(C) Ui > Un, G; = G, (D) U; < U2, G; = G,
+CHCH
+Under fully turbulent flow conditions, the frictional pressure drop across a packed bed varies with the
+superficial velocity (V) of the fluid as
+(AV (B) V © v3? (D) y?
+Q.8
+For a mixing tank operating in the laminar regime, the power number varies with the Reynolds number
+(Re) as
+(A) Re!” (B) Re’? (C)Re (D) Re
+Q.9
+During the transient convective cooling of a solid object, Biot number > 0 indicates
+(A) uniform temperature throughout the object
+(B) negligible convection at the surface of the object
+(C) significant thermal resistance within the object
+(D) significant temperature gradient within the object
+Q.10
+The Prandtl number of a fluid is the ratio of
+(A) thermal diffusivity to momentum diffusivity
+(B) momentum diffusivity to thermal diffusivity
+(C) conductive resistance to convective resistance
+(D) thermal diffusivity to kinematic viscosity
+Q.1
+According to the penetration theory of mass transfer, the mass transfer coefficient (k) varies with
+diffusion coefficient (D) of the diffusing species as
+(A) D (Bp? (C) p'” (D) D*?
+Q.12
+The ratio of the liquid to gas flow rate in a counter-current gas absorption column is increased, at
+otherwise identical conditions. Which ONE of the following statements is TRUE ?
+(A) The operating line shifts towards the equilibrium curve
+(B) The operating line shifts away from the equilibrium curve
+(C) The concentration of the absorbed species increases in the exit liquid stream
+(D) The operating line does not shift
+Q.13
+For a homogeneous reaction system, where
+C; is the concentration of j at time t
+N; is the number of moles of j at time t
+Vis the reaction volume at time t
+t is the reaction time
+The rate of reaction for species j is defined as
+(A) = (B) -(Z) oq 73 () -(+
+; dC; 1 dN; 1
+als
+CHQ.14 The half-life of a first order liquid phase reaction is 30 seconds. Then the rate constant, in min”, is
+re (A) 0.0231 (B) 0.602 (C) 1.386 (D) 2.0
+Q.15 Fora solid-catalyzed reaction, the Thiele modulus is proportional to
+(A) intrinsic reaction rate (B) diffusion rate
+diffusion rate intrinsic reaction rate
+© intrinsic reaction rate @) diffusion rate
+diffusion rate intrinsic reaction rate
+Q.16 Which ONE of the following sensors is used for the measurement of temperature in a combustion
+process (T > 1800 °C) ?
+(A) Type J thermocouple
+(B) Thermistor
+(C) Resistance temperature detector
+(D) Pyrometer
+Q.17 The roots of the characteristic equation of an underdamped second order system are
+(A) real, negative and equal
+(B) real, negative and unequal
+(C) real, positive and unequal
+(D) complex conjugates
+Q.18 The total fixed cost of a chemical plant is Rs. 10.0 lakhs; the internal rate of return is 15%, and the
+annual operating cost is Rs. 2.0 lakhs. The annualized cost of the plant (in lakhs of Rs.) is
+(A) 1.8 (B) 2.6 (C) 3.5 (D) 4.3
+Q.19 In petroleum refining operations, the process used for converting paraffins and naphthenes to aromatics
+is
+(A) catalytic reforming (B) catalytic cracking
+(C) hydrocracking (D) alkylation
+Q.20 The active component of catalysts used in steam reforming of methane to produce synthesis gas is
+(A) Nickel (B) Iron (C) Platinum (D) Palladium
+cH 474CH
+Q. 21 to Q. 60 carry two marks each.
+Q.21 The value of the limit
+cos x
+in ——————
+xn/2 (x-1/2)
+is
+(A) (B) 0 (C1 (D) 2
+Q.22 The general solution of the differential equation
+d
+with C, and C; as constants of integration, is
+(ALG ers op id (B) C, e+ a8 en
+(C) C,e** +C,e” (D) C,e** +C, e*
+Q.23 Using the residue theorem, the value of the integral (counterclockwise )
+8-7z
+$ ant dz
+around a circle with center at z= 0 and radius = 8 (where z is a complex number and i=J-1 ), is
+(A) -207 i (B) -40z (C) -407 i (D) 407 i
+Q.24 Consider the integral
+Jf(axd — ay} + sek) «Aas
+over the surface of a sphere of radius = 3 with center at the origin, and surface unit normal fi pointing
+away from the origin. Using the Gauss divergence theorem, the value of this integral is
+(A) —1807 (B) 0 (C) 902 (D) 1807
+Q.25 Using the trapezoidal rule and 4 equal intervals (n = 4), the calculated value of the integral (rounded to
+the first place of decimal)
+fsinoao
+0
+is
+(A) 1.7 (B) 1.9 (C) 2.0 (D) 2.1
+CH 5/242009
+Q.26 The eigenvalues of matrix fi 4 are 5 and —1. Then the eigenvalues of -2A +31 (I is
+1 2
+2x2 identity matrix) are
+1 1 1 1
+(A) (B) (C) 7am 3 @) 5 an ;
+A) -7 and5 B) 7 and —5 C) -= and — D) — and -—
+Q.27
+A fair die is rolled. Let R denote the event of obtaining a number less than or equal to 5 and S de
+the event of obtaining an odd number. Then which ONE of the following about the probability (P) is
+TRUE ?
+(A) P(R/S) =1 (B) P(R/S)=0 (C) P(S/R) =1 (D) P(S/R) =0
+Q.28
+Pure water (stream W) is to be obtained from a feed containing 5 wt % salt using a desalination unit as
+shown below.
+Recycle (R)
+Mixed feed Effluent
+Feed (F)
+5 wt % salt 10 wt % salt Desalination .
+> unit
+Pure water (W)
+|
+0 % salt |
+If the overall recovery of pure water (through stream W) is 0.75 kg/kg feed, then the recycle ratio (R/F)
+is
+(A) 0.25 (B) 0.5 (C) 0.75 (D) 1.0
+Q.29
+For a binary mixture at constant temperature and pressure, which ONE of the following relations
+between activity coefficient (Y, ) and mole fraction (x;) is thermodynamically consistent ? |
+(A) Iny, =-1+2x, —x?, Iny,=58)
+(B) Iny,=-1+ 2x, -x?, Invi,
+(© Iny, =-1+2x, -22, Inyy=—49
+@) Iny,=-1+2x,-x7, Iny,=-x?2009 CH
+Q.30 Two identical reservoirs, open at the top, are drained through pipes attached to the bottom of the tanks
+as shown below. The two drain pipes are of the same length, but of different diameters (D; > D2).
+D, D>
+Assuming the flow to be steady and laminar in both drain pipes, if the volumetric flow rate in the larger
+pipe is 16 times of that in the smaller pipe, the ratio D,/D> is
+(A) 2 (B) 4 (C)8 (D) 16
+Q.31 For an incompressible flow, the x- and y- components of the velocity vector are
+V, =2(x+ y); v, =3(y +z)
+where x, y, z are in metres and velocities are in m/s. Then the z-component of the velocity vector (v, )
+of the flow for the boundary condition v,=0 atz=0is
+(A) 5z @®)=5z (C) 2x+3z (D) -2x-3z
+Q.32 The terminal settling velocity of a 6 mm diameter glass sphere (density: 2500 kg/m’) in a viscous
+Newtonian liquid (density: 1500 kg/m’) is 100 lum/s. If the particle Reynolds number is small and the
+value of acceleration due to gravity is 9.81 m/s’, then the viscosity of the liquid (in Pa.s) is
+(A) 100 (B) 196.2 (C) 245.3 (D) 490.5
+Q.33 A well-insulated hemispherical furnace (radius = 1 m) is shown below:
+surface 2
+surface 1
+Ne
+The self-view factor of radiation for the curved surface 2 is
+(A) 1/4 (B) 1/2 (C) 2/3 (D) 3/4
+cH 772AQ.34
+A double-pipe heat exchanger is to be designed to heat 4 kg/s of a cold feed from 20 to 40 °C using
+hot stream available at 160 °C and a flow rate of 1 kg/s. The two streams have equal specific
+capacities and the overall heat transfer coefficient of the heat exchanger is 640 W/m’. K. Then the
+of the heat transfer areas required for the co-current to counter-current modes of operation is
+(A) 0.73 (B) 0.92
+(C) 1.085 (D) 1.25
+Q.35
+For the composite wall shown below (Case 1), the steady state interface temperature is 180 °C. If
+thickness of layer P is doubled (Case 2), then the rate of heat transfer (assuming 1-D conduction) i
+reduced by
+Case 1 Case 2
+|
+| I
+P | Q . Q
+|
+| |
+| |
+| |
+| AR ea
+|
+500 °C 180 °C O20 500 °C 20°C
+(A) 20% (B) 40%
+(C) 50% (D) 70%
+Q.36
+Species A is diffusing at steady state from the surface of a sphere (radius = 1 cm) into a stagnant fluid.
+If the diffusive flux at a distance r = 3 cm from the center of the sphere is 27 mol/cm’. s, the diffusive
+flux (in mol/em?. Ss) at a distance r= 9 cm is
+(A) 1 (B)3
+(C)9 (D) 27
+Q.37
+The feed to a binary distillation column has 40 mol % vapor and 60 mol % liquid. Then, the slope of
+the q-line in the McCabe-Thiele plot is
+(A) -1.5 (B) -0.6 (C) 0.6 (D) 1.5
+CHQ.38 The equilibrium moisture curve for a solid is shown below :
+Lt REECE t So eee!
+Relative humidity
+iss)
+Peres Serererey
+>. 4
+y
+Moisture content (kg water/kg dry solid)
+The total moisture content of the solid is X and it is exposed to air of relative humidity H. In the table
+below, Group I lists the types of moisture, and Group II represents the region in the graph above.
+GROUP I GROUP II
+P. Equilibrium moisture
+WN
+Q. Bound moisture
+R. Unbound moisture
+S Free moisture
+Which ONE of the following is the correct match ?
+(A) P-1, Q-2, R-3, S-4 (B) P-1, Q-3, R-4, S-2
+(C) P-1, Q- 4, R-2, S-3 (D) P-1, Q-2, R-4, S-3
+Q.39 The liquid-phase reaction A> B is conducted in an adiabatic plug flow reactor.
+Data:
+Inlet concentration of A = 4.0 kmol/m*
+Density of reaction mixture (independent of temperature) = 1200 kg/m*
+Average heat capacity of feed stream (independent of temperature) = 2000 J/kg.K
+Heat of reaction (independent of temperature) = — 120 kJ/mol of A reacting
+If the maximum allowable temperature in the reactor is 800 K, then the feed temperature (in K) should
+not exceed
+(A) 400 (B) 500
+(C) 600 (D) 700
+CH
+9/242009 CH
+Q.40 An isothermal pulse test is conducted on a reactor and the variation of the outlet tracer
+concentration with time is shown below :
+Tracer conc. (mol/m’)
+—_
+o
+4
+T
+(0, 0) 5 10
+Time (min) ————»
+The mean residence time of the fluid in the reactor (in minutes) is
+(A) 5.0 (B) 7.5
+(C) 10.0 (D) 15.0
+Q.41 The inverse Laplace transform of > is
+2s°+3s+1
+(A) et? =e" (B) 2er% =e"
+(Cc) e'=22°/" (D) et = atta
+Q.42 The characteristic equation of a closed loop system using a proportional controller with gain K; is
+1283 +19s?+8s+1+K,=0
+At the onset of instability, the value of K; is
+(A) 35/3 (B) 10 (C) 25/3 (D) 20/3
+Q.43 The block diagram for a control system is shown below:
+R(s) Es) | x =2 |_U® 2 Ys)
+a (2s+1)(3s +1)
+For a unit step change in the set point, R(s), the steady state offset in the output ¥/(s) is
+(A) 0.2 (B) 0.3 (C) 0.4 (D) 0.5CH
+Q.44 Fora tank of cross-sectional area 100 cm? and inlet flow rate (Q; in cm*/s), the outlet flow rate
+(Q, in cm’/s) is related to the liquid height (H in cm) as Q,=3-VH (see figure below).
+—X}+-» Q, =3 AS a
+_ H(s) il Ade! Me
+Then the transfer function = (overbar indicates deviation variables) of the process around the
+Q(s)
+steady-state point, Q;, = 18 cm’/s and H, = 36 cm, is
+1 2
+“ 100s+1 ®) 200 s+1
+A
+3 4
+& 300s+1 a 400s+1
+Cc
+Q.45 A column costs Rs. 5.0 lakhs and has a useful life of 10 years. Using the double declining balance
+depreciation method, the book value of the unit at the end of five years (in lakhs of Rs.) is
+(A) 1.21 (B) 1.31
+(C) 1.64 ‘ (D) 2.05
+CH 11/24CH
+Q.46 An equi-molar mixture of four hydrocarbons (1, 2, 3, 4) is to be separated into high purity individual
+components using a sequence of simple distillation columns (one overhead and one bottom stream).
+Four possible schemes are shown below.
+Scheme P Scheme Q
+1,2,3 1 7 1,2 1 3
+id > r
+1,2,3,4 1,2, 3,4
+——»
+— Bing >|
+4 2,3 3
+3,4
+Scheme R Scheme S
+1 2 3 1,253 1,2 lags
+aa rag | L
+hee 1234
+2, 3,4
+Component K;
+1 6
+2 3
+3 25
+4 j Ba |
+Using the K, (= y, /x,) values given above, the optimal scheme is
+(A)P (B)Q (C)R (D)S
+CH
+12/24CH
+Q.47 Match the equipment in Group I to the internals in Group II.
+‘
+GROUP I GROUP II
+P. Centrifugal pump 1. Baffle
+Q. Distillation column 2. Impeller
+R. Heat exchanger 3. Tray
+4. Volute
+(A) P-2, Q-1, R-4 (B) P-2, Q-4, R-3
+(C) P-1, Q-3, R-4 (D) P-4, Q-3, R-1
+Q.48 Match the product in Group I with the name of the process in Group II.
+GROUP I GROUP II
+P. Sodium carbonate 1, Haber
+Q. Ammonia 2. Solvay
+R. Sulphuric acid 3. Fischer-Tropsch
+4. Contact
+(A) P-2, Q-1, R-4 (B) P-4, Q-1, R-2
+(C) P-3, Q-4, R-2 (D) P-2, Q-1, R-3
+Q.49 Match the product in Group I to the raw material in Group II.
+GROUP I GROUP II
+P. Ethylene 1, Natural gas
+Q. Methanol 2. Synthesis gas
+R. Phthalic anhydride 3. Naphtha
+4. Naphthalene
+(A) P-1, Q-2, R-3 (B) P-2, Q-1, R-4
+(C) P-3, Q-1, R-4 (D) P-3, Q-2, R-4
+Q.50 Match the unit process in Group I with the industry in Group II.
+GROUP I GROUP II
+P. Steam cracking 1, Petroleum refining
+Q. Hydrocracking 2. Petrochemicals
+R. Condensation 3. Polymers
+4. Soaps and detergents
+(A) P-1, Q-2, R-3 (B) P-2, Q-3, R-3
+(C) P-1, Q-2, R-4 (D) P-2, Q-1, R-3
+13/242009 CH
+Common Data Questions
+Common Data for Questions 51 and 52 :
+5
+An ideal gas with molar heat capacity C, ise (where R = 8.314 J/mol. K) is compressed adiabatically from
+1 bar and 300 K to pressure P2 in a closed system. The final temperature after compression is 600 K and the
+mechanical efficiency of compression is 50%.
+Q.51 The work required for compression (in kJ/mol) is
+(A) 3.74 (B) 6.24 (C) 7.48 (D) 12.48
+Q.52 The final pressure P2 (in bar) is
+(a) 2 (B) 24 (C2 (D) 2”
+Common Data for Questions 53 and 54:
+A slab of thickness L with one side (x = 0) insulated and the other side (x = L) maintained at a constant
+temperature Tp is shown below.
+4
+Insulated wall /,
+q x
+y :
+Adily:
+y
+y
+x=0 sel
+A uniformly distributed internal heat source produces heat in the slab at the rate of S W/m*. Assume the heat
+conduction to be steady and 1-D along the x-direction.
+Q.53 The maximum temperature in the slab occurs at x equal to
+(A) 0 (B) L4 (C) L/22 (D) L
+Q.54 The heat flux at x = Lis
+(A) 0 (B) SL/4 (C)SL2 (D) SL
+CH 14/24Common Data for Questions 55 and 56 :
+A flash distillation drum (see figure below) is used to separate a methanol-water mixture. The mole fraction of
+methanol in the feed is 0.5, and the feed flow rate is 1000 kmol/hr. The feed is preheated in a heater with heat
+duty Q, and is subsequently flashed in the drum. The flash drum can be assumed to be an equilibrium stage,
+operating adiabatically. The equilibrium relation between the mole fractions of methanol in the vapor and
+liquid phases is y= 4 x. The ratio of distillate to feed flow rate is 0.5.
+Distillate
+On
+Feed
+1000 kmol/hr Rissh
+Drum
+50 mol %
+methanol Preheater
+Bottoms
+Q.55 The mole fraction of methanol in the distillate is
+(A) 0.2 (B) 0.7 (C) 0.8 (D) 0.9
+Q.56 If the enthalpy of the distillate with reference to the feed is 3000 kJ/kmol, and the enthalpy of the
+bottoms with reference to the feed is -1000 kJ/kmol, the heat duty of the preheater (Q,, in kJ/hr) is
+(A) -2x10° (B) -1x10° (C) 1x10° (D) 2x10°
+Linked Answer Questions
+Statement for Linked Answer Questions 57 and 58:
+A free jet of water is emerging from a nozzle (diameter 75 mm) attached to a pipe (diameter 225 mm) as shown
+below. Pl Point A
+Point B
+The velocity of water at point A is 18 m/s. Neglect friction in the pipe and nozzle. Use g = 9.81 m/s” and
+density of water = 1000 kg/m’.
+CH 15/242009 CH
+Q.57 _ The velocity of water at the tip of the nozzle (in m/s) is
+(A) 13.4 (B) 18.0 (9232 (D) 27.1
+Q.58 The gauge pressure (in kPa) at point B is
+(A) 80.0 (B) 100.0 (C) 239.3 (D) 367.6
+Statement for Linked Answer Questions 59 and 60:
+The liquid-phase reaction A > B + C is conducted isothermally at 50 °C in a continuous stirred tank reactor
+(CSTR). The inlet concentration of A is 8.0 gmol/liter. At a space time of 5 minutes, the concentration of A at
+the exit of CSTR is 4.0 gmol/liter. The kinetics of the reaction is
+gmol
+0.5
+—r,=kC
+% * liter.min
+A plug flow reactor of the same volume is added in series after the existing CSTR.
+Q.59 The rate constant (k) for this reaction at 50 °C is
+0.5 “3 Os
+(A) 0.2{ Smt) nin @) 0.2{ te) nin”
+liter gmol
+mol \”* liter )°
+© 04| = min” () 0.4} | .min7
+liter gmol
+Q.60 The concentration of A (in gmol/liter) at the exit of the plug flow reactor is
+(A) 0.5 (B) 1.0 (C) 2.0 (D) 2.5
+END OF THE QUESTION PAPER
+CH 16/24

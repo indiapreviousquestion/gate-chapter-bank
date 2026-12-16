@@ -1,0 +1,675 @@
+2008
+MAIN PAPER - CS
+CS : COMPUTER SCIENCE AND ENGINEERING
+Duration : Three Hours Maximum Marks :150
+Read the following instructions carefully
+1.
+This question paper contains 24 printed pages including pages for rough work. Please check all pages
+and report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified
+locations on the right half of the ORS.
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All the questions in this question paper are of objective type.
+Questions must be answered on Objective Response Sheet (ORS) by darkening the appropriate
+bubble (marked A, B, C, D) using HB pencil against the question number on the left hand side of the
+ORS. Each question has only one correct answer. In case you wish to change an answer, erase the
+old answer completely. More than one answer bubbled against a question will be treated as a wrong
+answer.
+Questions 1 through 20 are 1-mark questions and questions 21 through 85 are 2-mark questions.
+Questions 71 through 73 is one set of common data questions, questions 74 and 75 is another pair of
+common data questions. The question pairs (76, 77), (78, 79), (80, 81), (82, 83) and (84, 85) are
+questions with linked answers. The answer to the second question of the above pairs will depend on
+the answer to the first question of the pair. If the first question in the linked pair is wrongly answered
+or is un-attempted, then the answer to the second question in the pair will not be evaluated.
+Un-attempted questions will carry zero marks.
+NEGATIVE MARKING: For Q.1 to Q.20, 0.25 mark will be deducted for each wrong answer. For
+Q.21 to Q.75, 0.5 mark will be deducted for each wrong answer. For the pairs of questions with
+linked answers, there will be negative marks only for wrong answer to the first question, i.e. for Q.76,
+Q.78 , Q.80, Q.82 and Q.84, 0.5 mark will be deducted for each wrong answer. There is no negative
+marking for Q.77, Q.79, Q.81, Q.83 and Q.85.
+10.
+Calculator without data connectivity is allowed in the examination hall.
+11.
+Charts, graph sheets and tables are NOT allowed in the examination hall.
+12.
+Rough work can be done on the question paper itself. Additional blank pages are given at the end of
+the question paper for rough work.
+1/242008
+MAIN PAPER —CS
+Q. 1—Q. 20 carry one mark each.
+Q.1 . X—sinx
+lim————_ equals
+272 X+COSX
+(A) 1 (B) -1 (C) © (D) -«©
+Q.2 If P,Q, Rare subsets of the universal set U, then (PO QAR)U(PSAQAR) UQSUR® is
+(A) Q°URS (B) PUQSURS (C)P©UQ*SURE (D) U
+Q.3 The following system of equations
+xy xy dx = I
+Ky Hyd: Xe HF X52.
+X)+4x2+ ax3= 4
+has a unique solution. The only possible value(s) for @ is/are
+(A) 0 (B) either 0 or 1 (C) one of0,1lor-1  (D) any real number
+Q.4 Inthe IEEE floating point representation the hexadecimal value 0x00000000 corresponds to
+(A) the normalized value 27'””
+(B) the normalized value 27!"
+(C) the normalized value +0
+(D) the special value +0
+Q.5 ___ In the Karnaugh map shown below, X denotes a don’t care term. What is the minimal form of the
+function represented by the Karnaugh map?
+ab
+cd o oo 10
+oo; 1 1 1
+o1| xX
+my x,
+Hy i | 1 X
+(A)jbd+ad (B) ab+bdtabd
+(C) bd+abd (D) ab+bd+ad
+Q.6 Let r denote number system radix. The only value(s) of r that satisfy the equation
+121, =11, is/are
+(A) decimal 10 (B) decimal 11
+(C) decimal 10 and 11 (D) any value > 2
+Q.7 The most efficient algorithm for finding the number of connected components in an undirected
+graph on n vertices and m edges has time complexity
+(A) O(n) (B) O(m) (C) O(m+n) (D) ©(mn)
+cs 27242008 MAIN PAPER - CS
+Q.8 Given fj, f;and fin canonical sum of products form (in decimal) for the circuit
+pies ema al a la!
+f, =X m (4, 5, 6, 7, 8)
+f; =X m (1, 6, 15)
+f = Ym(1, 6, 8, 15)
+then f, is
+(A) = m (4, 6) (B) = m (4, 8) (C) 2m (6, 8) (D) = m (4, 6, 8)
+Q.9 — Which of the following is true for the language {a"| p is a prime}?
+(A) It is not accepted by a Turing Machine
+(B) It is regular but not context-free
+(C) It is context-free but not regular
+(D) It is neither regular nor context-free, but accepted by a Turing machine
+Q.10 Which of the following are decidable?
+I. Whether the intersection of two regular languages is infinite
+Il. Whether a given context-free language is regular
+Ill. Whether two push-down automata accept the same language
+IV. Whether a given grammar is context-free
+(A) Land II (B) Land IV (C) Wand Ill (D) I and IV
+Q.11 Which of the following describes a handle (as applicable to LR-parsing) appropriately?
+(A) It is the position in a sentential form where the next shift or reduce operation will occur
+(B) It is a non-terminal whose production will be used for reduction in the next step
+(C) It is a production that may be used for reduction in a future step along with a position in the
+sentential form where the next shift or reduce operation will occur
+(D) It is the production p that will be used for reduction in the next step along with a position in the
+sentential form where the right hand side of the production may be found
+Q.12 Some code optimizations are carried out on the intermediate code because
+(A) they enhance the portability of the compiler to other target processors
+(B) program analysis is more accurate on intermediate code than on machine code
+(C) the information from dataflow analysis cannot otherwise be used for optimization
+(D) the information from the front end cannot otherwise be used for optimization
+Q.13 If Land Lare recursively enumerable then L is
+(A) regular (B) context-free
+(C) context-sensitive (D) recursive
+cs 3/24MAIN PAPER — CS
+2008
+Q.14 _ What is the maximum size of data that the application layer can pass on to the TCP layer below?
+(A) Any size (B) 2'° bytes — size of TCP header
+(C) 2'° bytes (D) 1500 bytes
+Q.15 Which of the following tuple relational calculus expression(s) is/are equivalent to Vt € r(P(t))?
+Il. -3te r(P(t))
+Il. Jte r(P(O)
+Ill. 4 te r(—P(t))
+IV. Ate (P(t)
+(A) Lonly (B) II only (C) Il only (D) Il and IV only
+Q.16 A clustering index is defined on the fields which are of type
+(A) non-key and ordering (B) non-key and non-ordering
+(C) key and ordering (D) key and non-ordering
+Q.17 Which of the following system calls results in the sending of SYN packets?
+(A) socket (B) bind (C) listen (D) connect
+Q.18 Which combination of the integer variables x, y and z makes the variable a get the value 4 in the
+following expression?
+Ss Sle se Yo) Pal oe me ese eh so > ee Vs |Z)
+(A) x=3,y=4,z=2 (B) x=6, y=5,z=3
+(C) x=6, y=3,z=5 (D) x=5,y=4,z=5
+Q.19 The Breadth First Search algorithm has been implemented using the queue data structure. One
+possible order of visiting the nodes of the following graph is
+(A) MNOPQR (B) NQMPOR (C) QMNPRO (D) QMNPOR
+Q.20 The data blocks of a very large file in the Unix file system are allocated using
+(A) contiguous allocation (B) linked allocation
+(C) indexed allocation (D) an extension of indexed allocation
+cs 4/242008
+MAIN PAPER - CS
+Q. 21 to Q.75 carry two marks each.
+Q.21 The minimum number of equal length subintervals needed to approximate
+2
+‘ xe*dx to an accuracy of at least > 10° using the trapezoidal rule is
+1
+(A) 1000e (B) 1000 (C) 100e (D) 100
+Q.2 1(.
+The Newton-Raphson iteration x, ,, = s x, +— | can be used to compute the
+x,
+(A) square of R (B) reciprocal of R (C) square rootofR  (D) logarithm of R
+Q.23 Which of the following statements is true for every planar graph on n vertices?
+(A) The graph is connected
+(B) The graph is Eulerian
+(C) The graph has a vertex-cover of size at most 3n/4
+(D) The graph has an independent set of size at least n/3
+Q.24
+Let P= > i andQ= » i, where k is a positive integer. Then
+1sis2k 1 sis2k
+i odd i even
+(A) P=Q-k (B)P=O+k (C) P=Q (D) P= + 2k
+Q.25 A point on a curve is said to be an extremum if it is a local minimum or a local maximum. The
+number of distinct extrema for the curve 3x‘ — /6x’ + 24x° + 37 is
+(A) 0 (B) 1 (C) 2 (D) 3
+Q.26 If P,Q, Rare Boolean variables, then
+(P+Q)(P.O+P.R)(P.R+0)
+simplifies to
+(A) P.O (B) P.R (C) PO+R (D) P.R+O
+Q.27 Aishwarya studies either computer science or mathematics everyday. If she studies computer
+science on a day, then the probability that she studies mathematics the next day is 0.6. If she studies
+mathematics on a day, then the probability that she studies computer science the next day is 0.4.
+Given that Aishwarya studies computer science on Monday, what is the probability that she studies
+computer science on Wednesday?
+(A) 0.24 (B) 0.36 (C) 0.4 (D) 0.6
+Q.28 How many of the following matrices have an eigenvalue 1?
+did 0 1; j1 -1 -1.0
+, 3 and
+0 0 0 0; |1 1 ie? |
+(A) one (B) two (C) three (D) four
+cs 5/242008 MAIN PAPER —- CS
+Q.29 Let X be a random variable following normal distribution with mean +1 and variance 4. Let Y be
+another normal variable with mean —1 and variance unknown. If P( X < -1) = P( Y = 2), the
+standard deviation of Y is
+(A) 3 (B)2 (Cy i2 (D) 1
+Q.30 Let fsa and pda be two predicates such that fsa(x) means x is a finite state automaton, and pda(y)
+means that y is a pushdown automaton. Let equivalent be another predicate such that
+equivalent(a,b) means a and b are equivalent. Which of the following first order logic statements
+represents the following:
+Each finite state automaton has an equivalent pushdown automaton.
+(A) (Vx fsa(x)) => Gy pda(y) a equivalent (x , y))
+(B) ~Vy (Ax fsa(x) = pda (y) a equivalent (x , y))
+(C) Vx Sy (fsa(x) a pda(y) A equivalent (x , y))
+(D) Vx Sy (fsa(y) A pda(x) A equivalent (x , y))
+Q.31 P and Qare two propositions. Which of the following logical expressions are equivalent?
+I Pv~Q
+Il ~(~PAQ)
+Il. (PAQ)v (PA~Q)v (~PA~Q)
+IV. (PAQ)v (PA~Q)V (~PAQ)
+(A) Only I and II (B) Only I, Il and I
+(C) Only I, Hand IV (D) All of I, UL, Ill and IV
+Q.32 Fora magnetic disk with concentric circular tracks, the seek latency is not linearly proportional to
+the seek distance due to
+‘(A) non-uniform distribution of requests
+(B) arm starting and stopping inertia
+(C) higher capacity of tracks on the periphery of the platter
+(D) use of unfair arm scheduling policies
+Q.33 Which of the following is/are true of the auto-increment addressing mode?
+I. It is useful in creating self-relocating code
+Il. If itis included in an Instruction Set Architecture, then an additional ALU is required for
+effective address calculation
+Ill. The amount of increment depends on the size of the data item accessed
+(A) I only (B) I only (C) IIL only (D) IL and III only
+Q.34 Which of the following must be true for the RFE (Return from Exception) instruction on a general
+purpose processor?
+I. It must be a trap instruction
+Il. It must be a privileged instruction
+Ill. An exception cannot be allowed to occur during execution of an RFE instruction
+(A) Lonly (B) Il only (C) Land II only (D) I, I and III only
+Q.35 For inclusion to hold between two cache levels L1 and L2 in a multi-level cache hierarchy, which
+of the following are necessary?
+I. LI must be a write-through cache
+Il. L2 must be a write-through cache
+Ill. The associativity of L2 must be greater than that of L1
+IV. The L2 cache must be at least as large as the L1 cache
+(A) IV only (B) L and IV only (C) I, WlandIV only = (D) I, Il, If and IV
+cs 6/242008
+MAIN PAPER — CS
+Q.36
+Which of the following are NOT true in a pipelined processor?
+I. Bypassing can handle all RAW hazards.
+Il. Register renaming can eliminate all register carried WAR hazards.
+Ill. Control hazard penalties can be eliminated by dynamic branch prediction.
+(A) Land II only (B) Land III only (C) HandUlonly —(D) I, Iland II
+Q.37
+The use of multiple register windows with overlap causes a reduction in the number of memory
+accesses for
+I. function locals and parameters
+II. register saves and restores
+Ill. instruction fetches
+(A) Lonly (B) Il only (C) Il only (D) I, Il and I
+Q.38
+In an instruction execution pipeline, the earliest that the data TLB (Translation Lookaside Buffer)
+can be accessed is
+(A) before effective address calculation has started
+(B) during effective address calculation
+(C) after effective address calculation has completed
+(D) after data cache lookup has completed
+Q.39
+Consider the following functions:
+f(a) =2"
+g(n)=n!
+h(n) = n'8"
+Which of the following statements about the asymptotic behaviour of f(n),¢(n), and A(n) is
+true?
+(A) (1) = O(g(n)); g(n) = O(A(n)) (B) f(n) = Q(g(n)); g(n) = O(h(n))
+(C) g(n) = O(f(n)); h(n) = O(f (n)) (D) A(n) = O(f (n)); g(a) = QA(f(m))
+Q.40
+The minimum number of comparisons required to determine if an integer appears more than n /2
+times in a sorted array of n integers is
+(A) @(n) (B) O(log n) (C) O(log’ n) () @(1)
+Q.41
+A B-tree of order 4 is built from scratch by 10 successive insertions. What is the maximum number
+of node splitting operations that may take place?
+(A)3 (B) 4 (C) 5 (D) 6
+Q.42
+G is a graph on n vertices and 2n-2 edges. The edges of G can be partitioned into two edge-disjoint
+spanning trees. Which of the following is NOT true for G?
+(A) For every subset of k vertices, the induced subgraph has at most 2k-2 edges
+(B) The minimum cut in G has at least two edges
+(C) There are two edge-disjoint paths between every pair of vertices
+(D) There are two vertex-disjoint paths between every pair of vertices
+Q.43
+Consider the Quicksort algorithm. Suppose there is a procedure for finding a pivot element which
+splits the list into two sub-lists each of which contains at least one-fifth of the elements. Let 7; (n) be
+the number of comparisons required to sort n elements, Then
+(A) T(n)< 2T(n/5)+n (B) T(n) <T(n/5)+T(4n/5)+n
+(C) T(n) < 2T(4n/5)+n (D) T(n)< 2T(n/2)+n
+cs
+7124MAIN PAPER - CS
+2008
+The subset-sum problem is defined as follows: Given a set S of n positive integers and a positive
+Q.44
+integer W, determine whether there is a subset of S whose elements sum to W.
+An algorithm Q solves this problem in O(n W) time. Which of the following statements is false?
+(A) Q solves the subset-sum problem in polynomial time when the input is encoded in unary
+(B) Q solves the subset-sum problem in polynomial time when the input is encoded in binary
+(C) The subset sum problem belongs to the class NP
+(D) The subset sum problem is NP-hard
+Q.45
+3
+#
+Dijkstra’s single source shortest path algorithm when run from vertex a in the above graph,
+computes the correct shortest path distance to
+(A) only vertex a (B) only vertices a, e, fg, h
+(C) only vertices a, b, c, d (D) all the vertices
+You are given the postorder traversal, P, of a binary search tree on the n elements 1,2,...,7. You
+Q.46
+have to determine the unique binary search tree that has P as its postorder traversal. What is the
+time complexity of the most efficient algorithm for doing this?
+(A) O(logn)
+(B) O(n)
+(C) O(nlog n)
+(D) none of the above, as the tree cannot be uniquely determined.
+We have a binary heap on n elements and wish to insert n more elements (not necessarily one after
+Q.47
+another) into this heap. The total time required for this is
+(A) O(logn) (B) O(n) (C) O(nlogn) (D) @(n’)
+Q.48
+Which of the following statements is false?
+(A) Every NFA can be converted to an equivalent DFA
+(B) Every non-deterministic Turing machine can be converted to an equivalent deterministic Turing
+machine
+(C) Every regular language is also a context-free language
+(D) Every subset of a recursively enumerable set is recursive
+cs
+8/242008 MAIN PAPER ~CS
+Q.49 Given below are two finite state automata (— indicates the start state and F indicates a final state)
+¥; Z
+a b a b
+—1 1 2 — 1 2 2
+2(F) 2 1 2 (F) 1 1
+Which of the following represents the product automaton Z xY?
+A) B)
+a b a b
+=P Ss R —P S Q
+Q R S R S
+R(F) Q is R(F) Q P
+S Q P S Pp Q
+C) D
+a b a b
+—P Q 8 =P S Q
+Q R Ss Q S R
+R (F) Q P R(F) Q P
+S Q P S Q ‘9
+Q.50 Which of the following statements are true?
+I. Every left-recursive grammar can be converted to a right-recursive grammar and vice-versa
+Il. All -productions can be removed from any context-free grammar by suitable transformations
+Ill. The language generated by a context-free grammar all of whose productions are of the form
+X—w or X¥ wy (where, w is a string of terminals and Y is a non-terminal), is always
+regular
+IV. The derivation trees of strings generated by a context-free grammar in Chomsky Normal
+Form are always binary trees
+(A) I, II, Ill and IV (B) 1, I and IV only
+(C) 1, Wand IV only (D) I, Ul and IV only
+Q.51 Match the following:
+(E) Checking that identifiers are declared before their | (P) L = {a%b"c"d™|n>1,m> 1}
+use
+(F) Number of formal parameters in the declaration of a (Q) X—> XbX | XcX | dXf lg
+function agrees with the number of actual
+parameters in a use of that function
+(G) Arithmetic expressions with matched pairs of (R) L= { wew| we (a|b)*}
+parentheses
+H) Palindromes (S)X>bXb|cXcle
+(A) E-P, F-R,G-Q,H- S$ (B) E-R, F-P,G-S,H-Q
+(C)E-R, F-P,G-Q,H-S§ (D) E-P,F-R,G-S,H- Q
+cs 9/24MAIN PAPER — CS
+2008
+Q.52 Match the following NFAs with the regular expressions they correspond to.
+Q
+« + 0(01*1+00)*01*
+ti ll ma a
++ 0(10*1+00)*0
++ 0(10*1+10)*1
+e + 0(10*1+10)*10*
+(A) P-2,Q-1,R-3,8-4
+(C)P-1,Q-2,R-3,S-4
+Q.53 Which of the following are regular sets?
+1. {a"b’™|n>0,m>0}
+Il. {a"b™|n=2m}
+Il. {a"b™|n#m}
+IV. {xcy | xy € {a,b}*}
+(D) IV only
+(A) Land IV only (B) Land III only
+(C) lonly
+10/242008 MAIN PAPER - CS
+Q.54 Which of the following are true?
+1. A programming language which does not permit global variables of any kind and has no
+nesting of procedures/functions, but permits recursion can be implemented with static storage
+allocation
+Il. Multi-level access link (or display) arrangement is needed to arrange activation records only
+if the programming language being implemented has nesting of procedures/functions
+lll. Recursion in programming languages cannot be implemented with dynamic storage
+allocation
+IV. Nesting of procedures/functions and recursion require a dynamic heap allocation scheme and
+cannot be implemented with a stack-based allocation scheme for activation records
+V. Programming languages which permit a function to return a function as its result cannot be
+implemented with a stack-based storage allocation scheme for activation records
+(A) IL and V only (B) 1, Wand IV only (C) I,IandVonly (D) I, Ill and V only
+Q.55 An LALR(1) parser for a grammar G can have shift-reduce (S-R) conflicts if and only if
+(A) the SLR(1) parser for G has S-R conflicts
+(B) the LR(1) parser for G has S-R conflicts
+(C) the LR(0) parser for G has S-R conflicts
+(D) the LALR(1) parser for G has reduce-reduce conflicts
+Q.56 In the slow start phase of the TCP congestion control algorithm, the size of the congestion window
+(A) does not increase (B) increases linearly
+(C) increases quadratically (D) increases exponentially
+Q.57 If class B network on the Internet has a subnet mask of 255.255.248.0, what is the maximum
+number of hosts per subnet?
+(A) 1022 (B) 1023 (C) 2046 (D) 2047
+Q.58 A computer on a 10Mbps network is regulated by a token bucket. The token bucket is filled at a
+rate of 2Mbps. It is initially filled to capacity with 16 Megabits. What is the maximum duration for
+which the computer can transmit at the full LOMbps?
+(A) 1.6 seconds (B) 2 seconds (C) 5 seconds (D) 8 seconds
+Q.59 Acclient process P needs to make a TCP connection to a server process S. Consider the following
+situation: the server process S executesa socket (), a bind() andalisten() system call
+in that order, following which it is preempted. Subsequently, the client process P executes a
+socket () system call followed by connect () system call to connect to the server process S.
+The server process has not executed any accept () system call. Which one of the following
+events could take place?
+(A) connect () system call returns successfully
+(B) connect () system call blocks
+(C) connect () system call returns an error
+(D) connect () system call results in a core dump
+cs 11/242008 MAIN PAPER - CS
+Q.60 What is printed by the following C program?
+int f(int x, int *py, int **ppz) void main()
+{ {
+int Wess It On tb) tay ,
+**ppz += 1; z = *ppz; c = 4; b = &c; a = &b;
+*py += 2; y = *py; printé ("tda",f(c,b,a));
+x +=. 3; }
+return x+y+Z;
+}
+(A) 18 (B) 19 (C) 21 (D) 22
+Q.61 Choose the correct option to fill 21 and ?2 so that the program below prints an input string in
+reverse order. Assume that the input string is terminated by a newline character.
+void reverse (void) {
+int ¢c;
+if(?1) reverse();
+72
+2
+main() {
+printé("Enter Text"); printr("\n");
+reverse(); printf("\n");
+}
+(A) ?1 is (getchar() != '\n')
+?2 is getchar(c);
+(B) ?1 is (c = getchar()) != '\n')
+?2 is getchar(c);
+(CC) ?1 is (e t= "\n")
+?2 is putchar(c);
+() 71 is ((er= getchar()))o!=)'\n')
+?2 is putchar(c);
+Q.62 The following C function takes a singly-linked list of integers as a parameter and rearranges the
+elements of the list. The function is called with the list containing the integers 1,2,3,4,5,6,7 in the
+given order. What will be the contents of the list after the function completes execution?
+struct node {
+int value;
+struct node *next;
+};
+void rearrange (struct node *list) {
+struct node *p, *q;
+int temp;
+if (!list || !list -> next) return;
+p = list; q = list -> next;
+while (q) {
+temp = p -> value; p -> value = q -> value;
+q -> value = temp; p = q -> next;
+q=p ?p -> next : 0;
+}
+}
+(A) 1,2,3,4,5,6,7 (B) 2,1,4,3,6,5,7
+(C) 1,3,2,5,4,7,6 (D) 2,3,4,5,6,7,1
+cs 12/242008
+MAIN PAPER ~ CS
+The P and V operations on counting semaphores, where s is a counting semaphore, are defined as
+Q.63
+follows:
+P(s): s=s—1;
+if s < 0 then wait;
+V(s): s=s+1;
+if s <= 0 then wakeup a process waiting on s;
+Assume that P,, and V;, the wait and signal operations on binary semaphores are provided. Two
+binary semaphores x, and y, are used to implement the semaphore operations P(s) and V(s) as
+follows:
+P(e): Potsays
+s = s=1;
+TE 09
+Vp (Xp) 7
+Pp (Yp) 7
+}
+else Vp (Xp);
+V(s):  Py(xp) 7
+s=s +1;
+if (s <= 0) Vplyp);
+Vp (Xp) 7
+The initial values of x, and y are respectively
+(A) 0 and 0 (B) 0 and 1 (C) 1 and 0 (D) 1 and 1
+Q.64
+Which of the following statements about synchronous and asynchronous I/O is NOT true?
+(A) An ISR is invoked on completion of I/O in synchronous I/O but not in asynchronous I/O
+(B) In both synchronous and asynchronous I/O, an ISR (Interrupt Service Routine) is invoked after
+completion of the I/O
+(C) A process making a synchronous I/O call waits until I/O is complete, but a process making an
+asynchronous I/O call does not wait for completion of the I/O
+(D) In the case of synchronous I/O, the process waiting for the completion of /O is woken up by
+the ISR that is invoked after the completion of I/O
+Q.65
+Which of the following is NOT true of deadlock prevention and deadlock avoidance schemes?
+(A) In deadlock prevention, the request for resources is always granted if the resulting state is safe
+(B) In deadlock avoidance, the request for resources is always granted if the resulting state is safe
+(C) Deadlock avoidance is less restrictive than deadlock prevention
+(D) Deadlock avoidance requires knowledge of resource requirements a priori
+A process executes the following code
+Q.66
+for(i=0; i<n; i++) fork();
+The total number of child processes created is
+(A) n (B) 2"-1 (©)'2" (D) 2"*'-1
+cs
+13/242008
+MAIN PAPER ~ CS
+A processor uses 36 bit physical addresses and 32 bit virtual addresses, with a page frame size of 4
+Q.67
+Kbytes. Each page table entry is of size 4 bytes. A three level page table is used for virtual-to-
+physical address translation, where the virtual address is used as follows
+e bits 30-31 are used to index into the first level page table,
+© bits 21-29 are used to index into the second level page table,
+© bits 12-20 are used to index into the third level page table, and
+e bits 0-11 are used as offset within the page.
+The number of bits required for addressing the next level page table (or page frame) in the page
+table entry of the first, second and third level page tables are respectively
+(A) 20, 20 and 20 (B) 24, 24 and 24 (C) 24, 24 and 20 (D) 25, 25 and 24
+Let R and S be two relations with the following schema
+Q.68
+R(P, Q, R1, R2, R3)
+S (P, Q, S1, $2)
+where {P,Q} is the key for both schemas. Which of the following queries are equivalent?
+I. TIp(Rb< S)
+Il. Tp(R) &< TMp(S)
+Ill. Tp (1p,g(R) O Tepe (S))
+IV. Tp (Ip e(R) ~— ( Tp.9 (R) - Hp, e(S)))
+(A) Only I and II (B) Only | and Ill
+(C) Only I, Il and II (D) Only I, III and IV
+Q.69
+Consider the following relational schemes for a library database:
+Book (Title, Author, Catalog_no, Publisher, Year, Price)
+Collection (Title, Author, Catalog_no)
+with the following functional dependencies:
+I. Title Author > Catalog_no
+Il. Catalog_no > Title Author Publisher Year
+Ill. Publisher Title Year > Price
+Assume {Author,Title} is the key for both schemes. Which of the following statements is true?
+(A) Both Book and Collection are in BCNF
+(B) Both Book and Collection are in 3NF only
+(C) Book is in 2NF and Collection is in 3NF
+(D) Both Book and Collection are in 2NF only
+Q.70
+Consider a file of 16384 records. Each record is 32 bytes long and its key field is of size 6 bytes.
+The file is ordered on a non-key field, and the file organization is unspanned. The file is stored in a
+file system with block size 1024 bytes, and the size of a block pointer is 10 bytes. If the secondary
+index is built on the key field of the file, and a multi-level index scheme is used to store the
+secondary index, the number of first-level and second-level blocks in the multi-level index are
+respectively
+(A) 8 and 0 (B) 128 and 6 (C) 256 and 4 (D) 512 and 5
+cs
+14/242008 MAIN PAPER ~ CS
+Common Data Questions
+Common Data for Questions 71,72 and 73:
+Consider a machine with a 2-way set associative data cache of size 64 Kbytes and block size 16 bytes. The
+cache is managed using 32 bit virtual addresses and the page size is 4 Kbytes. A program to be run on this
+machine begins as follows:
+double ARR [1024] (1024];
+int i, j_;
+/* Initialize array ARR to 0.0 */
+for (i = 0; i< 1024; i++)
+for (j = 0; j < 1024; j++)
+ARR [i] [j] = 0.0;
+The size of double is 8Bytes. Array ARR is located in memory starting at the beginning of virtual page
+OxFF000 and stored in row major order. The cache is initially empty and no pre-fetching is done. The only
+data memory references made by the Program are those to array ARR.
+Q.71 The total size of the tags in the cache directory is
+(A) 32 Kbits (B) 34 Kbits (C) 64 Kbits (D) 68 Kbits
+Q.72 Which of the following array elements has the same cache index as ARR [0] [0]?
+(A) ARR [0] [4] (B) ARR [4] [0] (C) ARR [0] [5] (D) ARR [5] [0]
+Q.73 The cache hit ratio for this initialization loop is
+(A) 0% (B) 25% (C) 50% (D) 75%
+cs 15/242008 MAIN PAPER —CS
+Common Data for Questions 74 and 75:
+Consider the following C functions:
+int £1...( int n)
+{
+if (mn == 0° |{ n-==e2)
+return n;
+else
+return (2*f1(n-1) + 3*f£1(n-2));
+}
+int £2 ( int n )
+{
+int i;
+int X(N], YIN], ZIN];
+X[0] = ¥[0] = Z2[0] = 0;
+X(1) = 1; YUL) = 27 Zit ioe, 33
+for (i = 2; i <= nj; i++t){
+X({i] = Y({i-1]) + Z[i-2);
+¥{i] sigeghil;
+Z{i] = 3 * Xfi);
+}
+return X[n];
+}
+Q.74 The running time of £1(n) and £2 (n) are
+(A) ©(n) and O(n) (B) ©(2”) and O(n)
+(C) O(n) and O(2") (D) ©(2") and ©(2")
+Q.75 £1(8) and £2 (8) return the values
+(A) 1661 and 1640 (B) 59 and 59 (C) 1640 and 1640 (D) 1640 and 1661
+Linked Answer Questions: Q.76 to Q.85 carry two marks each.
+Statement for Linked Answer Questions 76 and 77:
+Delayed branching can help in the handling of control hazards.
+Q.76 For all delayed conditional branch instructions, irrespective of whether the condition evaluates to
+true or false,
+(A) the instruction following the conditional branch instruction in memory is executed
+(B) the first instruction in the fall through path is executed
+(C) the first instruction in the taken path is executed
+(D) the branch takes longer to execute than any other instruction
+cs 16/242008 MAIN PAPER ~ CS
+Q.77 The following code is to run ona pipelined processor with one branch delay slot:
+Il: ADD R2<—R7+R8
+12: SUB R4<R5-R6
+13: ADD RI <—R2+R3
+14: STORE Memory[R4] <— RI
+BRANCH to Label if RI == 0
+Which of the instructions 11, 12, 13 or 14 can legitimately occupy the delay slot without any other
+program modification?
+(A) IL (B) 12 (C) 3 (D) 14
+Statement for Linked Answer Questions 78 and 79:
+Let x, denote the number of binary strings of length n that contain no consecutive Os.
+Q.78 Which of the following recurrences does x, satisfy?
+(A) x, =2x,_, (B) x,= Xinaytl (C) X,=X qt N (D) x, =x,,+%,_,
+Q.79 The value of x, is
+(A) 5 (B)7 (C) 8 (D) 16
+Statement for Linked Answer Questions 80 and 81:
+The subset-sum problem is defined as follows. Given a set of n positive integers, S = {4,,a,,4;,...,a,} ;
+and a positive integer W, is there a subset of S whose elements sum to W? A dynamic program for solving
+this problem uses a 2-dimensional Boolean array, X, with n rows and W+1 columns. Xi, ral l<is<n,
+0< j<W, is TRUE if and only if there is a subset of {a,,a,,...,4,} whose elements sum to /.
+Q.80 Which of the following is valid for 2<i<nanda, < j<W?
+(A) X[i,j]=X[i-1, j]v X[i, j-a,]
+(8) X[i,/]= X[i-1j]v X[i-1,j-a]
+© X[i,j]=X[i-L ja X[i,j-a)]
+©) X[i, j]=X[i-1, j], X[i-1, j-a,]
+Q.81 Which entry of the array X, if TRUE, implies that there is a subset whose elements sum to W?
+(A) X[LW] (B) X[n,0] (C) X[n,W] (D) X[n=1,n]
+cs 17/24MAIN PAPER - CS
+2008
+Statement for Linked Answer Questions 82 and 83:
+Consider the following ER diagram
+Me
+The minimum number of tables needed to represent M,N,P,R1,R2 is
+Q.82
+(A) 2 (B) 3 (C) 4 (D) 5
+Which of the following is a correct attribute set for one of the tables for the correct answer to the
+Q.83
+above question?
+(A) {M1, M2, M3, P1} (B) {M1, Pl, NI, N2}
+(C) {M1, Pl, N1} (D) {M1, Pl}
+Statement for Linked Answer Questions 84 and 85:
+Consider the following C program that attempts to locate an element x in an array Y[] using binary
+search. The program is erroneous.
+De f(int y[{10], int x){
+Zo int dG. gees
+ee 4 = 0; 3 = 9%
+4. do {
+Bs k. = (i+j)/2;
+Si. if (¥{k] < x) i = k; else j, = k;
+Vs } while ((¥[k] != x) && (i < 5));
+8. if (¥{k] == x), printf("x is in the array");
+9. else printf("x is not in the array");
+101; }
+Q.84 On which of the following contents of y and x does the program fail?
+(A) Y is [123456789 10] andx< 10
+(B) Yis (1357911131517 19] andx <1
+(C) Yis(2222222222]andx>2
+(D) ¥ is [2468 10 12 14 16 18 20] and 2 <x < 20 and x is even
+Q.85 The correction needed in the program to make it work properly is
+(A) change line 6to: if (Y({k] < x) i = k+1; else j = k-1;
+(B) change line 6 to: if (Y{k] < x) i = k-1; else j = k+1;
+(C) change line 6to: if (Y[k] <= x) i = k; else j = k;
+(D) change line 7 to: } while ((Y({k] == x) && (i < j));
+END OF THE QUESTION PAPER
+cs 18/24

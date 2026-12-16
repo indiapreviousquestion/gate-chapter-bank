@@ -1,0 +1,439 @@
+CE : CIVIL ENGINEERING
+Duration : Three Hours Maximum Marks :100
+Read the following instructions carefully.
+t
+This question paper contains 16 printed pages including pages for rough work. Please check all pages and
+report discrepancy, if any.
+Write your registration number, your name and name of the examination centre at the specified locations
+on the right half of the Optical Response Sheet (ORS).
+Using HB pencil, darken the appropriate bubble under each digit of your registration number and the
+letters corresponding to your paper code.
+All questions in this paper are of objective type.
+Questions must be answered on Optical Response Sheet (ORS) by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number on the left hand side of the ORS. Each
+question has only one correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+There are a total of 60 questions carrying 100 marks. Questions 1 through 20 are 1-mark questions,
+questions 21 through 60 are 2-mark questions.
+Questions 51 through 56 (3 pairs) are common data questions and question pairs (57, 58) and (59, 60) are
+linked answer questions. The answer to the second question of the above 2 pairs depends on the answer
+to the first question of the pair. If the first question in the linked pair is wrongly answered or is
+un-attempted, then the answer to the second question in the pair will not be evaluated.
+Un-attempted questions will carry zero marks.
+Wrong answers will carry NEGATIVE marks. For Q.1 to Q.20, % mark will be deducted for each wrong
+answer. For Q. 21 to Q. 56, % mark will be deducted for each wrong answer. The question pairs
+(Q.57, Q.58), and (Q.59, Q.60) are questions with linked answers. There will be negative marks only for
+wrong answer to the first question of the linked answer question pair i.e. for Q.57 and Q.59, % mark will
+be deducted for each wrong answer. There is no negative marking for Q.58 and Q.60.
+10.
+Calculator (without data connectivity) is allowed in the examination hall.
+aT.
+Charts, graph sheets or tables are NOT allowed in the examination hall.
+a2,
+Rough work can be done on the question paper itself. Additionally, blank pages are given at the end of
+the question paper for rough work.
+CE
+1/162009
+Q. 1-Q. 20 carry one mark each.
+Q.1 A square matrix B is skew-symmetric if
+(A) B'=-B (B) B'=B (C) B'=B (D)B'=B"
+Q.2 Forascalar function f(x, y,z) =x? +3y? +22z’, the gradient at the point P (1, 2, -1) is
+(A) 2i+6j+4k (B) 21+12j-4k
+(© 2i+12j+4k (D) 56
+=1
+Q.3 The analytic function f(z) = z ; has singularities at
+a
+(A) 1 and -1 (B) landi (C) land-i (D) iand-i
+Q.4 A thin walled cylindrical pressure vessel having a radius of 0.5 m and wall thickness of 25 mm is
+subjected to an internal pressure of 700 kPa. The hoop stress developed is
+(A) 14 MPa (B) 1.4 MPa (C) 0.14 MPa (D) 0.014 MPa
+Q.5 The modulus of rupture of concrete in terms of its characteristic cube compressive strength (f,) in MPa
+according to IS 456:2000 is
+(A) 5000 f,, (B) 0.7 fix (©) 5000,/f, ) 0.74,
+Q.6 Inthe theory of plastic bending of beams, the ratio of plastic moment to yield moment is called
+(A) shape factor (B) plastic section modulus
+(C) modulus of resilience (D) rigidity modulus
+Q.7 For limit state of collapse, the partial safety factors recommended by IS 456:2000 for estimating the
+design strength of concrete and reinforcing steel are respectively
+(A) 1.15 and 1.5 (B) 1.0 and 1.0 (C) 1.5 and 1.15 (D) 1.5 and 1.0
+Q.8 — The point within the cross sectional plane of a beam through which the resultant of the external loading
+on the beam has to pass through to ensure pure bending without twisting of the cross-section of the
+beam is called
+(A) moment centre (B) centroid
+(C) shear centre (D) elastic center
+Q.9 The square root of the ratio of moment of inertia of the cross section to its cross sectional area is called
+(A) second moment of area (B) slenderness ratio
+(C) section modulus (D) radius of gyration
+Q.10 Deposit with flocculated structure is formed when
+(A) clay particles settle on sea bed (B) clay particles settle on fresh water lake bed
+(C) sand particles settle on river bed (D) sand particles settle on sea bed
+CE 2/16Dilatancy correction is required when a strata is
+Q.1
+(A) cohesive and saturated and also has N value of SPT > 15
+(B) saturated silt/fine sand and N value of SPT <10 after the overburden correction
+(C) saturated silt/fine sand and N value of SPT >15 after the overburden correction
+(D) coarse sand under dry condition and N value of SPT <10 after the overburden correction
+Q.12
+A precast concrete pile is driven with a 50 KN hammer falling through a height of 1.0 m with an
+efficiency of 0,6. The set value observed is 4 mm per blow and the combined temporary compression of
+the pile, cushion and the ground is 6 mm. As per Modified Hiley Formula, the ultimate resistance of the
+pile is
+(A) 3000 kN (B) 4285.7 kN (C) 8333 KN (D) 11905 kN
+Q.13
+Direct step method of computation for gradually varied flow is
+(A) applicable to non-prismatic channels
+(B) applicable to prismatic channels
+(C) applicable to both prismatic and non-prismatic channels
+(D) not applicable to both prismatic and non-prismatic channels
+Q.14
+The relationship among specific yield (S,), specific retention (S,) and porosity (1) of an aquifer is
+(A) S,=S,+n (8) S,=S,-n
+(© S,= n-S, (D) S,=S,+2n
+Q.15
+The depth of flow in an alluvial channel is 1.5 m. If critical velocity ratio is 1.1 and Manning’s n is
+0.018, the critical velocity of the channel as per Kennedy’s method is
+(A) 0.713 m/s (B) 0.784 m/s (C) 0.879 m/s (D) 1.108 m/s
+Q.16
+The reference pressure used in the determination of sound pressure level is
+(A) 20 uPa (B) 20 db (C) 10 pPa (D) 10 db
+Q.17
+Particulate matter (fly ash) carried in effluent gases from the furnaces burning fossil fuels are better
+removed by
+(A) Cotton bag house filter (B) Electrostatic precipitator (ESP)
+(C) Cyclone (D) Wet scrubber
+Q.18
+The value of lateral friction or side friction used in the design of horizontal curve as per Indian Roads
+Congress guidelines is
+(A) 0.40 (B) 0.35 (C) 0.24 (D) 0.15
+Q.19
+During a CBR test, the load sustained by a remolded soil specimen at 5.0 mm penetration is 50 kg. The
+CBR value of the soil will be
+(A) 10.0 % (B) 5.0 % (C) 3.6% (D) 2.4%
+Q.20 In quadrantal bearing system, bearing of a line varies from
+(A) 0° to 360° (B) 0° to 180° (C) 0° to 90° (D) 0° N to 90°S
+CE wi6Q. 21 to Q. 60 carry two marks each.
+For a scalar function f(x,y,z)=x°>+3y’+2z’, the directional derivative at the point
+Q.21
+P (1, 2,—1) in the direction of a vector i- j + 2k is
+(A) -18 (B) -3V6 (©) Wo (D) 18
+: cos(27 z) : F :
+The value of the integral | ——~——~— dz (where ¢ is a closed curve given by |z| = 1) is
+oe" £Qz-De-3) preety |= 1)"
+Q.22
+(A) -7i () = © = (D) mi
+Solution of the differential equation 3 yo +2x=0 represents a family of
+Q.23
+(A) ellipses (B) circles (C) parabolas (D) hyperbolas
+Laplace transform for the function f(x) =cosh(ax) is
+Q.24
+a Ss a s
+(A) (B) 5 (C) z Oy
+s?-a s?-a sta
+2
+In the solution of the following set of linear equations by Gauss elimination using partial pivoting
+Q.25
+5x+ y+2z=34, 4y-3z=12; and 10x-2y+z=-4;
+the pivots for elimination of x and y are
+(A) 10 and 4 (B) 10 and 2 (C) Sand 4 (D) 5 and-4
+The standard normal probability function can be approximated as
+Q.26
+1
+F(xy) =
+1+exp (-1.7255 eb ae p)
+where x, = standard normal deviate. If mean and standard deviation of annual precipitation are 102 cm
+and 27 cm respectively, the probability that the annual precipitation will be between 90 cm and 102 cm
+is
+(A) 66.7 % (B) 50.0 % (C) 33.3 % (D) 16.7 %
+Consider the following statements:
+Q.27
+I. Ona principal plane, only normal stress acts.
+Il. Ona principal plane, both normal and shear stresses act.
+Il. Ona principal plane, only shear stress acts.
+IV. Isotropic state of stress is independent of frame of reference.
+The TRUE statements are
+(A) Land IV (B) Il
+(C) I and IV (D) I and I
+462009 CE
+Q.28 The degree of static indeterminacy of a rigidly jointed frame in a horizontal plane and subjected to
+vertical loads only, as shown in figure below, is
+Ends clamped to
+rigid wall
+(A) 6 (B) 4 (C) 3 (D) 1
+Q.29 _ A 12 mm thick plate is connected to two 8 mm thick plates, on either side through a 16 mm diameter
+power driven field rivet as shown in the figure below. Assuming permissible shear stress as 90 MPa and
+permissible bearing stress as 270 MPa in the rivet, the rivet value of the joint is
+—
+aS
+~
+Ss
+5
+B
+E
+P/2 ed 8 mm t |
+a
+(A) 56.70 kN (B) 43.29 kN (C) 36.19 kN (D) 21.65 kN
+Q.30 A hollow circular shaft has an outer diameter of 100 mm and a wall thickness of 25 mm. The allowable
+shear stress in the shaft is 125 MPa. The maximum torque the shaft can transmit is
+(A) 46 KN m (B) 24.5 kN m (C) 23 kN m (D) 11.5kNm
+Q.31 , Consider the following statements for a compression member :
+I. The elastic critical stress in compression increases with decrease in slenderness ratio.
+II. The effective length depends on the boundary conditions at its ends.
+III. The elastic critical stress in compression is independent of the slenderness ratio.
+IV. The ratio of the effective length to its radius of gyration is called as slenderness ratio.
+The TRUE statements are
+(A) I and I (B) I and IV (C) I, Il and IV (D) I, and Iv
+CE 5/162009
+Q.32 Group I gives the shear force diagrams and Group II gives the diagrams of beams with supports and
+loading. Match the Group I with Group II. .
+Group I |
+ae ES qa lS
+P. +
+qll/4 ¥ ql
+ql/4 i
+oa “Sages
+Tos ql4
+Pn qi2 + qi2 + qgi2
+‘| - |q2  qi2 - gi2
+q/2 J
+S.
+- g/2
+Group I
+, q/ unit length q/ unit length
+é' ws Qs
+\— 14> 1 se 1 4
+: }¢2 1? y2|
+Qs Ws
+be 14> ] re) 4
+q/unit length
+3. Seeger ern
+\— 4-444 i rte— 1/4}
+t 1a q2
+ws
+i 14—4e— / t— 4->|
+(A) P-3, Q-1, R-2, S-4 (B) P-3, Q-4, R-2, S-1
+(C) P-2, Q-1, R-4, S-3 (D) P-2, Q-4, R-3, S-4
+CE 6/162009
+CE
+Q.33
+A rectangular concrete beam of width 120 mm and depth 200 mm is prestressed by pretensioning to a
+force of 150 kN at an eccentricity of 20 mm. The cross sectional area of the prestressing steel is
+187.5 mm’. Take modulus of elasticity of steel and concrete as 2.1x10° MPa and 3.0x10* MPa
+respectively. The percentage loss of stress in the prestressing steel due to elastic deformation of
+concrete is
+(A) 8.75 (B) 6.125 (C) 4.81 (D) 2.19
+Column I gives a list of test methods for evaluating properties of concrete and Column II gives the list
+Q.34
+of properties.
+Column I Column II
+AO”
+Resonant frequency test 1. Tensile strength
+Rebound hammer test 2. Dynamic modulus of elasticity
+Split cylinder test 3. Workability
+S. Compacting factor test 4. Compressive strength
+The correct match of the test with the property is
+(A) P-2, Q-4, R-1, S-3 (B) P-2, Q-1, R-4, S-3
+(C) P-2, Q-4, R-3, S-1 (D) P-4, Q-3, R-1, S-2
+Q.35
+The laboratory test results of a soil sample are given below:
+Percentage finer than 4.75 mm = 60
+Percentage finer than 0.075 mm = 30
+Liquid Limit = 35 %
+Plastic Limit = 27 %
+The soil classification is
+(A) GM (B) SM (C) GC (D) ML-MI
+Q.36 A plate load test is carried out on a 300 mm x 300 mm plate placed at 2 m below the ground level to
+determine the bearing capacity of a2 mx 2m footing placed at same depth of 2 mona homogeneous
+a
+sand deposit extending 10 m below ground. The ground water table is 3 m below the ground level.
+Which of the following factors does not require a correction to the bearing capacity determined based
+on the load test ?
+(A) Absence of the overburden pressure during the test
+(B) Size of the plate is much smaller than the footing size
+(C) Influence of the ground water table
+(D) Settlement is recorded only over a limited period of one or two days
+Q.37 Water flows through a 100 mm diameter pipe with a velocity of 0.015 m/sec. If the kinematic viscosity
+of water is 1.13x10~ m/sec, the friction factor of the pipe material is
+(A) 0.0015 (B) 0.032 (C) 0.037 (D) 0.048
+CE 76CE
+A rectangular open channel of width 4.5 m is carrying a discharge of 100 m’/sec. The critical depth of
+Q.38
+the channel is
+(A) 7.09 m (B) 3.69 m (C) 2.16m (D) 1.31 m
+Water (7,, = 9.879 kN/m’) flows with a flow rate of 0.3 m’/sec through a pipe AB of 10 m length and
+Q.39
+w g
+of uniform cross section. The end ‘B’ is above end ‘A’ and the pipe makes an angle of 30° to the
+horizontal. For a pressure of 12 kN/m’ at the end ‘B’, the corresponding pressure at the end ‘A’ is
+(A) 12.0 kN/m? (B) 17.0 kN/m? (C) 56.4 kKN/m? (D) 61.4 kN/m’
+Q.40
+An agricultural land of 437 ha is to be irrigated for a particular crop. The base period of the crop is 90
+days and the total depth of water required by the crop is 105 cm. If a rainfall of 15 cm occurs during the
+base period, the duty of irrigation water is
+(A) 437 ha/cumec (B) 486 ha/cumec
+(C) 741 ha/cumec (D) 864 ha/cumec
+Q.41
+Column I Column II
+P. Coriolis effect 1. Rotation of earth
+Q. Fumigation 2. Lapse rate and vertical temperature profile
+R. Ozone layer 3. Inversion
+S. Maximum mixing depth (mixing 4. Dobson
+height)
+The correct match of Column I with Column II is
+(A) P-2, Q-1, R-4, S-3 (B) P-2, Q-1, R-3, S-4
+(C) P-1, Q-3, R-2, S-4 (D) P-1, Q-3, R-4, S-2
+Q.42
+A horizontal flow primary clarifier treats wastewater in which 10%, 60% and 30% of particles have
+settling velocities of 0.1 mm/s, 0.2 mm/s, and 1.0 mm/s respectively. What would be the total
+percentage of particles removed if clarifier operates at a Surface Overflow Rate (SOR) of 43.2 m’/m’.d ?
+(A) 43 % (B) 56 % (C) 86 % (D) 100 %
+An aerobic reactor receives wastewater at a flow rate of 500 m’/d having a COD of 2000 mg/L. The
+Q.43
+effluent COD is 400 mg/L. Assuming that wastewater contains 80% biodegradable waste, the daily
+volume of methane produced by the reactor is
+(A) 0.224 m° (B) 0.280 m° (C) 224m’ (D) 280 m*
+CECE
+Q.44
+Column I Column II
+P. Grit chamber 1. Zone settling
+Q. Secondary settling tank 2. Stoke’s law
+R. Activated sludge process 3. Aerobic
+S. Trickling filter 4. Contact stabilisation
+The correct match of Column I with Column II is
+(A) P-1, Q-2, R-3, S-4 (B) P-2, Q-1, R-3, S-4
+(C) P-1, Q-2, R-4, S-3 (D) P-2, Q-1, R-4, S-3
+Q.45 Which of the following stress combinations are appropriate in identifying the critical condition for the
+design of concrete pavements ?
+Type of Stress Location
+P. Load 1. Corner
+Q. Temperature 2. Edge
+3. Interior
+(A) P-2, Q-3 (B) P-1, Q-3 (C) P-3, Q-1 (D) P-2, Q-2
+Q.46 A crest vertical curve joins two gradients of +3% and -2% for a design speed of 80 km/h and the
+corresponding stopping sight distance of 120 m. The height of driver’s eye and the object above the
+road surface are 1.20 m and 0.15 m respectively. The curve length (which is less than stopping sight
+distance) to be provided is
+(A) 120m (B) 152m (C) 163m (D) 240 m
+Q.47 On a specific highway, the speed-density relationship follows the Greenberg’s model
+[v=v, In(k,/k)], where v; and kj are the free flow speed and jam density respectively. When the
+highway is operating at capacity, the density obtained as per this model is
+(A) e.k; (B) k; (C) k/2 (D) ke
+CE 916CE
+2009
+Q.48 A three-phase traffic signal at an intersection is designed for flows shown in the figure below. There are
+six groups of flows identified by the numbers | through 6. Among these 1, 3, 4, and 6 are through flows
+and, 2 and 5 are right turning. Which phasing scheme is not feasible ?
+a
+CLD
+CLL
+a
+Combination choice PhaseI | Phase II | Phase III
+P 1,4 2S 3,6
+Q L2 4,5 3,6
+R 25 Lis 4,6
+S 1,4 2,6 Mi
+(Cc) R (D) S$
+(A) P (B)Q
+Q.49 The magnetic bearing of a line AB was N 59° 30’ W in the year 1967, when the declination was
+4° 10’ E. If the present declination is 3° W, the whole circle bearing of the line is
+(B) 307° 40’
+(A) 299° 20’
+(D) 301° 40’
+(C) 293° 20’
+Q.50 Determine the correctness or otherwise of the following Assertion [a] and the Reason [r] :
+Assertion [a]: Curvature correction must be applied when the sights are long.
+Reason [r]: Line of collimation is not a level line but is tangential to the level line.
+(A) Both [a] and [r] are true and [r] is the correct reason for [a].
+(B) Both [a] and [r] are true but [r] is not the correct reason for [a].
+(C) Both [a] and [r] are false.
+(D) [a] is false but [r] is true.
+CECE
+Common Data Questions
+- Common Data for Questions 51 and 52 :
+Examine the test arrangement and the soil properties given below:
+5m
+Concrete block
+1.5*1.0x0.6m high
+i
+Saturated dense sand <
+-— 500 mm diameter bored pile
+Yat = 18 kKN/m?
+Angle of friction (8) = 24°
+@ =35°, c=0 kPa -
+Earth pressure coefficient (K) = 1.5
+N,= 40 “
+Yw = 10 KN/m?
+Q.51
+The maximum pressure that can be applied with a factor of safety of 3 through the concrete block,
+ensuring no bearing capacity failure in soil using Terzaghi’s bearing capacity equation without
+considering the shape factor, depth factor and inclination factor is
+(A) 26.67 kPa (B) 60 kPa (C) 90 kPa (D) 120 kPa
+Q.52
+The maximum resistance offered by the soil through skin friction while pulling out the pile from the
+ground is
+(A) 104.9 kN (B) 209.8 kN (C) 236 kN (D) 472 kN
+Common Data for Questions 53 and 54:
+Following chemical species were reported for water sample from a well :
+Species Concentration (milli equivalent/L)
+Chloride (CI) 15
+Sulphate (SO,7>) 15
+Carbonate (CO;”) 05
+Bicarbonate (HCO; ) 30
+Calcium (Ca™*) 12
+Magnesium (Mg”*) 18
+pH 8.5
+Q.53 Total hardness in mg/L as CaCO; is
+(A) 1500 (B) 2000 (C) 3000 (D) 5000
+Q.54 Alkalinity present in the water in mg/L as CaCO is
+(A) 250 (B) 1500 (C) 1750 (D) 5000
+CE 11/162009 CE
+Common Data for Questions 55 and 56:
+One hour triangular unit hydrograph of a watershed has the peak discharge of 60 m’/sec.cm at 10 hours and
+time base of 30 hours. The @ index is 0.4 cm per hour and base flow is 15 m’/sec.
+Q.55 The catchment area of the watershed is
+(A) 3.24 km” (B) 32.4 km? (C) 324 km? (D) 3240 km?
+Q.56 If there is rainfall of 5.4 cm in 1 hour, the ordinate of the flood hydrograph at 15" hour is
+(A) 225 m’*/sec (B) 240 m/sec (C) 249 m’/sec (D) 258 m’/sec
+Linked Answer Questions
+Statement for Linked Answer Questions 57 and 58:
+In the cantilever beam PQR shown in figure below, the segment PQ has flexural rigidity EJ and the segment QR
+has infinite flexural rigidity.
+Ww
+EI Q Rigid i
+aiicen taal
+SS
+R
+L od fi >
+Q.57 _ The deflection and slope of the beam at ‘Q’ are respectively
+3 2 5 2
+(a) 5WL wad 3WL @) WL a WL
+6El 2EI 3El 2El
+3 2 a 2
+(C) Oe ae (D) WE ang WE
+2EI EI 3EI 2El
+Q.58 The deflection of the beam at ‘R’ is
+8wL’ S5WL’ TWL’ sw
+(A) (B) (C) (D)
+EI 6EI 3El 6EI
+Linked Answer Questions 59 and 60:
+Q.59 A saturated undisturbed sample from a clay strata has moisture content of 22.22% and specific weight
+of 2.7. Assuming 7y = 10 KN/m’, the void ratio and the saturated unit weight of the clay, respectively are
+(A) 0.6 and 16.875 kN/m? (B) 0.3 and 20.625 kN/m*
+(C) 0.6 and 20.625 KN/m* (D) 0.3 and 16.975 kN/m?
+CE 12/16CE
+Q.60
+Using the properties of the clay layer derived from the above question, the consolidation settlement of :
+the same clay layer under a square footing (neglecting its self weight) with additional data shown in the
+figure below (assume the stress distribution as 1H:2V from the edge of the footing and y, = 10 kKN/m’)
+1S
+200 kN
+Vv G.W.T.
+1.0m Saturated sand
+a a Ysat = 18 kN/m?*
+1.0m
+0m Stiff Clay
+: Compression Index (Cc) = 0.4
+Dense sand
+(A) 32.78 mm (B) 61.75 mm (C) 79.5 mm (D) 131.13 mm
+END OF THE QUESTION PAPER
+CE
+13/16

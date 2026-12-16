@@ -1,0 +1,711 @@
+2007
+MA: Mathematics
+Duration : Three Hours Maximum Marks :150
+Read the following instructions carefully.
+. This question paper contains 85 objective type questions. Q.1 to Q.20 carry one mark
+each and Q.21 to Q.85 carry two marks each.
+Attempt all the questions.
+Questions must be answered on Objective Response Sheet (ORS) by darkening the
+appropriate bubble (marked A, B, C, D) using HB pencil against the question number on
+the left hand side of the ORS. Each question has only one correct answer. In case you
+wish to change an answer, erase the old answer completely.
+Wrong answers will carry NEGATIVE marks. In Q.1 to Q.20, 0.25 mark will be
+deducted for each wrong answer. In Q.21 to Q.76, Q.78, Q.80, Q.82 and in Q.84, 0.5
+mark will be deducted for each wrong answer. However, there is no negative marking in
+Q.77 , Q.79, Q.81, Q.83 and in Q.85. More than one answer bubbled against a question
+will be taken as an incorrect response. Unattempted questions will not carry any marks.
+Write your registration number, your name and name of the examination centre at the
+specified locations on the right half of the ORS.
+Using HB pencil, darken the appropriate bubble under each digit of your registration
+number and the letters corresponding to your paper code.
+Calculator is allowed in the examination hall.
+Charts, graph sheets or tables are NOT allowed in the examination hall.
+Rough work can be done on the question paper itself. Additionally blank pages are given
+at the end of the question paper for rough work.
+10.
+This question paper contains 24 printed pages including pages for rough work. Please
+check all pages and report, if there is any discrepancy.
+MA 1/24
+$/121 Food/06-MA-1ANotations and Definitions used in the paper
+—ea he Sclinitions used in the paper
+R: The set of real numbers.
+R" ={(2,,Xp50005%q)3,ER, i=1,2,...,n}.
+C: The set of complex numbers.
+¢: The empty set.
+For any subset E of X (or a topological space X),
+E: The closure of Einx.
+E: The interior of E in X.
+E*: The complement of E in X.
+Z,,={0,1,2,....n-I}.
+A‘: The transpose of a matrix A.
+MA 2/24
+$/121 Food/06-MA-1BQ.1—Q.20 carry one mark each.
+Q.1
+Consider R? with the usual topology. Let S ={(x, y)eR’: xis an integer }. Then
+S is
+(A) open but NOT closed
+(B) both open and closed
+(C) _ neither open nor closed
+(D) closed but NOT open
+Suppose X = {a, 8,5}. Let
+Q.2
+Then
+(A) both 3,3, and 3, US, are topologies
+(B) neither 3,13, nor 3, US, is a topology
+(C) 3,US, is a topology but 3,3, is NOT a topology
+(D) 3,13, is a topology but 3, U3, is NOT a topology
+Q.3
+For a positive integer n, let f,: R->R be defined by
+1
+——_, if 0<x<n,
+L(x)=44n45" |
+0, otherwise.
+Then { f,(x)} converges to zero
+(A) uniformly but NOT in Z’ norm
+(B) uniformly and also in Z’ norm
+(C) pointwise but NOT uniformly
+(D) in LZ’ norm but NOT pointwise
+Q.4
+Let F and P, be two projection operators on a vector space. Then
+(A) & +P, isa projection if PR P,=P, P=0
+(B) # -PA, isaprojectionif Fh P,=P,P=0
+(C) AP +P, isa projection
+(D) AF —P, isa projection
+Consider the system of linear equations
+Q.5
+x+yt+z =3
+x-y-z =4
+x-Sy+kz=6.
+Then the value of & for which this system has an infinite number of solutions is
+(A) k=-5 (B) k=0 (C) k=l (D) k=3
+MA 3/24Q.6
+Let
+r-}s
+A=|2 2 3
+Srey
+and let V = {(x,y,z) eR: det(A)=0}. Then the dimension of V equals
+(A) 0 (B) 1 (C) 2 (D) 3
+Q.7
+Let S= {0} U {3 = ine 12} Then the number of analytic functions which
+n
+vanish only on Sis
+(A) _ infinite (B) 0 (Cc) 1 (D) 2
+Q.8
+It is given that yy age" converges at z=3+i4. Then the radius of convergence of the
+n=0
+és
+power series }"a,2” is
+n=
+(A) <5 (B) 25 (C) <S (Ds = >S
+Q.9
+The value of @ for which G= {@,1,3,9,19,27} is a cyclic group under multiplication
+modulo 56 is
+(A) 5 (B) 15 (oh ae (D) 35
+Q.10
+Consider Z,, as the additive group modulo 24, Then the number of elements of order
+8 in the group Z,, is
+(A) 1 (B) 2 (C) 3 (D) 4
+Define f: R? +R by
+fann{) otherwise,
+I, if xy=0,
+If S={(x,y): f is continuous at the point (x, y)}, then
+(A) Sis open (B) Sis connected
+(C) S=¢ (D) Sis closed
+MA 4/24Q.12
+Consider the linear programming problem,
+Max. z=¢,x, +¢,x,, ¢,,c, >0,
+subject to
+x, +x, $3
+2x, +3x, <4
+Hj %q 20.
+Then,
+(A) _ the primal has an optimal solution but the dual does NOT have an optimal
+solution
+(B) _ both the primal and the dual have optimal solutions
+(C) _ the dual has an optimal solution but the primal does NOT have an optimal
+solution
+(D) _ neither the primal nor the dual have optimal solutions
+Q.13
+Let f(x)=x"°+x-1,xeR and let x, =k, k=0,1,2,...,10. Then the value of the
+divided difference Teg Mises Bae Xp Maoh yy Non Nes Tad 1S
+() .=1 (B) 0 (C) 1 (D) 10
+Let X and Y be jointly distributed random variables having the joint probability
+Q.14
+density function
+—, if x?+y'<1,
+« fy)=47 4
+* 0, otherwise.
+Then P(Y > max(X,—X)) =
+(ay + (By + @*4 ww) +
+2 3 4 6
+Q.15
+Let X,,X,,... be a sequence of independent and identically distributed chi-square
+random variables, each having 4 degrees of freedom. Define S, =) xX}, ad by
+tl
+if Set y, as n—>o, then w=
+n
+(A) 8 (B) 16 (C) 24 (D) 32
+MA 5/24Let {£,:=1,2,...} be a decreasing sequence of Lebesgue measurable sets on R and
+Q.16
+let F be a Lebesgue measurable set on R such that E,(\F=¢. Suppose that F has
+Lebesgue measure 2 and the Lebesgue measure of E, equals ae, n=l,2,..:.
+Then the Lebesgue measure of the set (QE,) U F equals
+n=l
+5 7 8
+(A) = KB) = 2 (C) 3 (D) 3
+The extremum for the variational problem
+Q.17
+x
+&
+JO +2776 y*)ae, HO)=0, HQD=1,
+occurs for the curve
+ee (B) y= V2sin(2x)
+(C) y= 1-cos(4x) (D) y= eet
+Suppose y,(x)= x cos(2x) is a particular solution of
+Q.18
+y"+ay=—4 sin(2x).
+Then the constant a equals
+(A) -4 (B) -2 (C) 2 (D) 4
+If F(s)=tan“'(s)+k is the Laplace transform of some function f(¢), f20, then k=
+Q.19
+nu
+a
+(A) -# So (C) 0 (D) =
+Let S={(0,1,1), (1,0,1), (-1,2,1)}¢R’. Suppose R’ is endowed with the standard
+Q.20
+inner product (,). Define M ={xeR’:(x,y)=0 forallyeS}. Then the
+dimension of M equals
+(A) 0 (B) 1 (C) 2 (D) 3
+MA 6/24Q. 21 to Q. 75 carry two marks each.
+Q.21 Let _¥ be an uncountable set and let
+J={UCKX:U=¢ orU’ is finite}.
+Then the topological space (Y,3)
+(A) _ is separable
+(B) is Hausdorff
+(C) has a countable basis
+(D) has a countable basis at each point
+Q.22 Suppose (¥,3) is a topological space. Let {S,}.., be a sequence of subsets of Y.
+Then
+(A) (S,US,)'=S°US}
+(B) (US,)' =US,
+(c) US,=US,
+(D) S,US,=S:US,
+Q.23 Let (X¥,d) be a metric space. Consider the metric pon X defined by
+plx,y)=min&> d(x, »)), xyeX,
+Suppose 3, and 3, are topologies on ¥ defined by d and p, respectively. Then
+(A) | 3,is aproper subset of 3, (B) 3, is aproper subset of 3,
+(C) neither 3,¢3, nor 3,¢3, (D) 3,=3,
+Q.24 A basis of V = {(x, y,z,w) ER‘: x+y—z=0, y+z+w=0, 2x+y-3z-w=0} is
+(A) {(1,1,-1,0), (0,1,1,1), (2,1,-3,1)} (B)  {(1,—1,0,1)}
+(C)  {(1,0,1,—1)} (D)  {(1,-1,0,1), (1,0,1,-1)}
+Q.25 Consider IR’ with the standard inner product. Let
+S = {(1,1,1), (2,-1,2), (1,-2,1)}.
+For a subset Wof R’, let L(W) denote the linear span of W in R°. Then an
+orthonormal set 7 with L(S)=L(T) is
+l 1
+(A) {50 a7! )} (B) — {(1,0,0), (0,1,0), (0,0,1)}
+A) {—(,1,1), =(,-2,1 B) —{(1,0,0), (0,1,0), (0,0,1
+1 1 1 1
+() {A » a )} Dy tet »756 )}
+C) {~=(1,), ~(,-1,0 D) {=(,1,1), =(,1,-1
+MA 7/24Let A be a 3x3 matrix. Suppose that the eigenvalues of A are —1,0,1 with respective
+Q.26
+eigenvectors (1,—1,0)', (1,1,-2)' and (1,1,1)'. Then 64 equals
+=) 51-2 1 0 0
+Mouse (B) |o -1 0
+2-3-2 00 0
+153 = 9 0
+© |s 13 (D) |9 -3 0
+3353 0 0 6
+Q.27
+Let 7: R’ >R° bea linear transformation defined by
+T(x, y,z))=(x+ y—zZ, x+ y+Z, y—Z).
+Then the matrix of the linear transformation 7 with respect to the ordered basis
+B={(0,1,0), (0,0,1), (1,0,0)} of R? is
+1
+ie =
+= iS
+(A) |
+| (B)
+0
+es
+1 o
+= 1G
+(et SG (D)
+Ve
+one
+|
+* Q.28
+a eae
+Further, let S be the set of values of k for which all the solutions of the system of
+equations Y'(x)=A Y(x) tend to zero as x 00, Then S$ is given by
+(A) {kik<-b ‘ (B) {kik <3}
+(C) {kik<-1} (D) {kik <3}
+Q.29
+Let
+u(x, y) =f (xe") + gy" cos(y)),
+where f and g are infinitely differentiable functions. Then the partial differential
+equation of minimum order satisfied by u is
+(A) uy txu, =U, (B)  u,, +x, =xu
+x
+(C) wu, —xu,, =u, (D) uy, -xu,, = xu
+x
+MA 8/24Q.30 Let C be the boundary of the triangle formed by the points (1,0,0), (0,1,0), (0,0,1).
+Then the value of the line integral
+g-2ydx +Bx—4y*)dy+(z? +3y)dz
+ee
+is
+(A) 0 (B) 1 (Cc) 2 @)* 4
+Q.31 Let X be acomplete metric space and let E c X. Consider the following statements:
+(S,) Eis compact,
+(S,) Eis closed and bounded,
+(S,) Eis closed and totally bounded,
+(S,) Every sequence in E has a subsequence converging in E.
+Which one of the above statements does NOT imply all the other statements?
+(A) §S, (B) S, () S, (D) S,
+Q.32 Consider the series
+> Ls sin(nx).
+n= 1
+Then the series
+(A) converges uniformly on R
+(B) converges pointwise but NOT uniformly on R
+(C) converges in L' norm to an integrable function on [0,27] but does NOT
+converge uniformly on R
+(D) does NOT converge pointwise
+Q.33 Let f(z) be an analytic function. Then the value of
+2a
+J f(e")cos(t) dt
+0
+equals
+(A) 0 (B) 22 f(0) (C) 22 f"(0) (D) zf"(0)
+Q.34 Let G, andG, be the images of the disc {z € C: |z+1|<1} under the transformations
+= (l-i)z+2 ne ime ee
+(1+i)z+2 (l-i)z+2
+respectively. Then
+(A) G,={weC: Im(w) <0} and G, ={weC: Im(w)> 0}
+(B) G,={weC:Im(w)>0} and G, ={weC: Im(w) <0}
+(C) G,={weC:|w|>2} and G, ={weC:|w|<2}
+(D) G,={weC:|w|<2} and G, ={weC:|w|> 2}
+MA 9/24
+$/121 Food/06-MA-2 /\Q.35 '
+Let f(z)= -227-1. Then the maximum value of 1F(2)| on the “unit disc
+D={zeC:|z|s} equals
+(A) 1 (B) 2 (C) 3 (D) 4
+Q.36
+Let
+1 3 /
+AA ee ,
+Then the coefficient of af in the Laurent series expansion of f(z) for |z|>2 is
+Zz
+(A) 0 (B) 1 (Cy 3 ' (D) 5
+Let f:€ > C be an _ arbitrary ‘analytic function satisfying £(0)=0 and
+Q.37
+f()=2. Then
+(A) _ there exists a sequence {z,} such that |z, |>n and | f(z,)|>n
+(B) there exists a sequence {z,} such that |z, |>n and | f(z,)|<n
+(C) _ there exists a bounded sequence {z,} such that | f(z,)|>”
+(D) _ there exists a sequence {z,} such that z, »O and f(z,)—>2
+Q.38
+Define f:C— C by
+yo {° if Re(z)=0 or Im(z) : 0,
+Py otherwise.
+Then the set of points where /f is analytic is
+(A) {z: Re(z) #0 and Im(z)#0} (B)  {z: Re(z) #0}
+(C)  {z: Re(z)#0 or Im(z)#0} (D)  {z: Im(z)#0}
+Let U(n) be the set of all positive integers less than n and relatively prime to n. Then
+Q.39
+U(n) is a group under multiplication modulo n. For n= 248, the number of elements
+in U(n) is
+(A) 60 (B) 120 (C) 180 (D) 240
+Q.40
+Let R[x] be the polynomial ring in x with real coefficients and let / = 6s + 1) be the
+ideal generated by the polynomial x* +1 in R[x]. Then
+(A) / is a maximal ideal
+(B) J is a prime ideal but NOT a maximal ideal
+(C) Jis NOT a prime ideal
+(D) R[x]/7 has zero divisors
+MA 10/24
+5/2) Food Jos - AA-28Q.41 Consider Z, and Z,, as rings modulo 5 and 20, respectively. Then the number of
+homomorphisms g: Z, > Z,, is
+(A) 1 (B) 2 (Cc) 4 (D) 5
+Q.42 Let Q be the field of rational numbers and consider Z, as a field modulo 2. Let
+f(x) =x? —9x? +9x43.
+Then f(x) is
+(A) _ irreducible over Q but reducible over Z,
+(B) _ irreducible over both Q and Z,
+(C) reducible over Q but irreducible over Z,
+(D) reducible over both Q and Z,
+Q.43 Consider Z, as a field modulo 5 and let
+S (Hx + 4x4 440 +407 +x41.
+Then the zeros of f(x) over Z, are 1 and 3 with respective multiplicity
+(A) land4
+(B) 2and3
+(C) 2and2
+(D) land2
+Q Consider the Hilbert space £? = {x ={x,}: x, ER, ),x2 < a. Let
+44 a
+n=l
+E= {tails ist for all n}
+n
+be a subset of ¢?. Then
+(A) be={xlajl<t for all n|
+(B)  E°=E
+@ Bra|e: |x, |< : for all but finitely many n|
+(D) E°=¢
+Q.45 Let Xand Y be normed linear spaces and let T:X + Y be a linear map. Then 7 is
+continuous if
+(A) _ Yis finite dimensional
+(B) Xis finite dimensional
+(C) Tis one to one
+(D) Tis onto
+MA 11/24Q.46 Let X be a normed linear space and let £,, E, ¢ X. Define
+E,+E,={x+y:xek,yek,}.
+Then E, +E, is
+(A) | openif £, or E, is open
+(B) NOT open unless both £, and E, are open
+(C) closedif E, or E, is closed
+(D) closed if both £, and E, are closed
+Q.47
+For each a €RR, consider the linear programming problem
+Max, z=x,+2x, +3x,+4x,
+subject to
+ax, +2x, <1
+x, +ax,+3x, <2
+Nyy Rye Ngee.
+Let S={aeR: the given LP problem has a basic feasible solution}. Then
+(A) S=¢ (B) S=R
+(C) =~ S= Oj} (D) S=(-2,0)
+Q.48
+Consider the linear programming problem
+Max, z =x, +5x, +3x,
+subject to
+2x, —3x,+5x, $3
+3x, $2x,55
+Matas dye Oe
+Then the dual of this LP problem
+(A) _ has a feasible solution but does NOT have a basic feasible solution
+(B) _ has a basic feasible solution.
+(C) _ has infinite number of feasible solutions
+(D) _ has no feasible solution
+Q.49
+Consider a transportation problem with two warehouses and two markets. The
+warehouse capacities are a,=2 and a, =4 and the market demands are 5, =3 and
+b, =3. Let x, be the quantity shipped from warehouse i to market j and c, be the
+corresponding unit cost. Suppose that ¢,=I,c,,=land c,,=2. Then
+(11s %129%21+%22) = (2, 0, 1, 3) is optimal for every
+(A) «, €[1,2] (B) ¢, € [0,3]
+(C) ¢, €[1,3] (D)  ¢, €[2,4]
+MA 12/24Q.50
+The smallest degree of the polynomial that interpolates the data
+x —2 |-1 {0 I 213
+f(x) | -58 |'-21 | -12 | -13 | -6 [27
+is
+(A) 3 (B) 4 («cy 5 (D) 6
+Q.51
+Suppose that x, is sufficiently close to 3. Which of the following iterations
+X,., = 8(%,) will converge to the fixed point x =3?
+3
+(A) x,,, =-16+6x, baie (By = /3+2x,
+3 x7-3
+Cc 3 = pepe, Ae
+Q.1 Suess OY. Fy AH
+Q.52
+Consider the quadrature formula
+1
+I
+fixl Sopdr=[0)+F)],
+1
+where x, and x, are quadrature points. Then the highest degree of the polynomial,
+for which the above formula is exact, equals
+(A) 1 (B) 2 (C) 3 (D) 4
+Q.53
+Let A, B and C be three events such that
+P(A) = 0.4, P(B) = 0.5, P(AU B) = 0.6, P(C) = 0.6 and PCAN BNC’) =0.1.
+Then P(A) BIC) =
+1 1 I 1
+(A) 5 (B) 3 (C) 4 (D) 5
+A) = B) — Cc) - D) -
+Q.54
+Consider two identical boxes B, and B,, where the box B, (i=1,2) contains i+1 red
+and 5—i—1 white balls. A fair die is cast. Let the number of dots shown on the top
+face of the die be N. If N is even or 5, then two balls are drawn with replacement
+from the box B,, otherwise, two balls are drawn with replacement from the box
+B,. The probability that the two drawn balls are of different colours is
+yi 9 12 16
+_— pads pla Dp)
+(A) 35 (B) 35 (C) 25 (D) 75
+MA 13/24Q.55
+Let X,,X,,... be a sequence of independent and identically distributed random
+variables with
+P(X, =-1) = P(X, =1) = >:
+Suppose for the standard normal random variable Z, P(—0.1< Z <0.1)= 0.08. If
+: ,
+S, 25m, then lim P(S, >) =
+isl ia
+(A) 0.42 (B) 0.46 (C) 0:50 (D) 0.54
+Q.56
+Let X,,X,,...,X, be a random sample of size 5 from a population having standard
+normal distribution. Let
+_ Ss 5 =
+x =< >, and T= SU(X,- XY:
+tel fst
+Then E(T? X*) =
+(A) 3 (B) 3.6 (C) 48 (Drs
+Q.57
+Let x, =3.5, x,=7.5 and x, =5.2 be observed values of a random sample of size
+three from a population having uniform distribution over the interval (@, +5),
+where @ €(0,00) is unknown and is to be estimated. Then which of the following is
+NOT a maximum likelihood estimate of 0?
+(A) 2.4 (B) 2.7 (C) 3.0 (D) 33
+Q.58
+The value of
+J ft er dx dy
+vy
+equals
+(ay + (By + © + (D) 1
+4 3 Z
+lim Jers fx" Ind + x) | =
+Q.59
+1
+0
+(A) 0 (B) In2 (C) In3 (D) ©
+Consider the function /: R — R defined by
+Q.60
+fof if x is irrational.
+et if x is rational,
+Let S be the set of points where / is continuous. Then
+(A) S={l} (B) S={-l} (C) S={-1,1} (D) S=¢
+MA 14/24Q.61
+For a positive real number p, let {7,: n=1,2,:..}be-a sequence of functions defined
+on [0,1] by
+: wes, Cat O<xe.
+LG)=) "
+=, if —<x<l.
+x” n a
+Let f(x) =lim f(x), xe [0,1]. Fhen, on [0,1],
+(A) / is Riemann integrable
+!
+(B) _ the improper integral [f@ax converges for p>1
+0
+1
+(C) _ the improper integral f S(x)dx converges for: p<!
+°
+(D) Ff, converges uniformly
+Q.62
+Which of the following inequality is NOT true for x € (;. 3}:
+« Sey Se hqiena
+(A) e e. i! (B) eé <2, 7
+A — B
+oe es a Cn
+{(C)' 'é 2, 7! (D) e >2, 7!
+Q.63
+Let u(x, y) be the solution to the Cauchy problem
+xu, +u, =1, u(x,0)=2 In(x), x>1.
+Then u(e,l) =
+(A) -l (B) 0 (C)-=1 (D) e
+Q.64
+Suppose
+2a
+y(xp=a fro sin(x+0) dt, x€[0, 27]
+0
+has eigenvalues A=—and A=-— _ with corresponding _ eigenfunctions
+cd a
+Y(*) =sin(x)+cos(x) and y,(x)= sin(x)—cos(x), respectively. Then the integral
+equation
+y(x)= fone’ fro sin(x+t) dt, xe[0,27]
+a o
+has a solution when f(x) =
+(A) 1 (B)  cos(x)
+(C) _ sin(x) (D)  1+sin(x)+cos(x)
+MA 15/24Consider the Neumann problem
+Q.65
+Ug, Uy =0, O<¥<7, -l<y<l,
+u,(0,y) = u,(4,y) = 0
+u,(x,-1) =0, 4, (x1) = a+ B sin(x).
+The problem admits solution for
+(A) a=0, B=l (B) a=-l, p=>
+(C) a=, B= (D) a@=l, B=-"
+The functional
+Q.66
+[arn OF dx, yO)=0 YO=1
+o
+possesses
+(A) _ strong maxima
+(B) strong minima
+(C) weak maxima but NOT a strong maxima
+(D) weak minima but NOT a strong minima
+The value of a for which the integral equation
+Q.67
+u(x) =a@ fe" u(t) dt,
+has a non-trivial solution is ,
+(A) -2 (B). -! () eA (Dy 2
+Let P,(x) be the Legendre polynomial of degree n and let
+Q.68
+P,,.(0)=- cn P,,(0), m=1, 2ynn-
+: 5 We _
+If P,(0)=- Te then fp. (x) dx. =
+ys 2 5 2
+™ (B) 9 (C) (D) 5
+A a B) i= Cc = Dj) =
+For which of the following pair of functions y,(x) and y,(x), continuous functions
+Q.69
+p(x) and q(x) can be determined on [-1,1] such that y,(x) and y,(x) give two
+linearly independent solutions of
+yt + p(x)y'+q(x)y=0, x€[-1, I].
+(A) y,() =x sin(x), ya(2)=008(2) — (B)_WG)= xe", a) =8inG@)
+(C) y(xyae, w(x) =e" 71 (D) (2) =2", y,(4) =c0s(*)
+MA 16/24Q.70 Let J,() and J,(-) be the Bessel functions of the first kind of orders zero and one,
+respectively. If
+L(J,(0) = leon
+‘s
+then £L(/,(t)) =
+iS I
+- s+] = ra
+(©) 1-- 2)
+s+] st +1
+Common Data Questions
+Common Data for Questions Wy taytae
+Let P[0,1]={p: p isa polynomial function on [0,1]}}. For pe P[0,1], define
+|pl|=sup{| p(x)|: 0<x<1).
+Consider the map T : P[0,1]—> P[0,1] defined by
+(px) =£ (p(x).
+dx
+Then P([0,1] is a normed linear space and 7 is a linear map. The map T is said to be closed if
+the set G={(p,7p): p € P{0, I]} is a closed subset of P[0,1]x P[O, 1].
+Q.71 The linear map Tis
+(A) _ one to one and onto (B) one to one but NOT onto
+(C) onto but NOT one to one (D) _ neither one to one nor onto
+Q.72 The normed linear space P[0,1] is
+(A) a finite. dimensional normed linear space which is NOT a Banach space
+(B) a finite dimensional Banach space
+(C) an infinite dimensional normed linear space which is NOT a Banach space
+(D) _ an infinite dimensional Banach space
+Q.73 The map Tis
+(A) _ closed and continuous (B) neither continuous nor closed
+(C) continuous but NOT closed (D) closed but NOT continuous
+Common Data for Questions 74, 75:
+Let Y and ¥ be jointly distributed random variables such that the conditional distribution of
+Y, given X¥ =x, is uniform on the interval (x-1,x+1). Suppose E(X)= 1 and Var(X) = >.
+Q.74 The mean of the random variable Y is
+gs
+wlw
+(A) (B) 1 (C) (D) 2
+2
+MA 17/24Q.75 The variance of the random variable Y is
+(A) (B) (Cc) 1 (D) 2
+3 s
+Linked Answer Questions: Q.76 to Q.85 carry two marks each.
+Statement for Linked Answer Questions 76 & 77:
+Suppose the equation
+x?y"—xy'+(1+27)y =0
+has a solution of the form
+y =n cg c, #0.
+n=O
+Q.76 The indicial equation for r is
+(A) r?-1=0 (B) (r-1)?=0 (C) (r+)? =0 (@) r’+1=0
+Q.77 For n=2, the coefficients c, will satisfy the relation
+(A) n’c, —C,.. =0 (B) n’c, +c,_. =0
+(C) ¢,-n’c,..=0 (D) c,+n’c,_,=0
+Statement for Linked Answer Questions 78 & 79:
+2
+A particle of mass m slides down without friction along a curve z=1+ > in the xz-plane
+under the action of constant gravity. Suppose the z-axis points vertically upwards. Let
+x and ¥ denote bs and oe
+A 2
+respectively.
+dt dt
+Q.78 The Lagrangian of the motion is
+2 2
+(A) 5 (+x?) —mg(1+) (B) : (+x?) +mg 1+)
+C) bmx -mg(i+~) (dD) bmi2(-x?)-m (+2)
+2
+2 oe 2 ns
+Q.79 The Lagrangian equation of motion is
+(A) x(1+x?)=-x(g +37) (B)  ¥(1+x*) = x(¢-%")
+(C) ¥=-gx (D) #(1-x?)=-x(g-3*)
+MA 18/24Statement for Linked Answer Questions 80 & 81:
+Let u(x,f) be the solution of the one dimensional wave equation
+u,—4u,, =0, -o<x<o, t>0,
+wets 16-x*, La] e4,
+|
+0, otherwise,
+and
+sas {c otherwise.
+1, |x| <2,
+,0)=
+Q.80 For 1<1 <3, u(2,H=
+1 27.1 ;
+(A) 3[16-2-20"]+ [1 -min (1, 1-9]
+1 2
+(B) 5132-(2-207 - 242 jee
+1
+(C) 5[32-(2- 20? - (2+2077 +1
+I 27,1
+(D) aL 16- (2-209 ]+ [1 -max f1-1,-)]
+Q.81 The value of u,(2, 2)
+(A) equals —15
+(B) equals -16
+(C) equals 0
+(D) does NOT exist
+Statement for Linked Answer Questions 82 & 83:
+Suppose E = {(x, y): xy # 0}. Let £: R’ +R be defined by
+0, if xy=0,
+S(%y)=
+ysin( 1) +xsin( 5 otherwise.
+x ¥
+Let S, be the set of points in R* where f, exists and S, be the set of points in R? where F;
+exists. Also, let E, be the set of points where f, is continuous and E, be the set of points
+where f, is continuous.
+Q82 — S,and S,are given by
+(A) S,=EU{(x,y): y=0}, S, =E U {(x,y): x =0}
+(B) S,=EU {(x,y):x=0}, S, =EU (x,y): y=0}
+(C) S,=S,= R?
+(D) S,=S,= EU {(0,0)}
+MA 19/24Q.83
+E,and E,are given by
+(A) £,=£,=5,N5,
+(B) £,=£,=S, ae S,\ {(0,0)}
+(C) E,=S,, B=
+(D) £,=S,,£,=5
+Statement for Linked Answer Questions 84 & 85:
+Let
+3.0 «0
+A=|0'6 2
+0 2 6
+and let A, 2A, 2A, be the eigenvalues of A.
+Q.84
+The triple (4,,2,,2,) equals
+(A) (9,4,2) (B)
+(C) (9,3,3) (D)
+CES,3)
+The matrix P such that
+Q.85
+Aa 0
+P'AP=|0 a 0
+00 4
+is
+[ be ogee
+[- SI- I=
+S|- f= Sle
+V3 V6
+| S|-
+1 1 1
+(A) BR) (B)
+Ay a ae B
+are ee
+al
+a
+Lv3 v2 V6
+IF
+é|- Sl- 7
+0 0 1
+SI- al-
+© |e (D)
+o
+v2 v2
+ha PSG
+°
+1
+Lv2. V2
+END OF THE QUESTION PAPER
+MA 20/24

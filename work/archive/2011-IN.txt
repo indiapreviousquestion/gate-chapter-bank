@@ -1,0 +1,523 @@
+2011
+IN : INSTRUMENTATION ENGINEERING
+Duration: Three Hours Maximum Marks: 100
+Read the following instructions carefully.
+Write your name and registration number in the space provided at the bottom of this page.
+Take out the Optical Response Sheet (ORS) from this Question Booklet without breaking the seal.
+Do not open the seal of the Question Booklet until you are asked to do so by the invigilator.
+Write your registration number, your name and name of the examination centre at the specified
+locations on the right half of the ORS. Also, using HB pencil, darken the appropriate bubble under
+each digit of your registration number and the letters corresponding to your test paper code (IN).
+This Question Booklet contains 20 pages including blank pages for rough work. After opening the
+seal at the specified time, please check all pages and report discrepancy, if any.
+There are a total of 65 questions carrying 100 marks. All these questions are of objective type.
+Questions must be answered on the left hand side of the ORS by darkening the appropriate bubble
+(marked A, B, C, D) using HB pencil against the question number. For each question darken the
+bubble of the correct answer. In case you wish to change an answer, erase the old answer
+completely. More than one answer bubbled against a question will be treated as an incorrect response.
+Questions Q.1 - Q.25 carry 1-mark each, and questions Q.26 — Q.55 carry 2-marks each.
+Questions Q.48 — Q.51 (2 pairs) are common data questions and question pairs (Q.52, Q.53) and
+(Q.54, Q.55) are linked answer questions. The answer to the second question of the linked answer
+questions depends on the answer to the first question of the pair. If the first question in the linked pair
+is wrongly answered or is un-attempted, then the answer to the second question in the pair will not be
+evaluated.
+Questions Q.56 — Q.65 belong to General Aptitude (GA). Questions Q.56 — Q.60 carry 1-mark each,
+and questions Q.61 — Q.65 carry 2-marks each. The GA questions begin on a fresh page starting from
+page 13.
+Un-attempted questions will result in zero mark and wrong answers will result in NEGATIVE marks.
+10.
+For Q.1 — Q.25 and Q.56 — Q.60, % mark will be deducted for each wrong answer. For Q.26-Q51
+and Q.61 — Q.65, % mark will be deducted for each wrong answer. The question pairs (Q.52, Q.53),
+and (Q.54, Q.55) are questions with linked answers. There will be negative marks only for wrong
+answer to the first question of the linked answer question pair, i.e. for Q.52 and Q.54, % mark will be
+deducted for each wrong answer. There is no negative marking for Q.53 and Q.55.
+Calculator is allowed whereas charts, graph sheets or tables are NOT allowed in the examination hall.
+ll.
+Rough work can be done on the question paper itself. Additionally, blank pages are provided at the
+12.
+end of the question paper for rough work.
+Name
+Registration Number | IN
+1/202011
+Q.1-Q. 25 carry one mark each.
+2 2 -3
+Qi
+The matrix M=| 2 1 —-6| has eigenvalues —3, —3, 5. An eigenvector corresponding to the
+-l 2 0
+eigenvalue 5 is [1 2 -1]'. One of the eigenvectors of the matrix M? is
+ais - @i2-. © [2 aly Mf. -T
+Q.2
+The contour integral
+f el? az
+Cc
+with C as the counter-clockwise unit circle in the z-plane is equal to
+(A) 0 (B) 2” (C) 2aV-1 (D) ©
+Q.3
+Consider the signal
+-t
+x(t) = e’, t20
+0, t<O
+Let X(@) denote the Fourier transform of this signal. The integral
+1 * .
+x J X(@)d@ is
+(A) 0 (B) 1/2 (C1 (D) ©
+Q.4
+The continuous-time signal x(f)=sin @t is a periodic signal. However, for its discrete-time
+counterpart x[7]=sin @n to be periodic, the necessary condition is
+(A) 0S a < 20 ) wh to be an integer
+0
+(C) we to be a ratio of integers (D) none
+‘0
+Q.5
+Consider a periodic signal x(t) as shown below
+nooo
+iiiMinl
+It has a Fourier series representation x(t) = > ae! (2n/T kt
+=o
+Which one of the following statements is TRUE?
+(A) a= 0, for k oddinteger and T =3 (B) a= 0, for k eveninteger and T =3
+(C) a= 0, for k even integer and T =6 (D) a= 0, for k oddinteger and T =6
+2/202011
+Q.6 The integral
+° 2
+a feet ?2 5(1-21)ar is equal to
+N20 =)
+_1_¥8 pL, ¥8 Co Le 1
+in ©) Wan * O Toe ©)
+Q.7 Shown below is the pole-zero plot of a digital filter
+Im
+Z plane
+-2 -1 1 2
+— a O-— Re
+Ya Y%
+6" order pole
+at the origin
+Which one of the following statements is TRUE?
+(A) This is a low pass filter (B) This is a high pass filter
+(C) This is an DR filter (D) This is an FIR filter
+Q.8 The continuous time signal x(t) = cos(100z7) +sin(3002f) is sampled at the rate 100 Hz to get
+the signal
+x,(t)= X x(nT,)(t—nT,), T, =sampling period
+n=—00
+The signal x,(t) is passed through an ideal low pass filter with cutoff frequency 100 Hz. The
+output of the filter is proportional to
+(A) cos(100z1) (B) cos(100zt) + sin00zt)
+(C) cos(l00zt) —sin(L00zt) (D) sin(l00zr)
+Q.9 — Consider a system with input x(t) and output y(t) related as follows
+dj -—
+y= {exo}
+Which one of the following statements is TRUE?
+(A) The system is nonlinear (B) The system is time-invariant
+(C) The system is stable (D) The system has memory
+Q.10 The first two rows of Routh’s table of a third-order characteristic equation are
+8 3 3
+s? 4 4
+It can be inferred that the system has
+(A) one real pole in the right-half of s-plane
+(B) a pair of complex conjugate poles in the right-half of s-plane
+(C) a pair of real poles symmetrically placed around s = 0
+(D) a pair of complex conjugate poles on the imaginary axis of the s-plane
+3/202011 IN
+Q.11 The amplifier shown below has a voltage gain of —2.5, an input resistance of 10 kQ and a lower
+3-dB cut-off frequency of 20 Hz. Which one of the following statements is TRUE when the emitter
+resistance Rg is doubled?
+(A) Magnitude of voltage gain will decrease (B) Input resistance will decrease
+(C) Collector bias current will increase (D) Lower 3-dB cut-off frequency will increase
+Q.12 Figure below shows a circuit for implementing an 8-bit Digital-to-Analog converter (DAC) using
+two identical 4-bit DACs with equal reference voltages. Assume that by represents LSB, b; MSB
+and the opamp is ideal. To obtain correct analog values corresponding to an 8-bit DAC at the output
+Vo, the value of resistor R is
+8kQ
+R
+WW : Vo
+Vo Vo ; 8kQ
+4-bit DAC | | 4-bit DAC 7
+to
+by....Dy b3.-.-Dg
+(A) 0.25 kQ (B) 0.5 ka (C) 1kQ (D) 8 kQ
+Q.13 In the circuit shown below, the switch, initially at position 1 for a long time, is changed to
+position 2 at t= 0.
+= 10Q
+@t=0 ;
+10} Ww
+4A 210Q 10V 1H
+The current i through the inductor for ¢ > 0 is
+(A) 1-62 A (B) 146% A
+(C) 14267 A (D) 2-2 A
+IN 4/2020iL
+The current / shown in the circuit given below is equal to
+Q.14
+10 Q
+WN vi
+10 V 10 Q CD ma 3
+(A)3A (B) 3.67 A (C)6A (DJIA
+The signal flow graph of a system is given below.
+Q.15
+R
+The transfer function (C/R) of the system is
+(A) (G;G2+ GiG3)/(1+ GiG2H2)
+(B) (G:Gz+ G;G3/(1 — G, Hi + GiG,H2)
+(C) (G,\G2t+ GyG3/. — Gy H+ G,;G2H, + G,G3H2)
+(D) (GiG2+ GiG3)/( 1 —G,H,+ G,G)H, + G,;G3H2 + G;G2G3F, y
+For the Boolean expression f =abc+abc+abetabc+ abc,
+Q.16
+the minimized Product of Sum (PoS) expression is
+(A) f=(b+0).(ate) (B) f=G+0).(atec)
+(©) f=te)(ate) (D) f=e+abe
+The base of the number system for the addition operation 24 + 14 = 41 to be true is
+Q.17
+(A) 8 (B)7 (C) 6 (D)5
+An 8Kx8 bit RAM is interfaced to an 8085 microprocessor. In a fully decoded scheme if the
+Q.18
+address of the last memory location of this RAM is 4FFFH, the address of the first memory location
+of the RAM will be
+(A) 1000H (B) 2000H (C) 3000H (D) 4000H
+The Treadmill Test is used to diagnose
+Q.19
+(A) the balancing style during walk of the patient
+(B) the auditory activity of the patient
+(C) the visual activity of the patient
+(D) the cardiac activity of the patient
+The characteristics of a thermometer measuring ambient temperature is 2—147,-T, =0Q, where
+Q.20
+dt
+T, and T, are the indicated and ambient temperatures, respectively, both in °C, and time is in
+seconds. The —3 dB cut-off frequency in the frequency response of the thermometer is
+(A) —_ Hz (B) L Hz (C) 1 Hz (D) 2a Hz
+4n 2
+5/202011
+Q.21
+For a copper-constantan (Type T) thermocouple, the junction potential E (in #V) at 0 °C is given
+by E=38.740+3.3x10 76" +2.07x104@3 -2.2x10%64 + higher order terms, assuming the
+cold junction compensation. The sensitivity of thermocouple at 100 °C is approximately
+(A) 45.34 wV/°C (B) 42.75 pV/°C (C) 38.74 pV/PC (D) 0.06 pV/°C
+Q.22
+The temperature of a furnace is monitored at a distance of 50 m away. The temperature transmitter
+has a range of 0-500°C and provides 4-20 mA current output. The measured temperature and the
+output current have a straight line relationship with positive slope. The temperature is determined
+from the voltage measured across a resistance of 500Q in the current loop. If the voltage measured
+across the resistance is 4 V, the temperature of the furnace is
+(A) 100 °C (B) 125°C (C) 150°C (D) 200 °C
+Q.23
+The core/cladding index difference of a single-mode optical fiber cable is 0.01. The refractive index
+of the material of the core is 1.5. The maximum angle of acceptance of the fiber is approximately
+equal to
+(A) 17.5° (B) 12.1° (C) 8.6° (D) 2.0°
+Q.24
+The conventional way of expressing vibration is in terms of
+(A) Richter scale
+(B) acceleration due to gravity
+(C) speed of sound
+(D) atmospheric pressure
+Q.25
+The primary and secondary of an LVDT (stroke length +50mm) are connected to a 3 kHz
+sinusoidal source and ideal semiconductor diode bridge-based phase sensitive demodulator circuit.
+The core of the LVDT remains static at 15 mm above the ideal null position. The frequency of the
+voltage observed at the input of the low-pass filter is
+(A) 1 kHz (B) 1.5 kHz (C) 3 kHz (D) 6 kHz
+Q. 26 to Q. 55 carry two marks each.
+The series $° + (x-1)?" converges for
+Q.26
+m=0
+(A) -2<x<2 (B) -l<x<3 (C) 3<x<1 (D) x <3
+Q.27
+Consider the differential equation $+2y+y=0 with boundary conditions y(0)=1, y(1) =0.
+The value of y(2) is
+(A) -1 (B) -e" (C) -e” (D) ~e*
+Q.28
+The box 1 contains chips numbered 3, 6, 9, 12 and 15. The box 2 contains chips numbered 6, LI,
+16, 21 and 26. Two chips, one from each box, are drawn at random. The numbers written on these
+chips are multiplied. The probability for the product to be an even number is
+(A) 6/25 (B) 2/5 (C) 3/5 (D) 19/25
+6/20IN
+2011
+The extremum (minimum or maximum) point of a function f (x) is to be determined by solving
+Q.29
+Lo () =0 using the Newton-Raphson method. Let f(x) = x° —6x and X =1 be the initial
+Xx
+guess of x. The value of x after two iterations (x, ) is
+(A) 0.0141 (B) 1.4142 (C) 1.4167 (D) 1.5000
+The unit-step response of a negative unity feedback system with the open-loop transfer function
+Q.30
+G(s)=
+is
+s+
+- 6 6 -51 6 6-0
+-st -6e%! c) £-2 p) 2-2
+The transfer function of the system described by the state-space equations
+Q.31
+CS] [a alee ont ole)
+is
+Ss 2s 3s 4s
+(A) +5541 ) +5541 © +5st1 ) yr +5et1
+A) = (B Cc) ———_ D) ————-
+Consider the second-order system with the characteristic equation s(s+3)+ K(s+5)=0.
+Q.32
+Based on the properties of the root loci, it can be shown that the complex portion of the root loci of
+the given system for 0< K <oo is described by a circle, and the two breakaway points on the real
+axis are
+(A) 55/2 (B) -5+.V5 ©) -5+V10 (D) -5+2V5
+In a flapper-nozzle displacement transducer, the values of the following parameters are given:
+Q.33
+Diameter of the orifice = 0.2 mm, Diameter of the nozzle = 0.8 mm,
+Supply pressure = 1.4 x 10° kPa (gauge), Ambient pressure = 0 (gauge).
+The maximum value of the sensitivity is
+(A) 4.0 MPa/mm (B) 5.6 MPa/mm (C) 6.4 MPa/mm (D) 7.3 MPa/mm
+A differential push-pull type capacitive displacement sensor (nominal capacitance C, = 0.01 pF) is
+Q.34
+connected in two adjacent arms of an ac bridge in such a way that the output voltage of the bridge is
+independent of the frequency of the supply voltage. Supply to the bridge is 1V at 1 kHz, and two
+equal resistances (R=3.9kQ) are placed in the other two arms of the bridge. The bridge
+sensitivity is
+(A) 0.001 mV/pF (B) 0.05 mV/pF (C) 0.1 mV/pF (D) 0.5 mV/pF
+A turbine flowmeter is rotating at 72 rpm. The flux linked to the nearby magnet and coil
+Q.35
+assembly is given by Y(@) =3+cos(4@) mWb, where @ is the angular position (in radian). The
+amplitude and frequency of the output voltage signal, respectively, are
+(A) 4 mV and 45.8 Hz (B) 30.2 mV and 4.8 Hz
+(C) 30.2 mV and 30.2 Hz (D) 288 mV and 45.8 Hz
+7/202011
+IN
+Q.36
+Assuming base-emitter voltage of 0.7 V and £ = 99 of transistor Q;, the output voltage Vo in the
+ideal opamp circuit shown below is sv
+33 kQ
+(A) -1V (B) -1/3.3 V (C)OV (D)2V
+Assuming zener diode D, has current-voltage characteristics as shown below on the right and
+Q.37
+forward voltage drop of diode D, is 0.7 V, the voltage Vo in the circuit shown below is
+1kQ
+AWN °V,
+1kQ
+3.7V D,
+D, -2.7V | Vv
+0.7V
+(A)3.7V (B)2.7V (C)22V (D)0V
+The transfer characteristics of the circuit drawn below is observed on an oscilloscope used in
+Q.38
+XY mode. The display on the oscilloscope is shown on the right hand side. V; is connected to the
+X input with a setting of 0.5 V/div, and V, is connected to the Y input with a setting of 2 V/div. The
+beam is positioned at the origin when V, is zero.
+fwaneaes cROeneOO SE REE CREM
+ZZ,
+ttt
+1kQ
+V,=sin 100nt V
+To
+thie
+Assuming that the opamp is ideal and the zener diodes have forward biased voltage drop of 0.7 V,
+the values of reverse break-down voltages of Z, and Z are, respectively,
+(A)3.3.Vand5.3V  (B)4.7Vand6.7V  (C)6.7Vand4.7V  (D)5.3 Vand3.3V
+Q.39
+Power in a three phase star connected balanced inductive load is measured by two wattmeter
+method. The phase voltage and phase current are 230 V and 5 A, respectively. The power factor of
+the load is 0.707. The readings P1 and P2 of the two wattmeters are
+(A) P1 = 298 W and P2 = 1111 W (B) P1 = 516 W and P2 = 1924 W
+(C) PI = 1220 W and P2 = 1220 W (D) Pl = 1111 Wand P2 =-516 W
+8/202011
+Q.40 In the Wheatstone bridge shown below, when the resistance R; increases by | Q, the current
+through the galvanometer is
+(consider the Thevenin equivalent resistance of the bridge in the calculations)
+(A) 1.25 pA (B) 2.5 pA (C) 12.5 pA (D) 25 pA
+Q.41 The value of V, of the series regulator shown below is
+40 VDC —o V,
+8kQ
+4
+ml 2kQ
+6 VDC
+(A)24V (B) 28 V (C)30V (D) 32 V
+Q.42 " The ideal opamp based circuit shown below acts as a
+(A) low-pass filter (B) high-pass filter (C) band-pass filter (D) band-reject filter
+Q.43 A 4-bit successive approximation type of A/D converter has an input range of 0 to 15 volts. The
+output bit b, next to the LSB has a stuck-at-zero fault. The pair of input voltages that produces the
+same output code word is
+(A) 2 V and 4.V (B) 4 V and 6 V (C) 1 V and2V (D) 8 V and 9 V2011
+Q.44 The number of objects crossing a window sequentially at variable speed is to be counted using an
+interrupt in the 8085 microprocessor. The objects are sensed by an optical source and a detector
+with associated signal conditioning circuit. The circuit produces a logic high output as long as the
+(A) RST 5.5 (B) RST 6.5 (C) RST 7.5 (D) INTR
+Q.45
+The circuit below shows an up/down counter working with a decoder and a flip-flop. Preset and
+Clear of the flip-flop are asynchronous active-low inputs.
+AS *S AVS
+YY Ys ¥ ¥ YX, Yo
+Y,
+3 to 8 Decoder
+C B_- Aass)
+D Preset Q Count Q@ @ G
+Flip-Flo Pown
+1portop Up/Down Counter
+> Clock ~ Count
+Q Up
+Clear A
+= IL clock
+Assuming that the initial value of counter output (Q: Q; Qo) as zero, the counter outputs in decimal
+for 12 clock cycles are
+(A) 0, I, 2, 3, 4, 4, 3, 2, 1, 1,2, 3,4
+(B) 0, 1, 2, 3, 4, 5, 0, 1, 2, 3,4, 5,0
+(C) 0, 1, 2, 3, 4, 5, 5, 4, 3, 2, 1,0, 1
+(D) 0, 1, 2, 3, 4, 5, 4, 3, 2, 1,0, 1,2
+Q.46
+A square wave (amplitude +10 mV, frequency 5 kHz, duty cycle 50%) is passed through an ideal
+low-pass filter with pass-band gain and cut-off frequency of 0 dB and 10 kHz respectively. The
+filtered signal is subsequently “buried” additively into a zero-mean noise process of one-sided
+power-spectral density (PSD) of 25 pW Hz * up to a frequency of 2 MHz. The PSD of the noise is
+assumed to be zero beyond 2 MHz. The signal-to-noise ratio of the output is
+(A) 0 dB (B) 0.1 dB (C) 1.0 dB (D) 3 dB
+10/202011
+Consider the difference equation y[] -4 yl[n—-1] = x[n] and suppose that x{7] = (4)" u{n]-
+Q.47
+Assuming the condition of initial rest, the solution for y[n], 220 is
+“ (5) -{;) ®) -A;) 3) © (3) +6) ©) 365) +3(3)
+ry (Ay ry (ly 2f1)" ify’ apy 2(1y’
+Common Data Questions
+Common Data for Questions 48 and 49:
+Consider the circuit shown below.
+22
+2 sin(St) V cos(5f) A
+The current i(t) through the capacitor is
+Q.48
+(A) sin(S2) A (B) cos(5t) A (C) sin(St - 45°) A (D)1LA
+The average total power delivered by the two sources is
+Q.49
+(A)OW (B) 0.5 W (C)2W (D) 4 W
+Common Data for Questions 50 and 51:
+The open-loop transfer function of a unity negative feedback control system is given by
+K
+G(s) =
+(s+ 5)"
+The value of K for the phase margin of the system to be 45° is
+Q.50
+(A) 25005 (By 250V2 (C) 125V5 (D) 1252
+The value of K for the damping ratio ¢ to be 0.5, corresponding to the dominant closed-loop
+Q.51
+complex conjugate pole pair is
+(A) 250 (B) 125 (C) 75 (D) 50
+11/202011 IN
+Linked Answer Questions
+Statement for Linked Answer Questions 52 and 53:
+The level of water, stored in a truncated conical bath, is measured by a gamma-ray radiation sensor. The
+initial level of water is 1 m, and the level is increasing due to water inflow at the constant rate of 0.125m?/s.
+Assume mass absorption coefficient of water is 77 x 10 m’/kg and density of water is 1000 kg/m’.
+ke 4m Sy
+(Figure is not to scale.)
+Q.52 When the intensity of radiation received by the floating detector is half of the intensity detected
+initially, the level of water is
+(A) 1.09 m (B) 1.5m (C) 18m (D) 1.9m
+Q.53 When the floating detector is at the level calculated in Q.52, the time elapsed is
+(A) 4.1 s (B) 5.23 s (C) 10.52 s (D) 50.63 s
+Statement for Linked Answer Questions 54 and 55:
+MI, M2 and M3 in the circuit shown below are matched N-channel enhancement mode MOSFETs
+operating in saturation mode, forward voltage drop of each diode is 0.7 V, reverse leakage current of each
+diode is negligible and the opamp is ideal.
++5V
+Is
+J _. Vo
++1 M, M, |.
+-5V
+Q.54 The current Is in the circuit is
+(A) -lmA (B) 0.5 mA (C) 1 mA (D) 2 mA
+Q.55 For the computed value of current Is, the output voltage Vo is
+(A) 12V (B) 0.7 V (C) 0.2 V (D) -0.7 V
+IN 12/202011
+General Aptitude (GA) Questions
+Q. 56 -— Q. 60 carry one mark each.
+There are two candidates P and Q in an election. During the campaign, 40% of the voters promised
+Q.56
+to vote for P, and rest for Q. However, on the day of election 15% of the voters went back on their
+promise to vote for P and instead voted for Q. 25% of the voters went back on their promise to vote
+for Q and instead voted for P. Suppose, P lost by 2 votes, then what was the total number of voters?
+(A) 100 (B) 110 (C) 90 (D) 95
+The question below consists of a pair of related words followed by four pairs of words. Select the
+Q.57
+pair that best expresses the relation in the original pair:
+Gladiator : Arena
+(A) dancer : stage
+(B) commuter : train
+(C) teacher : classroom
+(D) lawyer : courtroom
+Choose the most appropriate word from the options given below to complete the following
+Q.58
+sentence:
+Under ethical guidelines recently adopted by the Indian Medical Association, human genes
+are to be manipulated only to correct diseases for which ————————_ treatments are
+unsatisfactory.
+(A) similar
+(B) most
+(C) uncommon
+(D) available
+Choose the word from the options given below that is most nearly opposite in meaning to the given
+Q.59
+word: :
+Frequency
+(A) periodicity
+(B) rarity
+(C) gradualness
+(D) persistency
+Choose the most appropriate word from the options given below to complete the following
+Q.60
+sentence: :
+It was her view that the country’s problems had been -—————-— by foreign technocrats,
+so that to invite them to come back would be counter-productive.
+(A) identified
+(B) ascertained
+(C) exacerbated
+(D) analysed
+13/20
+IN2011
+IN
+Q. 61 to Q. 65 carry two marks each.
+Q.61
+The fuel consumed by a motorcycle during a journey while traveling at various speeds is indicated
+in the graph below.
+120
+90
+co
+a
+B28
+a
+5S
+sg °°
+og
+5
+as
+30
+[8] r T
+fe) 15 30 45 60 75 90
+Speed
+(kilometres per hour)
+The distances covered during four laps of the journey are listed in the table below
+Distance Average speed
+Lap (kilometres) | (kilometres per hour)
+P 15 15
+Q 75 45
+R 40 75
+Ss 10 10
+From the given data, we can conclude that the fuel consumed per kilometre was least during the lap
+(A)P (B)Q (C)R (@)s
+The horse has played a little known but very important role in the field of medicine. Horses
+Q.62
+were injected with toxins of diseases until their blood built up immunities. Then a serum was
+made from their blood. Serums to fight with diphtheria and tetanus were developed this way.
+It can be inferred from the passage, that horses were
+(A) given immunity to diseases .
+(B) generally quite immune to diseases
+(C) given medicines to fight toxins
+(D) given diphtheria and tetanus serums
+Q.63
+The sum of n terms of the series 4444+444+.... is
+(A) (4/81) [10"*! — on — 1]
+(B) (4/81) [10° 9n - 1]
+(C) (4/81) tio"! -9n—- 10]
+(D) (4/81) [10"~ 9n — 10]
+Q.64
+Given that fly)=| y |/ y, and q is any non-zero real number, the value of | f(q) — f(-g) | is
+(A)0 (B) -1 (Ol (D)2
+Q.65
+Three friends, R, S and T shared toffee from a bowl. R took 1/3” of the toffees, but returned four to
+the bowl. S took 1/4" of what was left but returned three toffees to the bowl. T took half of the
+remainder but returned two back into the bowl. If the bowl had 17 toffees left, how many toffees
+were originally there in the bowl?
+(A) 38 (B) 31 (C) 48 (D) 41
+END OF THE QUESTION PAPER
+14/20

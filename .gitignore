@@ -18,3 +18,7 @@ work/history/iitg.html
 __pycache__/
 # Another tool's hosting settings
 outputs/gate-bank/.openai/
+# Downloaded GitHub CLI package
+work/github-cli/
+# Sorting samples written by build.py for spot checks
+work/classify/*-sample.txt

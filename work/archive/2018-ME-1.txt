@@ -1,0 +1,815 @@
+GATE 2018                                                              General Aptitude (GA) Set-1
+
+Q. 1 – Q. 5 carry one mark each.
+ Q.1   “Going by the _________ that many hands make light work, the school _______ involved
+       all the students in the task.”
+
+       The words that best fill the blanks in the above sentence are
+
+       (A) principle, principal                     (B) principal, principle
+       (C) principle, principle                     (D) principal, principal
+
+
+ Q.2   “Her _______ should not be confused with miserliness; she is ever willing to assist those in
+       need.”
+
+       The word that best fills the blank in the above sentence is
+
+       (A) cleanliness       (B) punctuality        (C) frugality         (D) greatness
+
+
+ Q.3   Seven machines take 7 minutes to make 7 identical toys. At the same rate, how many
+       minutes would it take for 100 machines to make 100 toys?
+
+       (A) 1                 (B) 7                  (C) 100               (D) 700
+
+
+ Q.4   A rectangle becomes a square when its length and breadth are reduced by 10 m and 5 m,
+       respectively. During this process, the rectangle loses 650 m2 of area. What is the area of the
+       original rectangle in square meters?
+
+       (A) 1125              (B) 2250               (C) 2924              (D) 4500
+
+
+ Q.5   A number consists of two digits. The sum of the digits is 9. If 45 is subtracted from the
+       number, its digits are interchanged. What is the number?
+
+       (A) 63                (B) 72                 (C) 81                (D) 90
+
+
+Q. 6 – Q. 10 carry two marks each.
+
+ Q.6   For integers 𝑎, 𝑏 and 𝑐, what would be the minimum and maximum values respectively of
+       𝑎 + 𝑏 + 𝑐 if log |𝑎| + log |𝑏| + log |𝑐| = 0?
+
+       (A) -3 and 3          (B) -1 and 1           (C) -1 and 3          (D) 1 and 3
+
+
+
+
+GA                                                                                                  1/2
+GATE 2018                                                   General Aptitude (GA) Set-1
+ Q.7 Given that 𝑎 and 𝑏 are integers and 𝑎 + 𝑎2 𝑏 3 is odd, which one of the following
+     statements is correct?
+
+       (A) 𝑎 and 𝑏 are both odd                            (B) 𝑎 and 𝑏 are both even
+       (C) 𝑎 is even and 𝑏 is odd                          (D) 𝑎 is odd and 𝑏 is even
+
+
+Q.8    From the time the front of a train enters a platform, it takes 25 seconds for the back of the
+       train to leave the platform, while travelling at a constant speed of 54 km/h. At the same
+       speed, it takes 14 seconds to pass a man running at 9 km/h in the same direction as the
+       train. What is the length of the train and that of the platform in meters, respectively?
+
+       (A) 210 and 140                                     (B) 162.5 and 187.5
+       (C) 245 and 130                                     (D) 175 and 200
+
+
+Q.9    Which of the following functions describe the graph shown in the below figure?
+
+
+
+
+       (A) 𝑦 = ||𝑥| + 1| − 2                               (B) 𝑦 = ||𝑥| − 1| − 1
+       (C) 𝑦 = ||𝑥| + 1| − 1                               (D) 𝑦 = ||𝑥 − 1| − 1|
+
+
+Q.10 Consider the following three statements:
+       (i) Some roses are red.
+      (ii) All red flowers fade quickly.
+     (iii) Some roses fade quickly.
+
+       Which of the following statements can be logically inferred from the above statements?
+
+       (A) If (i) is true and (ii) is false, then (iii) is false.
+       (B) If (i) is true and (ii) is false, then (iii) is true.
+       (C) If (i) and (ii) are true, then (iii) is true.
+       (D) If (i) and (ii) are false, then (iii) is false.
+
+
+                              END OF THE QUESTION PAPER
+
+
+GA                                                                                                 2/2
+GATE 2018                                                                            Mechanical Engineering (Set 1)
+
+
+Q. 1 – Q. 25 carry one mark each.
+  Q.1       Four red balls, four green balls and four blue balls are put in a box. Three balls are pulled out
+            of the box at random one after another without replacement. The probability that all the three
+            balls are red is
+            (A) 1/72                (B) 1/55                (C) 1/36              (D) 1/27
+
+
+  Q.2                               4    1  1
+            The rank of the matrix   1  1  1 is
+                                     7  3 1 
+
+
+            (A) 1                   (B) 2                   (C) 3                 (D) 4
+
+
+  Q.3       According to the Mean Value Theorem, for a continuous function f ( x) in the interval [a, b],
+                                                               b
+
+            there exists a value  in this interval such that  f ( x )dx 
+                                                               a
+
+
+            (A) f ( )(b  a)                               (B) f (b)(  a)
+            (C) f (a)(b   )                               (D) 0
+
+
+  Q.4       F ( z) is a function of the complex variable z  x  iy given by
+
+                                        𝐹(𝑧) = 𝑖 𝑧 + 𝑘 𝑅𝑒(𝑧) + 𝑖 𝐼𝑚(𝑧).
+
+            For what value of k will F ( z) satisfy the Cauchy-Riemann equations?
+            (A) 0                   (B) 1                   (C)  1               (D) y
+
+
+  Q.5       A bar of uniform cross section and weighing 100 N is held horizontally using two massless
+            and inextensible strings S1 and S2 as shown in the figure.
+
+
+
+
+            The tensions in the strings are
+            (A) T1 = 100 N and T2 = 0 N                     (B) T1 = 0 N and T2 = 100 N
+            (C) T1 = 75 N and T2 = 25 N                     (D) T1 = 25 N and T2 = 75 N
+
+ME                                                                                                               1/15
+GATE 2018                                                                             Mechanical Engineering (Set 1)
+
+
+
+
+  Q.6       If  1 and  3 are the algebraically largest and smallest principal stresses respectively, the
+            value of the maximum shear stress is
+                  1 + 3                1 − 3
+            (A)                    (B)                             1 + 3                  1 − 3
+                    2                      2               (C) √                    (D) √
+                                                                     2                          2
+
+
+
+  Q.7       The equation of motion for a spring-mass system excited by a harmonic force is
+
+                                               M x  K x  F cos( t ),
+
+            where M is the mass, K is the spring stiffness, F is the force amplitude and  is the angular
+            frequency of excitation. Resonance occurs when  is equal to
+
+                    M                     1    K                       K                    K
+            (A)                    (B)                     (C) 2                   (D)
+                    K                    2    M                       M                    M
+
+
+  Q.8       For an Oldham coupling used between two shafts, which among the following statements
+            are correct?
+                I.      Torsional load is transferred along shaft axis.
+                II.     A velocity ratio of 1:2 between shafts is obtained without using gears.
+                III.    Bending load is transferred transverse to shaft axis.
+                IV.     Rotation is transferred along shaft axis.
+
+            (A) I and III          (B) I and IV            (C) II and III           (D) II and IV
+
+
+  Q.9                                                                
+                                                                                           
+            For a two-dimensional incompressible flow field given by u  A x iˆ  y ˆj , where A  0 ,
+            which one of the following statements is FALSE?
+            (A) It satisfies continuity equation.
+            (B) It is unidirectional when x  0 and y   .
+            (C) Its streamlines are given by x  y .
+            (D) It is irrotational.
+
+
+
+  Q.10 Which one of the following statements is correct for a superheated vapour?
+            (A) Its pressure is less than the saturation pressure at a given temperature.
+            (B) Its temperature is less than the saturation temperature at a given pressure.
+            (C) Its volume is less than the volume of the saturated vapour at a given temperature.
+            (D) Its enthalpy is less than the enthalpy of the saturated vapour at a given pressure.
+
+
+
+
+ME                                                                                                                2/15
+GATE 2018                                                                            Mechanical Engineering (Set 1)
+
+  Q.11 In a linearly hardening plastic material, the true stress beyond initial yielding
+
+            (A) increases linearly with the true strain
+            (B) decreases linearly with the true strain
+            (C) first increases linearly and then decreases linearly with the true strain
+            (D) remains constant
+
+
+  Q.12 The type of weld represented by the shaded region in the figure is
+
+
+
+
+            (A) groove             (B) spot               (C) fillet              (D) plug
+
+
+  Q.13 Using the Taylor’s tool life equation with exponent n  0.5, if the cutting speed is reduced
+       by 50%, the ratio of new tool life to original tool life is
+            (A) 4                  (B) 2                  (C) 1                   (D) 0.5
+
+
+  Q.14 A grinding ratio of 200 implies that the
+
+            (A) grinding wheel wears 200 times the volume of the material removed
+            (B) grinding wheel wears 0.005 times the volume of the material removed
+            (C) aspect ratio of abrasive particles used in the grinding wheel is 200
+            (D) ratio of volume of abrasive particle to that of grinding wheel is 200
+
+
+  Q.15 Interpolator in a CNC machine
+
+            (A) controls spindle speed
+            (B) coordinates axes movements
+            (C) operates tool changer
+            (D) commands canned cycle
+
+
+  Q.16 The time series forecasting method that gives equal weightage to each of the m most recent
+       observations is
+            (A) Moving average method                     (B) Exponential smoothing with linear trend
+            (C) Triple Exponential smoothing              (D) Kalman Filter
+
+
+ME                                                                                                               3/15
+GATE 2018                                                                           Mechanical Engineering (Set 1)
+
+
+
+  Q.17 The number of atoms per unit cell and the number of slip systems, respectively, for a face-
+       centered cubic (FCC) crystal are
+            (A) 3, 3               (B) 3, 12              (C) 4, 12              (D) 4, 48
+
+
+  Q.18 A six-faced fair dice is rolled five times. The probability (in %) of obtaining “ONE” at
+       least four times is
+            (A) 33.3               (B) 3.33               (C) 0.33               (D) 0.0033
+
+
+
+
+  Q.19 A steel column of rectangular section (15 mm × 10 mm) and length 1.5 m is simply supported
+       at both ends. Assuming modulus of elasticity, E = 200 GPa for steel, the critical axial load
+       (in kN) is ____ (correct to two decimal places).
+
+
+ Q.20 A four bar mechanism is made up of links of length 100, 200, 300 and 350 mm. If the
+      350 mm link is fixed, the number of links that can rotate fully is __________.
+
+
+  Q.21 If the wire diameter of a compressive helical spring is increased by 2%, the change in spring
+       stiffness (in %) is _____ (correct to two decimal places).
+
+
+
+  Q.22 A flat plate of width L = 1 m is pushed down with a velocity U = 0.01 m/s towards a wall
+       resulting in the drainage of the fluid between the plate and the wall as shown in the figure.
+       Assume two-dimensional incompressible flow and that the plate remains parallel to the wall.
+            The average velocity, uavg of the fluid (in m/s) draining out at the instant shown in the figure
+            is _____________(correct to three decimal places).
+
+
+                                                          L
+                                                                                    Plate
+                                                              U
+
+                              uavg                         d = 0.1 m             uavg
+
+                                                       Wall
+
+
+
+
+ME                                                                                                              4/15
+GATE 2018                                                                         Mechanical Engineering (Set 1)
+
+  Q.23 An ideal gas undergoes a process from state 1 ( T1 = 300 K, p1 = 100 kPa) to state 2
+            ( T2 = 600 K, p2 = 500 kPa). The specific heats of the ideal gas are : cp = 1 kJ/kg-K and
+            cv = 0.7 kJ/kg-K. The change in specific entropy of the ideal gas from state 1 to state 2 (in
+            kJ/kg-K) is ___________(correct to two decimal places).
+
+
+
+  Q.24 For a Pelton wheel with a given water jet velocity, the maximum output power from the
+       Pelton wheel is obtained when the ratio of the bucket speed to the water jet speed
+       is _______ (correct to two decimal places).
+
+
+
+
+  Q.25 The height (in mm) for a 125 mm sine bar to measure a taper of 27 ̊ 32 on a flat work
+       piece is _______ (correct to three decimal places).
+
+
+
+
+ME                                                                                                            5/15
+GATE 2018                                                                          Mechanical Engineering (Set 1)
+
+
+
+
+Q. 26 – Q. 55 carry two marks each.
+
+
+
+  Q.26 Let X1, X2 be two independent normal random variables with means µ1, µ2 and standard
+       deviations 1, 2, respectively. Consider Y = X1 – X2; µ1 = µ2 =1, 1 = 1, 2 = 2. Then,
+            (A) Y is normally distributed with mean 0 and variance 1
+            (B) Y is normally distributed with mean 0 and variance 5
+            (C) Y has mean 0 and variance 5, but is NOT normally distributed
+            (D) Y has mean 0 and variance 1, but is NOT normally distributed
+
+
+  Q.27 The value of the integral
+
+
+                                                   ∯ 𝑟⃗ ∙ ⃗𝑛⃗ 𝑑𝑆
+                                                    𝑆
+            over the closed surface S bounding a volume V, where r  x i  y j  y k is the position vector
+            and n is the normal to the surface S, is
+            (A) V                 (B) 2V                 (C) 3V                 (D) 4V
+
+
+  Q.28 A point mass is shot vertically up from ground level with a velocity of 4 m /s at time, t  0 .
+       It loses 20% of its impact velocity after each collision with the ground. Assuming that the
+       acceleration due to gravity is 10 m/s2 and that air resistance is negligible, the mass stops
+       bouncing and comes to complete rest on the ground after a total time (in seconds) of
+            (A) 1                 (B) 2                  (C) 4                  (D)   
+
+
+
+
+ME                                                                                                             6/15
+GATE 2018                                                                      Mechanical Engineering (Set 1)
+
+  Q.29 The state of stress at a point, for a body in plane stress, is shown in the figure below. If the
+       minimum principal stress is 10 kPa, then the normal stress  y (in kPa) is
+
+
+
+
+            (A) 9.45           (B) 18.88              (C) 37.78              (D) 75.50
+
+
+
+  Q.30 An epicyclic gear train is shown in the figure below. The number of teeth on the gears A, B
+       and D are 20, 30 and 20, respectively. Gear C has 80 teeth on the inner surface and 100 teeth
+       on the outer surface. If the carrier arm AB is fixed and the sun gear A rotates at 300 rpm in
+       the clockwise direction, then the rpm of D in the clockwise direction is
+
+
+
+
+            (A) 240            (B) 240               (C) 375                (D) 375
+
+
+
+
+ME                                                                                                         7/15
+GATE 2018                                                                        Mechanical Engineering (Set 1)
+
+  Q.31 A carpenter glues a pair of cylindrical wooden logs by bonding their end faces at an angle
+       of   30 as shown in the figure.
+
+
+
+
+            The glue used at the interface fails if
+                Criterion 1: the maximum normal stress exceeds 2.5 MPa.
+                Criterion 2: the maximum shear stress exceeds 1.5 MPa.
+            Assume that the interface fails before the logs fail. When a uniform tensile stress of 4 MPa
+            is applied, the interface
+            (A) fails only because of criterion 1
+            (B) fails only because of criterion 2
+            (C) fails because of both criteria 1 and 2
+            (D) does not fail
+
+
+
+  Q.32 A self-aligning ball bearing has a basic dynamic load rating (C10, for 106 revolutions) of
+       35 kN. If the equivalent radial load on the bearing is 45 kN, the expected life (in 106
+       revolutions) is
+            (A) below 0.5           (B) 0.5 to 0.8         (C) 0.8 to 1.0         (D) above 1.0
+
+
+
+
+  Q.33 A tank open at the top with a water level of 1 m, as shown in the figure, has a hole at a height
+       of 0.5 m. A free jet leaves horizontally from the smooth hole. The distance X (in m) where
+       the jet strikes the floor is
+
+
+
+
+            (A) 0.5                (B) 1.0               (C) 2.0              (D) 4.0
+
+
+
+ME                                                                                                           8/15
+GATE 2018                                                                          Mechanical Engineering (Set 1)
+
+  Q.34 In a Lagrangian system, the position of a fluid particle in a flow is described as 𝑥 = 𝑥𝑜 𝑒 −𝑘𝑡
+       and 𝑦 = 𝑦𝑜 𝑒 𝑘𝑡 where t is the time while 𝑥𝑜 , 𝑦𝑜 , and k are constants. The flow is
+
+            (A) unsteady and one-dimensional
+            (B) steady and two-dimensional
+            (C) steady and one-dimensional
+            (D) unsteady and two-dimensional
+
+  Q.35 The maximum reduction in cross-sectional area per pass ( R ) of a cold wire drawing process
+       is
+                                                   R  1  e ( n 1) ,
+
+            where n represents the strain hardening coefficient. For the case of a perfectly plastic
+            material, R is
+            (A) 0.865             (B) 0.826               (C) 0.777             (D) 0.632
+
+
+
+  Q.36 The percentage scrap in a sheet metal blanking operation of a continuous strip of sheet metal
+       as shown in the figure is _______ (correct to two decimal places).
+
+
+
+
+  Q.37 An explicit forward Euler method is used to numerically integrate the differential equation
+                                                       dy
+                                                          y
+                                                       dt
+            using a time step of 0.1. With the initial condition y(0)  1 , the value of y (1) computed by
+            this method is ___________ (correct to two decimal places).
+
+
+
+  Q.38      F ( s) is the Laplace transform of the function
+                                                   f (t )  2t 2 e t
+            F (1) is ________ (correct to two decimal places).
+
+
+
+
+ME                                                                                                             9/15
+GATE 2018                                                                     Mechanical Engineering (Set 1)
+
+  Q.39 A simply supported beam of width 100 mm, height 200 mm and length 4 m is carrying a
+       uniformly distributed load of intensity 10 kN/m. The maximum bending stress (in MPa) in
+       the beam is __________ (correct to one decimal place).
+
+
+
+
+  Q.40 A machine of mass 𝑚 = 200 kg is supported on two mounts, each of stiffness
+       𝑘 = 10 kN/m. The machine is subjected to an external force (in N) 𝐹(𝑡) = 50 cos 5𝑡.
+       Assuming only vertical translatory motion, the magnitude of the dynamic force (in N)
+       transmitted from each mount to the ground is ______ (correct to two decimal places).
+
+
+
+
+  Q.41 A slider crank mechanism is shown in the figure. At some instant, the crank angle is 45o and
+       a force of 40 N is acting towards the left on the slider. The length of the crank is 30 mm and
+       the connecting rod is 70 mm. Ignoring the effect of gravity, friction and inertial forces, the
+       magnitude of the crankshaft torque (in Nm) needed to keep the mechanism in equilibrium is
+       _________ (correct to two decimal places).
+
+
+
+
+ME                                                                                                      10/15
+GATE 2018                                                                           Mechanical Engineering (Set 1)
+
+  Q.42 A sprinkler shown in the figure rotates about its hinge point in a horizontal plane due to water
+       flow discharged through its two exit nozzles.
+
+                                        Q/2                        Q/2
+
+                                     10 cm                         20 cm
+
+            The total flow rate Q through the sprinkler is 1 litre/sec and the cross-sectional area of each
+            exit nozzle is 1 cm2. Assuming equal flow rate through both arms and a frictionless hinge,
+            the steady state angular speed of rotation (in rad/s) of the sprinkler is ______ (correct to two
+            decimal places).
+
+
+
+  Q.43 A solid block of 2.0 kg mass slides steadily at a velocity V along a vertical wall as shown in
+       the figure below. A thin oil film of thickness h = 0.15 mm provides lubrication between the
+       block and the wall. The surface area of the face of the block in contact with the oil film is
+       0.04 m2. The velocity distribution within the oil film gap is linear as shown in the figure.
+       Take dynamic viscosity of oil as 7×10-3 Pa-s and acceleration due to gravity as 10 m/s2.
+       Neglect weight of the oil. The terminal velocity V (in m/s) of the block is _________ (correct
+       to one decimal place).
+
+
+
+                                                         h=0.15mm
+
+
+
+
+                                                        m=2.0 kg
+
+
+                                                          V
+
+
+
+
+                                                     A=0.04 m2
+
+                                          Impermeable
+                                         wall
+
+
+
+
+  Q.44 A tank of volume 0.05 m3 contains a mixture of saturated water and saturated steam at 200C.
+       The mass of the liquid present is 8 kg. The entropy (in kJ/kg K) of the mixture is
+       ___________ (correct to two decimal places).
+
+                   Property data for saturated steam and water are:
+                   At 200C, psat = 1.5538 MPa
+                   v f = 0.001157 m3/kg, vg = 0.12736 m3/kg
+                    s fg  4.1014 kJ/kg K, s f  2.3309 kJ/kg K
+
+
+
+
+ME                                                                                                            11/15
+GATE 2018                                                                          Mechanical Engineering (Set 1)
+
+  Q.45 Steam flows through a nozzle at a mass flow rate of m          0.1 kg/s with a heat loss of 5 kW.
+       The enthalpies at inlet and exit are 2500 kJ/kg and 2350 kJ/kg, respectively. Assuming
+       negligible velocity at inlet ( C1  0 ), the velocity ( C 2 ) of steam (in m/s) at the nozzle exit is
+       __________ (correct to two decimal places).
+
+
+
+
+  Q.46 An engine working on air standard Otto cycle is supplied with air at 0.1 MPa and 35C. The
+       compression ratio is 8. The heat supplied is 500 kJ/kg. Property data for air: c p = 1.005
+            kJ/kg K, cv = 0.718 kJ/kg K, R = 0.287 kJ/kg K. The maximum temperature (in K) of the
+            cycle is _________ (correct to one decimal place).
+
+
+
+
+  Q.47 A plane slab of thickness L and thermal conductivity k is heated with a fluid on one side (P),
+       and the other side (Q) is maintained at a constant temperature, TQ of 25C, as shown in the
+       figure. The fluid is at 45C and the surface heat transfer coefficient, h, is 10 W/m2K . The
+       steady state temperature, TP, (in C) of the side which is exposed to the fluid is _______
+       (correct to two decimal places).
+
+
+
+
+ME                                                                                                           12/15
+GATE 2018                                                                        Mechanical Engineering (Set 1)
+
+  Q.48 The true stress (σ) - true strain (  ) diagram of a strain hardening material is shown in figure.
+       First, there is loading up to point A, i.e., up to stress of 500 MPa and strain of 0.5. Then from
+       point A, there is unloading up to point B, i.e., to stress of 100 MPa. Given that the Young’s
+       modulus E = 200 GPa, the natural strain at point B (  B ) is _________ (correct to three
+       decimal places).
+
+                                    σ
+                                  (MPa)
+                                                                    A
+                                    500
+
+
+
+
+                                                             B
+                                    100
+
+
+                                                   B              0.5       
+
+
+
+
+  Q.49 An orthogonal cutting operation is being carried out in which uncut thickness is 0.010 mm,
+       cutting speed is 130 m/min, rake angle is 15 and width of cut is 6 mm. It is observed that
+       the chip thickness is 0.015 mm, the cutting force is 60 N and the thrust force is 25 N. The
+       ratio of friction energy to total energy is __________ (correct to two decimal places).
+
+
+
+  Q.50 A bar is compressed to half of its original length. The magnitude of true strain produced in
+       the deformed bar is _________________ (correct to two decimal places).
+
+
+
+  Q.51 The minimum value of 3𝑥 + 5𝑦
+       such that:
+              3𝑥 + 5𝑦 ≤ 15
+              4𝑥 + 9𝑦 ≤ 8
+              13𝑥 + 2𝑦 ≤ 2
+              𝑥 ≥ 0, 𝑦 ≥ 0
+
+            is _______.
+
+
+
+
+ME                                                                                                         13/15
+GATE 2018                                                                    Mechanical Engineering (Set 1)
+
+  Q.52 Processing times (including setup times) and due dates for six jobs waiting to be processed
+       at a work centre are given in the table. The average tardiness (in days) using shortest
+       processing time rule is ___________ (correct to two decimal places).
+
+
+                            Job           Processing time (days)      Due date (days)
+                             A                      3                        8
+                             B                      7                       16
+                             C                      4                        4
+                             D                      9                       18
+                             E                      5                       17
+                             F                     13                       19
+
+
+
+
+  Q.53 The schematic of an external drum rotating clockwise engaging with a short shoe is shown
+       in the figure. The shoe is mounted at point Y on a rigid lever XYZ hinged at point X. A force
+       𝐹 = 100 𝑁 is applied at the free end of the lever as shown. Given that the coefficient of
+       friction between the shoe and the drum is 0.3, the braking torque (in Nm ) applied on the
+       drum is _______ (correct to two decimal places).
+
+
+
+
+                                        (All dimensions are in mm)
+
+
+
+
+ME                                                                                                     14/15
+GATE 2018                                                                   Mechanical Engineering (Set 1)
+
+  Q.54 Block P of mass 2 kg slides down the surface and has a speed 20 m/s at the lowest point, Q,
+       where the local radius of curvature is 2 m as shown in the figure. Assuming g = 10 m/s2, the
+       normal force (in N) at Q is _______ (correct to two decimal places).
+
+
+
+
+  Q.55 An electrochemical machining (ECM) is to be used to cut a through hole into a 12 mm thick
+       aluminum plate. The hole has a rectangular cross-section, 10 mm × 30 mm. The ECM
+       operation will be accomplished in 2 minutes, with efficiency of 90%. Assuming specific
+       removal rate for aluminum as 3.44 × 10-2 mm3/(A s), the current (in A) required is
+       __________ (correct to two decimal places).
+
+                              END OF THE QUESTION PAPER
+
+
+
+
+ME                                                                                                    15/15
+Q.No.   Type   Section   Key/Range   Marks
+
+ 1      MCQ      GA         A          1
+
+ 2      MCQ      GA          C         1
+
+ 3      MCQ      GA         B          1
+
+ 4      MCQ      GA         B          1
+
+ 5      MCQ      GA         B          1
+
+ 6      MCQ      GA         A          2
+
+ 7      MCQ      GA         D          2
+
+ 8      MCQ      GA         D          2
+
+ 9      MCQ      GA         B          2
+
+ 10     MCQ      GA          C         2
+
+ 1      MCQ      ME         B          1
+
+ 2      MCQ      ME         B          1
+
+ 3      MCQ      ME         A          1
+
+ 4      MCQ      ME         B          1
+
+ 5      MCQ      ME         B          1
+
+ 6      MCQ      ME         B          1
+
+ 7      MCQ      ME         D          1
+
+ 8      MCQ      ME         B          1
+
+ 9      MCQ      ME          C         1
+
+ 10     MCQ      ME         A          1
+
+ 11     MCQ      ME         A          1
+
+ 12     MCQ      ME          C         1
+
+ 13     MCQ      ME         A          1
+Q.No.   Type   Section     Key/Range        Marks
+
+ 14     MCQ      ME             B             1
+
+ 15     MCQ      ME             B             1
+
+ 16     MCQ      ME             A             1
+
+ 17     MCQ      ME             C             1
+
+ 18     MCQ      ME             C             1
+
+ 19     NAT      ME        1.00 to 1.20       1
+
+ 20     NAT      ME           1 to 1          1
+
+ 21     NAT      ME        8.00 to 8.50       1
+
+ 22     NAT      ME       0.045 to 0.055      1
+
+ 23     NAT      ME        0.20 to 0.22       1
+
+ 24     NAT      ME        0.45 to 0.52       1
+
+ 25     NAT      ME      57.000 to 58.000     1
+
+ 26     MCQ      ME             B             2
+
+ 27     MCQ      ME             C             2
+
+ 28     MCQ      ME             C             2
+
+ 29     MCQ      ME             C             2
+
+ 30     MCQ      ME             C             2
+
+ 31     MCQ      ME             C             2
+
+ 32     MCQ      ME             A             2
+
+ 33     MCQ      ME             B             2
+
+ 34     MCQ      ME             B             2
+
+ 35     MCQ      ME             D             2
+
+ 36     NAT      ME       52.00 to 54.00      2
+Q.No.   Type   Section     Key/Range        Marks
+
+ 37     NAT      ME        2.55 to 2.65       2
+
+ 38     NAT      ME        0.48 to 0.52       2
+
+ 39     NAT      ME        29.8 to 30.1       2
+
+ 40     NAT      ME       33.00 to 33.50      2
+
+ 41     NAT      ME        1.00 to 1.20       2
+
+ 42     NAT      ME       9.50 to 10.50       2
+
+ 43     NAT      ME        10.6 to 10.8       2
+
+ 44     NAT      ME        2.45 to 2.55       2
+
+ 45     NAT      ME      445.00 to 450.00     2
+
+ 46     NAT      ME      1402.0 to 1406.0     2
+
+ 47     NAT      ME       33.50 to 34.30      2
+
+ 48     NAT      ME       0.498 to 0.498      2
+
+ 49     NAT      ME        0.39 to 0.49       2
+
+ 50     NAT      ME        0.69 to 0.70       2
+
+ 51     NAT      ME           0 to 0          2
+
+ 52     NAT      ME        6.31 to 6.35       2
+
+ 53     NAT      ME        8.00 to 9.00       2
+
+ 54     NAT      ME      419.00 to 421.00     2
+
+ 55     NAT      ME      968.80 to 969.20     2
+

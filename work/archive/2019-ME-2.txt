@@ -1,0 +1,563 @@
+GATE 2019 General Aptitude (GA) Set-4
+Q. 1-Q.5 carry one mark each.
+Once the team of analysts identify the problem, we in a better position to
+Q.1
+conunent on the issue.
+Which one of the following choices CANNOT fill the given blank?
+(A) will be (B) were to be
+(C) are going to be (D) might be
+A final examination is the of a series of evaluations that a student has to go
+Q.2
+through.
+(A) culmination (B) consultation
+(C) desperation (D) insinuation
+If IMHO = JNIP; IDK = JEL; and SO = TP, then IDC =
+Q.3
+(A) IDE (B) JED (C) IDC (D) JCD
+The product of three integers X, Y and Z is 192. Z is equal to 4 and P is equal to the
+Q.4
+average of X and Y. What is the minimum possible value of P?
+(A)6 (B) 7 ©8 @) 9.5
+Q.5
+Are there enough seats here? There are people here than I expected.
+(A) many (B) most (C) least (D) more
+GA
+13GATE 2019 General Aptitude (GA) Set-4
+Q. 6-Q. 10 carry two marks each.
+Fiscal deficit was 4% of the GDP in 2015 and that increased to 5% in 2016. If the GDP
+Q.6
+increased by 10% from 2015 to 2016, the percentage increase in the actual fiscal deficit is
+(A) 37.50 (B) 35.70 (C) 25.00
+(D) 10.00
+Two pipes P and Q can fill a tank in 6 hours and 9 hours respectively, while a third pipe R
+Q.7
+can empty the tank in 12 hours. Initially, P and R are open for 4 hours. Then P is closed
+and Q is opened. After 6 more hours R is closed. The total time taken to fill the tank (in
+hours) is :
+(A) 13.50 (B) 14.50 (C) 15.50
+(D) 16.50
+While teaching a creative writing class in India, I was surprised at receiving stories from
+Qs
+the students that were all set in distant places: in the American West with cowboys and in
+Manhattan penthouses with clinking ice cubes. This was, till an eminent Caribbean writer
+gave the writers in the once-colonised countries the confidence to see the shabby lives
+around them as worthy of being “told”.
+The writer of this passage is surprised by the creative writing assignments of his students,
+because .
+(A) Some of the students had written stories set in foreign places
+(B) None of the students had written stories set in India
+(C) None of the students had written about ice cubes and cowboys
+(D) Some of the students had written about ice cubes and cowboys
+Mola is a digital platform for taxis in a city. It offers three types of rides — Pool, Mini and
+Q.9
+Prime. The Table below presents the number of rides for the past four months. The platform
+earns one US dollar per ride. What is the percentage share of revenue contributed by Prime
+to the total revenues of Mola, for the entire duration?
+Month
+Type January February March April
+Pool 170 320 215 190
+Mini 110 220 180 70
+Prime 75 180 120 90
+(A) 16.24 (B) 23.97 (C) 25.86 (D) 38.74
+GAGATE 2019 General Aptitude (GA) Set-4
+Q.10 X is an online media provider. By offering unlimited and exclusive online content at
+attractive prices for a loyalty membership, X is almost forcing its customers towards its
+loyalty membership. If its loyalty membership continues to grow at its current rate, within
+the next eight years more households will be watching X than cable television.
+Which one of the following statements can be inferred from the above paragraph?
+(A) Most households that subscribe to X’s loyalty membership discontinue watching cable
+television
+(B) Non-members prefer to watch cable television
+(C) Cable television operators don’t subscribe to X’s loyalty membership
+(D) The X is cancelling accounts of non-members
+END OF THE QUESTION PAPER
+GA
+3/3GATE 2019 Mechanical Engineering (Set 3)
+Q. 1-Q. 25 carry one mark each.
+Q.1 In matrix equation [4] {X}={R},
+4 8 4 2 32
+[4]=|8 16 -4], {x}=41) and {R}=416
+4 4 15 4 64
+One of the eigenvalues of matrix [ 4] is
+(A)4 (B)8 (© 15 () 16
+Q.2 The directional derivative of the function f(x,y) =x? + y’ along a line directed from (0,0)
+to (1,1), evaluated at the point x = 1, y = 1 is
+(A) v2 (B)2 (©) 2v2 (D) 4v2
+Q.3
+The differential equation * +4y=5 is valid in the domain 0<x<1 with y(0)=2.25. The
+solution of the differential equation is
+(A) p=e** 45 (B) y=e“** +1.25
+(C) y=e** +5 (D) y=e** +1.25
+1/19GATE 2019 Mechanical Engineering (Set 3)
+Q.4 Ananalytic function f (z) of complex variable z= x+iy may be written as
+S (z)=u(x,y)+iv(x,y). Then, u(x,y) and v(x,) must satisfy
+(@) ou __ ov and ou _ov
+& oy ax
+Ou ov ou ov
+Be ay aya
+Q.5 Arigid triangular body, PQR, with sides of equal length of 1 unit moves on a flat plane. At
+the instant shown, edge QR is parallel to the x-axis, and the body moves such that velocities
+of points P and R are Vp and Vz, in the x and y directions, respectively. The magnitude of
+the angular velocity of the body is
+(A) 20 (B) 2Vp (C) Valv3 (D) VelV3
+ME 2/19GATE 2019
+Mechanical Engineering (Set 3)
+Consider a linear elastic rectangular thin sheet of metal, subjected to uniform uniaxial tensile
+Q.6
+stress of 100 MPa along the length direction. Assume plane stress conditions in the plane
+normal to the thickness. The Young’s modulus E = 200 MPa and Poisson’s ratio v = 0.3 are
+given. The principal strains in the plane of the sheet are
+(A) (0.35,-0.15) — (B) (0.5, 0.0) (C) (0.5,-0.15) — (D) (0.5,-0.5)
+A spur gear has pitch circle diameter D and number of teeth 7. The circular pitch of the
+Q.7
+gear is
+aD T D 22D
+(A) T (B) D (©) T (D) ——
+Qs
+Endurance limit of a beam subjected to pure bending decreases with
+(A) decrease in the surface roughness and decrease in the size of the beam
+(B) increase in the surface roughness and decrease in the size of the beam
+(C) increase in the surface roughness and increase in the size of the beam
+(D) decrease in the surface roughness and increase in the size of the beam
+Q.9
+A two-dimensional incompressible frictionless flow field is given by a = xi -yj. If pis the
+density of the fluid, the expression for pressure gradient vector at any point in the flow field
+is given as
+(a) p(xi+ i) (B) ~p(xi+si)
+(C) p(x - vi) (D) -p(xi + yi)
+3/19GATE 2019
+Mechanical Engineering (Set 3)
+Q.10
+Sphere 1 with a diameter of 0.1 m is completely enclosed by another sphere 2 of diameter
+Q.4 m. The view factor F12 is
+(A) 0.0625 (B) 0.25
+(C) 0.5 (D) 1.0
+One-dimensional steady state heat conduction takes place through a solid whose
+Q.1
+cross-sectional area varies linearly in the direction of heat transfer. Assume there is no heat
+generation in the solid and the thermal conductivity of the material is constant and
+independent of temperature. The temperature distribution in the solid is
+(A) Linear (B) Quadratic
+(C) Logarithmic (D) Exponential
+Q.12
+For a simple compressible system, v,s, p and Tare specific volume, specific entropy,
+pressure and temperature, respectively. As per Maxwell’s relations, (=) is equal to
+s
+(=) led
+as op
+ar), ev},
+© (3), ) (=)
+s
+Q.13
+Which one of the following modifications of the simple ideal Rankine cycle increases the
+thermal efficiency and reduces the moisture content of the steam at the turbine outlet?
+(A) Increasing the boiler pressure.
+(B) Decreasing the boiler pressure.
+(C) Increasing the turbine inlet temperature.
+(D) Decreasing the condenser pressure.
+4/19GATE 2019
+Mechanical Engineering (Set 3)
+Hardenability of steel is a measure of
+Q.14
+(A) the ability to harden when it is cold worked
+(B) the maximum hardness that can be obtained when it is austenitized and then quenched
+(C) the depth to which required hardening is obtained when it is austenitized and then
+quenched
+(D) the ability to retain its hardness when it is heated to elevated temperatures
+Qs
+The fluidity of molten metal of cast alloys (without any addition of fluxes) increases with
+increase in
+(A) viscosity (B) surface tension (C) freezigrange (D) degree of superheat
+Q.16
+The cold forming process in which a hardened tool is pressed against a workpiece (when
+there is relative motion between the tool and the workpiece) to produce a roughened surface
+with a regular patter is
+(A) Roll forming (B) Strip rolling (C) Knurling (D) Chamfering
+Q.17
+The most common limit gage used for inspecting the hole diameter is
+(A) Snap gage (B) Ring gage
+(C) Plug gage (D) Master gage
+Q.18
+The transformation matrix for mirroring a point in x - y plane about the line y = x is given
+by
+(a) hs 4] 8) fa i
+co}? | o|* >|
+01 0 -1
+5/19GATE 2019
+Mechanical Engineering (Set 3)
+Ifx is the mean of data 3, x, 2 and 4, then the mode is
+Q.19
+The figure shows an idealized plane truss. If a horizontal force of 300 N is applied at
+Q.20
+point A, then the magnitude of the force produced in member CD is N.
+Q.21
+The state of stress at a point in a component is represented by a Mohr’s circle of radius
+100 MPa centered at 200 MPa on the normal stress axis. On a plane passing through the same
+point, the normal stress is 260 MPa. The magnitude of the shear stress on the same plane at
+the same point is MPa.
+A wire of circular cross-section of diameter 1.0 mm is bent into a circular arc of radius 1.0 m
+Q.22
+by application of pure bending moments at its ends. The Young’s modulus of the material of
+the wire is 100 GPa. The maximum tensile stress developed in the wire is MPa.
+Water enters a circular pipe of length Z = 5.0 m and diameter D = 0.20 m with Reynolds
+Q.23
+number Rep= 500. The velocity profile at the inlet of the pipe is uniform while it is parabolic
+at the exit. The Reynolds number at the exit of the pipe is
+6/19GATE 2019
+Mechanical Engineering (Set 3)
+A thin vertical flat plate of height Z, and infinite width perpendicular to the plane of the
+Q.24
+figure, is losing heat to the surroundings by natural convection. The temperatures of the plate
+and the surroundings, and the properties of the surrounding fluid, are constant. The
+relationship between the average Nusselt and Rayleigh numbers is given as Nu = K Ra a ;
+where XK is a constant. The length scales for Nusselt and Rayleigh numbers are the height of
+the plate. The height of the plate is increased to 16Z keeping all other factors constant.
+a Vertical Plate
+g=9.8 m/s
+If the average heat transfer coefficient for the first plate is / and that for the second plate is
+Jn, the value of the ratio /n// is
+Q.25
+In an electrical discharge machining process, the breakdown voltage across inter electrode
+gap (IEG) is 200 V and the capacitance of the RC circuit is 50 uF. The energy (in J) released
+per spark across the IEG is
+TAQGATE 2019
+Mechanical Engineering (Set 3)
+Q. 26 -—Q. 55 carry two marks each.
+Q.26
+Given a vector ii = s(" 14+ +23 k) and nas the unit normal vector to the surface of
+the hemisphere (x? + y? +z? =1; z>0), the value of integral fv xi)e dS evaluated
+on the curved surface of the hemisphere S$ is
+a a
+(A) = (B) ri
+a (D) z
+(C) 7
+Q.27
+A differential equation is given as
+PEP ay yaya.
+2.
+dx dx
+The solution of the differential equation in terms of arbitrary constants C, and C, is
+(A) y=C,x° +0, x+2 () y= 240,042
+_ 2
+x
+©) y=Gr +Gxr4 () y=G4+C,x+4
+_ 2
+x
+Q.28
+The derivative of f(x) = cos(x) can be estimated using the approximation
+f'W= fone The percentage error is calculated as
+( ) Xx 100. The percentage error in the derivative of
+Exact value—Approximate value . . .
+Exact value
+f (x) at x = 7/6 radian, choosing / = 0.1 radian, is
+(A)< 0.1%
+(B)> 0.1 % and< 1%
+(C)>1%and<5%
+(D)>5%
+8/19GATE 2019
+Mechanical Engineering (Set 3)
+A ball of mass 3 kg moving with a velocity of 4 m/s undergoes a perfectly-elastic
+Q.29
+direct-central impact with a stationary ball of mass m. After the impact is over, the kinetic
+energy of the 3 kg ball is 6 J. The possible value(s) of m is/are
+(A) 1 kg only (B) 6 kg only (C) 1lkg, 6kg (D) 1 kg, 9kg
+Consider two concentric circular cylinders of different materials M and N in contact with
+Q.30
+each other at r = b, as shown below. The interface at r = b is frictionless. The composite
+cylinder system is subjected to internal pressure P. Let (uM, uM) and (a, of4) denote the
+radial and tangential displacement and stress components, respectively, in material M.
+Similarly, (w%, uw’) and (o¥., o}/,) denote the radial and tangential displacement and stress
+components, respectively, in material N. The boundary conditions that need to be satisfied
+at the frictionless interface between the two cylinders are:
+(A) u” = u% and o@ = o® only
+(B) u! = uN and oM = oN andull = ul’ and off, = o®,
+(C) ull = ud and of, = aby only
+M _|N M _oN
+(D) o7r = Grr and 099 = dG only
+A prismatic, straight, elastic, cantilever beam is subjected to a linearly distributed transverse
+Q.31
+load as shown below. If the beam length is Z, Young’s modulus Z, and area moment of
+inertia J, the magnitude of the maximum deflection is
+af | .
+< L oo
+xe——
+ql* ql* ql* ql*
+(A) SET (8) 3081 © torr ©) Soni
+9/19GATE 2019 Mechanical Engineering (Set 3)
+Q.32 A slender uniform rigid bar of mass m is hinged at O and supported by two springs, with
+stiffhesses 3k and k, and a damper with damping coefficient c, as shown in the figure. For
+the system to be critically damped, the ratio c/Vkm should be
+LY
+Lt}.
+3k
+(A) 2 (B) 4 (C) 2v7 (D) 4V7
+ME 10/19GATE 2019 Mechanical Engineering (Set 3)
+Q.33 The figure shows a heat engine (HE) working between two reservoirs. The amount of heat
+(Q2) rejected by the heat engine is drawn by a heat pump (HP). The heat pump receives the
+entire work output (W) of the heat engine. If temperatures, 7, >7,>T7,, then the relation
+between the efficiency (77) of the heat engine and the coefficient of performance (COP) of
+the heat pump is
+T) T3
+(A) COP=7 (B) COP=1+7
+(C) COP=77 (D) COP=7" -1
+ME 11/19GATE 2019 Mechanical Engineering (Set 3)
+Q.34 The binary phase diagram of metals P and Q is shown in the figure. An alloy X containing
+60% P and 40% Q (by weight) is cooled from liquid to solid state. The fractions of solid and
+liquid (in weight percent) at 1250 °C, respectively, will be
+1500 +
+Liquidus
+1250 }-------> f
+' Solidus
+Temperature i m4 '
+(°C) it 1 Solid
+tot {
+1000+ ii H
+~ fi |
+Tc Joi ii
+100%P 203240 6068 80 100% Q
+—>
+Concentration of Q
+(in weight %)
+(A) 77.8% and 22.2% (B) 22.2% and 77.8%
+(C) 68.0% and 32.0% (D) 32.0% and 68.0%
+Q.35 The activities of a project, their duration and the precedence relationships are given in the
+table. For example, in a precedence relationship “X < Y, Z” means that X is predecessor of
+activities Y and Z. The time to complete the activities along the critical path is weeks.
+Activity Duration (Weeks) Precedence Relationship
+A 5 A<B,C,D
+B 7 B<E,F,G
+Cc 10 Gxt
+D 6 D<G
+E 3 E<H
+B 9 F<I
+G 7 G<I
+H 4 H<lI
+I 2 ----
+(A) 17 (B) 21
+(C) 23 (D) 25
+ME 12/19GATE 2019 Mechanical Engineering (Set 3)
+Q.36 The crank of a slider-crank mechanism rotates counter-clockwise (CCW) with a constant
+angular velocity w, as shown. Assume the length of the crank to be r.
+-4--------p-
+bR
+e4
+Wg
+iY
+Using exact analysis, the acceleration of the slider in the y-direction, at the instant shown,
+where the crank is parallel to x-axis, is given by
+(A) —w?r (B) 2w?r (C) wr (D) —2w?2r
+Q.37 A horizontal cantilever beam of circular cross-section, length 1.0 m and flexural rigidity
+EI= 200 N-’ is subjected to an applied moment M4 = 1.0 N-m at the free end as shown in
+the figure. The magnitude of the vertical deflection of the free end is mm (round
+off to one decimal place).
+1.0m =)
+ME 13/19GATE 2019
+Mechanical Engineering (Set 3)
+Two masses 4 and B having mass 7m, and mp, respectively, lying in the plane of the figure
+Q.38
+shown, are rigidly attached to a shaft which revolves about an axis through O perpendicular
+to the plane of the figure. The radii of rotation of the masses a and mp are ra and 1»,
+respectively. The angle between lines O4 and OB is 90°. If ma = 10 kg, m = 20 kg,
+Ta = 200 mm and 7» = 400 mm, then the balance mass to be placed at a radius of 200 mm is
+kg (round off to two decimal places).
+My @ B
+'b
+90° om
+la
+O A
+A four bar mechanism is shown in the figure. The link numbers are mentioned near the links.
+Q.39
+Input link 2 is rotating anticlockwise with a constant angular speed @, . Length of different
+links are:
+0,0, =0,A=L,
+AB=0,B=¥2L.
+The magnitude of the angular speed of the output link 4 is @, at the instant when link 2
+makes an angle of 90° with O,0, as shown. The ratio Os is (round off to two
+decimal places).
+14/19GATE 2019 Mechanical Engineering (Set 3)
+Q.40 _ The probability that a part manufactured by a company will be defective is 0.05. If 15 such
+parts are selected randomly and inspected, then the probability that at least two parts will be
+defective is (round off to two decimal places).
+Q.41 A uniform disc with radius 7 and a mass of m kg is mounted centrally on a horizontal axle
+of negligible mass and length of 1.57. The disc spins counter-clockwise about the axle with
+angular speed w, when viewed from the right-hand side bearing, Q. The axle precesses about
+a vertical axis at w, = w / 10 in the clockwise direction when viewed from above. Let Rp
+and Rg (positive upwards) be the resultant reaction forces due to the mass and the gyroscopic
+effect, at bearings P and Q, respectively. Assuming w? r = 300 m/s? and g = 10 m/s?,
+the ratio of the larger to the smaller bearing reaction force (considering appropriate signs)
+is
+ME 15/19GATE 2019
+Mechanical Engineering (Set 3)
+A short shoe external drum brake is shown in the figure. The diameter of the brake drum is
+Q.42
+500 mm. The dimensions a = 1000 mm, b = 500 mm and c = 200 mm. The coefficient of
+friction between the drum and the shoe is 0.35. The force applied on the lever F = 100 N as
+shown in the figure. The drum is rotating anti-clockwise. The braking torque on the drum
+is N-m (round off to two decimal places).
+F
+S
++
+Vv
+Water flows through two different pipes A and B of the same circular cross-section but at
+Q.43
+different flow rates. The length of pipe A is 1.0 m and that of pipe B is 2.0 m. The flow in
+both the pipes is laminar and fully developed. If the frictional head loss across the length of
+the pipes is same, the ratio of volume flow rates Q, /Q, is (round off to two decimal
+places).
+Q.44
+The aerodynamic drag on a sports car depends on its shape. The car has a drag coefficient
+of 0.1 with the windows and the roof closed. With the windows and the roof open, the drag
+coefficient becomes 0.8. The car travels at 44 km/h with the windows and roof closed. For
+the same amount of power needed to overcome the aerodynamic drag, the speed of the car
+with the windows and roof open (round off to two decimal places), is knv/h (The
+density of air and the frontal area may be assumed to be constant).
+16/19GATE 2019
+Mechanical Engineering (Set 3)
+Three sets of parallel plates LM, NR and PQ are given in Figures 1, 2 and 3. The view factor
+Q.45
+Fy is defined as the fraction of radiation leaving plate / that is intercepted by plate J. Assume
+that the values of Fim and Fyr are 0.8 and 0.4, respectively. The value of Fpg (round off to
+one decimal place) is
+> —— \ m_! 1 ; 1
+——r — it Tiam |
+i + fim ' 1mi | foi ft
+M Lyi nn 2
+—_—— QS a4 —
+<< oh | eee i im! <<
+im j}im | 1m _ ‘am 1m!
+Figure 1 Figure 2 Figure 3
+Hot and cold fluids enter a parallel flow double tube heat exchanger at 100 °C and 15 °C,
+Q.46
+respectively. The heat capacity rates of hot and cold fluids are Cp = 2000 W/K and
+C.= 1200 W/K, respectively. If the outlet temperature of the cold fluid is 45 °C, the log mean
+temperature difference (LMTD) of the heat exchanger is K (round off to two
+decimal places).
+Water flowing at the rate of 1 kg/s through a system is heated using an electric heater such
+Q.AT
+that the specific enthalpy of the water increases by 2.50 kJ/kg and the specific entropy
+increases by 0.007 kJ/kg-K. The power input to the electric heater is 2.50 kW. There is no
+other work or heat interaction between the system and the surroundings. Assuming an
+ambient temperature of 300 K, the irreversibility rate of the system is kW (round off
+to two decimal places).
+An idealized centrifugal pump (blade outer radius of 50 mm) consumes 2 kW power while
+Q.48
+running at 3000 rpm. The entry of the liquid into the pump is axial and exit from the pump
+is radial with respect to impeller. If the losses are neglected, then the mass flow rate of the
+liquid through the pump is kg/s (round off to two decimal places).
+17/19GATE 2019
+Mechanical Engineering (Set 3)
+An air standard Otto cycle has thermal efficiency of 0.5 and the mean effective pressure of
+Q.49
+the cycle is 1000 kPa. For air, assume specific heat ratio y = 1.4 and specific gas constant
+R= 0.287 kJ/kg-K. If the pressure and temperature at the beginning of the compression
+stroke are 100 kPa and 300 K, respectively, then the specific net work output of the cycle
+is kJ/kg (round off to two decimal places).
+The figure shows a pouring arrangement for casting of a metal block. Frictional losses are
+Q.50
+negligible. The acceleration due to gravity is 9.81 m/s*. The time (in s, round off to
+two decimal places) to fill up the mold cavity (of size 40 cm x 30 cm x 15 cm) is
+Atmospheric pressure
+Filling height
+20 cm <¢— Diameter 2 cm
+—_1_ CD | 30cm
+\ Open to atmosphere |
+WN 15cm
+Volume to be casted N
+(mold cavity)
+| 40cm |
+Q.51
+A gas tungsten arc welding operation is performed using a current of 250 A and an are
+voltage of 20 V at a welding speed of 5 mm/s. Assuming that the are efficiency is 70%, the
+net heat input per unit length of the weld will be kJ/mm (round off to one decimal
+place).
+18/19GATE 2019
+Mechanical Engineering (Set 3)
+The thickness of a sheet is reduced by rolling (without any change in width) using 600 mm
+Q.52
+diameter rolls. Neglect elastic deflection of the rolls and assume that the coefficient of
+friction at the roll-workpiece interface is 0.05. The sheet enters the rotating rolls unaided. If
+the initial sheet thickness is 2 mm, the minimum possible final thickness that can be produced
+by this process in a single pass is mm (round off to two decimal places).
+A through hole is drilled in an aluminum alloy plate of 15 mm thickness with a drill bit of
+Q.53
+diameter 10 mm, at a feed of 0.25 mmi/rev and a spindle speed of 1200 rpm. If the specific
+energy required for cutting this material is 0.7 N-m/mm?, the power required for drilling
+is W (round off to two decimal places).
+In an orthogonal machining with a single point cutting tool of rake angle 10°, the uncut chip
+Q.54
+thickness and the chip thickness are 0.125 mm and 0.22 mm, respectively. Using Merchant’s
+first solution for the condition of minimum cutting force, the coefficient of friction at the
+chip-tool interface is (round off to two decimal places).
+Q.55
+The annual demand of valves per year in a company is 10,000 units. The current order
+quantity is 400 valves per order. The holding cost is Rs. 24 per valve per year and the ordering
+cost is Rs. 400 per order. If the current order quantity is changed to Economic Order
+Quantity, then the saving in the total cost of inventory per year will be Rs. (round
+off to two decimal places).
+END OF THE QUESTION PAPER
+19/19Q.No. Type Section Key Marks
+1 McQ GA B 1
+2 McQ GA A 1
+3 McQ GA B 1
+4 McQ GA Mark to All 1
+5 McQ GA D 1
+6 McQ GA A 2
+7 MCQ GA B 2
+8 McQ GA B 2
+9 MCQ GA B 2
+10 MCQ GA A 2
+1 McQ ME D 1
+2 MCQ ME Cc 1
+3 MCQ ME B 1
+4 MCQ ME B 1
+5 MCQ ME A 1
+6 McQ ME C 1
+7 MCQ ME A 1
+8 MCQ ME C 1
+9 MCQ ME B 1
+10 McQ ME D 1
+11 McQ ME Cc 1
+12 MCQ ME D 1Q.No. Type Section Key Marks
+13 MCQ ME Cc 1
+14 MCQ ME C 1
+15 MCQ ME D 1
+16 MCQ ME € 1
+17 MCQ ME Cc 1
+18 MCQ ME C 1
+19 NAT ME 3 to3 1
+20 NAT ME Otod 1
+21 NAT ME 79 to 81 1
+22 NAT ME 49 to 51 1
+23 NAT ME 500 to 500 1
+24 NAT ME 2to2 1
+25 NAT ME 1to1 1
+26 MCQ ME Cc 2
+27 MCQ ME A 2
+28 McQ ME B 2
+29 MCQ ME D 2
+30 MCQ ME A 2
+31 MCQ ME B 2
+32 McQ ME D 2
+33 McQ ME Cc 2
+34 MCQ ME B 2Q.No. Type Section Key Marks
+35 MCQ ME Cc 2
+36 MCQ ME C 2
+37 NAT ME 2.4 to 2.6 2
+38 NAT ME 41.00 to 42.00 2
+39 NAT ME 0.78 to 0.80 2
+40 NAT ME 0.16 to 0.18 2
+41 NAT ME -3 to -3 2
+42 NAT ME 19.00 to 21.00 2
+43 NAT ME 0.48 to 0.52 2
+44 NAT ME 21.90 to 22.20 2
+45 NAT ME 0.6 to 0.6 2
+46 NAT ME 57.00 to 58.00 2
+47 NAT ME 2.05 to 2.15 2
+48 NAT ME 8.00 to 8.20 2
+49 NAT ME 705.00 to 715.00 2
+50 NAT ME 28.80 to 29.00 2
+51 NAT ME 0.7 to 0.7 2
+52 NAT ME 1.24 to 1.26 2
+53 NAT ME 274.00 to 276.00 2
+54 NAT ME 0.72 to 0.76 2
+55 NAT ME 941.00 to 946.00 2
