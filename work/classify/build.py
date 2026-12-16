@@ -119,6 +119,7 @@ esc=html.escape
 MAIN={'ME','CE','CS','EC','EE','IN','CH'}
 # Hand-picked key phrases per GATE 2027 syllabus chapter (work/classify/keywords.json); "_math" is shared.
 KW=json.loads((p/'keywords.json').read_text())
+MANUAL=json.loads((p/'manual.json').read_text()) if (p/'manual.json').exists() else {}
 @lru_cache(maxsize=None)
 def kw_patterns(branch):
  chapters=set(syll.get(branch,{}))
@@ -187,10 +188,11 @@ for branch,rs in sorted(by.items()):
     kw=keyword_label(branch,' '.join(q[2]))
     if kw and kw!=label:KWLOG.append((branch,label,kw,' '.join(' '.join(q[2]).split())[:120]))
     label=kw or label
+   label=MANUAL.get(branch,{}).get(f"{' · '.join(s for s in (src,session,sect,'Q'+str(n)) if s)}|p{page}|k{k}",label)  # hand-checked
    entries.append([label,features(' '.join(q[2])),' '.join(' '.join(q[2]).split())[:150],[i,page,' · '.join(s for s in (src,session,sect,'Q'+str(n)) if s),n,k]])
  if branch in MAIN:second_pass(entries,branch)
  for label,_,_,item in entries:groups[label].append(item)
- if __import__('os').environ.get('DUMP_REVIEW')==branch:(out/'review-sample.txt').write_text('\n'.join(e[2] for e in entries if e[0]==REVIEW))
+ if __import__('os').environ.get('DUMP_REVIEW')==branch:(out/'review-sample.txt').write_text('\n'.join(f"{e[3][2]}|p{e[3][1]}|k{e[3][4]} :: {e[2]}" for e in entries if e[0]==REVIEW))
  tagged=sum(len(v) for k,v in groups.items() if k!='Awaiting chapter review');total=sum(map(len,groups.values()))
  stats.append((branch,len(rs),total,tagged))
  papers.append(dict(code=branch,name=name,files=len(rs),total=total,tagged=tagged,sources=sources,
