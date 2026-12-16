@@ -21,7 +21,10 @@
    "singular matrix",
    "cayley-hamilton",
    "characteristic equation of the matrix",
-   "matrix a ="
+   "matrix a =",
+   "systems of two equations",
+   "solution set",
+   "system of equations"
   ],
   "Calculus": [
    "limit",
@@ -49,7 +52,14 @@
    "gauss divergence",
    "fourier series",
    "area enclosed",
-   "volume of the solid"
+   "volume of the solid",
+   "maximum value",
+   "minimum value",
+   "the integral",
+   "integral of",
+   "value of the integral",
+   "evaluates to",
+   "in the interval"
   ],
   "Differential Equations": [
    "differential equation",
@@ -94,7 +104,11 @@
    "conformal mapping",
    "poles of",
    "z = x + iy",
-   "unit circle |z|"
+   "unit circle |z|",
+   "complex number",
+   "series expansion of",
+   "z = x + jy",
+   "x + jy"
   ],
   "Complex Analysis": [
    "analytic function",
@@ -104,7 +118,11 @@
    "laurent series",
    "contour integral",
    "cauchy-riemann",
-   "poles of"
+   "poles of",
+   "complex number",
+   "series expansion of",
+   "z = x + jy",
+   "x + jy"
   ],
   "Analysis of Complex Variables": [
    "analytic function",
@@ -114,7 +132,11 @@
    "laurent series",
    "contour integral",
    "cauchy-riemann",
-   "poles of"
+   "poles of",
+   "complex number",
+   "series expansion of",
+   "z = x + jy",
+   "x + jy"
   ],
   "Probability and Statistics": [
    "probability",
@@ -136,7 +158,9 @@
    "correlation coefficient",
    "regression",
    "conditional probability",
-   "bayes"
+   "bayes",
+   "gaussian",
+   "variances"
   ],
   "Numerical Methods": [
    "newton-raphson",
@@ -2060,7 +2084,19 @@
    "dc motor",
    "dc machine",
    "synchronous",
-   "slip"
+   "slip",
+   "root-mean-square",
+   "rms value",
+   "input resistance",
+   "equivalent resistance",
+   "purely real",
+   "r-l circuit",
+   "series r-l",
+   "step voltage",
+   "coil resistance",
+   "switch",
+   "inductor",
+   "capacitor"
   ],
   "Signals and Systems": [
    "fourier transform",
@@ -2086,7 +2122,12 @@
    "band-limited",
    "band limited",
    "x[n]",
-   "signal x(t)"
+   "signal x(t)",
+   "y[n]",
+   "initial rest",
+   "samples/s",
+   "sampled at",
+   "sinusoid"
   ],
   "Control Systems": [
    "transfer function",
@@ -2120,7 +2161,22 @@
    "unity feedback",
    "characteristic equation",
    "feedforward",
-   "cascade control"
+   "cascade control",
+   "actuator",
+   "control valve",
+   "valve",
+   "pneumatic",
+   "hydraulic actuator",
+   "stepper motor",
+   "servo motor",
+   "solenoid",
+   "right-half plane",
+   "right half plane",
+   "zeros of the polynomial",
+   "ramp",
+   "phase response",
+   "overshoot",
+   "oscillatory behaviour"
   ],
   "Analog Electronics": [
    "diode",
@@ -2149,7 +2205,19 @@
    "precision rectifier",
    "integrator",
    "differentiator",
-   "555"
+   "555",
+   "chopper amplifier",
+   "comparator",
+   "ina ",
+   "all-pass filter",
+   "bandpass filter",
+   "band-pass filter",
+   "highpass filter",
+   "high-pass filter",
+   "lowpass filter",
+   "low-pass filter",
+   "half wave rectifier",
+   "op-amp based"
   ],
   "Digital Electronics": [
    "boolean",
@@ -2181,7 +2249,13 @@
    "address lines",
    "interrupt",
    "combinational",
-   "sequential"
+   "sequential",
+   "binary representation",
+   "das",
+   "clock",
+   "j-k",
+   "jk flip",
+   "d flip"
   ],
   "Measurements": [
    "bridge",
@@ -2211,7 +2285,16 @@
    "digital voltmeter",
    "dvm",
    "frequency counter",
-   "true rms"
+   "true rms",
+   "xy mode",
+   "x-y mode",
+   "ratio error",
+   "electronic voltmeter",
+   "full scale deflection",
+   "fsd",
+   "volts/div",
+   "v/div",
+   "measuring current transformer"
   ],
   "Sensors and Industrial Instrumentation": [
    "sensor",
@@ -2246,7 +2329,19 @@
    "load cell",
    "pyrometer",
    "encoder",
-   "tachometer"
+   "tachometer",
+   "potentiometer",
+   "angle sensor",
+   "pyrometer",
+   "pirani",
+   "dall tube",
+   "thermopile",
+   "chromel",
+   "alumel",
+   "constantan",
+   "charge amplifier",
+   "gauge",
+   "temperature sensor"
   ],
   "Communication and Optical Instrumentation": [
    "modulation",
@@ -2278,17 +2373,18 @@
    "cuvette",
    "wavelength",
    "refractive index",
-   "light"
-  ],
-  "Actuators for control system": [
-   "actuator",
-   "control valve",
-   "valve",
-   "pneumatic",
-   "hydraulic actuator",
-   "stepper motor",
-   "servo motor",
-   "solenoid"
+   "light",
+   "x-ray",
+   "hd curve",
+   "hurter",
+   "diffractometer",
+   "photographic film",
+   "ultrasound",
+   "biomedical",
+   "ecg",
+   "eeg",
+   "fringe",
+   "photodetector"
   ]
  },
  "CH": {

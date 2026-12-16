@@ -190,6 +190,7 @@ for branch,rs in sorted(by.items()):
    entries.append([label,features(' '.join(q[2])),' '.join(' '.join(q[2]).split())[:150],[i,page,' · '.join(s for s in (src,session,sect,'Q'+str(n)) if s),n,k]])
  if branch in MAIN:second_pass(entries,branch)
  for label,_,_,item in entries:groups[label].append(item)
+ if __import__('os').environ.get('DUMP_REVIEW')==branch:(out/'review-sample.txt').write_text('\n'.join(e[2] for e in entries if e[0]==REVIEW))
  tagged=sum(len(v) for k,v in groups.items() if k!='Awaiting chapter review');total=sum(map(len,groups.values()))
  stats.append((branch,len(rs),total,tagged))
  papers.append(dict(code=branch,name=name,files=len(rs),total=total,tagged=tagged,sources=sources,
