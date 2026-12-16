@@ -116,7 +116,8 @@ def chapter(r,item):
   if evidence[k]>=2 and s>=4 and s>other*1.22:return k
  return 'Awaiting chapter review'
 esc=html.escape
-MAIN={'ME','CE','CS','EC','EE','IN','CH'}
+MAIN={'ME','CE','CS','EC','EE','IN','CH'}  # papers with hand-picked key phrases (keywords.json)
+ALL=True  # second pass and closest-chapter fallback for every paper
 # Hand-picked key phrases per GATE 2027 syllabus chapter (work/classify/keywords.json); "_math" is shared.
 KW=json.loads((p/'keywords.json').read_text())
 MANUAL=json.loads((p/'manual.json').read_text()) if (p/'manual.json').exists() else {}
@@ -129,7 +130,8 @@ def kw_patterns(branch):
 def keyword_label(branch,text):
  t=' '.join(text.lower().split())
  hits=sorted(((sum(1 for rx in rxs if rx.search(t)),k) for k,rxs in kw_patterns(branch).items()),reverse=True)
- (h1,k1),(h2,_)=hits[0],hits[1]
+ if not hits:return None
+ (h1,k1),(h2,_)=hits[0],(hits[1] if len(hits)>1 else (0,''))
  if h1>=2 and h1>=2*h2:return k1
  if h1==1 and h2==0 and len(t)>40:return k1
  return None  # niche papers keep the first pass only, for now
@@ -157,9 +159,10 @@ def second_pass(entries,branch):
   ok=s1>=MIN_SCORE and s1>=s2*MARGIN
   if label==REVIEW:
    if ok:e[0]=k1;moved+=1;MOVED.append((branch,k1,e[2]))
+   elif s1>0 and len(fs)>=6:e[0]=k1;e[3].append(1);FORCED.append((branch,k1,e[2]))  # closest chapter, lower confidence: flagged as a best guess
   elif ok:total+=1;agree+=k1==label
  STATS.append((branch,moved,agree,total))
-MIN_SCORE=float(__import__('os').environ.get('MIN_SCORE',0.8));MARGIN=float(__import__('os').environ.get('MARGIN',1.8));STATS=[];MOVED=[];KWLOG=[]
+MIN_SCORE=float(__import__('os').environ.get('MIN_SCORE',0.8));MARGIN=float(__import__('os').environ.get('MARGIN',1.8));STATS=[];MOVED=[];KWLOG=[];FORCED=[]
 PDFS=json.loads(Path('work/pdfs/index.json').read_text())
 @lru_cache(maxsize=None)
 def image_text(url):
@@ -184,13 +187,13 @@ for branch,rs in sorted(by.items()):
    extra=image_text(r['url']).get(f'{page}-{n}-{k}.webp')  # question text read from its image
    if extra:q[2]=q[2]+[extra]
    label=chapter(r,q)
-   if branch in MAIN and label!='General Aptitude':
+   if (branch in MAIN or ALL) and label!='General Aptitude':
     kw=keyword_label(branch,' '.join(q[2]))
     if kw and kw!=label:KWLOG.append((branch,label,kw,' '.join(' '.join(q[2]).split())[:120]))
     label=kw or label
    label=MANUAL.get(branch,{}).get(f"{' · '.join(s for s in (src,session,sect,'Q'+str(n)) if s)}|p{page}|k{k}",label)  # hand-checked
    entries.append([label,features(' '.join(q[2])),' '.join(' '.join(q[2]).split())[:150],[i,page,' · '.join(s for s in (src,session,sect,'Q'+str(n)) if s),n,k]])
- if branch in MAIN:second_pass(entries,branch)
+ if branch in MAIN or ALL:second_pass(entries,branch)
  for label,_,_,item in entries:groups[label].append(item)
  if __import__('os').environ.get('DUMP_REVIEW')==branch:(out/'review-sample.txt').write_text('\n'.join(f"{e[3][2]}|p{e[3][1]}|k{e[3][4]} :: {e[2]}" for e in entries if e[0]==REVIEW))
  tagged=sum(len(v) for k,v in groups.items() if k!='Awaiting chapter review');total=sum(map(len,groups.values()))
@@ -200,6 +203,8 @@ for branch,rs in sorted(by.items()):
 # Chapter index consumed by work/site.py, which builds the reader and copies question crops.
 (out/'questions.json').write_text(json.dumps(papers,ensure_ascii=False,separators=(',',':')))
 (out/'keyword-sample.txt').write_text('\n'.join(f'{b} | {old} -> {new} | {t}' for b,old,new,t in __import__('random').Random(2).sample(KWLOG,min(70,len(KWLOG)))))
+(out/'forced-sample.txt').write_text('\n'.join(f'{b} | {k} | {t}' for b,k,t in __import__('random').Random(5).sample(FORCED,min(80,len(FORCED)))))
+print('closest-chapter fallback:',len(FORCED))
 (out/'second-pass-sample.txt').write_text('\n'.join(f'{b} | {k} | {t}' for b,k,t in __import__('random').Random(1).sample(MOVED,min(60,len(MOVED)))))
 print('second pass (paper, moved from review, agree, checked):',STATS)
 print(stats);print('TOTAL',*[sum(s[i] for s in stats) for i in (1,2,3)])

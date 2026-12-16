@@ -24,7 +24,7 @@ for p in papers:
  chapters=[]
  for name,qs in p['groups']:
   items=[]
-  for i,pg,desc,n,k in qs:
+  for i,pg,desc,n,k,*guess in qs:
    label,url,key,_=p['sources'][i];stem=pdfs.get(url,'')[:-4]
    hit=crop_index(stem).get((pg,n,k)) if stem else None
    if hit:
@@ -32,7 +32,7 @@ for p in papers:
     if not dest.exists():shutil.copyfile(Path('work/crops')/stem/hit[0],dest)
     img,w,h=f'q/{stem}/{hit[0]}',hit[1],hit[2];used+=1
    else:img,w,h=None,0,0;missing+=1
-   items.append([desc,img,w,h,[label[:4]],f'{url}#page={pg}' if url.lower().endswith('.pdf') else url])
+   items.append([desc,img,w,h,[label[:4]],f'{url}#page={pg}' if url.lower().endswith('.pdf') else url]+([1] if guess else []))  # 1 = best-guess chapter
   items.sort(key=lambda it:it[4][0],reverse=True)  # newest year first
   chapters.append(dict(name=name,slug=slug(name),review=name=='Awaiting chapter review',items=items))
  (DIST/'data'/f"{p['code']}.json").write_text(json.dumps(dict(code=p['code'],name=p['name'],chapters=chapters),ensure_ascii=False,separators=(',',':')))

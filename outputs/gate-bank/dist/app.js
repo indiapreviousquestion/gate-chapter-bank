@@ -36,8 +36,9 @@ function chapters(d){
  if(!list.length)$('chapters').textContent='No chapters match your search.';
 }
 function figure(it){
- const [cap,img,w,h,,src]=it,f=el('figure'),fc=el('figcaption');
+ const [cap,img,w,h,,src,guess]=it,f=el('figure'),fc=el('figcaption');
  fc.append(el('span',cap));
+ if(guess)fc.append(el('span','Best-guess chapter',{class:'guess',title:'Placed automatically in the closest chapter; it may belong elsewhere.'}));
  if(src)fc.append(el('a','Official paper page',{href:src,target:'_blank',rel:'noopener'}));
  f.append(fc);
  if(img){const i=el('img',null,{src:img,loading:'lazy',alt:cap,width:w,height:h});f.append(i)}

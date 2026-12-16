@@ -26,7 +26,7 @@ for p in papers:
  data=json.loads((dist/'data'/(p['code']+'.json')).read_text())
  assert sum(c.get('count',len(c['items'])) for c in data['chapters'])==p['count'],p['code']
  for c in data['chapters']:
-  for cap,img,w,h,years,src in c['items']:
+  for cap,img,w,h,years,src,*flags in c["items"]:
    if not img:without+=1;continue
    with Image.open(dist/img) as im:assert im.size==(w,h),img
    images+=1
